@@ -223,7 +223,7 @@ WEEK = {
         obra("Mijaíl Bulgákov", "El maestro y Margarita", 1967, "novela",
              "El diablo visita Moscú y, en capítulos alternados, un Pilato con dolor de cabeza interroga a un vagabundo que cree que todos los hombres son buenos. Escrita en secreto bajo Stalin y publicada después de la muerte del autor."),
         obra("Pier Paolo Pasolini", "El evangelio según san Mateo", 1964, "cine",
-             "Un comunista ateo filma a Mateo sin cambiarle una frase, con campesinos del sur de Italia. El Sermón de la montaña suena como lo que es: una exigencia."),
+             "Un comunista ateo filma a Mateo sin agregarle una frase, con campesinos del sur de Italia. El Sermón de la montaña suena como lo que es: una exigencia."),
         obra("Jorge Luis Borges", "«Cristo en la cruz» (Los conjurados)", 1985, "poema",
              "Un Cristo visto por alguien que no cree y que no puede dejar de mirarlo: «¿De qué puede servirme que aquel hombre / haya sufrido, si yo sufro ahora?».", arg=True),
         obra("Marguerite Yourcenar", "«María Magdalena o la salvación» (Fuegos)", 1936, "cuento",

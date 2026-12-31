@@ -35,7 +35,7 @@ WEEK = {
                     ["siríaca", "arameo oriental", "Efrén, Isaac de Nínive"],
                     ["copta", "copto y árabe", "los monjes del desierto, Shenute"],
                     ["armenia", "armenio", "Gregorio de Narek, poeta de la plegaria"],
-                    ["etíope", "ge'ez", "Giyorgis de Segla (semana 158)"],
+                    ["etíope", "ge'ez", "Giyorgis de Segla, teólogo del siglo XV"],
                     ["rusa", "eslavo y ruso", "Rubliov, Soloviov, Florenski"],
                 ]},
                 "warn": "«Ortodoxo» no quiere decir acá «rígido». *Orthodoxía* es la opinión recta y también, según la entienden ellos, la alabanza recta (*dóxa* significa las dos cosas). Se creen fieles a lo antiguo, y tuvieron tantas discusiones como cualquiera.",
@@ -151,7 +151,7 @@ WEEK = {
                 "ex": [
                     ["Cada ser humano es un ícono de Dios, y no se entiende que veneremos los de madera y dejemos a los otros en la calle.", "la enseñanza de María Skobtsova, monja rusa que abrió su casa de París a pobres y a judíos perseguidos y murió en Ravensbrück en 1945, en resumen"],
                 ],
-                "warn": "La cercanía entre Iglesia y Estado es la herida de esta tradición. En 2022 el patriarca de Moscú, Kiril, respaldó con argumentos religiosos la invasión de Ucrania, y cientos de teólogos ortodoxos de varios países firmaron una declaración que llama herejía a la doctrina del «mundo ruso». Los defensores del patriarcado dicen que protegen a un pueblo y una fe comunes.",
+                "warn": "La cercanía entre Iglesia y Estado es la herida de esta tradición. En 2022 el patriarca de Moscú, Kiril, respaldó con argumentos religiosos la invasión de Ucrania, y más de mil teólogos y clérigos, en su mayoría ortodoxos, firmaron una declaración que llama herejía a la doctrina del «mundo ruso». Los defensores del patriarcado dicen que protegen a un pueblo y una fe comunes.",
             },
         ],
     },

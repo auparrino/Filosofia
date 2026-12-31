@@ -14,7 +14,7 @@
         c = function (d, n) { return N ? n : d; };
       o = K.sky(N ? [[0, "#14152f"], [0.45, "#26284f"], [0.7, "#4d3f6a"], [1, "#7d5470"]] : [[0, "#c3e2ea"], [0.36, "#eeeadb"], [0.62, "#fbdcba"], [1, "#f5b993"]]);
       if (N) o += K.estrellas(rnd);
-      o += N ? C(96, 196, 13, "#fdf1cf") : C(120, 208, 34, "#fff3d0", 'opacity=".4"') + C(120, 208, 20, "#fff6dc");
+      o += N ? C(228, 184, 12, "#fdf1cf") : C(120, 208, 34, "#fff3d0", 'opacity=".4"') + C(120, 208, 20, "#fff6dc");
 
       /* la cordillera: cada pico con su cara de sol, su cara de sombra y la nieve */
       var pico = function (x, y, w, h, a, b, s) {
@@ -30,7 +30,7 @@
 
       /* el lago */
       o += R(0, 246, 300, 96, c("#3b8fa8", "#1f3a66")) + R(0, 246, 300, 20, c("#74b8c6", "#3a4f80"), 'opacity=".75"');
-      o += N ? R(88, 248, 16, 3, luz, 'opacity=".7" rx="1.5"') + R(82, 254, 27, 2, luz, 'opacity=".5" rx="1"') : R(104, 248, 32, 3, "#fff6dc", 'opacity=".8" rx="1.5"');
+      o += N ? R(220, 248, 16, 3, luz, 'opacity=".7" rx="1.5"') + R(214, 254, 27, 2, luz, 'opacity=".5" rx="1"') : R(104, 248, 32, 3, "#fff6dc", 'opacity=".8" rx="1.5"');
       for (i = 0; i < 17; i++) o += R((70 + rnd() * 150).toFixed(0), 252 + i * 3.6, (12 + rnd() * 28).toFixed(0), 1.7, c("#fff", i < 6 ? luz : "#8fa6d8"), 'opacity="' + c(0.45, 0.3) + '" rx="1"');
       /* la balsa de totora, con quien la lleva */
       o += '<g transform="translate(170 272)">' + p("M-24 3q24 7 48 0l-3 4q-21 5-42 0z", c("#1d5b70", "#122548"), 'opacity=".5"') +

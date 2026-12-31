@@ -38,7 +38,7 @@ window.Pasos = function (L) {
       return out;
     }
     paso("esencial", "esencial", "Lo esencial", "pantalla", "pantallas", [
-      '<div class="con-lamina">' + C.lamina(w.week, { night: noche() }) + "</div>" + cab("De qué se trata", w.title) + '<p class="lead">' + md(w.focus) + "</p>" + L.parrafos(w.lesson.intro),
+      '<div class="con-lamina">' + C.lamina(w.week, { night: noche() }) + (w.lamina ? '<p class="pie-l">' + md(w.lamina) + "</p>" : "") + "</div>" + cab("De qué se trata", w.title) + '<p class="lead">' + md(w.focus) + "</p>" + L.parrafos(w.lesson.intro),
       cab("Lo esencial", "Las claves de la semana") + claves(w)]);
     w.lesson.parts.forEach(function (x, i) {
       paso("l" + (i + 1), "leccion", md(x.h), "idea", "ideas", x.blocks.map(function (b) {
@@ -447,7 +447,7 @@ window.Pasos = function (L) {
       (nHoy && deInicio ? '<a class="card tira" href="#repaso"><span class="ico-c">' + Ic.svg("repaso") + '</span><span><strong>Para repasar hoy</strong><span class="muted">' +
         L.plural(nHoy, "tarjeta", "tarjetas") + "</span></span></a>" : "") +
       (s.leidas[w.week] != null ? '<p class="hecho">✓ La leíste el ' + N.fecha(s.leidas[w.week]) + ".</p>"
-        : '<p class="muted">' + (listos ? listos + " de " + req.length + " pasos hechos" : req.length + " pasos, unos " + w.min + " minutos en total") + ".</p>") + "</div></div>" +
+        : '<p class="muted">' + (listos ? listos + " de " + req.length + " pasos" : req.length + " pasos · " + w.min + " min") + "</p>") + "</div></div>" +
       C.sendero(w.era, nodos, { w: W, night: noche() }) +
       '<div class="cam-pie">' + (s.leidas[w.week] != null && next ? '<p><a class="btn principal" href="#semana/' + next.week + '">Seguir por la semana ' + next.week + "</a></p>" : "") +
       '<ul class="enlaces"><li><a href="#corrido/' + w.week + '">Leer la semana de corrido</a><span class="muted">Todo en una página, para el que prefiere no cortar.</span></li>' +

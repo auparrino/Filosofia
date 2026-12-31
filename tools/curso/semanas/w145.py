@@ -214,7 +214,7 @@ WEEK = {
                           "Primero hay que entender; quien quiera discutirlo lo hará mejor con un material fiel.",
                           "Si hay gente que sufre por esa costumbre, callarlo también es una manera de tomar partido."),
                    opcion("Contarlo y decir con claridad qué objetás y por qué.",
-                          "una lectora como las de la semana 206, que explicita desde dónde habla",
+                          "la hermenéutica de Gadamer (semana 90): nadie lee sin prejuicios, y conviene ponerlos sobre la mesa",
                           "El que lee tiene derecho a saber desde dónde le hablan.",
                           "En dos páginas, tu objeción se come lo demás: van a recordar solo eso."),
                    opcion("Darles la palabra a creyentes que discuten entre sí esa costumbre.",

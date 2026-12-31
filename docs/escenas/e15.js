@@ -15,7 +15,7 @@
         c = function (d, n) { return N ? n : d; },
         lin = function (d, f, w, e) { return p(d, "none", 'stroke="' + f + '" stroke-width="' + w + '" ' + (e || "")); };
       o = K.sky(N ? [[0, "#17122b"], [0.5, "#2a1f4a"], [0.8, "#4b3468"], [1, "#6d4a78"]] : [[0, "#d5e2f3"], [0.4, "#ece6f1"], [0.7, "#fbe3d3"], [1, "#f9d2b4"]]);
-      if (N) o += K.estrellas(rnd) + C(186, 188, 11, "#fdf1cf");
+      if (N) o += K.estrellas(rnd) + C(256, 184, 11, "#fdf1cf");
       else [[150, 198, 0.62], [262, 190, 0.42]].forEach(function (n) { o += '<g transform="translate(' + n[0] + " " + n[1] + ") scale(" + n[2] + ')" fill="#fff" opacity=".85"><ellipse cy="10" rx="46" ry="10"/><circle cx="-14" cy="3" r="13"/><circle cx="8" cy="-4" r="17"/><circle cx="27" cy="5" r="10"/></g>'; });
 
       /* el cerro y las casas del barrio, unas sobre otras */
@@ -56,7 +56,7 @@
       var gota = "M342 146C350 196 366 244 392 280H290C318 246 336 200 342 146z";
       o += '<defs><clipPath id="e15-v"><path d="' + gota + '"/></clipPath><clipPath id="e15-s"><path d="M0 291H430V360H0z"/></clipPath><g id="e15-p" clip-path="url(#e15-v)">' + vid + "</g>" +
         '<radialGradient id="e15-l"><stop offset="0" stop-color="#ffe3b0" stop-opacity=".6"/><stop offset="1" stop-color="#ffe3b0" stop-opacity="0"/></radialGradient></defs>';
-      o += '<g transform="translate(72 41) scale(.86)">';
+      o += '<g transform="translate(88 46.7) scale(.84)">';
       if (N) o += C(341, 226, 100, "url(#e15-l)");
       /* la luz en el suelo: el mismo vitral, tendido hacia adelante */
       o += '<g clip-path="url(#e15-s)"><use href="#e15-p" transform="matrix(1.25 0 1.15 -.5 -407 434)" opacity="' + c(0.62, 0.72) + '"/></g>';
@@ -71,14 +71,14 @@
       /* la gente del barrio */
       var ella = function (x, y, z, f, g, pelo, piel) { return '<g transform="translate(' + x + " " + y + ") scale(" + z + ')"><ellipse cy="0" rx="8" ry="1.8" fill="#1b1724" opacity=".22"/>' + R(-3, -9, 2.4, 9, g) + R(0.8, -9, 2.4, 9, g) + p("M-4.5-8q-.5-13 4.5-13t4.5 13z", f) + C(0, -24, 3.2, piel) + p("M-3.5-23.5q-.5-5 3.5-5t3.5 5q-3.5-2.5-7 0z", pelo) + "</g>"; };
       var p1 = c("#8a5638", "#5d4152"), p2 = c("#c98d66", "#806070");
-      o += ella(236, 306, 0.95, c("#c4304a", "#7d2c4a"), c("#33405c", "#231c3b"), "#2a1c1c", p1) + ella(247, 307, 0.66, c("#e0a51c", "#8f7038"), c("#6a2c91", "#40255c"), "#2a1c1c", p1) + ella(312, 303, 0.8, c("#1f7d5c", "#2b5558"), c("#4a3b44", "#2a2038"), "#d9d4d6", p2) + ella(398, 306, 0.86, c("#1d5fa8", "#2f4676"), c("#33405c", "#231c3b"), "#4a2c1c", p2);
+      o += ella(236, 306, 0.95, c("#c4304a", "#7d2c4a"), c("#33405c", "#231c3b"), "#2a1c1c", p1) + ella(247, 307, 0.66, c("#e0a51c", "#8f7038"), c("#6a2c91", "#40255c"), "#2a1c1c", p1) + ella(326, 303, 0.8, c("#1f7d5c", "#2b5558"), c("#4a3b44", "#2a2038"), "#d9d4d6", p2) + ella(406, 307, 0.86, c("#1d5fa8", "#2f4676"), c("#33405c", "#231c3b"), "#4a2c1c", p2);
 
       /* el jacarandá, el banco y las flores caídas */
       o += '<ellipse cx="52" cy="322" rx="76" ry="9" fill="#1b1724" opacity=".14"/>';
       o += p("M42 324q8-26 2-50-12-12-24-20l3-4q12 6 22 14 0-14-4-28l5-1q6 14 6 28 10-12 24-18l2 4q-16 10-21 26-2 24 7 49z", c("#5b4148", "#251c38"));
       var fl = c(["#8d5cc0", "#a679d6", "#7446a8", "#c3a0e6"], ["#5a3f86", "#6b4d99", "#483070", "#8265ab"]);
-      [[-6, 236, 24, 2], [96, 240, 20, 2], [44, 222, 34, 2], [14, 216, 27, 0], [76, 220, 26, 0], [44, 206, 26, 0], [22, 236, 20, 0], [66, 242, 17, 2], [100, 232, 13, 0]].forEach(function (b) { o += C(b[0], b[1], b[2], fl[b[3]]); });
-      for (i = 0; i < 90; i++) { var t = rnd() * 6.283, u = Math.sqrt(rnd()); o += C((44 + Math.cos(t) * 66 * u).toFixed(1), (220 + Math.sin(t) * 34 * u).toFixed(1), (1.6 + rnd() * 2.6).toFixed(1), fl[i % 3 ? 1 : 3], 'opacity=".9"'); }
+      [[-6, 236, 24, 2], [96, 240, 20, 2], [44, 222, 34, 2], [14, 216, 27, 0], [76, 220, 26, 0], [44, 206, 26, 0], [22, 236, 20, 0], [66, 242, 17, 2], [100, 232, 13, 0]].forEach(function (b) { o += C(b[0], b[1] + 9, b[2] - 1, fl[b[3]]); });
+      for (i = 0; i < 90; i++) { var t = rnd() * 6.283, u = Math.sqrt(rnd()); o += C((44 + Math.cos(t) * 66 * u).toFixed(1), (229 + Math.sin(t) * 33 * u).toFixed(1), (1.6 + rnd() * 2.6).toFixed(1), fl[i % 3 ? 1 : 3], 'opacity=".9"'); }
       for (i = 0; i < 26; i++) o += '<ellipse cx="' + (rnd() * 150 - 6).toFixed(0) + '" cy="' + (314 + rnd() * 18).toFixed(0) + '" rx="2.4" ry="1.1" fill="' + fl[i % 2] + '"/>';
       o += '<g transform="translate(118 318)">' + R(-24, -20, 48, 3.4, c("#a86a42", "#54394e"), 'rx="1"') + R(-24, -15, 48, 3.4, c("#a86a42", "#54394e"), 'rx="1"') + R(-27, -9, 54, 3.6, c("#c4845a", "#654660"), 'rx="1"') + lin("M-20-20V2M20-20V2M-24-6V3M24-6V3", c("#33293d", "#1c1630"), 2) + R(6, -13, 9, 4, c("#1d5fa8", "#3a5590"), 'rx=".6"') + "</g>";
       return o;
@@ -96,17 +96,17 @@
     },
     via: function (K, V, N) {
       var at = V.at, J = V.linea, hw = V.hw, rnd = K.azar(315), o, s, k, l, m, n, f,
-        c = function (d, n) { return N ? n : d; }, u, v, u2, v2,
+        c = function (d, n) { return N ? n : d; }, u, u2, v2,
         q = function (a, f, x) { return '<path d="M' + J(a) + 'z" fill="' + f + '" ' + (x || "") + "/>"; };
       o = V.trazo(c("#b9adc2", "#2c2440"), hw * 2 + 5) + V.trazo(c("#f7f3f8", "#5b4f74"), hw * 2);
       /* cada losa, partida en vidrios de color */
-      n = 0; u = 0; v = 0;
+      n = 0; u = 0;
       for (s = 0, k = 0; s < V.len - 2; s += l, k++) {
         l = 21; m = Math.min(s + l, V.len);
         u2 = (rnd() - 0.5) * 20; v2 = (rnd() - 0.5) * 8;
         f = function () { n = (n + 1 + (rnd() * 3 | 0)) % 8; return VID[n]; };
         var x = 'opacity="' + c(0.6, 0.62) + '"', e = hw - 1.5;
-        o += q([at(s + 1, -e), at(s + 1, u), at(m - 1, u2), at(m - 1 + v2 * 0, -e)], f(), x);
+        o += q([at(s + 1, -e), at(s + 1, u), at(m - 1, u2), at(m - 1, -e)], f(), x);
         o += q([at(s + 1, u), at(s + 1, e), at(s + l * 0.55 + v2, e)], f(), x) + q([at(s + 1, u), at(s + l * 0.55 + v2, e), at(m - 1, e), at(m - 1, u2)], f(), x);
         o += '<path d="M' + J([at(s, -hw), at(s, hw)]) + "M" + J([at(s, u), at(m, u2)]) + "M" + J([at(s, u), at(s + l * 0.55 + v2, hw)]) + '" stroke="' + c("#fff", "#2c2440") + '" stroke-width="2" fill="none"/>';
         u = u2;

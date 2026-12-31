@@ -16,8 +16,8 @@
       o = K.sky(N ? [[0, "#0d1534"], [0.5, "#182451"], [0.8, "#33396c"], [1, "#5a4a6c"]] : [[0, "#f3e0a6"], [0.4, "#f4dc97"], [0.7, "#eac768"], [1, "#dcae48"]]);
       if (N) o += K.estrellas(rnd);
       /* el sol, como un nimbo */
-      o += N ? C(92, 206, 14, "#fdf1cf") + C(92, 206, 26, "none", 'stroke="#e6c25c" stroke-opacity=".5" stroke-width="1.2"')
-        : C(92, 210, 32, "#f9e9b4") + C(92, 210, 32, "none", 'stroke="#a5402a" stroke-width="1.6"') + C(92, 210, 26, "none", 'stroke="#c0902c" stroke-width="2.4" stroke-dasharray=".1 5.45" stroke-linecap="round"') + C(92, 210, 19, "#fdf6dc");
+      o += N ? C(197, 204, 14, "#fdf1cf") + C(197, 204, 26, "none", 'stroke="#e6c25c" stroke-opacity=".5" stroke-width="1.2"')
+        : C(197, 208, 32, "#f9e9b4") + C(197, 208, 32, "none", 'stroke="#a5402a" stroke-width="1.6"') + C(197, 208, 26, "none", 'stroke="#c0902c" stroke-width="2.4" stroke-dasharray=".1 5.45" stroke-linecap="round"') + C(197, 208, 19, "#fdf6dc");
 
       /* el mar, con las olas en oro */
       o += p("M0 254l18-12 20 4 22-16 24 10 18-5 26 14 30 5v12H0z", c("#b98f63", "#2c3260")) + p("M60 230l24 10 18-5 26 14 30 5H78z", c("#9c7450", "#242a54"));
@@ -27,7 +27,7 @@
         for (j = 0; j < 13; j++) d += "q" + (7 + i * 0.4) + " " + (-3.2 - i * 0.3) + " " + (14 + i * 0.8) + " 0";
         o += lin(d, c("#dcb653", "#c9a658"), 1.1, 'opacity="' + (c(0.75, 0.42) - i * 0.03).toFixed(2) + '" stroke-linecap="round"');
       }
-      o += R(76, 254, 32, 2.4, c("#fdf0c4", luz), 'opacity=".8" rx="1"') + R(82, 259, 20, 2, c("#fdf0c4", luz), 'opacity=".6" rx="1"');
+      o += R(178, 254, 32, 2.4, c("#fdf0c4", luz), 'opacity=".8" rx="1"') + R(184, 259, 20, 2, c("#fdf0c4", luz), 'opacity=".6" rx="1"');
       /* la barca */
       o += '<g transform="translate(150 282)">' + p("M-24 5q24 6 50 0l-6 5h-38z", "#0c1a3c", 'opacity=".4"') + R(-1, -38, 2, 40, c("#5a3a22", "#2b2438")) + p("M-15-35Q14-30 20-7 4-3-10-6-4-20-15-35z", c("#fbf1d4", "#b9b6c8")) + lin("M-17-37L21-6", c("#5a3a22", "#2b2438"), 1.6) + lin("M-11-21Q4-19 14-15M-10-13Q-2-13 5-11", c("#24487f", "#4c5a86"), 2.4) +
         p("M-25-5Q0 5 28-6q-3 13-14 14H-13Q-23 7-25-5z", c("#8a1f1f", "#5e2636")) + lin("M-24-2Q0 7 26-3", c("#e3b94e", "#b08f48"), 1.8) + "</g>";

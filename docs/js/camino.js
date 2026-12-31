@@ -58,7 +58,7 @@
      of each scene is laid along it (no DOM: it is also tested in node). */
   function curva(P, W, desde) {
     var pts = [], seg = [], d, sx = W * (desde == null ? 0.5 : desde), i, a, b, m, e;
-    seg.push([[sx, -40], [sx, 34], [P[0][0], -6], P[0]]);
+    seg.push([[sx, -120], [sx, 30], [P[0][0], -10], P[0]]);   // from under the landscape
     for (i = 1; i < P.length; i++) {
       a = P[i - 1]; b = P[i]; m = (a[1] + b[1]) / 2; e = (b[1] - a[1]) * 0.2;
       seg.push([a, [a[0], m + e], [b[0], m - e], b]);
@@ -130,7 +130,7 @@
       (l ? '<defs><linearGradient id="luz" x1="0" y1="0" x2="0" y2="1">' + LUZ[l].map(function (c, i) { return '<stop offset="' + [0, 0.5, 0.72, 1][i] + '" stop-color="' + c + '"/>'; }).join("") +
         '</linearGradient></defs><rect class="luz" width="430" height="342" fill="url(#luz)"/>' : "") +
       // the colour of the week, over the sky and the land
-      (La ? '<rect class="tono" width="430" height="342" fill="' + La.tono + '" opacity="' + (N ? 0.16 : 0.13) + '"/>' : "");
+      (La ? '<rect class="tono" width="430" height="342" fill="' + La.tono + '" opacity="' + (N ? 0.28 : 0.1) + '"/>' : "");
   }
   function franja(o) {
     var Es = root.ESCENAS[o.era];

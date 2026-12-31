@@ -34,6 +34,7 @@ sys.path.insert(0, HERE)
 import curso  # noqa: E402
 import hilos  # noqa: E402
 import historias  # noqa: E402
+import laminas  # noqa: E402
 import lecturas  # noqa: E402
 import literatura  # noqa: E402
 import pensadores  # noqa: E402
@@ -48,7 +49,7 @@ TITLE = {"es": "Ágora — filosofía", "it": "Ágora — filosofia", "pt": "Ág
 BLOCK = ("h", "r", "table", "ex", "warn", "tip", "more")
 
 
-LEER, PENS, HILOS, HISTORIAS = lecturas.cargar(), pensadores.cargar(), hilos.cargar(), historias.cargar()
+LEER, PENS, HILOS, HISTORIAS, PIES = lecturas.cargar(), pensadores.cargar(), hilos.cargar(), historias.cargar(), laminas.cargar()
 
 
 def nfc(x):
@@ -133,6 +134,7 @@ def week_json(w, ed, missing):
         "leer": g("leer", None) or LEER.get(n, []),
         "quienes": [[p["nombre"], p["desde"], p["hasta"], p["donde"], p["linea"]]
                     for p in (w.get("pensadores") or PENS.get(n, []))],
+        "lamina": PIES.get(n, ""),
         "historia": historias.de_semana(HISTORIAS, n),
         "hilos": [[h["id"], h["titulo"]] for h in HILOS if any(n in p["semanas"] for p in h["pasos"])],
     }

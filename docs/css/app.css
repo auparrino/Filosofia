@@ -337,10 +337,12 @@ legend h2 { margin-bottom: 8px; }
 /* ------------------------------------------------------------ el paisaje y el camino (js/camino.js, escenas/) */
 .hero { position: relative; height: 342px; overflow: hidden; z-index: 3; }
 .hero > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.luz, .tono { mix-blend-mode: multiply; pointer-events: none; }
+.luz { opacity: .7; }
 .hero .tit { position: absolute; left: 20px; right: 20px; top: 70px; }
-.hero h1 { margin: 0; font-size: 2.05rem; line-height: 1.1; max-width: 19rem; }
-.hero h1.sm { font-size: 1.65rem; max-width: 20rem; }
-.hero h1.xs { font-size: 1.35rem; max-width: 21rem; }
+.hero h1 { margin: 0; font-size: 2.05rem; line-height: 1.1; max-width: 16.5rem; }
+.hero h1.sm { font-size: 1.6rem; max-width: 16.5rem; }
+.hero h1.xs { font-size: 1.3rem; max-width: 16.5rem; }
 .kick { display: inline-block; font-size: .9rem; font-weight: 700; color: var(--tinta); text-decoration: none; padding: 8px 0 4px; }
 .sendero { position: relative; margin: -6px auto 0; z-index: 1; max-width: 100%; }
 .sendero > .via { position: absolute; left: 0; top: 0; overflow: visible; }
@@ -353,6 +355,7 @@ legend h2 { margin-bottom: 8px; }
 .paso .ico { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .paso .eti { position: absolute; top: 0; transform: translateY(-50%); z-index: 2; width: calc(100% - 152px); color: var(--tinta); text-decoration: none; }
 .paso.der .eti { text-align: right; }
+.paso:not(.ac) .eti { transform: translateY(-62%); }
 .paso.ac .eti { transform: translateY(-46px); }
 .eti b { display: block; font-size: 1.05rem; line-height: 1.24; }
 .eti > span:not(.btn):not(.oculto) { display: block; font-size: .88rem; line-height: 1.34; color: var(--cinza); margin-top: 1px; }
@@ -374,9 +377,10 @@ body.con-hero { background-image: none; }
 .cam-aviso { position: relative; z-index: 4; padding: 8px 0 14px; background: linear-gradient(180deg, var(--areia) 78%, transparent); }
 .cam-aviso.con-l { display: flex; gap: 14px; align-items: flex-end; margin-top: -58px; background: none; }
 .cam-aviso.con-l > div { flex: 1; min-width: 0; padding: 62px 0 0; }
-.cam-aviso.con-l > div > p { display: inline-block; padding: 2px 10px; margin-left: -10px; border-radius: 10px; background: var(--areia); }
+.cam-aviso.con-l > div > p { display: inline-block; padding: 5px 14px; margin: 0 0 0 -6px; border-radius: 999px; background: var(--papel); border: 1px solid var(--cinza-claro); box-shadow: var(--sombra); font-size: .85rem; }
 .lamina { flex: none; width: 112px; height: 112px; border-radius: 50%; border: 5px solid var(--papel); box-shadow: 0 0 0 3px var(--tono), var(--sombra); display: block; }
 .con-lamina .lamina { width: 148px; height: 148px; margin: 4px auto 18px; }
+.pie-l { font-size: .88rem; line-height: 1.45; color: var(--cinza); text-align: center; max-width: 32ch; margin: 0 auto 22px; }
 .con-lamina.ganada .lamina { margin-top: -84px; position: relative; }
 ul.laminas { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 16px 10px; }
 ul.laminas a { display: block; text-decoration: none; color: var(--cinza); font-size: .78rem; line-height: 1.3; text-align: center; }

@@ -11,7 +11,7 @@
   function g(t, s) { return '<g transform="' + t + '">' + s + "</g>"; }
   var RED = 'stroke-linecap="round" stroke-linejoin="round"';
 
-  L[79] = { que: "El lucero del alba y de la tarde", tono: "#26407a", dibujo: function (K, N) {
+  L[79] = { que: "El lucero del alba y la tarde", tono: "#26407a", dibujo: function (K, N) {
     var R = K.R, p = K.p, C = K.C;
     return R(0, 0, 60, 120, N ? "#c0584a" : "#e8745a") + R(0, 62, 60, 30, N ? "#d99a4a" : "#f6b65a") + R(60, 0, 60, 120, "#1b2a5e") + R(60, 62, 60, 30, "#55407f") +
       C(27, 92, 17, "#fff0bd") + C(93, 92, 17, "#d0382b") +
@@ -30,12 +30,12 @@
 
   L[81] = { que: "La escalera que se tira al subir", tono: "#1a6d84", dibujo: function (K, N) {
     var R = K.R, p = K.p, C = K.C, o = R(0, 0, 120, 120, N ? "#155a6e" : "#1f8198") + p("M0 120V96L70 120z", INK), i, e = "";
-    o += p("M66 44H120V120H78z", INK) + p("M66 44H120V37H63z", CREMA);
+    o += p("M62 58H120V120H76z", INK) + p("M62 58H120V51H59z", CREMA);
     // quien ya subió
-    o += C(88, 12, 5.500, CREMA) + p("M83 19H93L95 37H90L88 28 85 37H80z", CREMA) + l("M85 21L76 27M91 21L99 28", CREMA, 3, RED);
+    o += C(86, 17, 6.500, CREMA) + l("M86 27V36", CREMA, 10, RED) + l("M84 28L72 34M88 28L99 20", CREMA, 4.500, RED) + l("M84 38L80 50M88 38L93 50", CREMA, 5, RED);
     for (i = 0; i < 7; i++) e += R(-9, 6 + i * 11.500, 18, 4, "#ffcf33");
     e += R(-12, 0, 5, 86, "#ffcf33") + R(7, 0, 5, 86, "#ffcf33");
-    return o + g("translate(27 22) rotate(-24)", e) + l("M50 22Q38 14 26 17", CREMA, 2.500, RED) + l("M56 31Q42 24 35 26", CREMA, 2.500, RED);
+    return o + g("translate(24 26) rotate(-24)", e) + l("M56 34Q46 22 32 21M55 44Q48 35 41 32", "#8fd0dc", 3, RED);
   } };
 
   L[82] = { que: "La ardilla que da vueltas al árbol", tono: "#2f7050", dibujo: function (K, N) {
@@ -46,8 +46,9 @@
       // el hombre, del otro lado
       C(27, 66, 6.500, INK) + p("M18 63h18v-3h-4v-7H22v7h-4z", INK) + p("M20 74H34L36 104H29L27 90 25 104H18z", INK) +
       // la ardilla
-      p("M81 74Q106 76 104 52Q103 36 91 36Q84 38 87 45Q95 46 92 55Q89 62 81 62z", "#b8431c") +
-      p("M70 78Q66 60 73 47Q70 38 76 34L78 28 82 34Q88 38 84 46Q90 62 84 78Q76 84 70 78z", "#e0632a") + p("M70 56l-8 -3M70 70l-8 3", "none", 'stroke="#e0632a" stroke-width="4" stroke-linecap="round"') + C(78, 39, 1.900, INK);
+      p("M84 82Q100 86 100 68Q99 56 106 50Q110 38 98 35Q86 35 88 50Q92 60 84 70z", "#b8431c") +
+      p("M74 80Q72 60 76 50H88Q94 64 92 76Q88 86 74 80z", "#e0632a") + p("M66 47Q70 38 78 37L81 29 86 38Q92 46 86 53Q76 56 66 47z", "#e0632a") + p("M76 78Q74 64 78 54Q82 66 80 79z", "#f7d9b0") +
+      l("M76 60L67 57M77 80L67 83", "#e0632a", 5, RED) + C(78, 43.500, 2, INK) + C(66.500, 47, 1.700, INK);
   } };
 
   L[83] = { que: "Un árbol en flor entre paréntesis", tono: "#66701f", dibujo: function (K, N) {
@@ -61,8 +62,8 @@
   L[84] = { que: "El martillo a la mano", tono: "#8d6110", dibujo: function (K, N) {
     var R = K.R, p = K.p;
     return R(0, 0, 120, 120, N ? "#c98f24" : "#efb73a") + p("M0 0H60L0 74z", N ? "#b3761a" : "#e09c22") + R(0, 88, 120, 32, "#6e3a1e") + R(0, 88, 120, 5, "#9a5a30") +
-      R(27, 66, 5, 24, INK) + R(21, 62, 17, 5, INK) + l("M12 58L5 52M29 46V36M45 57L51 50", "#c8321f", 4, RED) +
-      g("translate(66 44) rotate(38)", R(-4.500, 8, 10, 58, "#c8321f") + R(.5, 8, 5, 58, "#9c2415") + p("M-26 -9H-18V-6H12Q24 -6 32 8Q18 3 10 9H-18V12H-26z", INK) + R(-26, -9, 6, 21, "#4b4e5c"));
+      R(22, 66, 5, 24, INK) + R(15, 61, 19, 6, INK) + l("M11 54L5 47M24 50V39", "#c8321f", 4, RED) +
+      g("translate(66 42) rotate(30) scale(1.18)", R(-4.500, 8, 10, 58, "#c8321f") + R(.5, 8, 5, 58, "#9c2415") + p("M-26 -9H-18V-6H12Q24 -6 32 8Q18 3 10 9H-18V12H-26z", INK) + R(-26, -9, 6, 21, "#4b4e5c"));
   } };
 
   L[85] = { que: "El azúcar que tarda en disolverse", tono: "#ad5419", dibujo: function (K, N) {
@@ -75,7 +76,7 @@
   L[86] = { que: "Sísifo y su piedra", tono: "#b23a22", dibujo: function (K, N) {
     var R = K.R, p = K.p, C = K.C;
     return R(0, 0, 120, 120, N ? "#a8321f" : "#d9432b") + C(34, 36, 20, "#ffcf33") + p("M0 116L120 44V120H0z", INK) +
-      C(80, 43, 25, CREMA) + p("M80 18A25 25 0 0 1 80 68Q94 44 80 18z", "#d9c29a") + l("M66 34l8 6-3 9M84 56l7-4", INK, 2.500, RED) +
+      C(80, 43, 25, CREMA) + p("M80 18A25 25 0 0 1 80 68Q94 44 80 18z", "#d9c29a") + C(72, 34, 4.500, "#d9c29a") + C(70, 51, 3, "#d9c29a") + C(92, 36, 4, "#b89c70") + C(88, 53, 5, "#b89c70") +
       // el que empuja
       C(47, 56, 6, INK) + l("M43 63L32 81", INK, 9, RED) + l("M44 63L58 52M43 67L59 60", INK, 4.500, RED) + l("M32 81L42 87L37 95M31 81L23 92L14 104", INK, 5.500, RED);
   } };
@@ -102,8 +103,9 @@
     o += p("M0 120V104L14 96 22 104 34 92 46 104 58 97 70 106 84 93 96 103 108 96 120 106V120z", INK) + p("M20 100l12-14 8 7-10 12zM82 101l4-16 11 3-3 15z", "#c8321f") + R(52, 97, 12, 9, "#573a70");
     // las alas
     o += p("M52 60Q34 62 12 26L22 30 20 18 31 27 32 15 41 27 45 18Q48 36 54 46zM68 60Q86 62 108 26L98 30 100 18 89 27 88 15 79 27 75 18Q72 36 66 46z", "#ffcf33") + l("M24 34L48 54M96 34L72 54M36 32L51 49M84 32L69 49", "#c98516", 2.500, RED);
-    o += p("M52 50H68L76 84H44z", CREMA) + p("M60 50H68L76 84H60z", "#e0cda6") + l("M53 84V93M67 84V93", CREMA, 4, RED);
-    return o + p("M44 26Q60 14 76 26L73 44Q60 58 47 44z", CREMA) + l("M45 27Q38 26 42 18M52 22Q48 14 55 12M66 22Q72 14 65 11M75 27Q83 25 78 17", CREMA, 4.500, RED) + C(53, 33, 3.600, INK) + C(67, 33, 3.600, INK) + p("M55 43h10l-5 5z", "#c8321f");
+    o += p("M52 50H68L76 84H44z", CREMA) + p("M60 50H68L76 84H60z", "#e0cda6") + l("M53 84V94H49M67 84V94H71", CREMA, 4, RED);
+    [[43, 27, 5.500], [48, 18, 6], [58, 13, 6.500], [69, 15, 6], [76, 23, 6]].forEach(function (a) { o += C(a[0], a[1], a[2], "#c8321f") + l("M" + (a[0] - 2) + " " + a[1] + "a2.200 2.200 0 1 1 2 2.200", CREMA, 1.600); });
+    return o + p("M43 30Q44 18 60 18T77 30Q77 52 60 54Q43 52 43 30z", CREMA) + p("M60 18Q77 18 77 30Q77 52 60 54z", "#efdfbd") + C(52, 32, 4, "#fff") + C(68, 32, 4, "#fff") + C(54, 32, 2.500, INK) + C(70, 32, 2.500, INK) + l("M60 31L58 41H62", "#573a70", 2, RED) + p("M54 45H66Q60 52 54 45z", INK);
   } };
 
   L[90] = { que: "Dos horizontes que se funden", tono: "#36386a", dibujo: function (K, N) {

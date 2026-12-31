@@ -20,7 +20,7 @@ WEEK = {
         "**Qohelet**: todo es *hével*, vapor. No hay ganancia final, y por eso valen el pan, el vino y el trabajo de hoy.",
     ],
     "lesson": {
-        "intro": "Vas a leer la Biblia hebrea como una obra de pensamiento, que es una de las maneras en que se la puede leer. No tiene tratados ni definiciones. Piensa con relatos, leyes, poemas y peleas, y deja las contradicciones a la vista: en un libro Dios premia al justo y en otro un justo lo pierde todo. Para judíos y cristianos es además palabra de Dios, y buena parte del islam reconoce a sus personajes. Acá te va a importar qué problema tenía cada texto. El de fondo es uno: si hay un solo Dios y es justo, ¿por qué el mundo es como es? Las religiones con muchos dioses tienen una respuesta a mano, que los dioses se pelean. Este pueblo se quedó sin ella.",
+        "intro": "Vas a leer la Biblia hebrea como una obra de pensamiento, que es una de las maneras en que se la puede leer. No tiene tratados ni definiciones. Piensa con relatos, leyes, poemas y peleas, y deja las contradicciones a la vista: en un libro Dios premia al justo y en otro un justo lo pierde todo. Para judíos y cristianos es además palabra de Dios, y el islam reconoce como profetas a muchos de sus personajes. Acá te va a importar qué problema tenía cada texto. El de fondo es uno: si hay un solo Dios y es justo, ¿por qué el mundo es como es? Las religiones con muchos dioses tienen una respuesta a mano, que los dioses se pelean. Este pueblo se quedó sin ella.",
         "parts": [
             {"h": "Un libro hecho de libros", "blocks": [0, 1, 2]},
             {"h": "Un Dios, un pacto, una exigencia", "blocks": [3, 4, 5, 6, 7]},
