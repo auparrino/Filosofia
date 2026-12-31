@@ -247,7 +247,7 @@ WEEK = {
     ],
     "literatura": [
         obra("Las mil y una noches", "Historia de la esclava Tawaddud", 1400, "cuento",
-             "Una esclava sabia vence en la corte, uno por uno, a los especialistas del califa; el último es Ibrahim al-Nazzam, el mutazilí del salto. La discusión teológica vuelta espectáculo popular.", dp=True),
+             "Una esclava sabia vence en la corte, uno por uno, a los especialistas del califa; el último de los sabios, antes de que ella gane también al ajedrez, es Ibrahim ibn Sayyar al-Nazzam, el mutazilí del salto. La discusión teológica vuelta espectáculo popular.", dp=True),
         obra("Al-Jahiz", "Libro de los avaros", 850, "ensayo literario",
              "El gran prosista de Basora era mutazilí: retrata a tacaños que defienden su mezquindad con argumentos impecables. Una burla al arte de discutir, hecha por uno que lo dominaba.", dp=True),
         obra("Fiódor Dostoievski", "Los hermanos Karamázov (libro V, «La rebelión»)", 1880, "novela",

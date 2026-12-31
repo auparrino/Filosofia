@@ -109,7 +109,7 @@ WEEK = {
                     ["El que no tiene maestro tiene por maestro al demonio.", "un dicho que se atribuye a al-Bistami, repetido en los manuales (en resumen)"],
                     ["Entre las manos del maestro hay que estar como el muerto entre las manos del que lo lava.", "la imagen clásica de la obediencia del discípulo"],
                 ],
-                "warn": "La obediencia total al maestro es también la parte más peligrosa, y hubo quien lo dijo desde adentro. Muchos abusos de poder se escondieron ahí. La música y la visita a las tumbas de los santos tienen, además, enemigos declarados: juristas como **Ibn al-Jawzi** (m. 1201) y hoy los movimientos salafistas, que han llegado a destruir tumbas en Malí y en Pakistán.",
+                "warn": "La obediencia total al maestro es también la parte más peligrosa, y hubo quien lo dijo desde adentro. Muchos abusos de poder se escondieron ahí. La música y la visita a las tumbas de los santos tienen, además, enemigos declarados: juristas como **Ibn al-Jawzi** (m. 1201) y hoy los movimientos salafistas. En 2012 grupos armados destruyeron mausoleos de santos en Tombuctú.",
             },
             {
                 "h": "Al-Ghazali: saber de borrachera",
@@ -123,7 +123,7 @@ WEEK = {
             },
             {
                 "h": "La alquimia de la felicidad",
-                "r": "Al-Ghazali rehízo en persa, para gente sin latines teológicos, su obra mayor, *La revivificación de las ciencias de la religión*. La llamó ***La alquimia de la felicidad***: así como la alquimia quiere volver oro el cobre, esta quiere volver humano al animal que somos. Empieza por la **conciencia de uno mismo**, porque conocerse es la llave para conocer a Dios. El cuerpo es una ciudad: el **corazón** es el rey; la razón, el visir; el apetito, el recaudador de impuestos; la ira, la policía. La ciudad anda mal cuando el rey obedece al recaudador.",
+                "r": "Al-Ghazali rehízo en persa, para quien no podía con el árabe de los teólogos, su obra mayor, *La revivificación de las ciencias de la religión*. La llamó ***La alquimia de la felicidad***: así como la alquimia quiere volver oro el cobre, esta quiere volver humano al animal que somos. Empieza por la **conciencia de uno mismo**, porque conocerse es la llave para conocer a Dios. El cuerpo es una ciudad: el **corazón** es el rey; la razón, el visir; el apetito, el recaudador de impuestos; la ira, la policía. La ciudad anda mal cuando el rey obedece al recaudador.",
                 "ex": [
                     ["El corazón es un espejo: el óxido de los malos hábitos no deja que refleje; recordar a Dios lo pule.", "la imagen central de *La alquimia*, compartida por casi todos los sufíes (en resumen)"],
                 ],

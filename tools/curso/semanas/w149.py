@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "El maestro ejecutado",
-                "r": "**Shihab al-Din Yahya al-Suhrawardi** nació hacia 1154 en Suhraward, en el noroeste de Irán. Estudió en Maraga y en Isfahán, viajó por Anatolia con los sufíes, vestido como un pobre, y en 1183 llegó a **Alepo**, donde se hizo amigo del gobernador, un hijo adolescente de Saladino. Terminó ***La filosofía de la iluminación*** (*Hikmat al-ishraq*) en 1186. En los debates públicos les ganaba a todos los juristas de la ciudad y no lo disimulaba. Lo acusaron de herejía, Saladino presionó a su hijo, y a fines de 1191 lo mataron. Lo llaman «el maestro de la iluminación» y también, sin vueltas, «el Ejecutado».",
+                "r": "**Shihab al-Din Yahya al-Suhrawardi** nació hacia 1154 en Suhraward, en el noroeste de Irán. Estudió en Maraga y en Isfahán, viajó por Anatolia con los sufíes, vestido como un pobre, y en 1183 llegó a **Alepo**, donde se hizo amigo del gobernador, un hijo adolescente de Saladino. Terminó ***La filosofía de la iluminación*** (*Hikmat al-ishraq*) en 1186. En los debates públicos les ganaba a todos los juristas de la ciudad y no lo disimulaba. Lo acusaron de herejía, Saladino presionó a su hijo, y a fines de 1191, o a comienzos de 1192, lo mataron. Lo llaman «el maestro de la iluminación» y también, sin vueltas, «el Ejecutado».",
                 "warn": "No lo confundas con otros dos Suhrawardi de la misma ciudad, tío y sobrino, fundadores de una orden sufí. En cuanto a los cargos, las crónicas no coinciden: se habla de sus símbolos persas, de haber dicho que Dios podría enviar otro profeta, de simpatías ismailíes. También era un momento de guerra contra los cruzados, y Saladino necesitaba a los juristas de su lado.",
                 "tip": "*Ishraq* es la salida del sol y también el oriente. La filosofía «oriental» de Suhrawardi no nombra un punto del mapa: nombra el lugar de donde viene la luz, frente al occidente del alma, donde se pone. En un relato suyo el protagonista está preso en un pozo de Cairuán, en el Magreb, y le llega una carta de su casa.",
             },
@@ -93,14 +93,14 @@ WEEK = {
             },
             {
                 "h": "Al-Tusi: el observatorio después del incendio",
-                "r": "Al-Tusi vivió décadas en los castillos de los **ismailíes** de Alamut, para los que escribió *La ética nasirí*, la ética filosófica más leída en persa. En 1256 los mongoles arrasaron los castillos; en 1258, Bagdad. Al-Tusi pasó al servicio del conquistador, Hulagu, y lo convenció de pagar un **observatorio** en Maraga, con una biblioteca enorme. Para sacar de la astronomía los movimientos imposibles que había denunciado Alhacén (semana 145), inventó un mecanismo: dos círculos, uno del doble del otro, que al rodar producen un movimiento **recto**. Se lo llama el «par de al-Tusi» y aparece, con el mismo dibujo, en Copérnico.",
+                "r": "Al-Tusi vivió décadas con los **ismailíes**: primero en el este de Irán, donde le dedicó a su gobernador *La ética nasirí*, la ética filosófica más leída en persa, y después en la fortaleza de Alamut. En 1256 los mongoles arrasaron sus castillos; en 1258, Bagdad. Al-Tusi pasó al servicio del conquistador, Hulagu, y lo convenció de pagar un **observatorio** en Maraga, con una biblioteca enorme. Para sacar de la astronomía los movimientos imposibles que había denunciado Alhacén (semana 145), inventó un mecanismo: dos círculos, uno del doble del otro, que al rodar producen un movimiento **recto**. Se lo llama el «par de al-Tusi» y aparece, con un dibujo muy parecido, en Copérnico.",
                 "table": {"head": ["La ética nasirí", "De dónde viene"], "rows": [
                     ["el gobierno de uno mismo", "Miskawayh (semana 145)"],
                     ["el gobierno de la casa", "un tratado griego sobre la economía doméstica, y Avicena"],
                     ["el gobierno de la ciudad", "al-Farabi (semana 33)"],
                     ["el amor, más alto que la justicia", "donde hay amor no hace falta que nadie reparta"],
                 ]},
-                "warn": "¿Fue un traidor o el que salvó los libros? Unos lo acusan de haber entregado Alamut y hasta al califa; otros cuentan que rescató sabios y manuscritos. Las fuentes son de sus enemigos o de sus discípulos. En cuanto a Copérnico, nadie encontró el camino exacto por el que le llegó el mecanismo; la coincidencia es demasiado precisa para que la mayoría de los historiadores crea en el azar, y hay quienes no la dan por probada.",
+                "warn": "¿Fue un traidor o el que salvó los libros? Unos lo acusan de haber entregado Alamut y hasta al califa; otros cuentan que rescató sabios y manuscritos. Las fuentes son de sus enemigos o de sus discípulos. En cuanto a Copérnico, nadie encontró el camino exacto por el que le llegó el mecanismo; muchos historiadores creen que la coincidencia es demasiado precisa para ser azar, y otros contestan que Copérnico pudo llegar solo.",
             },
             {
                 "h": "Isfahán y el tercer maestro",
@@ -114,13 +114,14 @@ WEEK = {
             {
                 "h": "Mulla Sadra: de Shiraz a un pueblo",
                 "r": "**Sadr al-Din Shirazi**, Mulla Sadra, nació en Shiraz hacia 1571, hijo único de una familia rica. Estudió en Isfahán con Mir Damad y volvió a su ciudad, donde no encontró protector ni interlocutores. Se retiró a **Kahak**, un caserío cerca de Qom, unos cinco años. Ahí, dice, entendió con el corazón lo que antes solo había demostrado, y empezó los ***Cuatro viajes***, una obra de miles de páginas. Llamó a su filosofía **sabiduría trascendente** (*al-hikma al-mutaaliya*): razonar, experimentar y leer la revelación tienen que llegar al mismo lugar, y si no llegan hay que volver a empezar.",
-                "table": {"head": ["El viaje", "De dónde a dónde", "Qué estudia"], "rows": [
+                "table": {"head": ["El viaje", "De dónde a dónde", "Qué estudia, según el esquema"], "rows": [
                     ["el primero", "de las criaturas a la Verdad", "qué es existir"],
                     ["el segundo", "en la Verdad, con la Verdad", "Dios y sus atributos"],
                     ["el tercero", "de la Verdad a las criaturas, con ella", "el mundo que sale de Dios"],
                     ["el cuarto", "entre las criaturas, con la Verdad", "el alma y su destino"],
                 ]},
                 "warn": "Lo que se cuenta de una persecución terrible está exagerado: tuvo opositores y escribió con amargura contra los juristas literalistas, y también contra los falsos sufíes que despreciaban el estudio, y volvió a enseñar en Shiraz con honores. La fecha de su muerte está en revisión: la tradición dice 1640, camino a su séptima peregrinación a pie a La Meca; estudios recientes prefieren 1635 o 1636.",
+                "more": "El esquema y el libro no calzan del todo. En la obra impresa el segundo viaje trata de las sustancias y los cuerpos, el tercero, de Dios, y el cuarto, del alma. Los comentaristas llevan siglos proponiendo cómo hacerlos coincidir.",
                 "tip": "Fijate en el cuarto viaje: el que llegó arriba vuelve al mercado. Es la vuelta a la caverna de Platón (semana 11) y la permanencia de los sufíes (semana 146).",
             },
             {
@@ -160,7 +161,7 @@ WEEK = {
             },
             {
                 "h": "Una filosofía viva",
-                "r": "A Sadra lo leyeron pocos durante más de un siglo; en el XIX, **Hadi Sabzavari** lo volvió el centro de la enseñanza en Irán, donde sigue. En el siglo XX, **Muhammad Husayn Tabatabai** (1903-1981) lo enseñó en Qom, lo anotó con distancia crítica y discutió con el marxismo; en Teherán conversó durante años con Henry Corbin. **Nusrat Amin** (1886-1983), de Isfahán, alcanzó el rango de los juristas que pueden opinar por sí mismos, escribió un comentario completo al Corán y fundó una escuela para mujeres. También Jomeini enseñó esta filosofía antes de dirigir la revolución de 1979, y no hay acuerdo sobre cuánto pesó una cosa en la otra.",
+                "r": "A Sadra lo leyeron pocos durante más de un siglo; en el XIX, **Hadi Sabzavari** lo volvió el centro de la enseñanza en Irán, donde sigue. En el siglo XX, **Muhammad Husayn Tabatabai** (1903-1981) lo enseñó en Qom, lo anotó con distancia crítica y discutió con el marxismo; en Teherán conversó durante años con Henry Corbin. **Nusrat Amin** (1886 o 1895-1983), de Isfahán, alcanzó el rango de los juristas que pueden opinar por sí mismos, escribió un comentario completo al Corán y fundó una escuela para mujeres. También Jomeini enseñó esta filosofía antes de dirigir la revolución de 1979, y no hay acuerdo sobre cuánto pesó una cosa en la otra.",
                 "table": {"head": ["Crítica a Sadra desde Irán", "Quién la hace"], "rows": [
                     ["mezcla filosofía con mística y con teología: junta autores sin decir de dónde saca cada cosa", "historiadores y filósofos de formación analítica"],
                     ["usa a los griegos para leer la revelación", "la «escuela de la separación», de Mashhad"],

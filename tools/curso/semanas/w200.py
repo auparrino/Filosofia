@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "De Lubac: un deseo que no elegimos",
-                "r": "Para defender que la gracia es gratis, los teólogos modernos habían imaginado una **naturaleza pura**: un ser humano completo, con una felicidad terrenal a su medida, al que Dios después le agrega un segundo piso, el sobrenatural. El jesuita Henri de **Lubac** (1896-1991) mostró en *Surnaturel* (1946) que eso no está ni en los padres ni en Tomás, y que tiene un costo. Si la gracia es un agregado, el mundo puede vivir perfectamente sin ella, y la religión pasa a ser un asunto de los que la eligen, como un club. De Lubac recupera una paradoja: hay en nosotros un **deseo natural de ver a Dios**, y no podemos cumplirlo por nuestra cuenta. Somos un animal que quiere más de lo que puede.",
+                "r": "Para defender que la gracia es gratis, los teólogos modernos habían imaginado una **naturaleza pura**: un ser humano completo, con una felicidad terrenal a su medida, al que Dios después le agrega un segundo piso, el sobrenatural. El jesuita Henri de **Lubac** (1896-1991) sostuvo en *Surnaturel* (1946) que eso no está ni en los padres ni en Tomás (hay tomistas que todavía se lo discuten), y que tiene un costo. Si la gracia es un agregado, el mundo puede vivir perfectamente sin ella, y la religión pasa a ser un asunto de los que la eligen, como un club. De Lubac recupera una paradoja: hay en nosotros un **deseo natural de ver a Dios**, y no podemos cumplirlo por nuestra cuenta. Somos un animal que quiere más de lo que puede.",
                 "table": {"head": ["", "Naturaleza pura (los comentaristas modernos)", "De Lubac"], "rows": [
                     ["qué desea el ser humano", "una felicidad natural; lo otro se le agrega", "a Dios, desde siempre, aunque no lo sepa"],
                     ["qué protege", "que la gracia no se deba a nadie", "que la gracia no sea un adorno"],
@@ -51,7 +51,7 @@ WEEK = {
             },
             {
                 "h": "Humani generis y el silencio",
-                "r": "En agosto de 1950 Pío XII publicó *Humani generis*. No nombra a nadie, pero todos entendieron. Advierte contra los que debilitan la gratuidad de lo sobrenatural diciendo que Dios no podría crear seres inteligentes sin llamarlos a verlo; contra el historicismo que relativiza los dogmas, y contra el evolucionismo tomado sin cautela (el origen del cuerpo por evolución, en cambio, puede investigarse). De Lubac tuvo que dejar la enseñanza y sacaron sus libros de las bibliotecas de su orden. No se fue ni se retractó. Doce años después, él, Congar y Rahner estaban en Roma como **peritos** del concilio, sentados cerca de los que los habían denunciado.",
+                "r": "En agosto de 1950 Pío XII publicó *Humani generis*. No nombra a nadie, pero todos entendieron. Advierte contra los que debilitan la gratuidad de lo sobrenatural diciendo que Dios no podría crear seres inteligentes sin llamarlos a verlo; contra el historicismo que relativiza los dogmas, y contra el evolucionismo tomado sin cautela (el origen del cuerpo por evolución, en cambio, puede investigarse). A de Lubac ya lo habían apartado de la enseñanza dos meses antes, por orden del superior de los jesuitas, y tres de sus libros salieron de las bibliotecas de la orden. No se fue ni se retractó. Doce años después, él, Congar y Rahner estaban en Roma como **peritos** del concilio, sentados cerca de los que los habían denunciado.",
                 "ex": [
                     ["De Lubac pasó esos años escribiendo sobre el budismo de la Tierra Pura y una *Meditación sobre la Iglesia*, que es una declaración de amor a la institución que lo castigaba.", "sus libros de 1951 a 1955"],
                     ["Juan Pablo II hizo cardenales a de Lubac (1983) y a Congar (1994), cuando ya eran muy viejos.", "el final de la historia, y una pregunta sobre lo que tardó"],
@@ -62,7 +62,7 @@ WEEK = {
                 "h": "Juan XXIII abre las ventanas",
                 "r": "Angelo Roncalli fue elegido papa a los setenta y seis años, como alguien de transición. A los tres meses anunció un concilio. En el discurso de apertura, el 11 de octubre de 1962, dijo que le parecía justo «disentir de tales profetas de calamidades» que en los tiempos modernos no ven más que ruina. La Iglesia prefiere hoy «la medicina de la misericordia más que la de la severidad», y conviene distinguir el depósito de la fe del modo de expresarlo. La palabra que quedó es ***aggiornamento***, puesta al día. Participaron unos dos mil quinientos obispos de todos los continentes, y por primera vez hubo observadores de otras iglesias. Desde 1964 entraron también algunas mujeres como auditoras.",
                 "ex": [
-                    ["Una de ellas fue la argentina Margarita Moyano Llerena, dirigente de las jóvenes de Acción Católica. Podía escuchar y opinar en las comisiones; no tenía voto.", "el dato y el límite del concilio, en una sola persona"],
+                    ["Una de ellas fue la argentina Margarita Moyano Llerena, presidenta de la federación mundial de las jóvenes católicas. Asistió a la última sesión, sin voto, y el 8 de diciembre de 1965 Pablo VI le entregó el mensaje del concilio a los jóvenes.", "el dato y el límite del concilio, en una sola persona"],
                     ["La anécdota del Papa que abre una ventana para que entre aire fresco se cuenta en todas partes, y nadie dio con una fuente segura.", "una imagen buena que conviene presentar como leyenda"],
                 ],
                 "warn": "El concilio no lo escribió un partido. Hubo una mayoría reformista y una minoría firme, y los textos llevan huellas de las dos: por eso hoy cada uno encuentra en ellos su cita. Juan XXIII murió en junio de 1963 y Pablo VI lo llevó hasta el final.",
@@ -118,7 +118,7 @@ WEEK = {
                     ["los pluralistas (semana 207)", "conserva a Cristo como única medida y no escucha al otro como otro"],
                 ]},
                 "ex": [
-                    ["El filósofo de Kioto Nishitani le habría preguntado qué le parecería que él lo considerara un budista zen anónimo. Rahner contestó que se sentiría honrado, y que esperaba eso mismo.", "un diálogo que Rahner contaba, en resumen (Nishitani, semana 142)"],
+                    ["El filósofo de Kioto Nishitani le preguntó qué diría si él lo tratara como a un budista zen anónimo. Rahner contestó que podía y debía hacerlo desde su punto de vista, y que se sentía honrado, aunque creyera que el otro se equivocaba.", "un diálogo que cuenta el propio Rahner (en inglés, *Theological Investigations* XVI), en resumen (Nishitani, semana 142)"],
                 ],
                 "warn": "«Anónimo» no significa inconsciente ni hipócrita. Tampoco dice Rahner que ser cristiano explícito dé lo mismo: lo que se vive a oscuras tiende a buscar su nombre. Es una tesis sobre lo que un cristiano puede *esperar* de los demás, no una descripción que haya que imponerles.",
             },

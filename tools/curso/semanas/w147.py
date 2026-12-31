@@ -112,7 +112,7 @@ WEEK = {
             },
             {
                 "h": "El corazón que toma todas las formas",
-                "r": "En La Meca conoció a **Nizam**, hija de un sabio de Isfahán, «sabia, piadosa y elocuente». Años después escribió para ella *El intérprete de los deseos*, poemas de amor con caravanas, ruinas y gacelas. Los juristas de Alepo murmuraron: un santo escribiendo de amor. Ibn Arabi contestó con un **comentario** verso por verso donde cada gacela es una verdad divina. El poema XI trae la estrofa que hoy se copia en todas partes como un himno a la tolerancia: mi corazón se volvió capaz de toda forma.",
+                "r": "En La Meca conoció a **Nizam**, hija de un sabio de Isfahán, famosa, cuenta, por su saber, su vida ascética y su elocuencia. Años después escribió para ella *El intérprete de los deseos*, poemas de amor con caravanas, ruinas y gacelas. Los juristas de Alepo murmuraron: un santo escribiendo de amor. Ibn Arabi contestó con un **comentario** verso por verso donde cada gacela es una verdad divina. El poema XI trae la estrofa que hoy se copia en todas partes como un himno a la tolerancia: mi corazón se volvió capaz de toda forma.",
                 "ex": [
                     ["«Corazón» se dice *qalb* porque da vueltas (*taqallub*): cambia según se le muestre lo divino.", "Ibn Arabi, comentario a *El intérprete de los deseos* XI, 13 (en resumen)"],
                     ["«Templo de ídolos», porque ahí están las verdades divinas que la gente busca cuando adora; «tablas de la Torá», porque recibió las ciencias de Moisés; «libro del Corán», porque heredó el conocimiento perfecto de Mahoma.", "Ibn Arabi, comentario a los versos 13-14 (en resumen)"],
@@ -132,7 +132,7 @@ WEEK = {
             },
             {
                 "h": "La escuela: de Konya a Java",
-                "r": "El que lo volvió un sistema fue **Sadr al-Din al-Qunawi** (1207-1274), su hijastro y heredero, vecino y amigo de Rumi en Konya. Discutió por carta con al-Tusi (semana 149) y tradujo las visiones de su maestro al lenguaje de Avicena. De ahí salió una tradición de comentarios a *Los engastes* que pasó por Irán, por la India y por Sumatra, donde **Hamza Fansuri** (siglo XVI) escribió en malayo sobre la unidad de la existencia. En persa la cantaron Iraqi y Yami. En el siglo XX lo redescubrieron el español **Miguel Asín Palacios**, Corbin y el japonés **Toshihiko Izutsu**, que lo puso a conversar con el daoísmo (semana 133).",
+                "r": "El que lo volvió un sistema fue **Sadr al-Din al-Qunawi** (1207-1274), su hijastro según la tradición y su heredero, vecino y amigo de Rumi en Konya. Discutió por carta con al-Tusi (semana 149) y tradujo las visiones de su maestro al lenguaje de Avicena. De ahí salió una tradición de comentarios a *Los engastes* que pasó por Irán, por la India y por Sumatra, donde **Hamza Fansuri** (siglo XVI) escribió en malayo sobre la unidad de la existencia. En persa la cantaron Iraqi y Yami. En el siglo XX lo redescubrieron el español **Miguel Asín Palacios**, Corbin y el japonés **Toshihiko Izutsu**, que lo puso a conversar con el daoísmo (semana 133).",
                 "ex": [
                     ["El mar y la ola: la ola es distinta de las otras olas y no es otra cosa que el mar.", "la imagen preferida de los poetas de la escuela, en resumen"],
                 ],
@@ -146,7 +146,7 @@ WEEK = {
                     ["¿qué ve el místico?", "lo que hay", "una ilusión, si confunde a los dos", "la unidad, que es un estado y no el final"],
                     ["el riesgo", "borrar la ley y la adoración", "un Dios al que solo se obedece", "que el místico no crea en lo que vio"],
                 ]},
-                "warn": "La discusión no enfrenta a místicos contra juristas: Ibn Taymiyya pertenecía a un linaje sufí y admiraba a al-Junayd. En el siglo XVIII, Shah Waliullah (semana 150) sostuvo que los dos partidos decían lo mismo con otras palabras. En 1979, en Egipto, el parlamento discutió prohibir *Las iluminaciones*: la pelea no es solo del pasado.",
+                "warn": "La discusión no enfrenta a místicos contra juristas: Ibn Taymiyya admiraba a al-Junayd, y hay quienes sostienen, con discusión, que él mismo pertenecía a una orden sufí. En el siglo XVIII, Shah Waliullah (semana 150) sostuvo que los dos partidos decían lo mismo con otras palabras. En 1979 el parlamento egipcio intentó frenar la reedición de *Las iluminaciones*, y las protestas lo hicieron retroceder: la pelea no es solo del pasado.",
                 "more": "El argumento de Sirhindi es de manual de epistemología: de que en cierto estado no perciba diferencias no se sigue que no las haya. ¿Qué podría contestar Ibn Arabi? Que tampoco se sigue lo contrario: de que en el estado corriente perciba diferencias no se sigue que sean lo último.",
             },
         ],

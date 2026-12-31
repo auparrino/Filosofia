@@ -20,7 +20,7 @@ WEEK = {
         "**H. Richard Niebuhr**: el Dios verdadero juzga a todos los pequeños dioses por los que vivimos (la nación, el éxito, la Iglesia).",
     ],
     "lesson": {
-        "intro": "Barth había dicho que la palabra de Dios no necesita permiso para ser oída (semana 197). Tres teólogos de su generación sentían que la dificultad seguía ahí. Una enfermera de la guerra, un obrero de Detroit, un estudiante que leyó a Freud oyen «bajó a los infiernos y subió a los cielos» y no saben ni siquiera qué se les está pidiendo creer. El problema no es que sean malos. Es que la frase no les dice nada.\n\nRudolf Bultmann lo encaró como lector de textos antiguos; Paul Tillich, como filósofo de las preguntas sin respuesta; Reinhold Niebuhr, como cura de barrio de una ciudad industrial que quería saber por qué la buena gente hace cosas horribles cuando actúa junta. Los tres aceptan el mundo moderno y los tres le discuten algo: la seguridad en sí mismo. Esta semana sigue las semanas 84 (Heidegger) y 86 (el existencialismo), y conviene tenerlas cerca.",
+        "intro": "Barth había dicho que la palabra de Dios no necesita permiso para ser oída (semana 197). Tres teólogos de su generación sentían que la dificultad seguía ahí. Una enfermera de la guerra, un obrero de Detroit, un estudiante que leyó a Freud oyen «bajó a los infiernos y subió a los cielos» y no saben ni siquiera qué se les está pidiendo creer. El problema no es que sean malos. Es que la frase no les dice nada.\n\nRudolf Bultmann lo encaró como lector de textos antiguos; Paul Tillich, como filósofo de las preguntas sin respuesta; Reinhold Niebuhr, como pastor de una ciudad industrial que quería saber por qué la buena gente hace cosas horribles cuando actúa junta. Los tres aceptan el mundo moderno y los tres le discuten algo: la seguridad en sí mismo. Esta semana sigue las semanas 84 (Heidegger) y 86 (el existencialismo), y conviene tenerlas cerca.",
         "parts": [
             {"h": "Bultmann: interpretar el mito", "blocks": [0, 1, 2, 3]},
             {"h": "Tillich: la profundidad de la pregunta", "blocks": [4, 5, 6, 7]},
@@ -38,7 +38,7 @@ WEEK = {
                 "ex": [
                     ["Alguien que va al cardiólogo y además le prende una vela a san Expedito.", "un caso para pensar: Bultmann diría que ahí hay dos mundos en la misma persona; otros, que la vela dice algo que el cardiólogo no dice"],
                 ],
-                "warn": "No es una crítica atea. Bultmann predicaba todos los meses y su objetivo era que la predicación volviera a escucharse. Pensaba, además, que la fe tiene su propio escándalo, y que el escándalo falso (la cosmología) tapa al verdadero.",
+                "warn": "No es una crítica atea. Bultmann predicaba con frecuencia y su objetivo era que la predicación volviera a escucharse. Pensaba, además, que la fe tiene su propio escándalo, y que el escándalo falso (la cosmología) tapa al verdadero.",
             },
             {
                 "h": "Desmitologizar no es borrar",
@@ -66,7 +66,7 @@ WEEK = {
                 "r": "Karl **Jaspers** (semana 86) discutió con Bultmann en 1953: el mito no es un lenguaje provisorio que se traduce a conceptos. Es una **cifra**, y se la entiende habitándola o no se la entiende; el que la traduce es más racionalista que los ilustrados. Desde el otro lado llegó su propio discípulo Ernst **Käsemann** (1906-1998). En octubre de 1953 reabrió la pregunta por el Jesús histórico: los evangelios insisten en contar una vida concreta. Si la fe no se interesa por ese hombre, puede ponerle a «Cristo» la cara que le convenga, como habían hecho los nazis con su Jesús ario.",
                 "ex": [
                     ["Su hija Elisabeth Käsemann (1947-1977) vivía y militaba en Buenos Aires. La secuestró la dictadura en marzo de 1977, estuvo en el centro clandestino El Vesubio y fue asesinada en mayo, cerca de Monte Grande.", "la justicia argentina condenó en 2011 a varios responsables de El Vesubio"],
-                    ["El gobierno alemán hizo muy poco para salvarla. El padre, que había sostenido que el discipulado se juega en la vida pública, tuvo que negociar la entrega del cuerpo.", "una historia que une la semana con la 203"],
+                    ["El gobierno alemán hizo muy poco para salvarla. El padre, que había sostenido que el discipulado se juega en la vida pública, viajó a Buenos Aires y tuvo que pagar 22.000 dólares para recuperar el cuerpo.", "una historia que une la semana con la 203"],
                 ],
                 "warn": "Käsemann no volvió a la búsqueda del siglo XIX, que quería una biografía de Jesús. Preguntaba algo más limitado: qué puede saberse con seriedad, y si el Cristo predicado es el mismo que caminó por Galilea (semana 185).",
                 "more": "Otros dos alumnos, Ernst Fuchs y Gerhard **Ebeling** (1912-2001), se corrieron hacia el lenguaje. Antes de que nosotros interpretemos un texto, el texto nos interpreta: la palabra es un **acontecimiento**, como una promesa, que cambia la situación al ser dicha. Suena cerca de Austin (semana 88) y viene de Lutero.",
@@ -98,7 +98,7 @@ WEEK = {
             },
             {
                 "h": "Dios no existe: es el ser mismo",
-                "r": "Es la tesis que más se cita y peor se entiende. Tillich escribe que discutir si «Dios existe» ya lo rebaja: lo convierte en un ente al lado de otros, que podría estar o no estar, como un planeta. Dios es **el ser mismo**, el fundamento de que haya algo. Decir que Dios es el ser mismo es la única frase no simbólica. Todas las demás («padre», «rey», «está enojado», «escucha») son **símbolos**. Un signo de tránsito señala por convención y se cambia por decreto. Un símbolo **participa** de lo que señala, abre una dimensión que sin él quedaría cerrada, nace, vive y muere: una bandera, un pan compartido, una cruz.",
+                "r": "Es la tesis que más se cita y peor se entiende. Tillich escribe que discutir si «Dios existe» ya lo rebaja: lo convierte en un ente al lado de otros, que podría estar o no estar, como un planeta. Dios es **el ser mismo**, el fundamento de que haya algo. En el primer tomo de la *Teología sistemática*, decir que Dios es el ser mismo es la única frase no simbólica. Todas las demás («padre», «rey», «está enojado», «escucha») son **símbolos**. Un signo de tránsito señala por convención y se cambia por decreto. Un símbolo **participa** de lo que señala, abre una dimensión que sin él quedaría cerrada, nace, vive y muere: una bandera, un pan compartido, una cruz.",
                 "table": {"head": ["", "Signo", "Símbolo"], "rows": [
                     ["relación con lo que señala", "convencional", "participa de ello"],
                     ["cómo aparece", "lo decide alguien", "crece en una comunidad"],
@@ -118,7 +118,7 @@ WEEK = {
                     ["«El coraje de ser está enraizado en el Dios que aparece cuando Dios ha desaparecido en la angustia de la duda.»", "última línea de *El coraje de ser* (1952), en traducción nuestra"],
                 ],
                 "warn": "«Aceptarse» se volvió después un consejo de autoayuda. En Tillich no quiere decir que todo está bien con uno: se es aceptado *siendo inaceptable*. Sin esa segunda mitad la frase pierde lo que la hace fuerte.",
-                "more": "Su biografía pide la misma honestidad. Después de su muerte, su esposa Hannah contó en un libro (1973) las infidelidades y el dolor del matrimonio, y varias personas describieron un trato abusivo con alumnas y conocidas. Es un dato para leer sus páginas sobre la ambigüedad de toda vida, incluida la suya.",
+                "more": "Su biografía pide la misma honestidad. Después de su muerte, su esposa Hannah contó en un libro (1973) las muchas relaciones de su marido con otras mujeres y el dolor del matrimonio. Una biografía de Niebuhr recoge además el caso de una alumna que este le había mandado a su despacho y a la que Tillich avanzó sin que ella quisiera; Niebuhr no se lo perdonó. Es un dato para leer sus páginas sobre la ambigüedad de toda vida, incluida la suya.",
             },
             {
                 "h": "Reinhold Niebuhr: el pecado en Detroit",
@@ -146,9 +146,9 @@ WEEK = {
                 "h": "Ironías del poder, y sus críticos",
                 "r": "Niebuhr dejó el pacifismo cuando vio venir a Hitler: no resistir también tiene víctimas. En la Guerra Fría se volvió el teólogo que leían los políticos. En *La ironía de la historia estadounidense* (1952) les avisa que una nación convencida de su inocencia es peligrosa: la virtud se vuelve vicio cuando confía demasiado en sí misma. Se le reprocha que su realismo sirvió para tranquilizar a los poderosos, siempre dispuestos a creer que su mal es el menor. James **Cone** (semana 204) señala además un silencio: el hombre que mejor explicó el pecado de los grupos casi no habló de los linchamientos.",
                 "ex": [
-                    ["«Dios, dame la serenidad para aceptar las cosas que no puedo cambiar, el valor para cambiar las que puedo y la sabiduría para reconocer la diferencia.»", "la *Oración de la serenidad*, atribuida a Niebuhr: en resumen, la forma en que la usa Alcohólicos Anónimos"],
+                    ["«Dios, dame la serenidad para aceptar las cosas que no puedo cambiar, el valor para cambiar las que puedo y la sabiduría para reconocer la diferencia.»", "la *Oración de la serenidad*, atribuida a Niebuhr, en la forma en que la usa Alcohólicos Anónimos y en traducción nuestra"],
                 ],
-                "warn": "Esa oración no es de san Francisco ni de Marco Aurelio. Se atribuye a Niebuhr y circulaba desde 1933; el testimonio escrito más antiguo está en el diario y en un artículo de una colega, Winnifred Wygal, que lo citaba. Quién la escribió primero está discutido.",
+                "warn": "Esa oración no es de san Francisco ni de Marco Aurelio. El testimonio más antiguo es el diario de Winnifred Wygal, que había estudiado con Niebuhr: en octubre de 1932 anota una parte y se la atribuye a él. En 1933 ella publicó la oración completa sin nombrar a nadie. La mayoría de los que investigaron el caso se la dan a Niebuhr; algunos, a Wygal.",
                 "tip": "El realismo de Niebuhr es un buen interlocutor para Maquiavelo (semana 41) y para la semana 215: ¿se puede mirar el poder de frente sin dejar de juzgarlo?",
             },
             {
@@ -167,7 +167,7 @@ WEEK = {
         "Nuevo Testamento y mitología",
         "las dos partes de la conferencia (1941), en resumen y citas breves",
         "breve",
-        "Bultmann la leyó en 1941 ante pastores de la Iglesia confesante y la publicó ese mismo año. Alemania estaba en guerra, y él llevaba años enfrentado con los que querían nazificar la Iglesia: el argumento se dirigía a gente que se jugaba el puesto por predicar. La discusión grande vino después de 1948, cuando el texto encabezó una serie de volúmenes titulada *Kerygma y mito*, e incluyó un pedido de condena que su Iglesia no aprobó. Bultmann murió en 1976: el texto va en nuestras palabras, con frases breves traducidas por nosotros a partir de la edición inglesa.",
+        "Bultmann la leyó en 1941 ante pastores de la Iglesia confesante y la publicó ese mismo año. Alemania estaba en guerra, y él llevaba años enfrentado con los que querían nazificar la Iglesia: el argumento se dirigía a gente que se jugaba el puesto por predicar. La discusión grande vino después de 1948, cuando el texto encabezó una serie de volúmenes titulada *Kerygma y mito*: hubo respuestas de casi todos los teólogos alemanes de la época, advertencias desde las iglesias y acusaciones de herejía. Bultmann murió en 1976: el texto va en nuestras palabras, con frases breves traducidas por nosotros a partir de la edición inglesa.",
         [
             tramo_l("La imagen del mundo que tiene el Nuevo Testamento, empieza Bultmann, es mítica. El mundo es un edificio de tres pisos: arriba el cielo, donde viven Dios y los ángeles; abajo el infierno; en el medio la tierra, que tampoco es solo el lugar de las cosas de todos los días, porque ahí actúan Dios y sus ángeles, Satanás y sus demonios. El ser humano no es dueño de sí: lo pueden poseer, inspirar o tentar. Este tiempo está bajo el poder del mal, y va a terminar pronto en una catástrofe.\n\nEn ese lenguaje se cuenta la salvación: el Hijo que existía antes del mundo aparece como hombre, muere por los pecados, resucita, sube a la derecha de Dios y volverá sobre las nubes. Pablo esperaba verlo en vida. Todo eso, dice, «es el lenguaje de la mitología», y sus piezas se encuentran en el judaísmo apocalíptico y en los relatos gnósticos. Para quien piensa como se piensa hoy, no resulta creíble. La pregunta es si el mensaje tiene una verdad que no dependa de esa imagen.",
                     [["apocalíptico", "de los escritos judíos que anuncian el fin de este tiempo y el juicio (semana 185)"], ["gnósticos", "la idea de un mito gnóstico anterior al cristianismo hoy casi no se sostiene"]]),

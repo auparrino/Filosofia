@@ -12,8 +12,13 @@ docs/                     lo que publica GitHub Pages
   index.html              el caparazón: la cabecera, <main> y la barra de abajo
   js/arranque.js          antes de pintar: tema, letra y época guardados (sin parpadeo)
   js/nucleo.js            el estado, la agenda del repaso, el buscador y la copia (sin pantalla)
-  js/explorar.js          las pantallas: explorar (el buscador), hilos, línea de tiempo, recorridos, cuaderno
-  js/lector.js            las pantallas: inicio, índice, semana, repaso, glosario, ajustes
+  js/iconos.js            los íconos
+  js/camino.js            el dibujo: el paisaje de arriba, el sendero y las láminas
+  js/pasos.js             las pantallas: el camino, los pasos de a una pantalla, las historias, las láminas
+  js/explorar.js          las pantallas: la biblioteca (el buscador), hilos, línea de tiempo, recorridos, cuaderno
+  js/lector.js            lo común y las pantallas: la semana de corrido, índice, repaso, glosario, ajustes
+  escenas/eN.js           el paisaje, el camino y los pasos de la época N
+  laminas/estN.js         las láminas de las semanas de la estación N, con su tono
   css/app.css             la estructura y la lectura (usa los tokens de la época)
   fonts/, icons/          Atkinson Hyperlegible y la lechuza
   sw.js                   el service worker: guarda todo para leer sin red
@@ -23,6 +28,7 @@ docs/                     lo que publica GitHub Pages
     data/course.json      el índice: estaciones, épocas, recorridos y, por semana, título, ramas y tema
     data/pensadores.json  la línea de tiempo
     data/hilos.json       los grandes problemas
+    data/historias.json   las historias por entregas
     data/estacion-N.json  las semanas de la estación N, enteras, para leer
 tools/
   curso/                  el contenido y sus herramientas:
@@ -32,6 +38,8 @@ tools/
     lecturas.py           qué leer entero en las semanas 1-117 (lecturas/*.py)
     pensadores.py         los pensadores de las semanas 1-117 (pensadores/*.py) y las tradiciones
     hilos.py              los hilos (hilos/hNN_id.py) y sus chequeos
+    historias.py          las historias (historias/eNN.py), y en qué semana sale cada episodio
+    laminas.py            el pie de cada lámina (laminas/est*.py)
     recorridos.py         los recorridos: listas ordenadas de semanas
     modelo_semana.py      el modelo de una semana del segundo ciclo (no se carga)
     curso.py              las estaciones, las épocas y la carga de las semanas
@@ -47,23 +55,28 @@ tools/
     test_rutas.js         las rutas que citan los .md existen (en npm test)
     smoke.js              la app entera en Chromium, en un celular (npm run smoke)
     testkit.js            lo común de los tests
+    ver_escenas.js        dibuja los paisajes en una imagen, para mirarlos
+    ver_laminas.js        lo mismo con las láminas
 ```
 
 **Las pantallas.** `lector.js` elige la pantalla por el hash de la URL, así
 la app anda igual en la raíz de un dominio que en una carpeta
 (`https://auparrino.github.io/Filosofia/`):
-- `#inicio`: «Seguir leyendo» (la semana y la sección donde quedaste),
-  «Para repasar hoy» y el avance en el recorrido elegido;
+- `#inicio`: el camino de la semana que toca; `#semana/N`, el de la semana N:
+  el paisaje de su época, su lámina y sus pasos;
+- `#paso/N/clave`: un paso (`esencial`, `l1`, `l2`, `l3`, `texto`,
+  `argumento`, `caso`, `conceptos`; opcionales, `historia`, `duelo`,
+  `alrededor`, `cuaderno`), de a una pantalla. Al terminar dice cómo seguir;
+  al hacer el último obligatorio, la semana queda leída. Las semanas 13, 26,
+  …, 234 son el repaso de su estación, con un paso por semana;
+- `#corrido/N`: la semana entera en una página, con un índice de secciones y
+  «Terminé de leer». `#semana/N/sec` y `#corrido/N/c-N-i` abren ahí en una
+  sección o en un concepto;
+- `#historias`, `#historia/ID` y `#laminas`;
 - `#indice`: las dieciocho estaciones, en dos ciclos; se despliega la que toca;
-- `#semana/N`: la semana para leer de corrido, con un índice interno de
-  secciones (lo esencial, la lección, el texto, el argumento, una lectura
-  posible, un caso, los conceptos, la literatura, para seguir, quién es
-  quién, tu cuaderno) y «Terminé de leer» al final. `#semana/N/sec` abre en una sección (o en un concepto,
-  `c-N-i`). Las semanas 13, 26, …, 234 son el repaso de su estación: lo
-  esencial de cada semana, con su enlace;
 - `#repaso`: las tarjetas que vencen hoy, para releer;
 - `#glosario`: todos los conceptos, con buscador;
-- `#explorar`: el buscador de todo (semanas, pensadores, hilos, conceptos y
+- `#explorar`: la biblioteca, con el buscador de todo (semanas, pensadores, hilos, conceptos y
   el texto entero de cada semana, que arma en memoria la primera vez);
 - `#hilos` y `#hilo/ID`; `#linea`, con filtro por tradición; `#recorridos` y
   `#recorrido/ID`; `#cuaderno`, con lo anotado, para releer y descargar;
@@ -92,6 +105,18 @@ ciclo va a continuación del primero, y leer las dos vueltas trenzadas por
 `recorridos.py`. «Lo que sigue» y las flechas de una semana salen del
 recorrido elegido (`ajustes.recorrido`; de fábrica, «todo»).
 
+**El dibujo.** `camino.js` viene de la 4.0 de La Via: un paisaje de 430 × 342
+en SVG y un sendero con sus pasos sobre una curva. Allá hay un paisaje por
+idioma; acá, uno por época (`escenas/eN.js`, que se baja cuando hace falta).
+Encima van la luz (del amanecer al atardecer, según cuánto avanzó la época) y
+el tono de la semana, que sale de su lámina y tiñe también la barra de
+lectura (`--tono`). De noche, la escena es la misma con otra luz. Para mirarlas
+todas: `node tools/lib/ver_escenas.js carpeta` y `ver_laminas.js carpeta`.
+
+**El duelo** (`N.duelo`) se arma solo con los conceptos y los pensadores de la
+semana, tres opciones por vuelta; una definición que nombra su propia palabra
+queda afuera. No guarda puntaje.
+
 **El cuaderno** guarda en `notas` un texto por semana (`w12`), por hilo
 (`h-yo`) y uno suelto (`suelta`). En la semana hay solo un botón: el lugar
 para escribir aparece si se lo pide.
@@ -107,7 +132,7 @@ cambia de nombre, su tarjeta vieja se borra sola.
 
 **Guardado y origen compartido.** Todo lo que se guarda va en una sola
 clave, `agora.lector.v1`: las semanas leídas, dónde quedaste en cada una
-(la sección y cuánto adentro), las tarjetas, el cuaderno, el tema, la letra, el recorrido y la
+(la sección y cuánto adentro), los pasos hechos y a medias, las posiciones, las historias, las tarjetas, el cuaderno, el tema, la letra, el recorrido y la
 última época. La app vive en el mismo origen que La Via C1 (`auparrino.github.io`)
 y nunca lee ni borra una clave que no empiece con `agora`; «Borrar el
 progreso» borra solo la suya. Las copias exportadas son
@@ -158,13 +183,11 @@ con `APP_VERSION` de `docs/js/lector.js` y con `VERSION = "agora-v…"` de
 - `npm run lint`: eslint sobre `docs/` y `tools/lib/` (`eslint.config.cjs`).
 - `npm run smoke`: `tools/lib/smoke.js` abre la app en Chromium (con
   Playwright, que no instala) en un celular, servida bajo `/Filosofia/`
-  como en GitHub Pages, y la recorre entera: el índice, la semana 1 sección
-  por sección, «Terminé de leer», el repaso con el reloj adelantado, el
-  buscador, los hilos, la línea de tiempo, los recorridos, el cuaderno, el
-  glosario con y sin tilde, un repaso de estación, todas las semanas del
-  segundo ciclo, las diecisiete épocas, el tema
-  y la letra, exportar, importar y borrar, y la recarga sin red. Después,
-  una pasada en la raíz. Falla con cualquier error de consola, respuesta
+  como en GitHub Pages. En paralelo: un lector que hace la semana 1 paso por
+  paso, repasa con el reloj adelantado, cambia los ajustes, exporta, borra,
+  importa y lee sin red; la biblioteca con todas sus puertas, los hilos y las
+  historias; las 234 semanas, por el camino y de corrido; y las diecisiete
+  épocas en oscuro y a 360 px. Falla con cualquier error de consola, respuesta
   404, «undefined» o «NaN» en pantalla o scroll horizontal.
 - El CI (`.github/workflows/test.yml`) corre todo eso y controla que
   `npm run build` reproduzca `docs/` exacto.

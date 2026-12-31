@@ -19,10 +19,11 @@
 | 15 | **El cambio de rumbo:** de curso-juego a app de lectura, sin preguntas: leer la semana de corrido y releer lo leído | **hecho** (v0.3.0, §7) |
 | 16 | **El segundo ciclo** (118-234): Asia, el islam y el judaísmo, África, América Latina, la teología de la Biblia a hoy, lo que faltaba de Occidente y el oficio de filosofar | **hecho** (v1.0.0, §8) |
 | 17 | Recorridos, hilos, línea de tiempo, buscador de todo, qué leer entero y cuaderno | **hecho** (v1.0.0, §8) |
+| 18 | **El rediseño a la manera de La Via 4.0:** el camino con su paisaje, los pasos de a una pantalla, el caso con tu posición, el duelo, las fichas del repaso, las historias y las láminas | **hecho** (v1.0.0, §9) |
 | 13 | Ediciones it, pt y de desde la misma fuente, con un test de paridad | pendiente |
 | 14 | Leer las obras de dominio público completas dentro de la app | pendiente |
 
-Los pasos 15 a 17 se hicieron antes que el 13 y el 14, que son los que siguen.
+Los pasos 15 a 18 se hicieron antes que el 13 y el 14, que son los que siguen.
 
 **Decisiones tomadas:**
 - **La base** es `main` v3.11.4 de La Via C1.
@@ -551,3 +552,23 @@ Estados Unidos, y con teología, la pasada y la actual. Lo que se decidió:
 - **La verificación.** Cada semana se escribió con consultas a fuentes, y
   después otra persona del equipo de agentes revisó las afirmaciones más
   riesgosas. Lo que nadie pudo confirmar está en `REVISAR.md`.
+
+## 9. El rediseño (v1.0.0)
+
+El dueño pidió que la app funcione tan atractiva como la de idiomas (el repo
+`It`), y que la estética avance con la historia, según el autor o el concepto
+que se estudia. De La Via 4.0 se trajo la forma, y no la mecánica de aprender
+un idioma:
+
+- **La semana es un camino**, con su paisaje arriba, y cada paso dice cuánto
+  tiene antes de abrirlo y adentro («3 de 5»). Se lee de a una pantalla.
+- **Al terminar se sabe qué sigue** («¿Cómo seguís?»), y después de catorce
+  pantallas seguidas la app propone cortar.
+- **Una historia por entregas**, como allá, una por estación.
+- **Sin racha, puntaje ni medallas:** allá también se sacaron de la vista.
+- **Lo interactivo es para pensar o recordar:** tomar posición en el caso,
+  destapar el argumento, dar vuelta una ficha. El duelo, que es lo más
+  parecido a un ejercicio, es opcional y no guarda nada. La decisión de §7
+  (nada de ejercitar como si fuese un idioma) sigue en pie.
+- **La estética en tres escalas:** el paisaje de la época, la luz que avanza
+  del amanecer al atardecer y la lámina de cada semana, que da el tono.

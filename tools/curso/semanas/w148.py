@@ -92,13 +92,13 @@ WEEK = {
                 "ex": [
                     ["Los sufíes los llaman «extranjeros»: aunque vivan en su tierra y entre los suyos, en sus pensamientos viajaron a otra patria.", "Avempace, *El régimen del solitario* (en resumen)"],
                 ],
-                "warn": "El solitario no es un ermitaño. Avempace sabe que el ser humano es político por naturaleza (semana 19) y dice que el aislamiento es, en general, un mal. Lo compara con un remedio: el opio mata al sano y a veces salva al enfermo. En una ciudad enferma, apartarse puede ser la dieta.",
+                "warn": "El solitario no es un ermitaño. Avempace sabe que el ser humano es político por naturaleza (semana 19) y dice que el aislamiento es, en general, un mal. Lo compara con un remedio: el pan alimenta al sano y el opio lo mata, pero hay enfermedades en las que es al revés. En una ciudad enferma, apartarse puede ser la dieta.",
             },
             {
                 "h": "Subir por las formas",
-                "r": "¿En qué ocupa su tiempo el solitario? En ordenar sus actos según lo que hay de más alto en él. Avempace distingue el acto **animal**, que responde a un impulso, del **humano**, que nace de una elección pensada: el que rompe la piedra con la que tropezó por bronca hace lo primero; el que la saca para que no se lastime otro, lo segundo. Después distingue lo que uno busca: cosas del cuerpo, imágenes (la fama, la elegancia, el recuerdo) o verdades que entiende la inteligencia. Al final, el que piensa lo universal se une al **intelecto agente**, y ahí los que saben son, en cierto sentido, uno solo.",
+                "r": "¿En qué ocupa su tiempo el solitario? En ordenar sus actos según lo que hay de más alto en él. Avempace distingue el acto **animal**, que responde a un impulso, del **humano**, que nace de una elección pensada. Un mismo gesto puede ser una cosa o la otra, según de dónde salga. Después distingue lo que uno busca: cosas del cuerpo, imágenes (la fama, la elegancia, el recuerdo) o verdades que entiende la inteligencia. Al final, el que piensa lo universal se une al **intelecto agente**, y ahí los que saben son, en cierto sentido, uno solo.",
                 "ex": [
-                    ["El que rompe una piedra porque lo lastimó hace un acto animal; el que la rompe para que no lastime a otro, un acto humano.", "el ejemplo de Avempace, *El régimen del solitario* (en resumen)"],
+                    ["El que rompe la piedra que lo golpeó, o el palo que lo arañó, solo porque lo lastimó, hace un acto animal; el que lo rompe para que no lastime a otro, un acto humano.", "el ejemplo de Avempace, *El régimen del solitario* (en resumen)"],
                 ],
                 "warn": "La unión con el intelecto no es un éxtasis. Avempace le reprocha a al-Ghazali haber tomado por conocimiento lo que eran imágenes agradables: la unión, para él, es entender. Ibn Tufayl, que lo admiraba, dijo que le faltó probar lo que describía y que murió ocupado en juntar plata.",
                 "more": "También discutió la física de Aristóteles (semana 15): para él, el aire no es la causa del movimiento, sino un estorbo; en el vacío, un cuerpo caería con una velocidad finita. Averroes lo refutó, y gracias a esa refutación la idea llegó en latín a Tomás de Aquino y, más tarde, a las discusiones de las que se alimentó Galileo.",
@@ -138,7 +138,7 @@ WEEK = {
             },
             {
                 "h": "El autodidacta en Europa",
-                "r": "Moisés de Narbona lo comentó en hebreo en 1349. En 1671, en Oxford, **Edward Pococke** hijo publicó el texto árabe con traducción latina: ***Philosophus autodidactus***, «El filósofo autodidacta». Causó furor. Los cuáqueros **George Keith** (1674) y Robert Barclay lo usaron para probar que hay una luz interior sin necesidad de Iglesia; en Ámsterdam lo tradujeron al holandés en 1672 en el círculo de amigos de Spinoza; Simon Ockley lo pasó del árabe al inglés en 1708. Once años después salió *Robinson Crusoe*. En castellano lo tradujo Francisco Pons Boigues en 1900.",
+                "r": "Moisés de Narbona lo comentó en hebreo en 1349. En 1671, en Oxford, **Edward Pococke** hijo publicó el texto árabe con traducción latina: ***Philosophus autodidactus***, «El filósofo autodidacta». Causó furor. Los cuáqueros **George Keith** (1674) y Robert Barclay lo usaron para probar que hay una luz interior sin necesidad de Iglesia; en Ámsterdam lo pasó al holandés, en 1672, Johannes Bouwmeester, un amigo de Spinoza; Simon Ockley lo pasó del árabe al inglés en 1708. Once años después salió *Robinson Crusoe*. En castellano lo tradujo Francisco Pons Boigues en 1900.",
                 "ex": [
                     ["Mostrar cómo la razón humana puede subir, por la contemplación de lo inferior, al conocimiento de lo superior.", "lo que promete el largo título de la edición de Pococke (en resumen)"],
                 ],

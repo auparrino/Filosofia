@@ -7,7 +7,7 @@ WEEK = {
     "title": "Bonhoeffer y la teología después de Auschwitz",
     "level": "Nivel 16",
     "rama": ["teología", "ética"],
-    "focus": "Un pastor preso por conspirar contra Hitler se pregunta cómo hablar de Dios en un mundo que ya no lo necesita como explicación. Después de la guerra, los teólogos cristianos tienen que hacerse otra pregunta: qué parte de su propia doctrina ayudó a que el crimen fuera posible, y qué Dios puede nombrarse delante de los chicos asesinados.",
+    "focus": "Un pastor preso, que había entrado en la conspiración contra Hitler, se pregunta cómo hablar de Dios en un mundo que ya no lo necesita como explicación. Después de la guerra, los teólogos cristianos tienen que hacerse otra pregunta: qué parte de su propia doctrina ayudó a que el crimen fuera posible, y qué Dios puede nombrarse delante de los chicos asesinados.",
     "tema": "Bonhoeffer: la gracia barata, la culpa asumida y un cristianismo sin religión; Edith Stein; las iglesias y el nazismo; Nostra aetate; Wiesel, Moltmann, Kitamori, Metz y Sölle",
     "keys": [
         "**Bonhoeffer** (1906-1945) llama *gracia barata* al perdón sin seguimiento: la gracia es gratis, y cuesta la vida.",
@@ -20,7 +20,7 @@ WEEK = {
         "**Sölle**: contra el Dios que manda sufrimientos y contra el gusto cristiano por aguantarlos. Dios no tiene otras manos que las nuestras.",
     ],
     "lesson": {
-        "intro": "La semana 153 contó cómo respondió el pensamiento judío a la Shoá. Esta cuenta lo que pasó del otro lado, en la teología de los que en su gran mayoría no fueron las víctimas. La diferencia importa. Un pensador judío puede preguntar dónde estaba Dios. Un teólogo cristiano tiene que preguntar antes dónde estaba él, y qué se había predicado en esas parroquias durante mil quinientos años.\n\nEmpezamos por alguien que se hizo la pregunta a tiempo. Dietrich Bonhoeffer tenía veintisiete años cuando Hitler llegó al poder y treinta y nueve cuando lo colgaron en Flossenbürg. Lo que escribió preso cabe en unas pocas cartas a un amigo y dio trabajo a medio siglo de teología. Después vemos qué hicieron las iglesias con su responsabilidad, y cómo cambió la idea misma de Dios: del que gobierna sin sentir al que sufre con los que sufren. Esa idea también tiene críticos, y son buenos.",
+        "intro": "La semana 153 contó cómo respondió el pensamiento judío a la Shoá. Esta cuenta lo que pasó del otro lado, en la teología de los que en su gran mayoría no fueron las víctimas. La diferencia importa. Un pensador judío puede preguntar dónde estaba Dios. Un teólogo cristiano tiene que preguntar antes dónde estaba él, y qué se había predicado en esas parroquias durante mil quinientos años.\n\nEmpezamos por alguien que se hizo la pregunta a tiempo. Dietrich Bonhoeffer tenía veintiséis años cuando Hitler llegó al poder y treinta y nueve cuando lo colgaron en Flossenbürg. Lo que escribió preso cabe en unas pocas cartas a un amigo y dio trabajo a medio siglo de teología. Después vemos qué hicieron las iglesias con su responsabilidad, y cómo cambió la idea misma de Dios: del que gobierna sin sentir al que sufre con los que sufren. Esa idea también tiene críticos, y son buenos.",
         "parts": [
             {"h": "Bonhoeffer: seguir, conspirar, pensar", "blocks": [0, 1, 2, 3, 4]},
             {"h": "Las iglesias ante el crimen", "blocks": [5, 6, 7]},
@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Meter la mano en la rueda",
-                "r": "Dietrich **Bonhoeffer** nació en 1906 en una familia de médicos y juristas de Berlín, y se doctoró en teología a los veintiuno. En 1930 pasó un año en Nueva York. Lo que lo marcó fue la iglesia negra de Harlem donde dio clases los domingos: vio el Evangelio desde abajo, y vio lo que era una ley racial. En abril de 1933, a pocos días del primer boicot a los negocios judíos, escribió «La Iglesia ante la cuestión judía». Ahí enumera tres cosas que la Iglesia puede hacer frente a un Estado injusto: preguntarle si actúa como Estado; ayudar a las víctimas, **sean cristianas o no**; y, si el Estado falla del todo, no solo vendar a los que quedaron bajo la rueda, sino «meterse entre los rayos de la rueda» para frenarla.",
+                "r": "Dietrich **Bonhoeffer** nació en Breslavia en 1906, creció en Berlín, en una familia de médicos y juristas, y se doctoró en teología a los veintiuno. En 1930 pasó un año en Nueva York. Lo que lo marcó fue la iglesia negra de Harlem donde dio clases los domingos: vio el Evangelio desde abajo, y vio lo que era una ley racial. En abril de 1933, a pocos días del primer boicot a los negocios judíos, escribió «La Iglesia ante la cuestión judía». Ahí enumera tres cosas que la Iglesia puede hacer frente a un Estado injusto: preguntarle si actúa como Estado; ayudar a las víctimas, **sean cristianas o no**; y, si el Estado falla del todo, no solo vendar a los que quedaron bajo la rueda, sino «meterse entre los rayos de la rueda» para frenarla.",
                 "ex": [
                     ["El derecho del Estado a intervenir en la «cuestión judía» no se discute en las primeras páginas, y hay frases sobre la maldición del pueblo que mató a Cristo.", "el mismo ensayo de 1933: el texto más valiente de su Iglesia ese año todavía arrastra la teología que hizo daño"],
                     ["«Solo quien grita por los judíos puede cantar gregoriano.»", "atribuida a Bonhoeffer por el recuerdo de sus alumnos, que la transmitió Bethge; no está en ningún escrito suyo"],
@@ -52,7 +52,7 @@ WEEK = {
             },
             {
                 "h": "Asumir la culpa",
-                "r": "En 1939 estaba a salvo en Nueva York y se volvió a los pocos días: no iba a tener derecho a reconstruir su país si no compartía esos años. Su cuñado Hans von Dohnanyi lo metió en la *Abwehr*, el servicio de inteligencia militar donde se escondía parte de la conspiración. Usó sus contactos en las iglesias para llevar mensajes al extranjero, y participó en una operación que sacó a catorce judíos a Suiza haciéndolos pasar por agentes. En la **Ética**, que escribía en esos meses y quedó inconclusa, busca palabras para eso. Quien mantiene limpia su conciencia mientras matan al vecino pone su inocencia por encima del vecino. El que actúa con **responsabilidad** ocupa el lugar de otros y a veces **carga con una culpa** real. No la llama virtud: se la confiesa a Dios.",
+                "r": "En 1939 estaba a salvo en Nueva York y se volvió antes de cumplir un mes: no iba a tener derecho a reconstruir su país si no compartía esos años. Su cuñado Hans von Dohnanyi lo metió en la *Abwehr*, el servicio de inteligencia militar donde se escondía parte de la conspiración. Usó sus contactos en las iglesias para llevar mensajes al extranjero, y participó en una operación que sacó a catorce judíos a Suiza haciéndolos pasar por agentes. En la **Ética**, que escribía en esos meses y quedó inconclusa, busca palabras para eso. Quien mantiene limpia su conciencia mientras matan al vecino pone su inocencia por encima del vecino. El que actúa con **responsabilidad** ocupa el lugar de otros y a veces **carga con una culpa** real. No la llama virtud: se la confiesa a Dios.",
                 "table": {"head": ["", "Kant (semana 64)", "Bonhoeffer"], "rows": [
                     ["mentirle al asesino que busca a tu amigo", "no está permitido: la veracidad es un deber sin excepciones", "hay que mentir, y decir la verdad ahí sería una caricatura de la verdad"],
                     ["la mentira queda", "prohibida", "como culpa asumida, no como acto limpio"],
@@ -116,11 +116,11 @@ WEEK = {
                 "ex": [
                     ["Esa noche, la sopa tenía gusto a cadáver.", "Wiesel, *La noche*, cap. 4, la frase con que cierra la escena, en resumen: conviene leerla antes de sacar conclusiones consoladoras"],
                 ],
-                "warn": "Cuando un cristiano ve en esa horca a Cristo entre dos ladrones, le pone a la víctima una cara que no pidió. El prólogo de François Mauriac ya lo hacía. Wiesel no aceptaba esa lectura, y siguió siendo judío, discutiéndole a Dios. Moltmann lo sabía y usó la escena con reparos; muchos de sus lectores, sin ninguno.",
+                "warn": "Cuando un cristiano ve en esa horca a Cristo entre dos ladrones, le pone a la víctima una cara que no pidió. El prólogo de François Mauriac ya relacionaba al chico con el Crucificado. Wiesel contó que, cuando se conocieron, Mauriac no paraba de hablarle de los sufrimientos de Jesús, y él se enojó: había visto sufrir a cientos de chicos judíos, y de ellos nadie hablaba. Siguió siendo judío, discutiéndole a Dios. Moltmann lo sabía y usó la escena con reparos; muchos de sus lectores, sin ninguno.",
             },
             {
                 "h": "Moltmann: el Dios crucificado",
-                "r": "Jürgen **Moltmann** (1926-2024) tenía diecisiete años cuando las bombas inglesas quemaron Hamburgo y mataron al amigo que estaba a su lado. Prisionero en Escocia, vio las fotos de Bergen-Belsen y leyó por primera vez los salmos de queja. En *El Dios crucificado* (1972) discute con un axioma griego que la teología heredó: Dios es **impasible**, no padece (semana 27). Un Dios que no puede sufrir, dice, tampoco puede amar. En la cruz no sufre solo la naturaleza humana de Jesús: el Hijo sufre el abandono, y el Padre, la pérdida del Hijo. El dolor queda **dentro** de Dios, y por eso ningún abandonado está fuera de él.",
+                "r": "Jürgen **Moltmann** (1926-2024) tenía diecisiete años cuando las bombas inglesas quemaron Hamburgo y mataron al amigo que estaba a su lado. Prisionero en Escocia, vio las fotos de Bergen-Belsen y leyó por primera vez los salmos de queja. En *El Dios crucificado* (1972) discute con un axioma griego que la teología heredó: Dios es **impasible**, no padece. Un Dios que no puede sufrir, dice, tampoco puede amar. En la cruz no sufre solo la naturaleza humana de Jesús: el Hijo sufre el abandono, y el Padre, la pérdida del Hijo. El dolor queda **dentro** de Dios, y por eso ningún abandonado está fuera de él.",
                 "table": {"head": ["", "El teísmo clásico", "Moltmann"], "rows": [
                     ["Dios y el dolor", "no lo padece; lo conoce y lo vence", "lo padece por amor, sin quedar atrapado en él"],
                     ["qué protege", "que Dios sea Dios y no una víctima más", "que Dios no sea un espectador"],
@@ -137,7 +137,7 @@ WEEK = {
                 "ex": [
                     ["En la obra *Terakoya*, un hombre entrega a su propio hijo para salvar al hijo de su señor, y tiene que fingir que no le pasa nada.", "el ejemplo del teatro kabuki que usa Kitamori"],
                 ],
-                "warn": "En Moltmann el Padre sufre con las víctimas; en Kitamori el dolor viene de amar a los **culpables**. No son intercambiables. Se le criticó también que en 1946 hablara del dolor de Dios y dijera muy poco sobre los pueblos de Asia que el ejército japonés había hecho sufrir.",
+                "warn": "En Moltmann el Padre sufre con las víctimas; en Kitamori el dolor viene de amar a los **culpables**. No son intercambiables. También se le puede reprochar que en 1946 hablara del dolor de Dios y dijera muy poco sobre los pueblos de Asia que el ejército japonés había hecho sufrir.",
             },
             {
                 "h": "Metz: la memoria peligrosa",
@@ -189,7 +189,7 @@ WEEK = {
              "¿Qué queda, en los hechos, de ese Dios? Si no explica nada, no interviene y es débil, un ateo decente vive exactamente igual. La frase «ante Dios sin Dios» suena honda, pero quizás es la manera elegante que encontró un creyente de no admitir que perdió la fe.",
              "Bonhoeffer rezaba los salmos todos los días en esa celda, y no veía contradicción. Contestaría que la diferencia no está en lo que uno puede explicar, sino en quién le pide que vele. El ateo decente y él harían las mismas cosas, y Bonhoeffer se alegra de eso; él cree que en esas cosas hay alguien que sufre primero. Que no pueda probarlo es coherente con su tesis.",
              implicita="Que un dios que se vuelve innecesario como explicación no era el verdadero, y que la necesidad humana no es una buena medida de Dios."),
-        "Estas cartas me obligan a revisar cuándo nombro a Dios, y no creo ser la única persona a la que le pasa. Mi padre era electricista y no iba a misa. Cuando mi hermana estuvo internada, una vecina le dijo que rezara, y él contestó que primero iba a arreglar la luz del pasillo de la guardia, que parpadeaba y ponía nerviosa a la gente. Lo hizo a las dos de la mañana, con herramientas de la camioneta. Creo que Bonhoeffer habría entendido esa respuesta mejor que muchos curas. Es velar una hora. También sé lo que falta en esa escena. Mi hermana se curó; si no se hubiera curado, la luz arreglada no habría alcanzado, y el «Dios impotente» de Tegel me resultaría una compañía muda. Rahner tiene razón en que uno quiere salir del pozo y no solo tener con quién estar. Lo que me convence de Bonhoeffer es que nunca le dice eso a otro como consuelo; lo dice de sí mismo, en una celda, esperando la horca. Me quedo con esa regla: puedo decidir que un Dios débil me alcanza a mí, y no tengo derecho a decírselo a quien está pidiendo ayuda. A esa persona hay que buscarle un médico, un abogado o una llave.",
+        "Estas cartas me obligan a revisar cuándo nombro a Dios, y no creo ser la única persona a la que le pasa. Mi padre era electricista y no iba a misa. Cuando mi hermana estuvo internada, una vecina le dijo que rezara, y él contestó que primero iba a arreglar la luz del pasillo de la guardia, que parpadeaba y ponía nerviosa a la gente. Lo hizo a las dos de la mañana, con herramientas de la camioneta. Creo que Bonhoeffer habría entendido esa respuesta mejor que muchos curas. Es velar una hora. También sé lo que falta en esa escena. Mi hermana se curó; si no se hubiera curado, la luz arreglada no habría alcanzado, y el «Dios impotente» de Tegel me resultaría una compañía muda. Rahner tiene razón en que uno quiere salir del pozo y no solo tener con quién estar. Lo que me convence de Bonhoeffer es que nunca le dice eso a otro como consuelo; lo dice de sí mismo, en una celda, esperando la horca. Me quedo con una regla: puedo decidir que un Dios débil me alcanza a mí, y no tengo derecho a decírselo a quien está pidiendo ayuda. A esa persona hay que buscarle un médico, un abogado o una llave.",
     ),
     "dilemas": [
         dilema("Una dictadura secuestra y mata. Sos chofer de la comitiva del dictador y un grupo clandestino te pide el recorrido y la hora de un viaje. El plan es matarlo. Con él viajan un custodio de veinte años y, a veces, su secretaria.",
@@ -204,7 +204,7 @@ WEEK = {
                           "Ningún fin vuelve lícito usar así la vida de otro. Puedo negarme a manejar, esconder gente, sacar información sobre los presos; no esto.",
                           "Las víctimas del régimen también son inocentes, y mi negativa las deja como estaban."),
                    opcion("Solo si el grupo garantiza que viaje sin otros y hay un plan para después.",
-                          "la doctrina clásica del tiranicidio, de los escolásticos a Mariana (semana 193): último recurso, probabilidad de éxito, daño menor",
+                          "la doctrina clásica del tiranicidio, de los escolásticos medievales al jesuita Juan de Mariana: último recurso, probabilidad de éxito, daño menor",
                           "El 20 de julio de 1944 mostró lo que pasa si falla: miles de ejecutados. Sin una expectativa seria, es un gesto que pagan otros.",
                           "En la clandestinidad nadie puede dar garantías. Exigirlas quizás sea una forma decorosa de decir que no."),
                ],
@@ -262,7 +262,7 @@ WEEK = {
         leer("Dietrich Bonhoeffer", "Resistencia y sumisión (1951)", "«Después de diez años», y las cartas a Bethge desde el 30 de abril hasta agosto de 1944. Leelas en orden y con las partes cotidianas (la comida, los libros, los bombardeos): las ideas nacen ahí."),
         leer("Dietrich Bonhoeffer", "Seguimiento o El precio de la gracia (1937)", "El primer capítulo, sobre la gracia cara. Es un texto que se subraya entero."),
         leer("Jürgen Moltmann", "El Dios crucificado (1972)", "El capítulo 6, que lleva el título del libro. Antes conviene leer a Wiesel, para poder juzgar cómo lo usa."),
-        leer("Dorothee Sölle", "Sufrimiento (1973)", "Los dos primeros capítulos: la crítica al masoquismo cristiano y las etapas del que sufre. Está escrito para gente que acompaña a otros."),
+        leer("Dorothee Sölle", "Sufrimiento (1973)", "Los tres primeros capítulos: la crítica al masoquismo cristiano y las etapas del que sufre. Está escrito para gente que acompaña a otros."),
     ],
     "pensadores": [
         pensador("Dietrich Bonhoeffer", 1906, 1945, "Berlín", "Teología cristiana", "Ante Dios y con Dios vivimos sin Dios: solo el que sufre puede ayudar."),

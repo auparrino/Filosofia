@@ -1,10 +1,11 @@
 # Ágora — la filosofía de todo el mundo, para leer
 
 Una app para **leer** filosofía y teología desde el celular: **234 semanas en
-dieciocho estaciones**, explicadas en castellano rioplatense. No hay
-preguntas ni ejercicios: cada semana se lee de corrido, como un capítulo, y
-después la app te trae de vuelta lo que leíste para releerlo. A una semana
-por semana son cuatro años y medio, lo que dura una carrera.
+dieciocho estaciones**, explicadas en castellano rioplatense. Cada semana es
+un **camino** con su paisaje: pasos cortos, de a una pantalla, que dicen cuánto
+llevan, y al final de cada uno, cómo seguir. Después la app te trae de vuelta
+lo que leíste para releerlo. Sin puntaje, sin racha. A una semana por semana
+son cuatro años y medio, lo que dura una carrera.
 
 Son dos ciclos:
 
@@ -30,95 +31,88 @@ Son dos ciclos:
 
 ## Cómo se usa
 
-**Inicio** te dice por dónde seguir leyendo (la semana y la sección donde
-quedaste), cuántas tarjetas tenés para repasar hoy y cuánto llevás de tu recorrido.
+**El camino** es la pantalla de entrada: el paisaje de la época, la lámina de
+la semana y sus pasos. Los ocho primeros son la semana; los otros son
+opcionales, y lo dicen:
 
-**El índice** tiene las dieciocho estaciones con sus semanas, todas abiertas.
-
-**Los recorridos** son maneras de caminar las mismas semanas: enteras y en
-orden; enteras y trenzadas por época (Egipto y los Vedas antes que Sócrates,
-Haití al lado de Kant); veinte semanas para empezar; o por región o tema:
-Asia, el islam y el judaísmo, África, América Latina, teología, ética y
-política, conocimiento y realidad, las filósofas, lógica y oficio. Elegís uno
-y la app te dice qué sigue. Lo leído cuenta en todos.
-
-**Una semana** se lee de arriba abajo, con un índice de secciones arriba
-para saltar de una a otra. La app recuerda dónde quedaste.
 1. **Lo esencial:** de qué se trata y sus claves.
-2. **La lección,** en tres partes: las ideas, con citas, ejemplos y tablas,
-   y un «Ojo» para lo que se suele confundir.
-3. **El texto:** un pasaje de la obra de la semana (Platón, Aristóteles,
-   Kant, Simone de Beauvoir…), en tramos, con notas para las palabras
-   difíciles. Si el autor es de dominio público va en traducción propia; si
-   no, contado en nuestras palabras, con citas breves.
-4. **El argumento** del texto, paso a paso: las premisas, la que no se dice,
-   la conclusión, la objeción y la réplica.
-5. **Una lectura posible:** una manera de tomar posición frente al texto.
-6. **Un caso:** un dilema sin respuesta correcta, con las posiciones
-   posibles, quién las sostendría y qué tienen que responder.
-7. **Los conceptos** de la semana, con qué no confundirlos.
-8. **La literatura:** cuentos, novelas, poemas y obras de teatro donde
-   aparecen esas ideas (Borges, Voltaire, Kafka, Sor Juana, el *Martín
-   Fierro*, Pizarnik, Rulfo, Ishiguro…) y películas, con el porqué.
-9. **Para seguir:** qué obras leer enteras, y por dónde entrarles, más los
-   hilos que pasan por la semana.
-10. **Quién es quién:** los pensadores de la semana, con una línea para
-    recordarlos.
-11. **Tu cuaderno:** un botón para anotar lo que pensás. Es opcional y queda en
-    el teléfono.
+2. **La lección,** en tres pasos: una idea por pantalla, con citas, ejemplos,
+   tablas y un «Ojo» para lo que se suele confundir.
+3. **El texto:** un pasaje de la obra de la semana, en tramos, con notas. Si
+   el autor es de dominio público va en traducción propia (o en su
+   castellano); si no, contado en nuestras palabras, con citas breves.
+4. **El argumento,** premisa por premisa, que se van destapando, con la que no
+   se dice, la conclusión, la objeción, la réplica y una lectura posible.
+5. **Un caso:** un dilema sin respuesta correcta. Elegís la postura que
+   defenderías y ves quién está con vos, por qué, y qué objeción tenés que
+   contestar.
+6. **Los conceptos,** en fichas que se dan vuelta.
+7. *Opcional:* **la historia,** un episodio de tres minutos; hay una por
+   estación, verdaderas (el juicio de Sócrates, los papeles de Nietzsche,
+   Xuanzang, Sor Juana, Servet, Simone Weil…).
+8. *Opcional:* **el duelo de ideas,** ocho vueltas: a qué concepto o a quién
+   corresponde lo que se lee. Lo que falla vuelve al final, con el porqué.
+9. *Opcional:* **alrededor:** la literatura y el cine, qué obras leer enteras
+   y quién es quién. Y **tu cuaderno,** una página para vos.
 
-Al final, **«Terminé de leer»** marca la semana como leída. Las semanas 13,
-26, 39, … y 234 son el **repaso de la estación**: lo esencial de cada
-semana, con su enlace.
+Un paso que queda a medias sigue donde estaba. Al hacer el último de los
+obligatorios, la semana queda leída y su lámina toma color. El que prefiere no
+cortar tiene la semana **de corrido**, en una sola página.
 
-**El repaso** es para releer, sin puntaje: el resumen de cada semana leída
-y cada uno de sus conceptos vuelven al día siguiente, a la semana, al mes,
-a los tres meses y después cada seis. Con «Releído» la tarjeta pasa a la
-vuelta siguiente; con «Releer la semana» abrís la semana entera. Son como
-mucho 20 por día, primero las más viejas.
+**El repaso** trae de vuelta, de a una ficha, lo esencial y los conceptos de lo
+leído: al día siguiente, a la semana, al mes, a los tres meses y después cada
+seis. «Mañana otra vez» la adelanta. Son como mucho 20 por día.
 
-**Explorar** junta los otros caminos:
-- **El buscador**, de personas, conceptos, semanas y cualquier frase del
-  curso, sin que importen las tildes ni las mayúsculas.
+**La biblioteca** tiene el buscador de todo el curso (personas, conceptos o
+una frase, sin que importen las tildes) y siete puertas:
+- **El curso entero**, con sus dieciocho estaciones, todas abiertas.
+- **Los recorridos:** las mismas semanas en orden; trenzadas por época (Egipto
+  y los Vedas antes que Sócrates, Haití al lado de Kant); veinte para empezar;
+  o por región o tema: Asia, el islam y el judaísmo, África, América Latina,
+  teología, ética y política, conocimiento y realidad, las filósofas, lógica
+  y oficio. Lo leído cuenta en todos.
 - **Los hilos:** 26 grandes problemas (el yo, Dios, el mal, la justicia, la
-  muerte, el amor…), cada uno seguido por todas las épocas y continentes, con
-  las posiciones lado a lado, dónde está el desacuerdo de verdad y cómo se
-  arma una posición propia.
-- **La línea de tiempo:** los pensadores del curso siglo por siglo, para ver
-  quién pensaba al mismo tiempo que quién, con un filtro por tradición.
-- **El glosario:** todos los conceptos, de la A a la Z.
+  muerte, el amor…) seguidos por todas las épocas y continentes, con dónde
+  está el desacuerdo de verdad y cómo se arma una posición propia.
+- **Las historias** por entregas.
+- **Las láminas:** una por semana; las leídas, en color.
+- **La línea de tiempo** de los pensadores, siglo por siglo, con un filtro.
+- **El glosario,** con qué no confundir cada concepto.
 
-**El cuaderno** reúne todo lo que anotaste y se puede descargar.
+**El cuaderno** junta lo que anotaste y las posiciones que tomaste en los
+casos, para ver si se llevan bien entre ellas. Se puede descargar.
 
-**Ajustes** (el engranaje de arriba): tema claro, oscuro o el del teléfono; cuatro tamaños de letra;
-exportar el progreso a un archivo e importarlo (en este teléfono o en
-otro), y borrarlo.
+**Ajustes** (el engranaje de arriba): tema claro, oscuro o el del teléfono;
+cuatro tamaños de letra; exportar el progreso, importarlo y borrarlo.
 
-**La estética avanza con la historia.** La app cambia de colores, letra y
-ornamento según la época de la semana que estás leyendo:
+## La estética avanza con la historia
 
-| Época | Semanas | Estética |
+Cada época tiene su paisaje, sus colores, su letra y su camino; dentro de la
+época, la luz va del amanecer al atardecer a medida que avanzan las semanas;
+y cada semana tiene su lámina, una imagen del autor o de la idea (la tortuga
+de Zenón, el barril de Diógenes, el murciélago de Nagel), que le da su tono.
+
+| Época | Semanas | El paisaje y el camino |
 |---|---|---|
-| El ágora | 1-19 | Grecia: mármol, terracota, figuras negras, la greca |
-| La stoa | 20-26 | Roma y los helenísticos: travertino, pórfido, bronce |
-| El scriptorium | 27-39 | el Medioevo: pergamino, tinta, bermellón, lapislázuli y oro |
-| El taller del Renacimiento | 40-52 | la sepia de los grabados, el verdín, Garamond |
-| El salón | 53-66 | la Ilustración: burdeos, azul de Prusia, Didot |
-| La imprenta de vapor | 67-78 | el siglo XIX: papel de diario, hollín, bronce |
-| La vanguardia | 79-91 | el siglo XX: rojo, amarillo, azul y negro, letra de palo seco |
-| La red | 92-117 | hoy: violeta y verde azulado |
-| El bosque de los sabios | 118-130 | la India: azafrán, índigo y loto |
-| La tinta y el papel | 131-143 | Asia oriental: tinta, papel de arroz y el sello rojo |
-| La casa de la sabiduría | 144-156 | el islam y el judaísmo: azulejos, turquesa y oro |
-| El árbol de la palabra | 157-169 | África: el kente, la tierra roja, el índigo |
-| El telar | 170-182 | Abya Yala: la cochinilla, el maíz, el turquesa |
-| El ícono | 183-195 | la teología antigua: el fondo de oro y el manto azul |
-| El vitral | 196-208 | la teología de hoy |
-| El café | 209-221 | Occidente: el afiche y la servilleta escrita |
-| El escritorio | 222-234 | el oficio: el lápiz y el papel |
+| El ágora | 1-19 | Atenas desde el ágora; una greca de cerámica |
+| La stoa | 20-26 | un pórtico, pinos y el acueducto; losas de basalto |
+| El scriptorium | 27-39 | un monasterio y sus vides; baldosas esmaltadas |
+| El taller del Renacimiento | 40-52 | Florencia desde Fiesole; ladrillo en espina de pez |
+| El salón | 53-66 | un jardín, la ciudad y un globo; mármol a cuadros |
+| La imprenta de vapor | 67-78 | la estación y las chimeneas; una vía de tren |
+| La vanguardia | 79-91 | una ciudad de regla y compás; franjas de color |
+| La red | 92-117 | Buenos Aires con jacarandás y antenas; vereda de vainillas |
+| El bosque de los sabios | 118-130 | los ghats y un baniano; escalones con caléndulas |
+| La tinta y el papel | 131-143 | montañas de tinta entre la niebla; arena rastrillada |
+| La casa de la sabiduría | 144-156 | cúpulas turquesa y una biblioteca; estrellas de azulejo |
+| El árbol de la palabra | 157-169 | el Níger, la mezquita de adobe y el baobab; tela bogolan |
+| El telar | 170-182 | los Andes, el lago y el maíz; una faja tejida |
+| El ícono | 183-195 | un monasterio sobre el mar y el cielo de oro; teselas |
+| El vitral | 196-208 | una capilla moderna y su barrio; la luz del vitral en las losas |
+| El café | 209-221 | un café de esquina; un damero |
+| El escritorio | 222-234 | la mesa frente a la ventana; lápices |
 
-Para ver las diecisiete, agregá a la URL un número del 1 al 17: `?era=1`,
-`?era=2`, etc.
+`?era=1` a `?era=17` en la URL fija los colores de una época, para mirarlos.
 
 ## En el celular
 
@@ -140,8 +134,9 @@ el prefijo `agora` (`agora.lector.v1`) y sus cachés se llaman `agora-…`.
 ## Cómo está hecha
 
 Es un sitio estático, sin dependencias: `docs/index.html`, un lector en
-JavaScript plano (`docs/js/`), sus estilos (`docs/css/app.css`) y las
-diecisiete épocas (`docs/lang/es/theme.css`). El contenido se escribe en Python
+JavaScript plano (`docs/js/`), sus estilos (`docs/css/app.css`), las
+diecisiete épocas (`docs/lang/es/theme.css`), sus paisajes (`docs/escenas/`)
+y las láminas (`docs/laminas/`). El contenido se escribe en Python
 legible, una semana por archivo (`tools/curso/semanas/`), y el build lo
 convierte en los datos de lectura (`docs/lang/es/data/`): un índice chico y
 un archivo por estación. El temario está en `tools/curso/temario.py` y

@@ -62,7 +62,7 @@ WEEK = {
                 "h": "El nombre que se escapa",
                 "r": "Desde una zarza que arde sin quemarse, Dios manda a Moisés a sacar de Egipto a los esclavos. Moisés pregunta en nombre de quién va. La respuesta es ***ehyeh asher ehyeh*** (Éxodo 3, 14). El verbo es «ser» o «estar» en una forma que indica acción no terminada: «soy el que soy», «seré el que seré», «estaré siendo el que esté». Los traductores griegos pusieron «yo soy el que es», y con esa llave entraron Filón, Agustín y Tomás: Dios es el ser mismo (semana 36). El hebreo parece decir algo menos metafísico y más esquivo. Puede ser una promesa, porque dos versículos antes Dios dijo «estaré con vos» con el mismo verbo. Y puede ser una negativa cortés: soy el que soy, no me vas a manejar con un nombre. De ese verbo la Biblia hace derivar las cuatro letras, **YHWH**, que los judíos no pronuncian.",
                 "ex": [
-                    ["«Estaré presente como el que estaré presente.»", "así tradujeron la frase al alemán Buber y Rosenzweig (semana 152); la versión castellana es nuestra"],
+                    ["«Estaré presente como el que estaré presente.»", "*Éxodo* 3, 14, en la traducción alemana de Buber y Rosenzweig (semana 152); la versión castellana es nuestra"],
                 ],
                 "warn": "«Jehová» es un malentendido de lectura: junta las consonantes de YHWH con las vocales de *Adonai* («mi Señor»), que los copistas anotaban para avisar que había que decir esa palabra. «Yahvé» es una reconstrucción probable.",
                 "tip": "En castellano tenemos «ser» y «estar», y el griego y el latín, no. Kusch sacó de ahí una filosofía (semana 112). ¿Qué cambia si Dios dice «estoy» en lugar de «soy»?",
