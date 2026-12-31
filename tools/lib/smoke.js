@@ -1,25 +1,26 @@
 /* La prueba de humo: la app entera en Chromium, en un celular.
  *
- * Sirve docs/ bajo /Filosofia/ (como GitHub Pages) y recorre todo: abre la
- * app, va al índice, lee la semana 1 pasando por todas sus secciones,
- * «Terminé de leer», adelanta el reloj y relee las tarjetas en Repaso,
- * busca en el glosario con y sin tilde, abre un repaso de estación, mira
- * las 8 épocas, cambia el tema y la letra, exporta, importa y borra el
- * progreso, y después recarga sin red (el service worker).  Al final,
- * una pasada corta con la app servida en la raíz.
+ * Sirve docs/ bajo /Filosofia/ (como GitHub Pages) y, en paralelo:
+ *   lector       hace la semana 1 paso por paso, deja uno a medias, juega el
+ *                duelo, escribe en el cuaderno, repasa con el reloj adelantado,
+ *                cambia los ajustes, exporta, borra, importa y lee sin red;
+ *   biblioteca   la semana de corrido, el buscador, el índice, los recorridos,
+ *                la línea de tiempo, el glosario, las historias y los hilos;
+ *   semanas      el camino y la página de corrido de cada una de las semanas;
+ *   épocas       los paisajes y los colores, en oscuro, a 360 px, en la raíz.
  *
- * Falla con cualquier error de la página o de la consola, con una
- * respuesta 404 (o peor), con «undefined» o «NaN» en pantalla, con scroll
- * horizontal o si se toca una clave que no empieza con «agora».
+ * Falla con cualquier error de la página o de la consola, con una respuesta
+ * 404 (o peor), con «undefined» o «NaN» en pantalla, con scroll horizontal o
+ * si se toca una clave que no empieza con «agora».
  *
  * Necesita Playwright (no lo instala):  npm run smoke
- * (NODE_PATH=$(npm root -g) node tools/lib/smoke.js).  Con SMOKE_CAPTURAS=dir
- * guarda capturas de inicio, semana, repaso y glosario.
+ * Con SMOKE_CAPTURAS=dir guarda capturas de las pantallas.
  */
 "use strict";
 var http = require("http"), fs = require("fs"), path = require("path");
 var pw = require("playwright");
 var DOCS = path.join(__dirname, "..", "..", "docs");
+var VERSION = require("../../package.json").version.replace(/\.0$/, "");
 var SHOTS = process.env.SMOKE_CAPTURAS || "";
 
 var TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript; charset=utf-8", ".css": "text/css; charset=utf-8",
@@ -100,11 +101,16 @@ async function onlyAgora(page, where) {
   ok(cs.every(function (k) { return /^agora-/.test(k) || k === "c1-v9"; }), where + ": las cachés de la app empiezan con agora-: " + cs);
 }
 
-async function full(browser, base) {
-  var ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true,
-                                       acceptDownloads: true, locale: "es-AR", colorScheme: "light", serviceWorkers: "allow" });
-  var page = await ctx.newPage();
-  watch(page, "celular");
+var PHONE = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, acceptDownloads: true, locale: "es-AR", colorScheme: "light" };
+var data = function (f) { return JSON.parse(fs.readFileSync(path.join(DOCS, "lang/es/data", f), "utf8")); };
+var IX = data("course.json"), NW = IX.nweeks;
+
+/* The whole life of a reader: the path, the steps, the review with the clock
+   moved, the settings and the app without network. */
+async function lector(browser, base) {
+  var ctx = await browser.newContext(Object.assign({}, PHONE, { serviceWorkers: "allow" }));
+  var page = await ctx.newPage(), i;
+  watch(page, "lector");
   await page.clock.install({ time: T0 });
   // another app lives on the same origin: its data must survive
   await page.goto(base + "manifest.webmanifest");
@@ -113,188 +119,133 @@ async function full(browser, base) {
     return caches.open("c1-v9").then(function (c) { return c.put("/It/x", new Response("x")); });
   });
 
-  step("inicio");
+  step("el camino");
   await page.goto(base);
-  await waitH1(page, /Ágora/, "inicio");
-  ok(/Para empezar/.test(await txt(page, "main")), "inicio: «Para empezar» sin nada leído");
-  ok(/0 de 117/.test(await txt(page, "main")), "inicio: 0 de 117 semanas");
+  await waitH1(page, /Qué es la filosofía/, "inicio");
+  ok(await page.locator(".hero svg").count() >= 1 && await page.locator(".cam-aviso .lamina").count() === 1, "inicio: el paisaje y la lámina de la semana");
+  var pasos = await page.locator(".paso .eti").evaluateAll(function (as) { return as.map(function (a) { return a.getAttribute("href").split("/").pop(); }); });
+  ok(JSON.stringify(pasos) === JSON.stringify(["esencial", "l1", "l2", "l3", "texto", "argumento", "caso", "conceptos", "duelo", "alrededor", "cuaderno"]), "inicio: los pasos de la semana 1: " + pasos);
+  ok(/8 pasos/.test(await txt(page, ".cam-aviso")), "inicio: dice cuántos pasos son");
   await clean(page, "inicio");
-
-  step("índice");
-  await page.getByRole("link", { name: /Índice/ }).first().click();
-  await waitH1(page, /Índice/, "índice");
-  ok(await page.locator(".estacion").count() === 9, "índice: 9 estaciones");
-  ok(await page.locator("a.fila").count() === 117, "índice: 117 semanas");
-  await clean(page, "índice");
-
-  step("semana 1, de corrido");
-  await page.locator('a.fila[href="#semana/1"]').click();
-  await waitH1(page, /Qué es la filosofía/, "semana 1");
-  var secs = await page.locator(".toc button").evaluateAll(function (bs) { return bs.map(function (b) { return b.getAttribute("data-ir"); }); });
-  ok(JSON.stringify(secs) === JSON.stringify(["esencial", "leccion", "texto", "argumento", "lectura", "caso", "conceptos", "literatura", "final"]),
-    "semana 1: el índice interno tiene todas las secciones: " + secs);
-  for (var i = 0; i < secs.length; i++) {
-    await page.locator('.toc button[data-ir="' + secs[i] + '"]').click();
-    await page.waitForTimeout(350);
-    var top = await page.evaluate(function (id) { return document.getElementById("sec-" + id).getBoundingClientRect().top; }, secs[i]);
-    ok(top >= 0 && top < (secs[i] === "final" ? 844 : 300), "semana 1: el botón «" + secs[i] + "» lleva a su sección (top " + Math.round(top) + ")");
-    var cur = await page.locator('.toc button[aria-current="true"]').getAttribute("data-ir");
-    ok(cur === secs[i] || secs[i] === "final" || secs[i] === "literatura", "semana 1: la sección actual se marca (" + cur + ")");
-  }
-  var text = await txt(page, "article.semana");
-  ok(/Ojo\./.test(text) && /Querefonte/.test(text) && /Por lo tanto/.test(text) && /La premisa que no se dice/.test(text) &&
-     /Una vuelta más/.test(text) && /No confundir/.test(text) && /El mundo de Sofía/.test(text), "semana 1: están la lección, el texto, el argumento, el caso, los conceptos y la literatura");
-  ok(await page.locator("article.semana table").count() >= 1, "semana 1: las tablas");
-  ok(await page.locator("article.semana input, article.semana textarea, article.semana [type=radio]").count() === 0,
-    "semana 1: nada para contestar (sin preguntas ni opciones)");
-  ok(!/Elegí|¿Cuál es la conclusión\?|Escribí tu/.test(text), "semana 1: sin consignas de ejercicios");
-  await clean(page, "semana 1");
-  await page.locator('.toc button[data-ir="leccion"]').click();
-  await page.waitForTimeout(300);
-  await shot(page, "semana");
-
-  step("recuerda dónde quedó");
-  await page.locator('.toc button[data-ir="texto"]').click();
-  await page.waitForTimeout(600);
-  var y = await page.evaluate(function () { return window.scrollY; });
-  await page.reload();
-  await waitH1(page, /Qué es la filosofía/, "semana 1 recargada");
-  await page.waitForTimeout(300);
-  var y2 = await page.evaluate(function () { return window.scrollY; });
-  ok(Math.abs(y2 - y) < 40, "semana 1: al volver, el mismo scroll (" + y + " → " + y2 + ")");
-  await page.getByRole("link", { name: /Inicio/ }).first().click();
-  await waitH1(page, /Ágora/, "inicio");
-  var main = await txt(page, "main");
-  ok(/Seguir leyendo/.test(main) && /Ibas por: El texto/.test(main), "inicio: «Seguir leyendo», ibas por El texto: " + main.slice(0, 300));
-  await page.locator("main a", { hasText: "Seguir leyendo" }).click();
-  await waitH1(page, /Qué es la filosofía/, "seguir leyendo");
-  await page.waitForTimeout(300);
-  ok(Math.abs(await page.evaluate(function () { return window.scrollY; }) - y) < 40, "seguir leyendo: vuelve al texto");
-
-  step("terminé de leer");
-  await page.locator("#termine").click();
-  await page.waitForTimeout(200);
-  ok(/La terminaste de leer el 21\/10\/2026/.test(await txt(page, "#sec-final")), "semana 1: queda leída");
-  await go(page, "#indice");
-  await waitH1(page, /Índice/, "índice");
-  ok(await page.locator('a.fila[href="#semana/1"] .ok[aria-label="leída"]').count() === 1, "índice: ✓ en la semana 1");
-  await go(page, "#inicio");
-  await waitH1(page, /Ágora/, "inicio");
-  main = await txt(page, "main");
-  ok(/1 de 117/.test(main), "inicio: 1 de 117");
-  ok(/Para leer ahora/.test(main) && /Semana 2/.test(main), "inicio: sugiere la semana 2: " + main.slice(0, 300));
-  ok(/Nada para releer hoy/.test(main) && /22\/10\/2026/.test(main), "inicio: nada para hoy, lo próximo mañana");
   await shot(page, "inicio");
+
+  step("los pasos, de a una pantalla");
+  for (i = 0; i < 8; i++) {
+    await page.locator(".paso.ac .eti").click();
+    await page.waitForSelector(".lectura");
+    var key = pasos[i], n = await page.locator(".lec-barra").getAttribute("aria-valuemax");
+    ok(!(await page.locator(".nav").isVisible()), key + ": sin la barra de abajo");
+    if (i === 1) await shot(page, "paso");
+    if (key === "caso") {
+      await page.locator(".postura button").first().click();
+      ok(/Lo que tenés que contestar/.test(await txt(page, ".postura.mia")) && await page.locator(".despues").isVisible(), "caso: al elegir, con quién quedás, la objeción y una vuelta más");
+      await shot(page, "caso");
+    }
+    for (var k = 0; k < 60 && await page.locator("#lec-sigue").count(); k++) {
+      if (k === 1) await clean(page, "paso " + key);
+      await page.locator("#lec-sigue").click();
+    }
+    ok(await page.locator(".fin").count() === 1, key + ": llega al final (" + n + " pantallas)");
+    var fin = await txt(page, ".fin");
+    if (i < 7) {
+      ok(/¿Cómo seguís\?|Buen lugar para cortar/.test(fin) && await page.locator(".sigue").count() === 1, key + ": dice qué sigue: " + fin.slice(0, 120));
+      await page.locator('.fin a[href="#semana/1"]').click();
+      await page.waitForSelector(".sendero");
+      ok(await page.locator(".paso.ya").count() === i + 1, key + ": queda hecho en el camino");
+    } else ok(/Terminaste la semana/.test(fin) && /Ver la semana 2/.test(fin), "al hacer el último, la semana queda leída: " + fin.slice(0, 160));
+  }
+  await clean(page, "fin de la semana");
+  await shot(page, "fin");
+
+  step("un paso a medias, el duelo y el cuaderno");
+  await go(page, "#paso/2/l1");
+  await page.waitForSelector("#lec-sigue");
+  await page.locator("#lec-sigue").click();
+  await page.locator(".lec-x").click();
+  await waitH1(page, /milesios/, "semana 2");
+  ok(/1 de \d+ ideas/.test(await txt(page, ".paso .eti[href='#paso/2/l1']")), "semana 2: el paso a medias dice por dónde iba");
+  await page.locator('.paso .eti[href="#paso/2/l1"]').click();
+  await page.waitForSelector("#lec-n");
+  ok(/^2 de/.test(await txt(page, "#lec-n")), "y abre donde quedó");
+  await go(page, "#paso/1/duelo");
+  await page.waitForSelector(".postura");
+  for (i = 0; i < 60 && !(await page.locator(".fin").count()); i++) {
+    var b = page.locator(".postura button:not(:disabled)");
+    await b.nth(i % 3).click();
+    ok(await page.locator(".postura.va").count() === 1 && /Eso es|Era/.test(await txt(page, "#fallo")), "duelo: dice cuál era y por qué");
+    await page.locator("#lec-sigue").click();
+  }
+  ok(await page.locator(".fin").count() === 1, "duelo: termina, lo que falla vuelve al final");
+  await go(page, "#paso/1/cuaderno");
+  await page.locator("[data-anotar]").click();
+  await page.locator(".nota textarea").fill("Me quedo con la ignorancia de Sócrates <b>.");
+  await page.locator("[data-listo]").click();
+  ok(/ignorancia de Sócrates <b>/.test(await txt(page, ".nota")), "cuaderno: la nota queda tal cual se escribió");
+  await go(page, "#cuaderno");
+  await waitH1(page, /cuaderno/, "cuaderno");
+  await page.waitForTimeout(200);
+  var cu = await txt(page, "main");
+  ok(/Semana 1: ¿Qué es la filosofía/.test(cu) && /ignorancia de Sócrates/.test(cu) && /Tus posiciones/.test(cu), "cuaderno: junta las notas y las posiciones");
+  await clean(page, "cuaderno");
+  await shot(page, "cuaderno");
+  await go(page, "#laminas");
+  await waitH1(page, /láminas/, "láminas");
+  ok(await page.locator("ul.laminas > li").count() === NW - NW / 13 && await page.locator("ul.laminas > li.ya").count() === 1, "láminas: todas, y la de la semana 1 en color");
+  await clean(page, "láminas");
 
   step("repaso, al día siguiente");
   await page.clock.setSystemTime(T0 + DAY + 3600000);
+  await go(page, "#inicio");
   await page.reload();
-  await waitH1(page, /Ágora/, "inicio, un día después");
-  main = await txt(page, "main");
-  ok(/14 tarjetas/.test(main), "inicio: 14 tarjetas para hoy (lo esencial y 13 conceptos)");
+  await waitH1(page, /milesios/, "al otro día, la semana 2");
+  ok(/14 tarjetas/.test(await txt(page, ".tira")), "inicio: 14 tarjetas para hoy");
   ok((await page.locator(".nav .badge").innerText()).trim() === "14", "la barra de abajo avisa 14");
-  await page.getByRole("link", { name: /Repaso/ }).first().click();
+  await page.locator(".tira").click();
   await waitH1(page, /Repaso/, "repaso");
-  ok(await page.locator(".tarjeta").count() === 14, "repaso: 14 tarjetas");
-  ok(/Lo esencial/.test(await txt(page, ".tarjeta")), "repaso: primero el resumen de la semana");
-  ok(await page.locator('.tarjeta a', { hasText: "Releer la semana" }).count() === 14, "repaso: cada una con «Releer la semana»");
-  await clean(page, "repaso");
+  ok(/1 de 14/.test(await txt(page, "#quedan")) && /Lo esencial/.test(await txt(page, ".tarjeta")), "repaso: de a una, primero el resumen");
+  await page.locator("[data-releido]").click();
+  ok(await page.locator(".dorso").isHidden(), "repaso: el concepto, primero de frente");
   await shot(page, "repaso");
-  var n = await page.locator("[data-releido]").count();
-  for (i = 0; i < n; i++) await page.locator("[data-releido]").first().click();
-  ok(await page.locator(".tarjeta.releida").count() === 14, "repaso: las 14, releídas");
-  ok(/Nada más para hoy/.test(await txt(page, "main")), "repaso: nada más para hoy");
-  ok(/29\/10\/2026/.test(await txt(page, "main")), "repaso: lo próximo, a los 7 días");
-  ok(await page.locator(".nav .badge").count() === 0, "la barra ya no avisa");
-  await page.clock.setSystemTime(T0 + 8 * DAY + 3600000);
+  await page.locator("[data-vuelta]").click();
+  ok(await page.locator(".dorso").isVisible() && /No confundir/.test(await txt(page, ".dorso")), "repaso: se da vuelta");
+  await clean(page, "repaso");
+  await page.locator("[data-otra]").click();
+  for (i = 0; i < 12; i++) { await page.locator("[data-vuelta]").click(); await page.locator("[data-releido]").click(); }
+  ok(/Nada más para hoy/.test(await txt(page, "#mazo")) && await page.locator(".nav .badge").count() === 0, "repaso: nada más para hoy");
+  await page.clock.setSystemTime(T0 + 2 * DAY + 3600000);
   await page.reload();
-  await waitH1(page, /Repaso/, "repaso, una semana después");
-  ok(await page.locator(".tarjeta").count() === 14, "repaso: a los 7 días vuelven las 14");
-  await page.locator(".tarjeta a", { hasText: "Releer la semana" }).nth(1).click();
+  await waitH1(page, /Repaso/, "repaso, al otro día");
+  ok(/1 de 1 /.test(await txt(page, "#quedan")), "repaso: la de «Mañana otra vez» vuelve al otro día");
+  await page.locator(".tarjeta a", { hasText: "Releer la semana" }).evaluate(function (a) { a.click(); });
   await waitH1(page, /Qué es la filosofía/, "releer la semana");
   ok(await page.locator(".concepto.destino").count() === 1, "releer un concepto abre la semana en ese concepto");
 
-  step("glosario");
-  await page.getByRole("link", { name: /Glosario/ }).first().click();
-  await waitH1(page, /Glosario/, "glosario");
-  var total = await page.locator("ul.glosario > li").count();
-  ok(total > 1500, "glosario: todos los conceptos (" + total + ")");
-  async function search(q) {
-    await page.locator("#buscar").fill(q);
-    await page.waitForTimeout(400);
-    return page.locator("ul.glosario > li .t").allInnerTexts();
-  }
-  var sin = await search("etica"), con = await search("ética"), may = await search("ÉTICA");
-  ok(sin.length > 0 && sin[0] === "ética", "glosario: «etica» encuentra «ética» primero (" + sin.slice(0, 3) + ")");
-  ok(JSON.stringify(sin) === JSON.stringify(con) && JSON.stringify(con) === JSON.stringify(may), "glosario: con tilde, sin tilde y en mayúsculas da lo mismo");
-  var logos = await search("logos");
-  ok(logos.indexOf("logos") >= 0, "glosario: «logos»");
-  await search("asombro");
-  await clean(page, "glosario");
-  await page.locator("ul.glosario summary").first().click();
-  await shot(page, "glosario");
-  await page.locator("ul.glosario details[open] a").first().click();
-  await waitH1(page, /Qué es la filosofía/, "del glosario a la semana");
-  ok(await page.locator(".concepto.destino").count() === 1, "glosario: el enlace lleva al concepto en su semana");
-
-  step("repaso de la estación");
-  await go(page, "#semana/13");
-  await waitH1(page, /Repaso de la estación/, "semana 13");
-  ok(await page.locator("article a.btn", { hasText: /Abrir la semana/ }).count() === 12, "semana 13: lo esencial de las 12 semanas, con enlace");
-  await clean(page, "semana 13");
-  await page.locator("article a.btn", { hasText: "Abrir la semana 4" }).click();
-  await waitH1(page, /Lógica I/, "de la 13 a la 4");
-
-  step("las 8 épocas");
-  var looks = {};
-  for (var e = 1; e <= 8; e++) {
-    await page.goto(base + "?era=" + e + "#inicio");
-    await waitH1(page, /Ágora/, "época " + e);
-    var era = await page.evaluate(function () {
-      var cs = getComputedStyle(document.documentElement);
-      return { attr: document.documentElement.getAttribute("data-era"), coral: cs.getPropertyValue("--coral").trim(),
-               serif: cs.getPropertyValue("--serif").trim(), bg: getComputedStyle(document.body).backgroundColor };
-    });
-    ok(era.attr === String(e), "?era=" + e + ": data-era=" + era.attr);
-    looks[era.coral + era.serif] = 1;
-    await clean(page, "época " + e);
-  }
-  ok(Object.keys(looks).length === 8, "las 8 épocas se ven distintas (" + Object.keys(looks).length + ")");
-  await page.goto(base + "#semana/30");
-  await waitH1(page, /./, "semana 30");
-  ok(await page.evaluate(function () { return document.documentElement.getAttribute("data-era"); }) === "3", "la semana 30 se pinta con su época (3)");
-  await go(page, "#inicio");
-  await waitH1(page, /Ágora/, "inicio");
-  ok(await page.evaluate(function () { return document.documentElement.getAttribute("data-era"); }) === "1", "inicio: la época de la última semana leída (1)");
-
   step("ajustes");
-  await page.getByRole("link", { name: /Ajustes/ }).first().click();
+  await go(page, "#ajustes");
   await waitH1(page, /Ajustes/, "ajustes");
   var bg0 = await page.evaluate(function () { return getComputedStyle(document.body).backgroundColor; });
   await page.getByLabel("Oscuro").check();
   var dark = await page.evaluate(function () { return [document.documentElement.getAttribute("data-theme"), getComputedStyle(document.body).backgroundColor]; });
   ok(dark[0] === "dark" && dark[1] !== bg0, "ajustes: el tema oscuro cambia el fondo (" + bg0 + " → " + dark[1] + ")");
   await page.getByLabel("Muy grande").check();
-  ok(await page.evaluate(function () { return getComputedStyle(document.documentElement).fontSize; }) === "22px", "ajustes: la letra muy grande es de 22px");
   await page.reload();
   await waitH1(page, /Ajustes/, "ajustes recargados");
   ok(await page.evaluate(function () { return document.documentElement.getAttribute("data-theme") + " " + getComputedStyle(document.documentElement).fontSize; }) === "dark 22px",
     "ajustes: el tema y la letra quedan después de recargar");
   await clean(page, "ajustes (oscuro, letra grande)");
-  await page.getByLabel("Claro").check();
-  ok(await page.evaluate(function () { return document.documentElement.getAttribute("data-theme"); }) === "light", "ajustes: tema claro");
+  await go(page, "#semana/2");
+  await waitH1(page, /milesios/, "camino oscuro");
+  await clean(page, "el camino (oscuro, letra muy grande)");
+  await go(page, "#ajustes");
+  await waitH1(page, /Ajustes/, "ajustes");
   await page.getByLabel("Automático").check();
   ok(await page.evaluate(function () { return document.documentElement.hasAttribute("data-theme"); }) === false, "ajustes: automático sigue al teléfono");
   await page.getByLabel("Normal").check();
-  ok(await page.evaluate(function () { return getComputedStyle(document.documentElement).fontSize; }) === "18px", "ajustes: la letra normal es de 18px");
-
   var dl = page.waitForEvent("download");
   await page.locator("#exportar").click();
-  var file = await (await dl).path();
-  var copy = JSON.parse(fs.readFileSync(file, "utf8"));
-  ok(copy.app === "agora" && copy.estado && copy.estado.leidas[1] != null, "exportar: un JSON {app: agora} con la semana 1 leída");
+  var file = await (await dl).path(), copy = JSON.parse(fs.readFileSync(file, "utf8"));
+  ok(copy.app === "agora" && copy.estado.leidas[1] != null && copy.estado.notas.w1, "exportar: un JSON {app: agora} con la semana 1 y su nota");
   await page.locator("#borrar").click();
-  ok(await page.locator("#confirmar").isVisible(), "borrar: pide confirmación");
   await page.locator("#borrar-no").click();
   ok(await page.locator("#confirmar").isHidden(), "borrar: se puede cancelar");
   await page.locator("#borrar").click();
@@ -310,50 +261,161 @@ async function full(browser, base) {
   await page.locator("#archivo").setInputFiles(bad);
   await page.waitForTimeout(400);
   ok(/No se pudo importar: No es una copia de Ágora/.test(await txt(page, "main")), "importar: rechaza la copia de otra app");
-  await clean(page, "ajustes");
 
   step("sin red");
-  await page.evaluate(function () { return navigator.serviceWorker.ready; });
-  await page.waitForFunction(function () {
-    return caches.open("agora-v0.3.1").then(function (c) { return c.keys(); }).then(function (k) {
-      window.__n = k.length; return k.length >= 27;
-    });
-  }, null, { timeout: 30000 }).catch(function () { /* the check below says it */ });
-  var cached = await page.evaluate(function () {
-    return caches.open("agora-v0.3.1").then(function (c) { return c.keys(); }).then(function (k) { return k.map(function (r) { return r.url; }); });
-  });
-  ok(cached.filter(function (u) { return /estacion-\d\.json$/.test(u); }).length === 9, "el service worker guardó las 9 estaciones (" + cached.length + " archivos)");
+  var CACHE = "agora-v" + VERSION, piezas = IX.seasons.length * 2 + IX.eras.length + IX.extra.length + 20;
+  await page.waitForFunction(function (x) {
+    return caches.open(x[0]).then(function (c) { return c.keys(); }).then(function (k) { return k.length >= x[1]; });
+  }, [CACHE, piezas], { timeout: 40000 }).catch(function () { ok(false, "el service worker no guardó las " + piezas + " piezas"); });
   await onlyAgora(page, "con el service worker");
   await ctx.setOffline(true);
-  await page.goto(base + "#inicio");
-  await waitH1(page, /Ágora/, "sin red: inicio");
-  await go(page, "#semana/100");
-  await waitH1(page, /./, "sin red: semana 100");
-  ok(await page.locator(".toc button").count() >= 8, "sin red: la semana 100 se lee entera");
-  await go(page, "#glosario");
-  await waitH1(page, /Glosario/, "sin red: glosario");
-  await go(page, "#repaso");
-  await waitH1(page, /Repaso/, "sin red: repaso");
-  await clean(page, "sin red");
+  for (var h of [["#inicio", /./], ["#paso/200/texto", /./], ["#semana/170", /náhuatl/], ["#glosario", /Glosario/], ["#linea", /línea/], ["#hilos", /hilos/], ["#historias", /Historias/], ["#laminas", /láminas/]]) {
+    await page.goto(base + h[0]);
+    await waitH1(page, h[1], "sin red: " + h[0]);
+    ok(!/No se pudo abrir/.test(await txt(page, "main")), "sin red: " + h[0] + " se abre");
+  }
+  await page.goto(base + "#semana/170");
+  await page.waitForSelector(".sendero", { timeout: 8000 }).catch(function () { ok(false, "sin red: la semana 170 sin su paisaje"); });
   await ctx.setOffline(false);
   await ctx.close();
 }
 
-async function root(browser, base) {
-  var ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, isMobile: true, colorScheme: "dark" });
-  var page = await ctx.newPage();
-  watch(page, "raíz");
-  await page.goto(base);
-  await waitH1(page, /Ágora/, "raíz: inicio");
-  await go(page, "#semana/60");
-  await waitH1(page, /./, "raíz: semana 60");
-  ok(await page.evaluate(function () { return document.documentElement.getAttribute("data-era"); }) === "5", "raíz: la semana 60 es de la época 5");
-  await clean(page, "raíz: semana 60 (oscuro, 360px)");
-  await page.evaluate(function () { return navigator.serviceWorker.ready; });
-  await page.waitForTimeout(1500);
-  await ctx.setOffline(true);
+/* The week read straight through, the library and the routes. */
+async function biblioteca(browser, base) {
+  var ctx = await browser.newContext(Object.assign({}, PHONE, { serviceWorkers: "block" })), page = await ctx.newPage(), i;
+  watch(page, "biblioteca");
+  step("de corrido");
+  await page.goto(base + "#corrido/1");
+  await waitH1(page, /Qué es la filosofía/, "semana 1 de corrido");
+  var secs = await page.locator(".toc button").evaluateAll(function (bs) { return bs.map(function (b) { return b.getAttribute("data-ir"); }); });
+  ok(JSON.stringify(secs) === JSON.stringify(["esencial", "leccion", "texto", "argumento", "lectura", "caso", "conceptos", "literatura", "leer", "quienes", "cuaderno", "final"]),
+    "de corrido: el índice interno tiene todas las secciones: " + secs);
+  for (i = 0; i < 7; i++) {
+    await page.locator('.toc button[data-ir="' + secs[i] + '"]').click();
+    await page.waitForTimeout(250);
+    var top = await page.evaluate(function (id) { return document.getElementById("sec-" + id).getBoundingClientRect().top; }, secs[i]);
+    ok(top >= 0 && top < 300, "de corrido: «" + secs[i] + "» lleva a su sección (top " + Math.round(top) + ")");
+  }
+  await clean(page, "de corrido");
+  await page.locator('.toc button[data-ir="texto"]').click();
+  await page.waitForTimeout(600);
+  var y = await page.evaluate(function () { return window.scrollY; });
   await page.reload();
-  await waitH1(page, /./, "raíz: sin red");
+  await waitH1(page, /Qué es la filosofía/, "recargada");
+  await page.waitForTimeout(300);
+  ok(Math.abs(await page.evaluate(function () { return window.scrollY; }) - y) < 40, "de corrido: al volver, el mismo lugar");
+  await page.locator("#termine").click();
+  ok(/La terminaste de leer/.test(await txt(page, "#sec-final")), "de corrido: «Terminé de leer» la marca");
+  await go(page, "#semana/1");
+  await page.waitForSelector(".sendero");
+  ok(await page.locator(".paso.ya").count() === 8, "y en el camino los pasos quedan hechos");
+
+  step("biblioteca y buscador");
+  await page.getByRole("link", { name: /Biblioteca/ }).first().click();
+  await waitH1(page, /Biblioteca/, "biblioteca");
+  ok(await page.locator(".puerta").count() === 7, "biblioteca: siete puertas");
+  await shot(page, "biblioteca");
+  await page.locator("#buscar-todo").fill("nagarjuna");
+  await page.waitForSelector("#en-texto mark", { timeout: 15000 });
+  var hallado = await txt(page, "#hallado");
+  ok(/Pensadores/.test(hallado) && /N[āa]g[āa]rjuna/i.test(hallado), "el buscador encuentra pensadores y en el texto");
+  await clean(page, "biblioteca, buscando");
+  for (var s of [["#indice", /Índice/], ["#hilos", /hilos/], ["#linea", /línea/], ["#recorridos", /recorridos/], ["#historias", /Historias/], ["#glosario", /Glosario/]]) {
+    await go(page, s[0]);
+    await waitH1(page, s[1], s[0]);
+    await clean(page, s[0]);
+    await shot(page, s[0].slice(1));
+  }
+  await go(page, "#indice");
+  await waitH1(page, /Índice/, "índice");
+  ok(await page.locator(".estacion").count() === NW / 13 && await page.locator("a.fila").count() === NW, "índice: todas las estaciones y semanas");
+  await page.locator('[data-ir="est-13"]').click();
+  ok(await page.locator('a.fila[href="#semana/157"]').isVisible(), "índice: el botón de una estación la abre");
+  await go(page, "#linea");
+  await waitH1(page, /línea/, "línea de tiempo");
+  var todos = await page.locator("ul.linea > li").count();
+  await page.locator("#trad").selectOption("Corea");
+  var corea = await page.locator("ul.linea > li").count();
+  ok(todos > 500 && corea >= 5 && corea < todos, "línea de tiempo: " + todos + ", y solo Corea, " + corea);
+  await go(page, "#recorrido/epocas");
+  await waitH1(page, /por épocas/, "recorrido por épocas");
+  ok(await page.locator("a.fila").count() === NW, "recorrido por épocas: todas");
+  await page.locator("#seguir").click();
+  await page.waitForSelector("text=Es tu recorrido");
+  await go(page, "#semana/1");
+  await page.waitForSelector(".sendero");
+  ok(await page.locator('.vecinas a[rel="next"]').getAttribute("href") === "#semana/118", "por épocas, después de la 1 viene la 118");
+
+  step("glosario");
+  await go(page, "#glosario");
+  await waitH1(page, /Glosario/, "glosario");
+  ok(await page.locator("ul.glosario > li").count() > 3000, "glosario: todos los conceptos");
+  var q = async function (x) { await page.locator("#buscar").fill(x); await page.waitForTimeout(400); return page.locator("ul.glosario > li .t").allInnerTexts(); };
+  var sin = await q("etica"), con = await q("ÉTICA");
+  ok(sin[0] === "ética" && JSON.stringify(sin) === JSON.stringify(con), "glosario: sin tilde o en mayúsculas da lo mismo");
+  await q("asombro");
+  await page.locator("ul.glosario summary").first().click();
+  await page.locator("ul.glosario details[open] a").first().click();
+  await waitH1(page, /Qué es la filosofía/, "del glosario a la semana");
+  ok(await page.locator(".concepto.destino").count() === 1, "glosario: el enlace lleva al concepto en su semana");
+
+  step("historias e hilos");
+  var hs = data("historias.json").historias, hilos = data("hilos.json").hilos;
+  for (i = 0; i < hs.length; i++) {
+    await go(page, "#historia/" + hs[i].id);
+    await page.waitForSelector(".relato");
+    await clean(page, "historia " + hs[i].id);
+  }
+  await go(page, "#historia/" + hs[0].id);
+  await page.waitForSelector(".relato");
+  await shot(page, "historia");
+  for (i = 0; i < hs[0].episodios.length; i++) await page.locator("#lec-sigue").click();
+  ok(/Fin/.test(await txt(page, ".fin")), "historia: se lee de punta a punta");
+  for (i = 0; i < hilos.length; i++) {
+    await go(page, "#hilo/" + hilos[i].id);
+    await page.waitForSelector("ol.pasos");
+    ok(await page.locator("ol.pasos a.semana-chip").count() >= 6, "hilo " + hilos[i].id + ": pasos con sus semanas");
+    await clean(page, "hilo " + hilos[i].id);
+  }
+  await ctx.close();
+}
+
+/* The path of every week from..to, and one of its steps. */
+async function semanas(browser, base, desde, hasta) {
+  var ctx = await browser.newContext(Object.assign({}, PHONE, { serviceWorkers: "block" })), page = await ctx.newPage();
+  watch(page, "semanas " + desde + "-" + hasta);
+  await page.goto(base + "#recorridos");
+  for (var n = desde; n <= hasta; n++) {
+    await go(page, "#semana/" + n);
+    await page.waitForFunction(function (n) { var a = document.querySelector(".paso .eti"); return a && a.getAttribute("href").indexOf("#paso/" + n + "/") === 0; }, n, { timeout: 8000 })
+      .catch(function () { ok(false, "semana " + n + ": no abre su camino"); });
+    ok(await page.locator(".paso").count() >= 11 && await page.locator(".hero > svg").count() === 1, "semana " + n + ": pasos y paisaje");
+    ok(n % 13 === 0 || await page.locator(".cam-aviso .lamina").count() === 1, "semana " + n + ": su lámina");
+    await clean(page, "semana " + n);
+    await go(page, "#corrido/" + n);
+    await page.waitForFunction(function (n) { return document.getElementById("donde").textContent === "Semana " + n; }, n, { timeout: 8000 })
+      .catch(function () { ok(false, "semana " + n + ": no abre de corrido"); });
+    await clean(page, "semana " + n + " de corrido");
+  }
+  await ctx.close();
+}
+
+async function epocas(browser, base) {
+  var ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, isMobile: true, colorScheme: "dark", serviceWorkers: "block" }), page = await ctx.newPage(), looks = {}, paisajes = {};
+  watch(page, "épocas (raíz, oscuro, 360px)");
+  for (var e of IX.eras) {
+    await page.goto(base + "?x=" + e.n + "#semana/" + (e.weeks[0] % 13 ? e.weeks[0] : e.weeks[0] + 1));
+    await page.waitForSelector(".sendero", { timeout: 8000 }).catch(function () { ok(false, "época " + e.n + ": sin camino"); });
+    var era = await page.evaluate(function () {
+      var cs = getComputedStyle(document.documentElement);
+      return { attr: document.documentElement.getAttribute("data-era"), look: cs.getPropertyValue("--coral") + cs.getPropertyValue("--areia"), svg: document.querySelector(".hero > svg").innerHTML.length };
+    });
+    ok(era.attr === String(e.n), "época " + e.n + ": data-era=" + era.attr);
+    looks[era.look] = paisajes[era.svg] = 1;
+    await clean(page, "época " + e.n);
+    await shot(page, "epoca-" + e.n);
+  }
+  ok(Object.keys(looks).length === IX.eras.length && Object.keys(paisajes).length === IX.eras.length, "las " + IX.eras.length + " épocas, con colores y paisaje distintos");
   await ctx.close();
 }
 
@@ -361,12 +423,11 @@ async function root(browser, base) {
   var t0 = Date.now();
   var sub = await serve("/Filosofia/"), top = await serve("/");
   var browser = await pw.chromium.launch();
-  try {
-    await full(browser, "http://127.0.0.1:" + sub.address().port + "/Filosofia/");
-    await root(browser, "http://127.0.0.1:" + top.address().port + "/");
-  } catch (e) {
-    ok(false, "se cortó: " + (e.stack || e));
-  }
+  var a = "http://127.0.0.1:" + sub.address().port + "/Filosofia/", b = "http://127.0.0.1:" + top.address().port + "/";
+  var partes = [lector(browser, a), biblioteca(browser, a), epocas(browser, b)];
+  for (var i = 0; i < 4; i++) partes.push(semanas(browser, a, Math.floor(NW * i / 4) + 1, Math.floor(NW * (i + 1) / 4)));
+  // side by side: each part has its own browser context
+  (await Promise.allSettled(partes)).forEach(function (r) { if (r.status === "rejected") ok(false, "se cortó: " + (r.reason.stack || r.reason)); });
   await browser.close();
   sub.close();
   top.close();

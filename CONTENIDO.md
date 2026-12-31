@@ -123,3 +123,50 @@ Las fechas y los datos dudosos se dicen como dudosos.
 **Al terminar:** `python3 tools/curso/validar_semana.py NN` tiene que dar ✓.
 Después, `npm run build` (y commiteá lo que cambie en
 `docs/lang/<edición>/data/`) y `npm test`.
+
+## El segundo ciclo (semanas 118-234)
+
+El temario está en `tools/curso/temario_segundo.py`. Vale todo lo de
+arriba, con estas diferencias. El modelo, para copiar la forma, es
+`tools/curso/modelo_semana.py`.
+
+- **Sin ejercicios ni preguntas.** El texto se arma con `texto_l(...)` y
+  `tramo_l(...)`, que no los piden. No escribas `items`, `q`, `fare` ni
+  consignas.
+- **La semana trae todo adentro:** además de lo de siempre, `literatura`
+  (de 4 a 6 `obra(...)`: ficción, poesía, teatro, cine), `leer` (de 3 a 6
+  `leer(...)`: qué obra leer entera o qué capítulos, y por qué; una edición
+  o un traductor solo si estás seguro de que existe) y `pensadores` (de 4 a 14
+  `pensador(...)`, con años en número, negativos antes de Cristo; si una
+  fecha es aproximada, el número va igual y la duda se dice en la línea).
+- **Más hondo, no más largo.** El lector ya hizo el primer ciclo: no se le
+  explica otra vez lo de la semana que ya trató el tema, se lo cita
+  («semana 113») y se sigue desde ahí. La extensión es la del modelo: de 10
+  a 13 bloques, de 13 a 18 conceptos, de 4 a 5 tramos, uno o dos casos.
+- **El temario tiene más nombres de los que entran.** Los centrales se
+  explican; los demás se nombran en una tabla o en una línea, o no van. Una
+  semana que explica bien cinco ideas vale más que una lista de treinta.
+- **Las tradiciones se cuentan desde adentro,** con sus palabras (el
+  término original en *cursiva* la primera vez, con su traducción), sus
+  propias discusiones internas y sus propios críticos. Ni exotismo («la
+  sabiduría milenaria»), ni examen de admisión («esto no es filosofía»), ni
+  devoción. Las comparaciones con otras tradiciones dicen también dónde
+  falla el parecido.
+- **La teología se explica en serio y sin catequizar ni burlarse:** qué
+  problema quería resolver cada idea, con qué razones, qué le contestaron.
+  El lector puede ser creyente o ateo, y las dos personas tienen que
+  sentirse bien tratadas.
+- **Lo que está vivo y lo discutido** (autorías, fechas, acusaciones,
+  conflictos políticos de hoy) se cuenta con las posiciones y sus razones, y
+  se dice que está discutido.
+- **La prosa.** Oraciones claras, con ejemplos concretos, algunos de la vida
+  en la Argentina. Evitá las muletillas: «no es X, sino Y» una y otra vez,
+  las frases de cierre solemnes, los tríos de adjetivos, «en definitiva»,
+  «cabe destacar».
+
+**La exactitud, otra vez.** Es lo que más importa. Una cita textual entre
+«» necesita que sepas que está ahí; en la duda va parafraseada y se dice «en
+resumen». Los textos `"dp"` se traducen desde una fuente que hayas mirado
+siempre que se pueda (sacred-texts, Wikisource, Perseus, SuttaCentral,
+ctext.org, GRETIL, CCEL, Sefaria…), y nunca copiando una traducción moderna
+con derechos. Los datos que no pudiste comprobar van a `REVISAR.md`.

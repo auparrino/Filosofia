@@ -1,8 +1,8 @@
 {
   "name": "agora",
-  "version": "0.3.1",
+  "version": "1.0.0",
   "private": true,
-  "description": "Ágora: la historia de la filosofía para leer, en 117 semanas, de los presocráticos a hoy, con sus ramas, y un repaso para releer lo leído. En castellano. Sitio estático sin dependencias.",
+  "description": "Ágora: la filosofía y la teología de todo el mundo para leer, en 234 semanas, con recorridos, hilos, línea de tiempo y un repaso para releer lo leído. En castellano. Sitio estático sin dependencias.",
   "engines": {
     "node": "22.x"
   },
@@ -11,6 +11,7 @@
     "build": "python3 tools/curso/build_course.py",
     "smoke": "NODE_PATH=$(npm root -g) node tools/lib/smoke.js",
     "lint": "npx --yes eslint@10 docs tools/lib",
+    "publicar": "sh tools/publicar_agora.sh ../agora",
     "start": "cd docs && python3 -m http.server 8000"
   },
   "license": "UNLICENSED"

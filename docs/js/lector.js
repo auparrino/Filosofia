@@ -2,12 +2,15 @@
  * Ágora — el lector: la app entera, de lectura y relectura.
  *
  * Pantallas (por el hash de la URL, así todo anda bajo cualquier carpeta):
- *   #inicio            seguir leyendo, lo que hay para repasar hoy, el avance
- *   #indice            las 9 estaciones con sus semanas
- *   #semana/N[/sec]    la semana N, para leer de corrido (sec: una sección)
+ *   #corrido/N[/sec]   la semana N entera, para leer de corrido (sec: una sección)
+ *   #indice            las 18 estaciones, en dos ciclos, con sus semanas
  *   #repaso            las tarjetas que vencen hoy, para releer
  *   #glosario          todos los conceptos, con buscador
  *   #ajustes           tema, letra, copia del progreso
+ * las de js/pasos.js: #inicio y #semana/N (el camino), #paso/N/clave,
+ * #historias, #historia/ID y #laminas;
+ * y las de js/explorar.js: #explorar (la biblioteca), #hilos, #hilo/ID, #linea, #recorridos,
+ * #recorrido/ID y #cuaderno.
  *
  * Los datos salen de lang/es/data/ (los arma tools/curso/build_course.py):
  * course.json es el índice y estacion-N.json, las semanas de cada estación.
@@ -17,7 +20,7 @@
 (function () {
   "use strict";
   var N = window.Nucleo;
-  var APP_VERSION = "v0.3.1";
+  var APP_VERSION = "v1.0";
   var DATA = "lang/es/data/";
   var html = document.documentElement;
   var $app = document.getElementById("app");
@@ -44,6 +47,7 @@
   var SECCIONES = [
     ["esencial", "Lo esencial"], ["leccion", "La lección"], ["texto", "El texto"], ["argumento", "El argumento"],
     ["lectura", "Una lectura posible"], ["caso", "Un caso"], ["conceptos", "Conceptos"], ["literatura", "Literatura"],
+    ["leer", "Para seguir"], ["quienes", "Quién es quién"], ["cuaderno", "Tu cuaderno"],
     ["final", "Terminé de leer"]
   ];
   var LETRAS = ["Chica", "Normal", "Grande", "Muy grande"];
@@ -75,6 +79,11 @@
       if (!r.ok) throw new Error("No se pudo cargar " + f + " (" + r.status + ")");
       return r.json();
     });
+  }
+  var pedidos = {};
+  function datos(f) {
+    if (!pedidos[f]) pedidos[f] = getJSON(f).catch(function (e) { delete pedidos[f]; throw e; });
+    return pedidos[f];
   }
   function cargarIndice() {
     if (!indice) indice = getJSON("course.json");
@@ -108,8 +117,14 @@
   function eraDe(ix, n) { return ix.eras.filter(function (e) { return e.n === n; })[0]; }
   function estacionDe(ix, n) { return ix.seasons.filter(function (s) { return s.n === n; })[0]; }
 
+  /* The route the reader is on (the first one if theirs is gone). */
+  function recorrido(ix) {
+    return ix.recorridos.filter(function (x) { return x.id === S.ajustes.recorrido; })[0] || ix.recorridos[0];
+  }
+  function leidasDe(ws) { return ws.filter(function (n) { return S.leidas[n] != null; }).length; }
+
   // ------------------------------------------------------------------ época y ajustes
-  var eraURL = (/[?&]era=([1-8])\b/.exec(location.search) || [])[1];
+  var eraURL = (/[?&]era=([1-9]|1[0-7])\b/.exec(location.search) || [])[1];
   function pintarEra(n) { html.setAttribute("data-era", eraURL || String(n || 1)); }
   function aplicarAjustes() {
     var t = S.ajustes.tema;
@@ -118,31 +133,19 @@
     else html.removeAttribute("data-theme");
     html.setAttribute("data-letra", String(S.ajustes.letra));
   }
-  /* The last week marked as read (the latest day; on a tie, the highest). */
-  function ultimaLeida() {
-    var best = null;
-    Object.keys(S.leidas).forEach(function (k) {
-      var w = +k, d = S.leidas[k];
-      if (best == null || d > S.leidas[best] || (d === S.leidas[best] && w > best)) best = w;
-    });
-    return best;
-  }
   function cuantasLeidas() { return Object.keys(S.leidas).length; }
 
   // ------------------------------------------------------------------ navegación
-  var NAV = [
-    ["inicio", "Inicio", '<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/>'],
-    ["indice", "Índice", '<path d="M4 6h16M4 12h16M4 18h10"/>'],
-    ["repaso", "Repaso", '<path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4"/>'],
-    ["glosario", "Glosario", '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>'],
-    ["ajustes", "Ajustes", '<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/>']
-  ];
+  var NAV = [["inicio", "Camino", "camino"], ["repaso", "Repaso", "repaso"], ["explorar", "Biblioteca", "biblio"], ["cuaderno", "Cuaderno", "cuaderno"]];
+  // the button of the bar that each screen lights up
+  var EN_NAV = { semana: "inicio", corrido: "inicio", paso: "inicio", indice: "explorar", recorridos: "explorar", recorrido: "explorar", hilos: "explorar",
+                 hilo: "explorar", linea: "explorar", glosario: "explorar", historias: "explorar", historia: "explorar", laminas: "explorar" };
   function pintarNav(actual) {
     var n = N.paraHoy(S, hoy()).length;
     $nav.innerHTML = "<ul>" + NAV.map(function (x) {
       var badge = x[0] === "repaso" && n ? '<span class="badge" aria-label="' + plural(n, "tarjeta", "tarjetas") + ' para hoy">' + n + "</span>" : "";
       return '<li><a href="#' + x[0] + '"' + (x[0] === actual ? ' aria-current="page"' : "") + ">" +
-        '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + x[2] + "</svg>" +
+        window.Iconos.svg(x[2]) +
         "<span>" + x[1] + "</span>" + badge + "</a></li>";
     }).join("") + "</ul>";
   }
@@ -150,17 +153,20 @@
   function ruta() {
     var h = decodeURIComponent((location.hash || "").replace(/^#\/?/, ""));
     var p = h.split("/");
-    return { pantalla: p[0] || "inicio", n: parseInt(p[1], 10), sec: p[2] || "" };
+    return { pantalla: p[0] || "inicio", n: parseInt(p[1], 10), id: p[1] || "", sec: p[2] || "" };
   }
 
   var salir = null;          // what the current screen does when it is left
+  function alSalir(f) { var g = salir; salir = function () { if (g) g(); f(); }; }
   var turno = 0;             // so a slow screen does not draw over a newer one
   function render() {
     if (salir) { salir(); salir = null; }
     var r = ruta(), t = ++turno;
-    var pant = { inicio: inicio, indice: verIndice, semana: verSemana, repaso: verRepaso, glosario: verGlosario,
-                 ajustes: verAjustes }[r.pantalla] || inicio;
-    pintarNav(r.pantalla === "semana" ? "indice" : (pant === inicio ? "inicio" : r.pantalla));
+    // a section or a concept of a week is in the week read straight through
+    if (r.pantalla === "semana" && r.sec) r.pantalla = "corrido";
+    var propias = { indice: verIndice, corrido: verSemana, repaso: verRepaso, glosario: verGlosario, ajustes: verAjustes };
+    var pant = propias[r.pantalla] || pasos[r.pantalla] || otras[r.pantalla] || pasos.inicio;
+    pintarNav(pant === pasos.inicio ? "inicio" : EN_NAV[r.pantalla] || r.pantalla);
     $donde.textContent = "";
     Promise.resolve().then(function () { return pant(r, t); }).catch(function (e) {
       if (t !== turno) return;
@@ -182,90 +188,66 @@
     return true;
   }
 
-  // ------------------------------------------------------------------ inicio
-  function inicio(r, t) {
-    return cargarIndice().then(function (ix) {
-      var d = S.donde, objetivo = null, modo;
-      if (d && infoSemana(ix, d.semana) && S.leidas[d.semana] == null) { objetivo = d.semana; modo = "seguir"; }
-      else {
-        var desde = d ? d.semana : 0;
-        var sig = ix.weeks.filter(function (w) { return w.week > desde && S.leidas[w.week] == null; })[0] ||
-                  ix.weeks.filter(function (w) { return S.leidas[w.week] == null; })[0];
-        if (sig) { objetivo = sig.week; modo = cuantasLeidas() || d ? "siguiente" : "empezar"; }
-      }
-      var ult = ultimaLeida();
-      var base = infoSemana(ix, ult || objetivo || 1) || ix.weeks[0];
-      var est = estacionDe(ix, base.season), era = eraDe(ix, base.era);
-      S.era = base.era;
-      save();
-      var nHoy = N.paraHoy(S, hoy()).length, prox = N.proxima(S, hoy());
-      var leidas = cuantasLeidas(), total = ix.nweeks;
-      var out = '<h1 tabindex="-1" class="portada">Ágora</h1>' +
-        '<p class="lead">La historia de la filosofía para leer con calma: ' + total + " semanas, de los presocráticos a hoy.</p>";
-      if (objetivo) {
-        var w = infoSemana(ix, objetivo);
-        var secLabel = modo === "seguir" && d.sec ? (SECCIONES.filter(function (s) { return s[0] === d.sec; })[0] || [])[1] : null;
-        out += '<section class="card destacada" aria-labelledby="h-seguir"><h2 id="h-seguir">' +
-          (modo === "seguir" ? "Seguir leyendo" : modo === "empezar" ? "Para empezar" : "Para leer ahora") + "</h2>" +
-          '<p class="sobre">Semana ' + w.week + "</p>" +
-          '<p class="titulo-semana">' + md(w.title) + "</p>" +
-          (secLabel ? '<p class="muted">Ibas por: <strong>' + esc(secLabel) + "</strong></p>" : "") +
-          '<p><a class="btn principal" href="#semana/' + w.week + '">' +
-          (modo === "seguir" ? "Seguir leyendo" : modo === "empezar" ? "Empezar a leer" : "Leer la semana " + w.week) +
-          "</a></p></section>";
-      } else {
-        out += '<section class="card destacada"><h2>Leíste todo el curso</h2><p>Las ' + total +
-          " semanas están leídas. Lo que queda es el repaso y volver a las que quieras desde el índice.</p></section>";
-      }
-      out += '<section class="card" aria-labelledby="h-repaso"><h2 id="h-repaso">Para repasar hoy</h2>' +
-        (nHoy ? "<p>Tenés <strong>" + plural(nHoy, "tarjeta", "tarjetas") + "</strong> para releer.</p>" +
-                '<p><a class="btn" href="#repaso">Repasar</a></p>'
-              : "<p>Nada para releer hoy." + (prox != null ? " Lo próximo vuelve el " + N.fecha(prox) + "." :
-                 " Cuando termines de leer una semana, su resumen y sus conceptos vuelven a los pocos días para releerlos.") + "</p>") +
-        "</section>";
-      out += '<section class="card" aria-labelledby="h-vas"><h2 id="h-vas">Dónde vas</h2>' +
-        '<p><span class="etq">Estación ' + est.n + "</span> " + md(est.name) + "</p>" +
-        '<p><span class="etq">Época</span> ' + esc(era.name) + " (semanas " + era.weeks[0] + " a " + era.weeks[1] + ")</p>" +
-        "</section>";
-      var pct = Math.round(100 * leidas / total);
-      out += '<section class="card" aria-labelledby="h-avance"><h2 id="h-avance">Tu avance</h2>' +
-        '<div class="progreso" role="progressbar" aria-label="Semanas leídas" aria-valuemin="0" aria-valuemax="' + total +
-        '" aria-valuenow="' + leidas + '"><i style="width:' + pct + '%"></i></div>' +
-        "<p>Leíste <strong>" + leidas + " de " + total + "</strong> semanas.</p>" +
-        '<p><a href="#indice">Ver el índice</a></p></section>';
-      if (mostrar(t, out, base.era)) enfocar();
-    });
+  function barra(n, total, label) {
+    return '<div class="progreso" role="progressbar" aria-label="' + label + '" aria-valuemin="0" aria-valuemax="' + total +
+      '" aria-valuenow="' + n + '"><i style="width:' + Math.round(100 * n / total) + '%"></i></div>';
   }
 
+  /* The week after (or before) one, on the reader's route. */
+  function vecina(ix, n, lado) {
+    var v = N.vecinas(recorrido(ix).semanas, n, ix.nweeks)[lado === -1 ? 0 : 1];
+    return v && infoSemana(ix, v);
+  }
+  function noHay(ix, t) {
+    mostrar(t, '<section class="card"><h1 tabindex="-1">Esa semana no está</h1><p>El curso tiene ' + ix.nweeks +
+      ' semanas.</p><p><a class="btn" href="#indice">Ir al índice</a></p></section>', S.era);
+    enfocar();
+  }
+  /* The home when the route is over. */
+  function todoLeido(ix, t) {
+    var rec = recorrido(ix), todo = leidasDe(ix.weeks.map(function (w) { return w.week; })) >= ix.nweeks;
+    if (mostrar(t, '<h1 tabindex="-1" class="portada">' + (todo ? "Leíste todo" : "Terminaste este recorrido") + '</h1><section class="card destacada"><p>' +
+      (todo ? "Las " + ix.nweeks + " semanas están leídas. Quedan el repaso, los hilos y las obras enteras que cada semana recomienda."
+        : "Leíste todas las semanas de «" + esc(rec.nombre) + "». Hay otros recorridos, y lo que ya leíste cuenta en todos.") +
+      '</p><p class="acciones"><a class="btn principal" href="' + (todo ? "#hilos" : "#recorridos") + '">' + (todo ? "Ver los hilos" : "Elegir otro recorrido") +
+      '</a><a class="btn sec" href="#repaso">Repasar</a></p></section>', S.era)) enfocar();
+  }
   // ------------------------------------------------------------------ índice
+  function filaSemana(w) {
+    var ok = S.leidas[w.week] != null;
+    return "<li><a class=\"fila" + (w.repaso ? " es-repaso" : "") + "\" href=\"#semana/" + w.week + "\">" +
+      '<span class="num">' + w.week + "</span>" +
+      '<span class="tit">' + md(w.title) + "<small>" + esc(w.rama.length ? w.rama.join(" · ") : w.tema) + "</small></span>" +
+      (ok ? '<span class="ok" role="img" aria-label="leída">✓</span>' : '<span class="ok" aria-hidden="true"></span>') + "</a></li>";
+  }
   function verIndice(r, t) {
     return cargarIndice().then(function (ix) {
+      var rec = recorrido(ix);
+      var foco = N.siguiente(rec.semanas, S.leidas, S.donde ? S.donde.semana : null) || 1;
+      var abierta = (infoSemana(ix, foco) || ix.weeks[0]).season;
       var out = '<h1 tabindex="-1">Índice</h1><p class="lead">' + ix.nweeks + " semanas en " + ix.seasons.length +
-        " estaciones. Conviene leerlas en orden, pero podés abrir cualquiera.</p>" +
+        " estaciones. Podés abrir cualquiera.</p>" +
+        '<p class="muted">Vas por el recorrido <a href="#recorrido/' + rec.id + '">' + esc(rec.nombre) + '</a>. <a href="#recorridos">Ver los otros</a>.</p>' +
         '<nav class="saltos" aria-label="Ir a una estación"><ul>' + ix.seasons.map(function (s) {
-          return '<li><button type="button" class="chip" data-ir="est-' + s.n + '">' + s.n + "</button></li>";
+          return '<li><button type="button" class="chip" data-ir="est-' + s.n + '" aria-label="Estación ' + s.n + '">' + s.n + "</button></li>";
         }).join("") + "</ul></nav>";
-      out += ix.seasons.map(function (s) {
+      var CICLOS = { 1: ["Primer ciclo", "La historia entera, con cada tradición en su momento."],
+                     2: ["Segundo ciclo", "La vuelta despacio: Asia, el islam y el judaísmo, África, América Latina, la teología, lo que faltaba de Occidente y el oficio."] };
+      out += ix.seasons.map(function (s, i) {
         var ws = ix.weeks.filter(function (w) { return w.season === s.n; });
-        var leidas = ws.filter(function (w) { return S.leidas[w.week] != null; }).length;
-        return '<section class="estacion" id="est-' + s.n + '" aria-labelledby="h-est-' + s.n + '">' +
-          '<h2 id="h-est-' + s.n + '"><span class="sobre">Estación ' + s.n + "</span> " + md(s.name) + "</h2>" +
-          '<p class="muted">Semanas ' + s.weeks[0] + " a " + s.weeks[1] + " · leídas " + leidas + " de " + ws.length + "</p>" +
-          '<ol class="semanas">' + ws.map(function (w) {
-            var ok = S.leidas[w.week] != null;
-            return "<li><a class=\"fila" + (w.repaso ? " es-repaso" : "") + "\" href=\"#semana/" + w.week + "\">" +
-              '<span class="num">' + w.week + "</span>" +
-              '<span class="tit">' + md(w.title) +
-              (w.rama.length ? "<small>" + esc(w.rama.join(" · ")) + "</small>" : "<small>" + esc(w.tema) + "</small>") + "</span>" +
-              (ok ? '<span class="ok" role="img" aria-label="leída">✓</span>' : '<span class="ok" aria-hidden="true"></span>') +
-              "</a></li>";
-          }).join("") + "</ol></section>";
+        var leidas = leidasDe(ws.map(function (w) { return w.week; }));
+        var ciclo = !i || ix.seasons[i - 1].ciclo !== s.ciclo ? '<header class="ciclo"><h2>' + CICLOS[s.ciclo][0] + '</h2><p class="muted">' +
+          CICLOS[s.ciclo][1] + "</p></header>" : "";
+        return ciclo + '<details class="estacion" id="est-' + s.n + '"' + (s.n === abierta ? " open" : "") + "><summary>" +
+          '<h3 id="h-est-' + s.n + '"><span class="sobre">Estación ' + s.n + "</span> " + md(s.name) + "</h3>" +
+          '<span class="muted">Semanas ' + s.weeks[0] + " a " + s.weeks[1] + " · leídas " + leidas + " de " + ws.length + "</span></summary>" +
+          '<ol class="semanas">' + ws.map(filaSemana).join("") + "</ol></details>";
       }).join("");
       if (!mostrar(t, out, S.era)) return;
       $app.querySelectorAll("[data-ir]").forEach(function (b) {
         b.addEventListener("click", function () {
           var el = document.getElementById(b.getAttribute("data-ir"));
-          if (el) { el.scrollIntoView(); var h = el.querySelector("h2"); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } }
+          if (el) { el.open = true; el.scrollIntoView(); el.querySelector("summary").focus({ preventScroll: true }); }
         });
       });
       enfocar();
@@ -273,8 +255,8 @@
   }
 
   // ------------------------------------------------------------------ una semana
-  function bloque(b) {
-    var out = '<div class="bloque"><h4>' + md(b.h) + "</h4>" + parrafos(b.r);
+  function bloque(b, tag) {
+    var out = '<div class="bloque">' + (tag ? '<h1 tabindex="-1">' + md(b.h) + "</h1>" : "<h4>" + md(b.h) + "</h4>") + parrafos(b.r);
     if (b.table) {
       out += '<div class="tabla" role="region" tabindex="0" aria-label="Tabla: ' + esc(b.h.replace(/\*/g, "")) + '"><table>' +
         (b.table.head ? "<thead><tr>" + b.table.head.map(function (c) { return '<th scope="col">' + md(c) + "</th>"; }).join("") + "</tr></thead>" : "") +
@@ -298,28 +280,52 @@
     return '<section class="sec" id="sec-' + id + '" aria-labelledby="h-' + id + '"><h2 id="h-' + id + '">' + titulo + "</h2>" + cuerpo + "</section>";
   }
 
+  function derechos(sm) {
+    return sm.derechos === "dp"
+      ? "Texto de dominio público, " + (sm.traduccion === "resumen" ? "contado en nuestras palabras." : "en traducción propia, abreviada donde hace falta.")
+      : "El texto no es de dominio público: va contado en nuestras palabras, con citas textuales breves entre comillas.";
+  }
+  function tramoHTML(tr) {
+    return '<div class="texto-fuente">' + parrafos(tr.texto) + "</div>" +
+      (tr.glosas && tr.glosas.length ? '<aside class="glosas" aria-label="Notas"><h4>Notas</h4><dl>' +
+        tr.glosas.map(function (g) { return "<div><dt>" + md(g[0]) + "</dt><dd>" + md(g[1]) + "</dd></div>"; }).join("") + "</dl></aside>" : "");
+  }
+  function literaturaHTML(w) {
+    return '<p class="muted">Ficción, poesía, teatro y cine donde aparecen las ideas de la semana.</p><ul class="obras">' + w.literatura.map(function (o) {
+      return "<li><p><strong>" + md(o.autor) + "</strong>, <cite>" + md(o.obra) + "</cite> <span class=\"muted\">(" + esc(anio(o.año)) + ", " + esc(o.tipo) + ")</span>" +
+        (o.dp ? ' <span class="sello">dominio público</span>' : "") + "</p><p>" + md(o.por_que) + "</p></li>";
+    }).join("") + "</ul>";
+  }
+  function leerHTML(w) {
+    return (w.leer && w.leer.length ? '<p class="muted">Obras para leer enteras, o por dónde entrarles.</p><ul class="obras">' + w.leer.map(function (o) {
+      return "<li><p><strong>" + md(o.autor) + "</strong>, <cite>" + md(o.obra) + "</cite></p><p>" + md(o.que) + "</p></li>";
+    }).join("") + "</ul>" : "") +
+      (w.hilos && w.hilos.length ? "<h3>Los hilos que pasan por acá</h3>" + '<ul class="chips">' + w.hilos.map(function (h) {
+        return '<li><a class="chip" href="#hilo/' + esc(h[0]) + '">' + md(h[1]) + "</a></li>";
+      }).join("") + "</ul>" : "");
+  }
+  function quienesHTML(w) {
+    return '<ul class="quienes">' + w.quienes.map(function (p) {
+      return "<li><strong>" + md(p[0]) + '</strong> <span class="muted">' + esc(vida(p[1], p[2])) + " · " + esc(p[3]) + "</span><p>" + md(p[4]) + "</p></li>";
+    }).join("") + "</ul>" + '<p><a href="#linea">Verlos en la línea de tiempo</a></p>';
+  }
+
   function cuerpoSemana(w) {
     var secs = [];
     secs.push(["esencial", '<p class="lead">' + md(w.focus) + '</p><ul class="claves">' +
       w.keys.map(function (k) { return "<li>" + md(k) + "</li>"; }).join("") + "</ul>"]);
     secs.push(["leccion", parrafos(w.lesson.intro, "intro") + w.lesson.parts.map(function (p, i) {
       return '<div class="parte"><h3><span class="sobre">Parte ' + (i + 1) + "</span> " + md(p.h) + "</h3>" +
-        p.blocks.map(bloque).join("") + "</div>";
+        p.blocks.map(function (b) { return bloque(b); }).join("") + "</div>";
     }).join("")]);
     var sm = w.seminario;
     if (sm) {
-      var derechos = sm.derechos === "dp"
-        ? "Texto de dominio público, " + (sm.traduccion === "resumen" ? "contado en nuestras palabras." : "en traducción propia, abreviada donde hace falta.")
-        : "El texto no es de dominio público: va contado en nuestras palabras, con citas textuales breves entre comillas.";
       secs.push(["texto",
         '<p class="fuente"><strong>' + md(sm.autor) + "</strong>, <cite>" + md(sm.obra) + "</cite>, " + md(sm.pasaje) + "</p>" +
-        parrafos(sm.contexto, "contexto") + '<p class="aviso">' + esc(derechos) + "</p>" +
+        parrafos(sm.contexto, "contexto") + '<p class="aviso">' + esc(derechos(sm)) + "</p>" +
         sm.tramos.map(function (tr, i) {
           return '<div class="tramo"><h3><span class="sobre">Tramo ' + (i + 1) + " de " + sm.tramos.length + "</span></h3>" +
-            '<div class="texto-fuente">' + parrafos(tr.texto) + "</div>" +
-            (tr.glosas && tr.glosas.length ? '<aside class="glosas" aria-label="Notas del tramo ' + (i + 1) + '"><h4>Notas</h4><dl>' +
-              tr.glosas.map(function (g) { return "<div><dt>" + md(g[0]) + "</dt><dd>" + md(g[1]) + "</dd></div>"; }).join("") +
-              "</dl></aside>" : "") + "</div>";
+            tramoHTML(tr) + "</div>";
         }).join("")]);
       var mp = sm.mapa;
       secs.push(["argumento",
@@ -356,14 +362,57 @@
       }).join("") + "</dl>"]);
     }
     if (w.literatura && w.literatura.length) {
-      secs.push(["literatura", '<p class="muted">Ficción, poesía y teatro donde aparecen las ideas de la semana.</p><ul class="obras">' +
-        w.literatura.map(function (o) {
-          return "<li><p><strong>" + md(o.autor) + "</strong>, <cite>" + md(o.obra) + "</cite> <span class=\"muted\">(" +
-            esc(anio(o.año)) + ", " + esc(o.tipo) + ")</span>" + (o.dp ? ' <span class="sello">dominio público</span>' : "") +
-            "</p><p>" + md(o.por_que) + "</p></li>";
-        }).join("") + "</ul>"]);
+      secs.push(["literatura", literaturaHTML(w)]);
     }
+    if ((w.leer && w.leer.length) || (w.hilos && w.hilos.length)) secs.push(["leer", leerHTML(w)]);
+    if (w.quienes && w.quienes.length) secs.push(["quienes", quienesHTML(w)]);
+    secs.push(["cuaderno", notaHTML("w" + w.week)]);
     return secs;
+  }
+  function vida(a, b) {
+    if (b == null) return "n. " + anio(a);
+    return a < 0 && b < 0 ? -a + "-" + -b + " a. C." : anio(a) + "-" + (a < 0 ? b + " d. C." : b);
+  }
+
+  /* The notebook inside a screen: the note, or a button to write one.  The
+     box to write only shows up when asked for. */
+  function notaHTML(id) {
+    var n = S.notas[id];
+    return '<div class="nota" data-nota="' + esc(id) + '">' +
+      (n ? '<div class="nota-texto">' + parrafosLlanos(n.t) + '</div><p class="muted">Anotado el ' + N.fecha(n.d) + ".</p>"
+         : '<p class="muted">Un lugar para lo que pensás vos: lo que te convenció, lo que no, lo que se te ocurrió. Queda en este teléfono.</p>') +
+      '<p><button type="button" class="btn sec" data-anotar>' + (n ? "Seguir escribiendo" : "Anotar") + "</button></p></div>";
+  }
+  function parrafosLlanos(s) {
+    return String(s).split(/\n+/).filter(function (p) { return p.trim(); }).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+  }
+  function conectarNotas(root) {
+    root.querySelectorAll("[data-nota]").forEach(function (box) {
+      var id = box.getAttribute("data-nota");
+      box.querySelector("[data-anotar]").addEventListener("click", function () {
+        box.innerHTML = '<label class="oculto" for="nota-' + esc(id) + '">Tu nota</label><textarea id="nota-' + esc(id) + '" rows="8"></textarea>' +
+          '<p class="acciones"><button type="button" class="btn" data-listo>Listo</button><span class="muted" role="status"></span></p>';
+        var ta = box.querySelector("textarea"), st = box.querySelector("[role=status]"), tm = null;
+        ta.value = (S.notas[id] || {}).t || "";
+        function alto() { ta.style.height = "auto"; ta.style.height = Math.max(180, ta.scrollHeight + 4) + "px"; }
+        function guardarNota() {
+          clearTimeout(tm);
+          N.anotar(S, id, ta.value, hoy());
+          st.textContent = N.guardar(store, S) ? "Guardado." : "No se pudo guardar: el teléfono no tiene lugar.";
+        }
+        ta.addEventListener("input", function () { alto(); clearTimeout(tm); tm = setTimeout(guardarNota, 400); });
+        ta.addEventListener("blur", guardarNota);
+        box.querySelector("[data-listo]").addEventListener("click", function () {
+          guardarNota();
+          var nuevo = document.createElement("div");
+          nuevo.innerHTML = notaHTML(id);
+          box.replaceWith(nuevo.firstChild);
+          conectarNotas(root);
+        });
+        alto();
+        ta.focus();
+      });
+    });
   }
 
   function cuerpoRepaso(w, st) {
@@ -393,12 +442,7 @@
     var n = r.n;
     return cargarIndice().then(function (ix) {
       return semana(n).then(function (w) {
-        if (!w) {
-          mostrar(t, '<section class="card"><h1 tabindex="-1">Esa semana no está</h1><p>El curso tiene ' + ix.nweeks +
-            ' semanas.</p><p><a class="btn" href="#indice">Ir al índice</a></p></section>', S.era);
-          enfocar();
-          return;
-        }
+        if (!w) return noHay(ix, t);
         return (w.repaso ? estacion(w.season) : Promise.resolve(null)).then(function (st) {
           dibujarSemana(ix, w, st, r, t);
         });
@@ -417,22 +461,23 @@
       if (/^r\d+$/.test(s[0])) return "Semana " + s[0].slice(1);
       return s[0] === "esencial" && w.repaso ? "Lo que repasa" : nombres[s[0]];
     };
-    var prev = infoSemana(ix, w.week - 1), next = infoSemana(ix, w.week + 1);
+    var prev = vecina(ix, w.week, -1), next = vecina(ix, w.week);
     var out = '<article class="semana' + (w.repaso ? " repaso-estacion" : "") + '">' +
       '<header class="sem-cab"><p class="sobre">Semana ' + w.week + " de " + ix.nweeks + " · Estación " + est.n + "</p>" +
       '<h1 tabindex="-1">' + md(w.title) + "</h1>" +
       (w.rama.length ? '<p class="ramas">' + esc(w.rama.join(" · ")) + "</p>" : "") +
-      '<p class="muted">' + md(est.name) + " · " + esc(era.name) + "</p></header>" +
+      '<p class="muted">' + md(est.name) + " · " + esc(era.name) + (w.min ? " · unos " + w.min + " minutos" : "") + '</p><p><a href="#semana/' + w.week + '">Leerla por pasos</a></p></header>' +
       '<nav class="toc" aria-label="Secciones de la semana"><ul>' + secs.map(function (s) {
         return '<li><button type="button" data-ir="' + s[0] + '">' + esc(corto(s)) + "</button></li>";
       }).join("") + "</ul></nav>" +
       secs.map(function (s) { return seccion(s[0], titulo(s), s[1]); }).join("") +
       '<nav class="vecinas" aria-label="Otras semanas">' +
-      (prev ? '<a href="#semana/' + prev.week + '" rel="prev">← Semana ' + prev.week + "</a>" : "<span></span>") +
-      (next ? '<a href="#semana/' + next.week + '" rel="next">Semana ' + next.week + " →</a>" : "<span></span>") +
+      (prev ? '<a href="#corrido/' + prev.week + '" rel="prev">← Semana ' + prev.week + "</a>" : "<span></span>") +
+      (next ? '<a href="#corrido/' + next.week + '" rel="next">Semana ' + next.week + " →</a>" : "<span></span>") +
       "</nav></article>";
     if (!mostrar(t, out, w.era)) return;
     $donde.textContent = "Semana " + w.week;
+    conectarNotas($app);
 
     var ids = secs.map(function (s) { return s[0]; });
     var botones = $app.querySelectorAll(".toc button");
@@ -486,14 +531,14 @@
       timer = setTimeout(function () { timer = null; recordar(); }, 200);
     }
     window.addEventListener("scroll", onScroll, { passive: true });
-    salir = function () {
+    alSalir(function () {
       window.removeEventListener("scroll", onScroll);
       ["touchstart", "wheel", "keydown", "mousedown"].forEach(function (ev) { window.removeEventListener(ev, toca); });
       if (timer) { clearTimeout(timer); timer = null; recordar(); }
-    };
+    });
 
     var termine = document.getElementById("termine");
-    if (termine) termine.addEventListener("click", function () { terminar(w); });
+    if (termine) termine.addEventListener("click", function () { terminar(w, next); });
 
     // open where it was left (or at the section of the address)
     var pos = S.pos[w.week];
@@ -511,20 +556,24 @@
     marcarToc(actual());
   }
 
-  function terminar(w) {
+  function leida(w) {
     N.marcarLeida(S, w.week, (w.vocab || []).map(function (v) { return v[0]; }), hoy(), !!w.repaso);
     S.era = w.era;
+    delete S.en[w.week];
     save();
+  }
+  function terminar(w, next) {
+    leida(w);
     var box = document.getElementById("sec-final");
     if (box) {
-      box.innerHTML = '<h2 id="h-final" tabindex="-1">Terminé de leer</h2>' + finalHTML(w) + siguienteHTML(w.week);
+      box.innerHTML = '<h2 id="h-final" tabindex="-1">Terminé de leer</h2>' + finalHTML(w) + siguienteHTML(next);
       document.getElementById("h-final").focus({ preventScroll: true });
     }
     pintarNav("indice");
   }
-  function siguienteHTML(n) {
-    return '<p><a class="btn sec" href="#semana/' + (n + 1) + '" data-sig>Leer la semana ' + (n + 1) + "</a> " +
-      '<a class="btn sec" href="#inicio">Ir al inicio</a></p>';
+  function siguienteHTML(next) {
+    return "<p>" + (next ? '<a class="btn sec" href="#semana/' + next.week + '" data-sig>Leer la semana ' + next.week + ": " + md(next.title) + "</a> "
+      : '<a class="btn sec" href="#recorridos">Elegir otro recorrido</a> ') + '<a class="btn sec" href="#inicio">Ir al inicio</a></p>';
   }
 
   // ------------------------------------------------------------------ repaso
@@ -545,21 +594,45 @@
           return c.t === "s" || w.vocab.some(function (v) { return v[0] === c.term; });
         });
         if (Object.keys(S.tarjetas).length !== antes) { save(); lista = N.paraHoy(S, hoy()); }
-        var out = '<h1 tabindex="-1">Repaso</h1>' +
-          '<p class="lead">Lo que leíste vuelve para releerlo: primero lo más viejo. «Releído» lo manda más adelante (a los 7 días, después a los 30, a los 90 y cada 180).</p>' +
-          '<p class="muted" id="quedan" role="status">' + quedan(lista.length) + "</p>" +
-          '<div class="tarjetas">' + lista.map(function (c) { return tarjetaHTML(c, porN[c.w], ix); }).join("") + "</div>" +
-          '<div id="vacio">' + (lista.length ? "" : vacioHTML()) + "</div>";
+        var out = '<h1 tabindex="-1">Repaso</h1>' + (lista.length ? '<p class="muted" id="quedan" role="status"></p><div class="progreso" aria-hidden="true"><i id="rep-barra" style="width:0"></i></div>' : "") +
+          '<div id="mazo"></div>';
         if (!mostrar(t, out, S.era)) return;
-        $app.querySelectorAll("[data-releido]").forEach(function (b) {
-          b.addEventListener("click", function () { releer(b); });
-        });
+        mazo(lista, porN);
         enfocar();
       });
     });
   }
-  function quedan(n) {
-    return n ? "Para hoy: " + plural(n, "tarjeta", "tarjetas") + "." : "";
+  /* One card at a time: the concept first, to remember it; then its back. */
+  function mazo(lista, porN) {
+    var box = document.getElementById("mazo"), i = 0, total = lista.length;
+    function pintar(foco) {
+      if (i >= total) {
+        box.innerHTML = vacioHTML();
+        if (total) { document.getElementById("quedan").textContent = ""; document.getElementById("rep-barra").style.width = "100%"; }
+      } else {
+        document.getElementById("quedan").textContent = (i + 1) + " de " + total + " para hoy";
+        document.getElementById("rep-barra").style.width = 100 * i / total + "%";
+        box.innerHTML = tarjetaHTML(lista[i], porN[lista[i].w]);
+        var dar = box.querySelector("[data-vuelta]");
+        if (dar) dar.addEventListener("click", function () {
+          box.querySelector(".dorso").hidden = false;
+          dar.remove();
+          box.querySelector("[data-releido]").focus({ preventScroll: true });
+        });
+        box.querySelector("[data-releido]").addEventListener("click", function () { mover(N.releida); });
+        box.querySelector("[data-otra]").addEventListener("click", function () { mover(N.otraVez); });
+      }
+      var h = foco && box.querySelector("h2");
+      if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); window.scrollTo(0, 0); }
+    }
+    function mover(f) {
+      f(S, lista[i].id, hoy());
+      save();
+      i++;
+      pintar(true);
+      pintarNav("repaso");
+    }
+    pintar(false);
   }
   function vacioHTML() {
     var prox = N.proxima(S, hoy());
@@ -567,40 +640,18 @@
     var tope = hechas >= N.TOPE && N.vencidas(S, hoy()).length;
     return '<section class="card vacio"><h2>Nada más para hoy</h2><p>' +
       (tope ? "Ya releíste " + hechas + " tarjetas hoy, el máximo por día. Las que faltan siguen mañana."
-        : !Object.keys(S.tarjetas).length ? "Todavía no hay tarjetas. Cuando termines de leer una semana, su resumen y sus conceptos vuelven acá para releerlos."
+        : !Object.keys(S.tarjetas).length ? "Todavía no hay tarjetas. Cuando termines una semana, lo esencial y sus conceptos vuelven acá: al otro día, a la semana, al mes y a los tres meses."
         : "Releíste todo lo que vencía." + (prox != null ? " Lo próximo vuelve el " + N.fecha(prox) + "." : "")) +
-      '</p><p><a class="btn sec" href="#inicio">Ir al inicio</a></p></section>';
+      '</p><p><a class="btn sec" href="#inicio">Volver al camino</a></p></section>';
   }
-  function tarjetaHTML(c, w, ix) {
-    if (!w) return "";
-    var cuerpo;
-    if (c.t === "s") {
-      cuerpo = '<p class="sobre">Semana ' + w.week + " · Lo esencial</p><h2>" + md(w.title) + "</h2>" +
-        '<ul class="claves">' + w.keys.map(function (k) { return "<li>" + md(k) + "</li>"; }).join("") + "</ul>";
-    } else {
-      var v = w.vocab.filter(function (x) { return x[0] === c.term; })[0];
-      if (!v) return "";
-      cuerpo = '<p class="sobre">Semana ' + w.week + " · Concepto</p><h2>" + md(v[0]) + "</h2>" +
-        "<p>" + md(v[1]) + "</p>" + '<p class="ej">' + md(v[2]) + "</p>" +
-        '<p class="nc"><span class="etq">No confundir</span> ' + md(v[3]) + "</p>";
-    }
-    return '<article class="card tarjeta" data-id="' + esc(c.id) + '">' + cuerpo +
-      '<div class="acciones"><button type="button" class="btn principal" data-releido="' + esc(c.id) + '">Releído</button>' +
-      '<a class="btn sec" href="#semana/' + w.week + (c.t === "c" ? "/c-" + w.week + "-" + c.o : "") + '">Releer la semana</a></div></article>';
-  }
-  function releer(b) {
-    var id = b.getAttribute("data-releido");
-    N.releida(S, id, hoy());
-    save();
-    var card = b.closest(".tarjeta"), c = S.tarjetas[id];
-    if (card && c) {
-      card.classList.add("releida");
-      card.innerHTML = '<p class="hecho">✓ Releída. Vuelve el ' + N.fecha(c.vence) + ".</p>";
-    }
-    var pend = $app.querySelectorAll(".tarjeta:not(.releida)").length;
-    document.getElementById("quedan").textContent = quedan(pend);
-    if (!pend) document.getElementById("vacio").innerHTML = vacioHTML();
-    pintarNav("repaso");
+  function tarjetaHTML(c, w) {
+    var v = c.t === "c" && w.vocab.filter(function (x) { return x[0] === c.term; })[0];
+    return '<article class="card tarjeta" data-id="' + esc(c.id) + '"><p class="sobre">Semana ' + w.week + (v ? " · Concepto" : " · Lo esencial") + "</p>" +
+      (v ? "<h2>" + md(v[0]) + '</h2><p class="ej">' + md(v[2]) + '</p><p><button type="button" class="btn sec" data-vuelta>Dar vuelta</button></p><div class="dorso" hidden><p>' + md(v[1]) +
+        '</p><p class="nc"><span class="etq">No confundir</span> ' + md(v[3]) + "</p>"
+        : "<h2>" + md(w.title) + '</h2><div class="dorso"><ul class="claves">' + w.keys.map(function (k) { return "<li>" + md(k) + "</li>"; }).join("") + "</ul>") +
+      '<div class="acciones"><button type="button" class="btn principal" data-releido>Releído</button><button type="button" class="btn sec" data-otra>Mañana otra vez</button></div>' +
+      '<p><a href="#corrido/' + w.week + (v ? "/c-" + w.week + "-" + c.o : "") + '">Releer la semana</a></p></div></article>';
   }
 
   // ------------------------------------------------------------------ glosario
@@ -640,7 +691,7 @@
           return "<li><details><summary><span class=\"t\">" + md(e.term) + '</span> <span class="w">semana ' + e.w + "</span></summary>" +
             "<p>" + md(e.def) + "</p>" + '<p class="ej">' + md(e.ex) + "</p>" +
             '<p class="nc"><span class="etq">No confundir</span> ' + md(e.nc) + "</p>" +
-            '<p><a href="#semana/' + e.w + "/c-" + e.w + "-" + e.i + '">Ir a la semana ' + e.w + ": " + md(e.title) + "</a></p></details></li>";
+            '<p><a href="#corrido/' + e.w + "/c-" + e.w + "-" + e.i + '">Ir a la semana ' + e.w + ": " + md(e.title) + "</a></p></details></li>";
         }).join("");
       }
       var tm = null;
@@ -648,6 +699,17 @@
       pintar();
       enfocar();
     });
+  }
+
+  /* Downloads a text as a file, with today's date in its name. */
+  function bajar(nombre, ext, tipo, texto) {
+    var a = document.createElement("a"), d = new Date();
+    a.href = URL.createObjectURL(new Blob([texto], { type: tipo }));
+    a.download = nombre + "-" + d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2) + ext;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
   }
 
   // ------------------------------------------------------------------ ajustes
@@ -666,13 +728,13 @@
       LETRAS.map(function (l, i) { return radio("letra", i, l, letra === i); }).join("") +
       '<p class="muestra">«Una vida sin examen no merece ser vivida.» (Platón, <cite>Apología</cite> 38a)</p></fieldset></section>' +
       '<section class="card" aria-labelledby="h-prog"><h2 id="h-prog">Tu progreso</h2>' +
-      "<p>" + plural(leidas, "semana leída", "semanas leídas") + " y " + plural(tarjetas, "tarjeta", "tarjetas") + " de repaso. Queda guardado en este teléfono.</p>" +
+      "<p>" + plural(leidas, "semana leída", "semanas leídas") + ", " + plural(tarjetas, "tarjeta", "tarjetas") + " de repaso" + (Object.keys(S.notas).length ? " y " + plural(Object.keys(S.notas).length, "nota", "notas") + " en el cuaderno" : "") + ". Queda guardado en este teléfono.</p>" +
       '<p class="acciones"><button type="button" class="btn" id="exportar">Exportar el progreso</button>' +
       '<button type="button" class="btn sec" id="importar">Importar una copia</button></p>' +
       '<input type="file" id="archivo" accept="application/json,.json" hidden>' +
       '<p id="msg-prog" role="status"></p></section>' +
       '<section class="card peligro" aria-labelledby="h-borrar"><h2 id="h-borrar">Borrar el progreso</h2>' +
-      "<p>Borra las semanas leídas, dónde quedaste y el repaso. No toca nada más.</p>" +
+      "<p>Borra las semanas leídas, dónde quedaste, el repaso y lo que escribiste en el cuaderno. No toca nada más.</p>" +
       '<p><button type="button" class="btn alerta" id="borrar">Borrar el progreso</button></p>' +
       '<div id="confirmar" hidden><p><strong>¿Seguro?</strong> No se puede deshacer (salvo que tengas una copia exportada).</p>' +
       '<p class="acciones"><button type="button" class="btn alerta" id="borrar-si">Sí, borrar todo</button>' +
@@ -689,15 +751,7 @@
     });
     var msg = document.getElementById("msg-prog");
     document.getElementById("exportar").addEventListener("click", function () {
-      var data = JSON.stringify(N.exportar(S), null, 1);
-      var a = document.createElement("a");
-      a.href = URL.createObjectURL(new Blob([data], { type: "application/json" }));
-      var d = new Date();
-      a.download = "agora-progreso-" + d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2) + ".json";
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+      bajar("agora-progreso", ".json", "application/json", JSON.stringify(N.exportar(S), null, 1));
       msg.textContent = "Listo: se descargó la copia. Guardala donde quieras; con «Importar una copia» la recuperás acá o en otro teléfono.";
     });
     var archivo = document.getElementById("archivo");
@@ -739,6 +793,17 @@
     });
     enfocar();
   }
+
+  // ------------------------------------------------------------------ las otras pantallas (js/pasos.js y js/explorar.js)
+  var comun = {
+    N: N, estado: function () { return S; }, save: save, hoy: hoy, esc: esc, md: md, parrafos: parrafos, plural: plural, vida: vida,
+    datos: datos, cargarIndice: cargarIndice, semana: semana, estacion: estacion, todas: todas, entradas: entradas, infoSemana: infoSemana,
+    recorrido: recorrido, leidasDe: leidasDe, vecina: vecina, noHay: noHay, todoLeido: todoLeido, terminar: leida, alSalir: alSalir,
+    barra: barra, filaSemana: filaSemana, mostrar: mostrar, enfocar: enfocar, notaHTML: notaHTML, conectarNotas: conectarNotas,
+    parrafosLlanos: parrafosLlanos, bloque: bloque, tramo: tramoHTML, derechos: derechos, literatura: literaturaHTML, paraLeer: leerHTML,
+    quienes: quienesHTML, app: $app, bajar: bajar
+  };
+  var pasos = window.Pasos(comun), otras = window.Explorar(comun);
 
   // ------------------------------------------------------------------ arranque
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";

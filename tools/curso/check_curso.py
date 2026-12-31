@@ -88,7 +88,7 @@ for f in visible:
 
 # the literature of each week (tools/curso/literatura.py)
 import literatura  # noqa: E402
-TIPOS = {"novela", "cuento", "poema", "teatro", "ensayo literario", "testimonio", "diálogo"}
+TIPOS = {"novela", "cuento", "poema", "teatro", "ensayo literario", "testimonio", "diálogo", "cine"}
 n_obras = 0
 for wk in range(1, len(temario.TEMARIO) + 1):
     obras = literatura.LITERATURA.get(wk)
@@ -114,6 +114,43 @@ n_arg = sum(1 for obs in literatura.LITERATURA.values() for ob in obs if ob["arg
 if n_arg < 100:
     err("literatura", "pocas obras argentinas o latinoamericanas: %d (mínimo 100)" % n_arg)
 
+# what to read, the timeline, the threads and the routes
+import hilos  # noqa: E402
+import recorridos  # noqa: E402
+from validar_semana import PRIMERO, textos  # noqa: E402
+NW = len(temario.TEMARIO)
+for wk in range(1, PRIMERO + 1):
+    if wk % 13 == 0:
+        continue
+    if not 2 <= len(build_course.LEER.get(wk, [])) <= 6:
+        err("lecturas", "semana %d: %d obras (de 2 a 6)" % (wk, len(build_course.LEER.get(wk, []))))
+    if not build_course.PENS.get(wk):
+        err("pensadores", "la semana %d no tiene ninguno" % wk)
+fichas = {}
+pens = [(wk, p) for wk, xs in build_course.PENS.items() for p in xs]
+pens += [(w["week"], p) for w in curso.WEEKS for p in w.get("pensadores", [])]
+for wk, p in pens:
+    if p["tradicion"] not in build_course.pensadores.TRADICIONES:
+        err("pensadores", "%s (semana %d): tradición %r" % (p["nombre"], wk, p["tradicion"]))
+    if p["hasta"] is not None and not 0 < p["hasta"] - p["desde"] <= 110:
+        err("pensadores", "%s: vivió de %s a %s" % (p["nombre"], p["desde"], p["hasta"]))
+    f = fichas.setdefault(p["nombre"], (wk, p["desde"], p["hasta"]))
+    if f[1:] != (p["desde"], p["hasta"]):
+        err("pensadores", "%s: %s en la semana %d y %s en la %d" % (p["nombre"], f[1:], f[0], (p["desde"], p["hasta"]), wk))
+for h in build_course.HILOS:
+    hilos.check(h, err, NW)
+for h in build_course.HISTORIAS:
+    build_course.historias.check(h, err)
+if [h["estacion"] for h in build_course.HISTORIAS] != list(range(1, NW // 13 + 1)):
+    err("historias", "una por estación: están %s" % [h["estacion"] for h in build_course.HISTORIAS])
+if len({h["id"] for h in build_course.HILOS}) != len(build_course.HILOS):
+    err("hilos", "hay dos con el mismo id")
+recorridos.armar(NW)
+for where, x in (("hilos", build_course.HILOS), ("historias", build_course.HISTORIAS), ("lecturas", build_course.LEER), ("pensadores", build_course.PENS)):
+    for s in textos(x):
+        if s.replace("**", "").count("*") % 2 or s.count("«") != s.count("»"):
+            err(where, "cursiva o comillas sin cerrar: %s" % s[:70])
+
 # the syllabus: its branches are known ones
 for t in temario.TEMARIO:
     for r in t["rama"]:
@@ -127,5 +164,5 @@ if errors:
     sys.exit(1)
 if waiting:
     print("· escritas que esperan a una anterior: %s" % waiting)
-print("✓ curso: %d semanas escritas, %d conceptos, %d obras literarias (%d argentinas o latinoamericanas), los datos de lectura al día, la marca limpia"
-      % (len(curso.WEEKS), len(seen_vocab), n_obras, n_arg))
+print("✓ curso: %d semanas escritas, %d conceptos, %d pensadores, %d hilos, %d obras literarias (%d argentinas o latinoamericanas), los datos de lectura al día, la marca limpia"
+      % (len(curso.WEEKS), len(seen_vocab), len(fichas), len(build_course.HILOS), n_obras, n_arg))

@@ -1,4 +1,4 @@
-/* Ágora — las ocho épocas (docs/lang/es/theme.css).
+/* Ágora — las diecisiete épocas (docs/lang/es/theme.css).
 
    La estética avanza con la historia: <html data-era="N"> lo pone la app
    según la semana que se está leyendo (en Inicio, la de la última semana
@@ -12,6 +12,16 @@
      6 la imprenta de vapor (67-78)  el siglo XIX: papel de diario, hollín, bronce
      7 la vanguardia (79-91)         el siglo XX: rojo, amarillo, azul, palo seco
      8 la red (92-117)               hoy: violeta y verde azulado
+   y en el segundo ciclo, una por estación:
+     9 el bosque de los sabios (118-130)   la India: azafrán, índigo y loto
+    10 la tinta y el papel (131-143)       Asia oriental: tinta, papel de arroz, sello rojo
+    11 la casa de la sabiduría (144-156)   el islam y el judaísmo: azulejos, turquesa y oro
+    12 el árbol de la palabra (157-169)    África: kente, tierra roja, índigo
+    13 el telar (170-182)                  Abya Yala: cochinilla, maíz, turquesa
+    14 el ícono (183-195)                  la teología antigua: fondo de oro y manto azul
+    15 el vitral (196-208)                 la teología de hoy
+    16 el café (209-221)                   Occidente, lo que faltaba
+    17 el escritorio (222-234)             el oficio: lápiz y papel
    Cada época define, en claro y en oscuro, los mismos tokens de color
    (los nombres vienen del tema de la app de la que sale Ágora), la letra de
    los títulos (--serif) y el filete de la cabecera (--calcadao).  El modo
@@ -168,6 +178,168 @@ html[data-era="8"] {
   --tinta: #121826; --cinza: #5b6475; --cinza-claro: #e3e8ef;
   --placa: #121826;
   --calcadao: linear-gradient(90deg, #6d4aff, #0f8b8d);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  color-scheme: light;
+}
+/* época 9: India: el azafrán, el índigo y el loto */
+html[data-era="9"] {
+  --serif: "Iowan Old Style", "Palatino Linotype", "Georgia", serif;
+  --coral: #c4570c;
+  --coral-escuro: #a1470a;
+  --coral-claro: #d68955;
+  --boton: #b14f0b; --boton-hover: #914109; --boton-tinta: #fff;
+  --mata: #4d7a45; --mata-claro: #74976e; --mata-escuro: #3e6237;
+  --sol: #d99a1c; --sol-escuro: #986c14;
+  --mar: #2d3f8f; --mar-escuro: #1f2c64; --mar-claro: #7682b6;
+  --ceu: #f5e2c0; --ceu-claro: #f8ead1;
+  --areia: #faf0df; --papel: #fffaf0; --pedra: #eee3d3;
+  --tinta: #2a1a12; --cinza: #6f6156; --cinza-claro: #e1d6c6;
+  --placa: #2d3f8f;
+  --calcadao: radial-gradient(circle at 12px 12px, #d99a1c 0 5px, transparent 5.5px) 0 -6px / 24px 12px, linear-gradient(90deg, #c4570c, #2d3f8f);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  color-scheme: light;
+}
+/* época 10: Asia oriental: la tinta, el papel de arroz y el sello rojo */
+html[data-era="10"] {
+  --serif: "Hiragino Mincho ProN", "Songti SC", "Noto Serif CJK SC", "Baskerville", "Georgia", serif;
+  --coral: #b3261e;
+  --coral-escuro: #931f19;
+  --coral-claro: #ca6762;
+  --boton: #a8241c; --boton-hover: #8a1e17; --boton-tinta: #fff;
+  --mata: #5c7350; --mata-claro: #809276; --mata-escuro: #4a5c40;
+  --sol: #a68a4c; --sol-escuro: #746135;
+  --mar: #36545f; --mar-escuro: #263b42; --mar-claro: #7c9097;
+  --ceu: #e7e1d1; --ceu-claro: #eeeadf;
+  --areia: #f3f1ea; --papel: #fcfbf7; --pedra: #e6e4de;
+  --tinta: #1a1b1c; --cinza: #626260; --cinza-claro: #d9d7d1;
+  --placa: #1a1b1c;
+  --calcadao: linear-gradient(90deg, #1a1b1c 0 calc(100% - 44px), #f3f1ea calc(100% - 44px) calc(100% - 34px), #b3261e calc(100% - 34px) calc(100% - 16px), #1a1b1c calc(100% - 16px));
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  color-scheme: light;
+}
+/* época 11: El islam y el judaísmo: los azulejos, el turquesa y el oro */
+html[data-era="11"] {
+  --serif: "Amiri", "Palatino Linotype", Palatino, "Georgia", serif;
+  --coral: #0f7371;
+  --coral-escuro: #0c5e5d;
+  --coral-claro: #579d9c;
+  --boton: #0e6c6a; --boton-hover: #0b5957; --boton-tinta: #fff;
+  --mata: #54773a; --mata-claro: #7a9565; --mata-escuro: #435f2e;
+  --sol: #b98a2b; --sol-escuro: #82611e;
+  --mar: #1f3f7d; --mar-escuro: #162c58; --mar-claro: #6d82aa;
+  --ceu: #e5e2d0; --ceu-claro: #e9ece1;
+  --areia: #edf3ef; --papel: #fbfdfa; --pedra: #e0e7e3;
+  --tinta: #13231f; --cinza: #5b6864; --cinza-claro: #d3dad6;
+  --placa: #0b4a50;
+  --calcadao: conic-gradient(from 45deg, #b98a2b 25%, #0f7371 0 50%, #b98a2b 0 75%, #1f3f7d 0) 0 0 / 12px 12px;
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  color-scheme: light;
+}
+/* época 12: África: el kente, la tierra roja y el índigo */
+html[data-era="12"] {
+  --serif: "Rockwell", "Roboto Slab", "Georgia", serif;
+  --coral: #a63d17;
+  --coral-escuro: #883213;
+  --coral-claro: #c1775d;
+  --boton: #9c3916; --boton-hover: #802f12; --boton-tinta: #fff;
+  --mata: #2f7a3f; --mata-claro: #5d9769; --mata-escuro: #266232;
+  --sol: #dea012; --sol-escuro: #9b700d;
+  --mar: #23365f; --mar-escuro: #182642; --mar-claro: #707c97;
+  --ceu: #f4e2bd; --ceu-claro: #f6e9cf;
+  --areia: #f8eedd; --papel: #fffaf0; --pedra: #ebe1d1;
+  --tinta: #21160f; --cinza: #685d53; --cinza-claro: #ded4c4;
+  --placa: #21160f;
+  --calcadao: repeating-linear-gradient(90deg, #dea012 0 18px, #21160f 18px 24px, #2f7a3f 24px 42px, #21160f 42px 48px, #a63d17 48px 66px, #21160f 66px 72px);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  color-scheme: light;
+}
+/* época 13: Abya Yala: el telar, la cochinilla y el maíz */
+html[data-era="13"] {
+  --serif: "Gill Sans", "Trebuchet MS", "Candara", "Georgia", sans-serif;
+  --coral: #a81f4e;
+  --coral-escuro: #8a1940;
+  --coral-claro: #c26283;
+  --boton: #9e1d49; --boton-hover: #82183c; --boton-tinta: #fff;
+  --mata: #4c7a35; --mata-claro: #739761; --mata-escuro: #3d622a;
+  --sol: #db9a1e; --sol-escuro: #996c15;
+  --mar: #226a80; --mar-escuro: #184a5a; --mar-claro: #6f9eac;
+  --ceu: #f3e1c3; --ceu-claro: #f5e9d5;
+  --areia: #f7efe3; --papel: #fffaf2; --pedra: #eae2d7;
+  --tinta: #251619; --cinza: #6a5e5c; --cinza-claro: #ded5cb;
+  --placa: #5c1431;
+  --calcadao: repeating-linear-gradient(135deg, #a81f4e 0 8px, #db9a1e 8px 12px, #226a80 12px 20px, #f7efe3 20px 23px);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  color-scheme: light;
+}
+/* época 14: La teología antigua: el ícono, el fondo de oro y el manto azul */
+html[data-era="14"] {
+  --serif: "Palatino Linotype", "Book Antiqua", Palatino, "Georgia", serif;
+  --coral: #8a1f1f;
+  --coral-escuro: #711919;
+  --coral-claro: #ad6262;
+  --boton: #821d1d; --boton-hover: #6b1818; --boton-tinta: #fff;
+  --mata: #5c6b30; --mata-claro: #808c5e; --mata-escuro: #4a5626;
+  --sol: #b58a1f; --sol-escuro: #7f6116;
+  --mar: #1f3b78; --mar-escuro: #162954; --mar-claro: #6d80a7;
+  --ceu: #ecddb7; --ceu-claro: #f1e6c7;
+  --areia: #f6edd4; --papel: #fffaea; --pedra: #eae0c8;
+  --tinta: #271a10; --cinza: #6b6051; --cinza-claro: #ddd4bc;
+  --placa: #6e5212;
+  --calcadao: linear-gradient(180deg, #d8b14a, #a77c17 60%, #7f5c0f);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  color-scheme: light;
+}
+/* época 15: La teología de hoy: el vitral */
+html[data-era="15"] {
+  --serif: "Optima", "Candara", "Gill Sans", "Georgia", sans-serif;
+  --coral: #6a2c91;
+  --coral-escuro: #572477;
+  --coral-claro: #976bb2;
+  --boton: #642988; --boton-hover: #522270; --boton-tinta: #fff;
+  --mata: #1f7d5c; --mata-claro: #509a80; --mata-escuro: #19644a;
+  --sol: #d69a10; --sol-escuro: #966c0b;
+  --mar: #1d5fa8; --mar-escuro: #144276; --mar-claro: #6c97c6;
+  --ceu: #eee3d2; --ceu-claro: #f1ebe7;
+  --areia: #f3f1f7; --papel: #ffffff; --pedra: #e6e4ea;
+  --tinta: #1b1724; --cinza: #625f6a; --cinza-claro: #d9d7de;
+  --placa: #1b1724;
+  --calcadao: linear-gradient(90deg, #6a2c91 0 18%, #1b1724 18% 19%, #d69a10 19% 34%, #1b1724 34% 35%, #1d5fa8 35% 58%, #1b1724 58% 59%, #b3273c 59% 78%, #1b1724 78% 79%, #1f7d5c 79%);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  color-scheme: light;
+}
+/* época 16: Occidente, lo que faltaba: el café, el afiche y la servilleta escrita */
+html[data-era="16"] {
+  --serif: "Baskerville", "Hoefler Text", "Georgia", serif;
+  --coral: #8f4a1d;
+  --coral-escuro: #753d18;
+  --coral-claro: #b18061;
+  --boton: #86461b; --boton-hover: #6e3916; --boton-tinta: #fff;
+  --mata: #4e6e4a; --mata-claro: #758e72; --mata-escuro: #3e583b;
+  --sol: #c39a45; --sol-escuro: #886c30;
+  --mar: #2c5870; --mar-escuro: #1f3e4e; --mar-claro: #7692a2;
+  --ceu: #ede1cc; --ceu-claro: #f2e9db;
+  --areia: #f5efe6; --papel: #fffdf8; --pedra: #e8e2d9;
+  --tinta: #231a14; --cinza: #686059; --cinza-claro: #dcd5cd;
+  --placa: #3a2a1f;
+  --calcadao: repeating-linear-gradient(90deg, #8f4a1d 0 12px, #f5efe6 12px 24px);
+  --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
+  color-scheme: light;
+}
+/* época 17: El oficio: el escritorio, el lápiz y el papel cuadriculado */
+html[data-era="17"] {
+  --serif: "American Typewriter", "Courier Prime", "Rockwell", "Georgia", serif;
+  --coral: #1f5fa6;
+  --coral-escuro: #194e88;
+  --coral-claro: #628fc1;
+  --boton: #1d599c; --boton-hover: #184980; --boton-tinta: #fff;
+  --mata: #3b7a57; --mata-claro: #66977c; --mata-escuro: #2f6246;
+  --sol: #e0a313; --sol-escuro: #9d720d;
+  --mar: #a8372f; --mar-escuro: #762621; --mar-claro: #c67d78;
+  --ceu: #f1e9cf; --ceu-claro: #f3f0e3;
+  --areia: #f4f6f3; --papel: #ffffff; --pedra: #e7e9e7;
+  --tinta: #1b2126; --cinza: #63676a; --cinza-claro: #dadcda;
+  --placa: #1b2126;
+  --calcadao: repeating-linear-gradient(90deg, #e0a313 0 60px, #1b2126 60px 64px, #f1d9b0 64px 76px, #1b2126 76px 80px);
   --sombra: 0 1px 2px rgba(30,20,10,.06), 0 8px 24px rgba(30,20,10,.10);
   color-scheme: light;
 }
@@ -465,3 +637,318 @@ html[data-era="7"] .card, html[data-era="7"] .btn, html[data-era="7"] .toc butto
 html[data-era="7"] .posicion, html[data-era="7"] aside, html[data-era="7"] .tabla { border-radius: 0; }
 html[data-era="7"] h1, html[data-era="7"] .sec > h2 { text-transform: uppercase; letter-spacing: .02em; }
 html[data-era="8"] .card, html[data-era="8"] .btn { border-radius: 18px; }
+/* época 9, de noche */
+@media (prefers-color-scheme: dark) {
+  html[data-era="9"]:not([data-theme="light"]) {
+    --coral: #f08a3c;
+    --coral-escuro: #cc7533;
+    --coral-claro: #f4ad76;
+    --boton: #f08a3c; --boton-hover: #f4a76d; --boton-tinta: #1f1208;
+    --mata: #94c088; --mata-claro: #a9cda0; --mata-escuro: #6f9066;
+    --sol: #f0be55; --sol-escuro: #a8853b;
+    --mar: #92a4ee; --mar-escuro: #8090d1; --mar-claro: #b3bff3;
+    --ceu: #251c19; --ceu-claro: #1d1517;
+    --areia: #161015; --papel: #211820; --pedra: #2e252b;
+    --tinta: #f6eadb; --cinza: #aea49c; --cinza-claro: #382f35;
+    --placa: #46569c;
+    --calcadao: radial-gradient(circle at 12px 12px, #d99a1c 0 5px, transparent 5.5px) 0 -6px / 24px 12px, linear-gradient(90deg, #c4570c, #2d3f8f);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="9"] {
+    --coral: #f08a3c;
+    --coral-escuro: #cc7533;
+    --coral-claro: #f4ad76;
+    --boton: #f08a3c; --boton-hover: #f4a76d; --boton-tinta: #1f1208;
+    --mata: #94c088; --mata-claro: #a9cda0; --mata-escuro: #6f9066;
+    --sol: #f0be55; --sol-escuro: #a8853b;
+    --mar: #92a4ee; --mar-escuro: #8090d1; --mar-claro: #b3bff3;
+    --ceu: #251c19; --ceu-claro: #1d1517;
+    --areia: #161015; --papel: #211820; --pedra: #2e252b;
+    --tinta: #f6eadb; --cinza: #aea49c; --cinza-claro: #382f35;
+    --placa: #46569c;
+    --calcadao: radial-gradient(circle at 12px 12px, #d99a1c 0 5px, transparent 5.5px) 0 -6px / 24px 12px, linear-gradient(90deg, #c4570c, #2d3f8f);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+}
+/* época 10, de noche */
+@media (prefers-color-scheme: dark) {
+  html[data-era="10"]:not([data-theme="light"]) {
+    --coral: #ee6a5c;
+    --coral-escuro: #ca5a4e;
+    --coral-claro: #f3978d;
+    --boton: #ee6a5c; --boton-hover: #f28f85; --boton-tinta: #1f0e0c;
+    --mata: #a3bd94; --mata-claro: #b5caa9; --mata-escuro: #7a8e6f;
+    --sol: #d8bd7c; --sol-escuro: #978457;
+    --mar: #93b8c6; --mar-escuro: #81a2ae; --mar-claro: #b3cdd7;
+    --ceu: #1f1e1a; --ceu-claro: #171716;
+    --areia: #111213; --papel: #1a1c1d; --pedra: #272829;
+    --tinta: #ecebe4; --cinza: #a6a6a1; --cinza-claro: #313333;
+    --placa: #353637;
+    --calcadao: linear-gradient(90deg, #1a1b1c 0 calc(100% - 44px), #f3f1ea calc(100% - 44px) calc(100% - 34px), #b3261e calc(100% - 34px) calc(100% - 16px), #1a1b1c calc(100% - 16px));
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="10"] {
+    --coral: #ee6a5c;
+    --coral-escuro: #ca5a4e;
+    --coral-claro: #f3978d;
+    --boton: #ee6a5c; --boton-hover: #f28f85; --boton-tinta: #1f0e0c;
+    --mata: #a3bd94; --mata-claro: #b5caa9; --mata-escuro: #7a8e6f;
+    --sol: #d8bd7c; --sol-escuro: #978457;
+    --mar: #93b8c6; --mar-escuro: #81a2ae; --mar-claro: #b3cdd7;
+    --ceu: #1f1e1a; --ceu-claro: #171716;
+    --areia: #111213; --papel: #1a1c1d; --pedra: #272829;
+    --tinta: #ecebe4; --cinza: #a6a6a1; --cinza-claro: #313333;
+    --placa: #353637;
+    --calcadao: linear-gradient(90deg, #1a1b1c 0 calc(100% - 44px), #f3f1ea calc(100% - 44px) calc(100% - 34px), #b3261e calc(100% - 34px) calc(100% - 16px), #1a1b1c calc(100% - 16px));
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+}
+/* época 11, de noche */
+@media (prefers-color-scheme: dark) {
+  html[data-era="11"]:not([data-theme="light"]) {
+    --coral: #46bdb8;
+    --coral-escuro: #3ca19c;
+    --coral-claro: #7ed1cd;
+    --boton: #46bdb8; --boton-hover: #74ceca; --boton-tinta: #091918;
+    --mata: #a0c67e; --mata-claro: #b3d198; --mata-escuro: #78945e;
+    --sol: #e0b85c; --sol-escuro: #9d8140;
+    --mar: #8fb0ee; --mar-escuro: #7e9bd1; --mar-claro: #b1c8f3;
+    --ceu: #1c2019; --ceu-claro: #131a16;
+    --areia: #0d1514; --papel: #14201f; --pedra: #212d2b;
+    --tinta: #e7f1ec; --cinza: #a1aba7; --cinza-claro: #2b3736;
+    --placa: #286065;
+    --calcadao: conic-gradient(from 45deg, #b98a2b 25%, #0f7371 0 50%, #b98a2b 0 75%, #1f3f7d 0) 0 0 / 12px 12px;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="11"] {
+    --coral: #46bdb8;
+    --coral-escuro: #3ca19c;
+    --coral-claro: #7ed1cd;
+    --boton: #46bdb8; --boton-hover: #74ceca; --boton-tinta: #091918;
+    --mata: #a0c67e; --mata-claro: #b3d198; --mata-escuro: #78945e;
+    --sol: #e0b85c; --sol-escuro: #9d8140;
+    --mar: #8fb0ee; --mar-escuro: #7e9bd1; --mar-claro: #b1c8f3;
+    --ceu: #1c2019; --ceu-claro: #131a16;
+    --areia: #0d1514; --papel: #14201f; --pedra: #212d2b;
+    --tinta: #e7f1ec; --cinza: #a1aba7; --cinza-claro: #2b3736;
+    --placa: #286065;
+    --calcadao: conic-gradient(from 45deg, #b98a2b 25%, #0f7371 0 50%, #b98a2b 0 75%, #1f3f7d 0) 0 0 / 12px 12px;
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+}
+/* época 12, de noche */
+@media (prefers-color-scheme: dark) {
+  html[data-era="12"]:not([data-theme="light"]) {
+    --coral: #ee7e52;
+    --coral-escuro: #ca6b46;
+    --coral-claro: #f3a586;
+    --boton: #ee7e52; --boton-hover: #f29e7d; --boton-tinta: #1f100b;
+    --mata: #83c78f; --mata-claro: #9cd2a5; --mata-escuro: #62956b;
+    --sol: #f2c04c; --sol-escuro: #a98635;
+    --mar: #97aee6; --mar-escuro: #8599ca; --mar-claro: #b6c6ee;
+    --ceu: #241c10; --ceu-claro: #1c150e;
+    --areia: #15100c; --papel: #211913; --pedra: #2e261f;
+    --tinta: #f6eadb; --cinza: #aea499; --cinza-claro: #383029;
+    --placa: #3c322c;
+    --calcadao: repeating-linear-gradient(90deg, #dea012 0 18px, #21160f 18px 24px, #2f7a3f 24px 42px, #21160f 42px 48px, #a63d17 48px 66px, #21160f 66px 72px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="12"] {
+    --coral: #ee7e52;
+    --coral-escuro: #ca6b46;
+    --coral-claro: #f3a586;
+    --boton: #ee7e52; --boton-hover: #f29e7d; --boton-tinta: #1f100b;
+    --mata: #83c78f; --mata-claro: #9cd2a5; --mata-escuro: #62956b;
+    --sol: #f2c04c; --sol-escuro: #a98635;
+    --mar: #97aee6; --mar-escuro: #8599ca; --mar-claro: #b6c6ee;
+    --ceu: #241c10; --ceu-claro: #1c150e;
+    --areia: #15100c; --papel: #211913; --pedra: #2e261f;
+    --tinta: #f6eadb; --cinza: #aea499; --cinza-claro: #383029;
+    --placa: #3c322c;
+    --calcadao: repeating-linear-gradient(90deg, #dea012 0 18px, #21160f 18px 24px, #2f7a3f 24px 42px, #21160f 42px 48px, #a63d17 48px 66px, #21160f 66px 72px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+}
+/* época 13, de noche */
+@media (prefers-color-scheme: dark) {
+  html[data-era="13"]:not([data-theme="light"]) {
+    --coral: #ee6a94;
+    --coral-escuro: #ca5a7e;
+    --coral-claro: #f397b4;
+    --boton: #ee6a94; --boton-hover: #f28faf; --boton-tinta: #1f0e13;
+    --mata: #9cc682; --mata-claro: #b0d19b; --mata-escuro: #759462;
+    --sol: #f0bb52; --sol-escuro: #a88339;
+    --mar: #7fc3da; --mar-escuro: #70acc0; --mar-claro: #a5d5e5;
+    --ceu: #251b16; --ceu-claro: #1d1414;
+    --areia: #160f12; --papel: #22181c; --pedra: #2f2528;
+    --tinta: #f6e9df; --cinza: #aea39d; --cinza-claro: #392f31;
+    --placa: #70304a;
+    --calcadao: repeating-linear-gradient(135deg, #a81f4e 0 8px, #db9a1e 8px 12px, #226a80 12px 20px, #f7efe3 20px 23px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="13"] {
+    --coral: #ee6a94;
+    --coral-escuro: #ca5a7e;
+    --coral-claro: #f397b4;
+    --boton: #ee6a94; --boton-hover: #f28faf; --boton-tinta: #1f0e13;
+    --mata: #9cc682; --mata-claro: #b0d19b; --mata-escuro: #759462;
+    --sol: #f0bb52; --sol-escuro: #a88339;
+    --mar: #7fc3da; --mar-escuro: #70acc0; --mar-claro: #a5d5e5;
+    --ceu: #251b16; --ceu-claro: #1d1414;
+    --areia: #160f12; --papel: #22181c; --pedra: #2f2528;
+    --tinta: #f6e9df; --cinza: #aea39d; --cinza-claro: #392f31;
+    --placa: #70304a;
+    --calcadao: repeating-linear-gradient(135deg, #a81f4e 0 8px, #db9a1e 8px 12px, #226a80 12px 20px, #f7efe3 20px 23px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+}
+/* época 14, de noche */
+@media (prefers-color-scheme: dark) {
+  html[data-era="14"]:not([data-theme="light"]) {
+    --coral: #e2695f;
+    --coral-escuro: #c05951;
+    --coral-claro: #eb968f;
+    --boton: #e2695f; --boton-hover: #e98e87; --boton-tinta: #1d0e0c;
+    --mata: #adbf78; --mata-claro: #bdcc93; --mata-escuro: #828f5a;
+    --sol: #e6c25c; --sol-escuro: #a18840;
+    --mar: #90a9e8; --mar-escuro: #7f95cc; --mar-claro: #b1c3ef;
+    --ceu: #241d10; --ceu-claro: #1b160c;
+    --areia: #15110a; --papel: #201a10; --pedra: #2d261b;
+    --tinta: #f5e9cc; --cinza: #ada48e; --cinza-claro: #373125;
+    --placa: #7f672e;
+    --calcadao: linear-gradient(180deg, #d8b14a, #a77c17 60%, #7f5c0f);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="14"] {
+    --coral: #e2695f;
+    --coral-escuro: #c05951;
+    --coral-claro: #eb968f;
+    --boton: #e2695f; --boton-hover: #e98e87; --boton-tinta: #1d0e0c;
+    --mata: #adbf78; --mata-claro: #bdcc93; --mata-escuro: #828f5a;
+    --sol: #e6c25c; --sol-escuro: #a18840;
+    --mar: #90a9e8; --mar-escuro: #7f95cc; --mar-claro: #b1c3ef;
+    --ceu: #241d10; --ceu-claro: #1b160c;
+    --areia: #15110a; --papel: #201a10; --pedra: #2d261b;
+    --tinta: #f5e9cc; --cinza: #ada48e; --cinza-claro: #373125;
+    --placa: #7f672e;
+    --calcadao: linear-gradient(180deg, #d8b14a, #a77c17 60%, #7f5c0f);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+}
+/* época 15, de noche */
+@media (prefers-color-scheme: dark) {
+  html[data-era="15"]:not([data-theme="light"]) {
+    --coral: #c08be6;
+    --coral-escuro: #a376c4;
+    --coral-claro: #d3aeee;
+    --boton: #c08be6; --boton-hover: #d0a8ec; --boton-tinta: #19121e;
+    --mata: #6fcca8; --mata-claro: #8cd6b9; --mata-escuro: #53997e;
+    --sol: #f0c24e; --sol-escuro: #a88837;
+    --mar: #86b6f2; --mar-escuro: #76a0d5; --mar-claro: #aaccf6;
+    --ceu: #221c1c; --ceu-claro: #19141a;
+    --areia: #120f18; --papel: #1c1824; --pedra: #292531;
+    --tinta: #efebf6; --cinza: #a8a5af; --cinza-claro: #332f3b;
+    --placa: #36333e;
+    --calcadao: linear-gradient(90deg, #6a2c91 0 18%, #1b1724 18% 19%, #d69a10 19% 34%, #1b1724 34% 35%, #1d5fa8 35% 58%, #1b1724 58% 59%, #b3273c 59% 78%, #1b1724 78% 79%, #1f7d5c 79%);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="15"] {
+    --coral: #c08be6;
+    --coral-escuro: #a376c4;
+    --coral-claro: #d3aeee;
+    --boton: #c08be6; --boton-hover: #d0a8ec; --boton-tinta: #19121e;
+    --mata: #6fcca8; --mata-claro: #8cd6b9; --mata-escuro: #53997e;
+    --sol: #f0c24e; --sol-escuro: #a88837;
+    --mar: #86b6f2; --mar-escuro: #76a0d5; --mar-claro: #aaccf6;
+    --ceu: #221c1c; --ceu-claro: #19141a;
+    --areia: #120f18; --papel: #1c1824; --pedra: #292531;
+    --tinta: #efebf6; --cinza: #a8a5af; --cinza-claro: #332f3b;
+    --placa: #36333e;
+    --calcadao: linear-gradient(90deg, #6a2c91 0 18%, #1b1724 18% 19%, #d69a10 19% 34%, #1b1724 34% 35%, #1d5fa8 35% 58%, #1b1724 58% 59%, #b3273c 59% 78%, #1b1724 78% 79%, #1f7d5c 79%);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+}
+/* época 16, de noche */
+@media (prefers-color-scheme: dark) {
+  html[data-era="16"]:not([data-theme="light"]) {
+    --coral: #dd9563;
+    --coral-escuro: #bc7f54;
+    --coral-claro: #e7b592;
+    --boton: #dd9563; --boton-hover: #e6b08a; --boton-tinta: #1d130d;
+    --mata: #a2c19c; --mata-claro: #b5cdb0; --mata-escuro: #7a9175;
+    --sol: #dfbd74; --sol-escuro: #9c8451;
+    --mar: #8bbad2; --mar-escuro: #7aa4b9; --mar-claro: #aecfe0;
+    --ceu: #221c14; --ceu-claro: #1a1510;
+    --areia: #14100d; --papel: #1f1a16; --pedra: #2c2622;
+    --tinta: #f0e7da; --cinza: #aaa298; --cinza-claro: #36312c;
+    --placa: #52443a;
+    --calcadao: repeating-linear-gradient(90deg, #8f4a1d 0 12px, #f5efe6 12px 24px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="16"] {
+    --coral: #dd9563;
+    --coral-escuro: #bc7f54;
+    --coral-claro: #e7b592;
+    --boton: #dd9563; --boton-hover: #e6b08a; --boton-tinta: #1d130d;
+    --mata: #a2c19c; --mata-claro: #b5cdb0; --mata-escuro: #7a9175;
+    --sol: #dfbd74; --sol-escuro: #9c8451;
+    --mar: #8bbad2; --mar-escuro: #7aa4b9; --mar-claro: #aecfe0;
+    --ceu: #221c14; --ceu-claro: #1a1510;
+    --areia: #14100d; --papel: #1f1a16; --pedra: #2c2622;
+    --tinta: #f0e7da; --cinza: #aaa298; --cinza-claro: #36312c;
+    --placa: #52443a;
+    --calcadao: repeating-linear-gradient(90deg, #8f4a1d 0 12px, #f5efe6 12px 24px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+}
+/* época 17, de noche */
+@media (prefers-color-scheme: dark) {
+  html[data-era="17"]:not([data-theme="light"]) {
+    --coral: #7db2ee;
+    --coral-escuro: #6a97ca;
+    --coral-claro: #a4c9f3;
+    --boton: #7db2ee; --boton-hover: #9ec5f2; --boton-tinta: #10171f;
+    --mata: #8ccaa6; --mata-claro: #a3d5b8; --mata-escuro: #69987c;
+    --sol: #f2c452; --sol-escuro: #a98939;
+    --mar: #f0897f; --mar-escuro: #d37970; --mar-claro: #f4aca5;
+    --ceu: #1f1e18; --ceu-claro: #161716;
+    --areia: #0f1214; --papel: #181c1f; --pedra: #25292c;
+    --tinta: #eaeff0; --cinza: #a4a8aa; --cinza-claro: #2f3336;
+    --placa: #363c40;
+    --calcadao: repeating-linear-gradient(90deg, #e0a313 0 60px, #1b2126 60px 64px, #f1d9b0 64px 76px, #1b2126 76px 80px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"][data-era="17"] {
+    --coral: #7db2ee;
+    --coral-escuro: #6a97ca;
+    --coral-claro: #a4c9f3;
+    --boton: #7db2ee; --boton-hover: #9ec5f2; --boton-tinta: #10171f;
+    --mata: #8ccaa6; --mata-claro: #a3d5b8; --mata-escuro: #69987c;
+    --sol: #f2c452; --sol-escuro: #a98939;
+    --mar: #f0897f; --mar-escuro: #d37970; --mar-claro: #f4aca5;
+    --ceu: #1f1e18; --ceu-claro: #161716;
+    --areia: #0f1214; --papel: #181c1f; --pedra: #25292c;
+    --tinta: #eaeff0; --cinza: #a4a8aa; --cinza-claro: #2f3336;
+    --placa: #363c40;
+    --calcadao: repeating-linear-gradient(90deg, #e0a313 0 60px, #1b2126 60px 64px, #f1d9b0 64px 76px, #1b2126 76px 80px);
+    --sombra: 0 1px 2px rgba(0,0,0,.4), 0 6px 18px rgba(0,0,0,.35);
+    color-scheme: dark;
+}

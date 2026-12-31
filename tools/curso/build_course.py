@@ -9,12 +9,16 @@ traducidas no van en EDITIONS).
 La app es de lectura: los datos llevan solo lo que se lee.  Los ejercicios
 (items), los chequeos (q) de los bloques y las preguntas, chequeos,
 consigna, rúbrica y socráticas del seminario se quedan en la fuente y no
-salen.  Salen dos clases de archivo, en docs/lang/<edición>/data/:
+salen.  Salen cinco clases de archivo, en docs/lang/<edición>/data/:
 
 - course.json: el índice, chico, para la primera carga (las estaciones, las
   épocas y, por semana, número, título, ramas y tema);
+- pensadores.json: la línea de tiempo (pensadores.py y los de cada semana,
+  juntados por nombre, con sus semanas);
+- hilos.json: los grandes problemas, uno por hilo (hilos.py);
+- historias.json: las historias por entregas, una por estación (historias.py);
 - estacion-N.json: las semanas de la estación N enteras, para leer.  Las
-  semanas de examen (13, 26, …, 117) son el «Repaso de la estación»: la
+  semanas de examen (13, 26, …, 234) son el «Repaso de la estación»: la
   lista de las semanas que repasan (la app muestra lo esencial de cada una).
 
 Run: python3 tools/curso/build_course.py
@@ -28,7 +32,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import curso  # noqa: E402
+import hilos  # noqa: E402
+import historias  # noqa: E402
+import lecturas  # noqa: E402
 import literatura  # noqa: E402
+import pensadores  # noqa: E402
+import recorridos  # noqa: E402
 import temario  # noqa: E402
 
 # Las ediciones que se arman hoy (las otras, cuando estén traducidas).
@@ -37,6 +46,9 @@ ALL = ("es", "it", "pt", "de")
 TITLE = {"es": "Ágora — filosofía", "it": "Ágora — filosofia", "pt": "Ágora — filosofia", "de": "Ágora — Philosophie"}
 # Lo que se lee de un bloque de la lección (el chequeo q no).
 BLOCK = ("h", "r", "table", "ex", "warn", "tip", "more")
+
+
+LEER, PENS, HILOS, HISTORIAS = lecturas.cargar(), pensadores.cargar(), hilos.cargar(), historias.cargar()
 
 
 def nfc(x):
@@ -86,6 +98,18 @@ def seminario_json(sm):
     }
 
 
+def pensadores_json(weeks):
+    """Everyone in the timeline, joined by name, with their weeks, in order
+    of birth."""
+    prim, by = pensadores.cargar(), {}
+    for w in weeks:
+        for p in w.get("pensadores") or prim.get(w["week"], []):
+            x = by.setdefault(p["nombre"], dict(p, semanas=[]))
+            if w["week"] not in x["semanas"]:
+                x["semanas"].append(w["week"])
+    return sorted(by.values(), key=lambda p: (p["desde"], p["nombre"]))
+
+
 def week_json(w, ed, missing):
     """One authored week, as it is read."""
     n = w["week"]
@@ -106,7 +130,23 @@ def week_json(w, ed, missing):
                         "por_que": pick(o["por_que"], ed, tag + " literatura", missing),
                         "dp": bool(o.get("dp")), "arg": bool(o.get("arg"))}
                        for o in literatura.LITERATURA.get(n, [])],
+        "leer": g("leer", None) or LEER.get(n, []),
+        "quienes": [[p["nombre"], p["desde"], p["hasta"], p["donde"], p["linea"]]
+                    for p in (w.get("pensadores") or PENS.get(n, []))],
+        "historia": historias.de_semana(HISTORIAS, n),
+        "hilos": [[h["id"], h["titulo"]] for h in HILOS if any(n in p["semanas"] for p in h["pasos"])],
     }
+
+
+def minutos(w):
+    """The minutes it takes to read a week, at 210 words a minute, in fives."""
+    def n(x):
+        if isinstance(x, str):
+            return len(x.split())
+        return sum(map(n, x.values() if isinstance(x, dict) else x)) if isinstance(x, (dict, list)) else 0
+    if w.get("repaso"):
+        return 20
+    return max(5, 5 * round(n(w) / 210 / 5))
 
 
 def repaso_json(t, season, season_weeks):
@@ -153,14 +193,20 @@ def build(ed="es"):
             break
         name = "estacion-%d.json" % sn
         out_seasons.append({"n": sn, "name": s["name"], "weeks": [s["weeks"][0], min(s["weeks"][1], last)],
-                            "blurb": s["blurb"], "file": name})
+                            "ciclo": 1 if s["weeks"][1] <= temario.PRIMERO else 2, "file": name})
         files[name] = {"season": sn, "weeks": [w for w in weeks if w["season"] == sn]}
+    for w in weeks:
+        w["min"] = minutos(w)
     index = {"app": "agora", "title": TITLE[ed], "lang": ed, "nweeks": curso.NWEEKS,
-             "seasons": out_seasons, "eras": eras,
+             "seasons": out_seasons, "eras": eras, "extra": ["pensadores.json", "hilos.json", "historias.json"],
+             "recorridos": [dict(r, semanas=[n for n in r["semanas"] if n <= last]) for r in recorridos.armar(curso.NWEEKS)],
              "weeks": [dict({"week": w["week"], "season": w["season"], "era": w["era"], "title": w["title"],
-                             "rama": w["rama"], "tema": w["tema"]}, **({"repaso": True} if w.get("repaso") else {}))
+                             "rama": w["rama"], "tema": w["tema"], "min": w["min"]}, **({"repaso": True} if w.get("repaso") else {}))
                        for w in weeks]}
     files["course.json"] = index
+    files["pensadores.json"] = {"tradiciones": pensadores.TRADICIONES, "pensadores": pensadores_json(curso.WEEKS)}
+    files["hilos.json"] = {"hilos": HILOS}
+    files["historias.json"] = {"historias": HISTORIAS}
     return {k: nfc(v) for k, v in files.items()}
 
 

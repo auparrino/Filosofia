@@ -17,10 +17,12 @@
 | 11 | Limpiar el núcleo: sacar los módulos de idioma | **hecho** en parte (v0.2.0); el resto (renombrar los modos, los malentendidos) queda **descartado** por el paso 15 |
 | 12 | Ejercicios nuevos: relacioná, tabla de verdad, la premisa floja | **descartado** (paso 15) |
 | 15 | **El cambio de rumbo:** de curso-juego a app de lectura, sin preguntas: leer la semana de corrido y releer lo leído | **hecho** (v0.3.0, §7) |
+| 16 | **El segundo ciclo** (118-234): Asia, el islam y el judaísmo, África, América Latina, la teología de la Biblia a hoy, lo que faltaba de Occidente y el oficio de filosofar | **hecho** (v1.0.0, §8) |
+| 17 | Recorridos, hilos, línea de tiempo, buscador de todo, qué leer entero y cuaderno | **hecho** (v1.0.0, §8) |
 | 13 | Ediciones it, pt y de desde la misma fuente, con un test de paridad | pendiente |
 | 14 | Leer las obras de dominio público completas dentro de la app | pendiente |
 
-El paso 15 se hizo antes que el 13 y el 14, que son los que siguen.
+Los pasos 15 a 17 se hicieron antes que el 13 y el 14, que son los que siguen.
 
 **Decisiones tomadas:**
 - **La base** es `main` v3.11.4 de La Via C1.
@@ -35,7 +37,9 @@ El paso 15 se hizo antes que el 13 y el 14, que son los que siguen.
 - **La estética** avanza con la historia.
 - **Una sola fuente de contenido** para las cuatro ediciones, y la interfaz
   en castellano.
-- **La extensión** es la que haga falta: hoy son 117 semanas.
+- **La extensión** es la que haga falta: hoy son 234 semanas.
+- **Los números de las semanas no se cambian:** lo nuevo va al final, y el
+  orden por épocas es un recorrido.
 
 ## 1. Cómo se escribe el contenido
 
@@ -524,3 +528,26 @@ ejercitar como si fuese un idioma.» Se hizo así:
 - **Las ocho épocas** siguen (`docs/lang/es/theme.css`).
 - **El contenido no se tocó**: los ejercicios siguen en `wNN.py` por si
   algún día vuelven, pero el build no los saca y los chequeos no los piden.
+
+## 8. El segundo ciclo (v1.0.0)
+
+El dueño pidió que quien termine el recorrido salga hecho un filósofo, con
+filosofía oriental, latinoamericana y africana, sin excluir a Europa ni a los
+Estados Unidos, y con teología, la pasada y la actual. Lo que se decidió:
+
+- **Un ciclo más, del mismo largo.** El primero daba a cada tradición no
+  occidental una o dos semanas; el segundo les da estaciones enteras. El
+  temario, con lo que cubre cada semana y su texto, está en
+  `tools/curso/temario_segundo.py`.
+- **La teología, dos estaciones** (la cristiana, de la Biblia a hoy), y la
+  islámica, la judía y la hindú dentro de las suyas.
+- **Una estación de oficio** al final: leer, reconstruir argumentos, demostrar,
+  razonar con probabilidades, analizar conceptos, describir, comparar,
+  escribir y discutir. Son lecturas con el trabajo hecho paso a paso, no
+  ejercicios: la app sigue siendo de lectura (§7).
+- **Lo que hace pensar por cuenta propia** sin volver a las preguntas: los
+  hilos (con «Dónde chocan de verdad» y «Para armar tu posición»), las obras
+  para leer enteras y el cuaderno.
+- **La verificación.** Cada semana se escribió con consultas a fuentes, y
+  después otra persona del equipo de agentes revisó las afirmaciones más
+  riesgosas. Lo que nadie pudo confirmar está en `REVISAR.md`.

@@ -13,6 +13,6 @@
   else if (aj.tema === "oscuro") html.setAttribute("data-theme", "dark");
   var l = +aj.letra;
   html.setAttribute("data-letra", l >= 0 && l <= 3 ? String(l) : "1");
-  var m = /[?&]era=([1-8])\b/.exec(location.search);
+  var m = /[?&]era=([1-9]|1[0-7])\b/.exec(location.search);
   html.setAttribute("data-era", m ? m[1] : String((s && s.era) || 1));
 })();

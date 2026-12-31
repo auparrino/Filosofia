@@ -98,3 +98,38 @@ def dilema(caso, pregunta, opciones, despues=""):
     shows who else holds it and the objection it has to answer.  despues:
     a twist of the case that tests the consistency of the choice."""
     return {"caso": caso, "pregunta": pregunta, "opciones": list(opciones), "despues": despues}
+
+
+# ---------------------------------------------------------------- el segundo ciclo
+# Las semanas 118-234 se escriben para leer: sin ejercicios ni preguntas.
+# Usan tramo_l y texto_l en lugar de tramo y seminario, y traen adentro su
+# literatura (obra), qué leer entero (leer) y sus pensadores (pensador).
+
+def tramo_l(texto, glosas=None):
+    """A section of the text of the week, to read: 80 to 320 words, and the
+    glosses of its hard words."""
+    return tramo(texto, [], glosas)
+
+
+def texto_l(autor, obra, pasaje, derechos, contexto, tramos, mapa_, modelo, traduccion="propia"):
+    """The text of the week, to read.  derechos and traduccion, as in
+    seminario(); modelo: «una lectura posible»."""
+    return seminario(autor, obra, pasaje, derechos, contexto, tramos, mapa_, "", [], modelo, [], traduccion=traduccion)
+
+
+def obra(autor, titulo, año, tipo, por_que, dp=False, arg=False):
+    """A work of fiction, poetry, theatre, cinema… of the week (the same
+    fields as o(...) in literatura.py)."""
+    return {"autor": autor, "obra": titulo, "año": año, "tipo": tipo, "por_que": por_que, "dp": dp, "arg": arg}
+
+
+def leer(autor, titulo, que):
+    """A work to read whole or in part: what to read of it and why."""
+    return {"autor": autor, "obra": titulo, "que": que}
+
+
+def pensador(nombre, desde, hasta, donde, tradicion, linea):
+    """Someone in the timeline.  desde and hasta: years (negative = BC); hasta
+    None if alive.  donde: the place, short.  tradicion: one of TRADICIONES
+    in pensadores.py.  linea: what to remember, in one sentence."""
+    return {"nombre": nombre, "desde": desde, "hasta": hasta, "donde": donde, "tradicion": tradicion, "linea": linea}

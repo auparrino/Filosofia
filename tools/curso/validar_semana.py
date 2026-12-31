@@ -27,9 +27,15 @@ sys.path.insert(0, HERE)
 
 RAMAS = {"introducción", "lógica", "metafísica", "epistemología", "ética", "filosofía política", "estética",
          "antropología filosófica", "filosofía del lenguaje", "filosofía de la ciencia", "filosofía de la mente",
-         "filosofía de la historia", "filosofía de la religión", "hermenéutica", "pensamiento argentino y latinoamericano"}
+         "filosofía de la historia", "filosofía de la religión", "hermenéutica", "pensamiento argentino y latinoamericano",
+         "pensamiento asiático", "pensamiento africano", "pensamiento islámico y judío", "teología",
+         "filosofía del derecho", "método"}
 # A source: a work in italics, a fragment number, a chapter, «atribuido», «apócrifa», «según».
 SOURCE = re.compile(r"\*[^*]+\*|\bDK\b|\b[IVX]+ \d|\bcap\.|§|\d+[a-e]\b|atribuid|apócrif|según|resum|citad|parágrafo|carta|libro|fragmento", re.I)
+
+TIPOS = {"novela", "cuento", "poema", "teatro", "ensayo literario", "testimonio", "diálogo", "cine"}
+PRIMERO = 117          # the first cycle: its literature, readings and thinkers are in other files
+REF = re.compile(r"semanas? (\d+)")
 
 MIN = {"blocks": 9, "vocab": 12, "tramos": (3, 6), "palabras": (80, 320), "modelo": 80}
 
@@ -120,8 +126,72 @@ def check_week(w, err, seen_vocab=None):
         for o in d.get("opciones", []):
             if not all(o.get(k) for k in ("texto", "escuela", "porque", "objecion")):
                 err(tag, "dilema %d: cada posición con texto, escuela, porqué y objeción" % (i + 1))
+    if w["week"] > PRIMERO:
+        check_segundo(w, tag, err)
     return {"blocks": len(blocks), "vocab": len(w.get("vocab", [])),
             "tramos": len((sm or {}).get("tramos", [])), "dilemas": len(dl)}
+
+
+def textos(x):
+    if isinstance(x, str):
+        yield x
+    elif isinstance(x, dict):
+        for v in x.values():
+            yield from textos(v)
+    elif isinstance(x, (list, tuple)):
+        for v in x:
+            yield from textos(v)
+
+
+def check_segundo(w, tag, err):
+    """What the weeks of the second cycle bring inside: their literature,
+    what to read, their thinkers; and that the marks and the references are well."""
+    from pensadores import TRADICIONES
+    obras = w.get("literatura") or []
+    if len(obras) < 4:
+        err(tag, "literatura: %d obras (mínimo 4)" % len(obras))
+    for o in obras:
+        if o["tipo"] not in TIPOS or not isinstance(o["año"], int) or len(o["por_que"]) < 40:
+            err(tag, "literatura «%s»: tipo, año o porqué" % o["obra"])
+    if not 3 <= len(w.get("leer") or []) <= 6:
+        err(tag, "leer: %d obras (de 3 a 6)" % len(w.get("leer") or []))
+    for o in w.get("leer") or []:
+        if not (o["autor"] and o["obra"] and len(o["que"]) >= 40):
+            err(tag, "leer «%s»: autor, obra y qué leer" % o["obra"])
+    if len(w.get("pensadores") or []) < 4:
+        err(tag, "pensadores: %d (mínimo 4)" % len(w.get("pensadores") or []))
+    for p in w.get("pensadores") or []:
+        if p["tradicion"] not in TRADICIONES:
+            err(tag, "pensador %s: tradición %r" % (p["nombre"], p["tradicion"]))
+        if not isinstance(p["desde"], int) or not (p["hasta"] is None or isinstance(p["hasta"], int)):
+            err(tag, "pensador %s: los años van en número" % p["nombre"])
+        elif p["hasta"] is not None and not 0 < p["hasta"] - p["desde"] <= 110:
+            err(tag, "pensador %s: vivió de %s a %s" % (p["nombre"], p["desde"], p["hasta"]))
+    for s in textos(w):
+        if s.count("**") % 2:
+            err(tag, "negrita sin cerrar: %s" % s[:70])
+        elif s.replace("**", "").count("*") % 2:
+            err(tag, "cursiva sin cerrar: %s" % s[:70])
+        if s.count("«") != s.count("»"):
+            err(tag, "comillas sin cerrar: %s" % s[:70])
+        for m in REF.finditer(s):
+            if not 1 <= int(m.group(1)) <= 234 or int(m.group(1)) % 13 == 0:
+                err(tag, "cita la semana %s, que no es de lectura" % m.group(1))
+
+
+def vocab_de_todas():
+    """{concept: week} of every week on disk (another person may be writing
+    one: a file that does not load yet is skipped)."""
+    import glob
+    out = {}
+    for f in sorted(glob.glob(os.path.join(HERE, "semanas", "w[0-9]*.py"))):
+        try:
+            w = load(int(os.path.basename(f)[1:-3]))
+        except Exception:  # noqa: BLE001
+            continue
+        for v in w.get("vocab", []):
+            out.setdefault(v[0], w["week"])
+    return out
 
 
 def load(n):
@@ -135,6 +205,7 @@ def load(n):
 def main(args):
     import temario
     bad = 0
+    todos = vocab_de_todas()
     for a in args:
         n = int(a)
         t = temario.TEMARIO[n - 1]
@@ -145,7 +216,8 @@ def main(args):
         w = load(n)
         if w["week"] != n:
             problems.append(("semana %d" % n, "el archivo dice week=%d" % w["week"]))
-        stats = check_week(w, lambda where, what: problems.append((where, what)))
+        stats = check_week(w, lambda where, what: problems.append((where, what)),
+                           {k: v for k, v in todos.items() if v != n})
         for where, what in problems:
             print("FAIL %s: %s" % (where, what))
         bad += len(problems)

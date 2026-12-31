@@ -14,7 +14,7 @@
  * caché vieja.  Las cachés llevan el prefijo «agora-»: en el mismo origen
  * viven otras apps y sus cachés no se tocan nunca.
  */
-var VERSION = "agora-v0.3.1";
+var VERSION = "agora-v1.0";
 var PREFIX = "agora-";
 var DATA = "lang/es/data/";
 
@@ -26,6 +26,10 @@ var SHELL = [
   "lang/es/theme.css",
   "js/arranque.js",
   "js/nucleo.js",
+  "js/iconos.js",
+  "js/camino.js",
+  "js/pasos.js",
+  "js/explorar.js",
   "js/lector.js",
   "fonts/atkinson-400-normal.woff2",
   "fonts/atkinson-400-italic.woff2",
@@ -44,10 +48,11 @@ var SHELL = [
 function fill(cache, files) {
   return cache.addAll(files.map(function (f) { return new Request(f, { cache: "reload" }); }));
 }
-// The weeks of every season: the files the index lists.
+// The weeks of every season, the timeline and the threads: the files the index lists.
 function seasons(cache) {
   return cache.match(DATA + "course.json").then(function (res) { return res.json(); }).then(function (ix) {
-    return fill(cache, ix.seasons.map(function (s) { return DATA + s.file; }));
+    return fill(cache, ix.seasons.map(function (s) { return DATA + s.file; }).concat(ix.eras.map(function (e) { return "escenas/e" + e.n + ".js"; }),
+      ix.seasons.map(function (s) { return "laminas/est" + s.n + ".js"; }), (ix.extra || []).map(function (f) { return DATA + f; })));
   });
 }
 

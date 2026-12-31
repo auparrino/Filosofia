@@ -12,25 +12,35 @@ docs/                     lo que publica GitHub Pages
   index.html              el caparazón: la cabecera, <main> y la barra de abajo
   js/arranque.js          antes de pintar: tema, letra y época guardados (sin parpadeo)
   js/nucleo.js            el estado, la agenda del repaso, el buscador y la copia (sin pantalla)
+  js/explorar.js          las pantallas: explorar (el buscador), hilos, línea de tiempo, recorridos, cuaderno
   js/lector.js            las pantallas: inicio, índice, semana, repaso, glosario, ajustes
   css/app.css             la estructura y la lectura (usa los tokens de la época)
   fonts/, icons/          Atkinson Hyperlegible y la lechuza
   sw.js                   el service worker: guarda todo para leer sin red
   manifest.webmanifest    la PWA
   lang/es/                la edición en castellano:
-    theme.css             las ocho épocas (data-era), en claro y en oscuro
-    data/course.json      el índice: estaciones, épocas y, por semana, título, ramas y tema
+    theme.css             las diecisiete épocas (data-era), en claro y en oscuro
+    data/course.json      el índice: estaciones, épocas, recorridos y, por semana, título, ramas y tema
+    data/pensadores.json  la línea de tiempo
+    data/hilos.json       los grandes problemas
     data/estacion-N.json  las semanas de la estación N, enteras, para leer
 tools/
   curso/                  el contenido y sus herramientas:
-    temario.py            las 117 semanas: título, ramas, qué cubre, el texto del seminario
-    literatura.py         las obras de ficción de cada semana, con el porqué
+    temario.py            las semanas 1-117: título, ramas, qué cubre, el texto del seminario
+    temario_segundo.py    las semanas 118-234
+    literatura.py         las obras de ficción de las semanas 1-117, con el porqué
+    lecturas.py           qué leer entero en las semanas 1-117 (lecturas/*.py)
+    pensadores.py         los pensadores de las semanas 1-117 (pensadores/*.py) y las tradiciones
+    hilos.py              los hilos (hilos/hNN_id.py) y sus chequeos
+    recorridos.py         los recorridos: listas ordenadas de semanas
+    modelo_semana.py      el modelo de una semana del segundo ciclo (no se carga)
     curso.py              las estaciones, las épocas y la carga de las semanas
     ej.py                 las funciones del contenido (tramo, mapa, seminario, opcion, dilema…)
     semanas/wNN.py        una semana por archivo
     build_course.py       arma docs/lang/<edición>/data/ (solo lo que se lee)
     validar_semana.py     los chequeos de una semana (también sola: NN)
     check_curso.py        los chequeos del contenido y de los datos (en npm test)
+  publicar_agora.sh       copia docs/ al repo que publica (auparrino/agora)
   lib/
     test_lector.js        el núcleo del lector y los datos (en npm test)
     test_version.js       una sola versión (en npm test)
@@ -43,23 +53,26 @@ tools/
 la app anda igual en la raíz de un dominio que en una carpeta
 (`https://auparrino.github.io/Filosofia/`):
 - `#inicio`: «Seguir leyendo» (la semana y la sección donde quedaste),
-  «Para repasar hoy», la estación y la época, y el avance (semanas leídas
-  de 117);
-- `#indice`: las nueve estaciones con sus semanas, todas abiertas;
+  «Para repasar hoy» y el avance en el recorrido elegido;
+- `#indice`: las dieciocho estaciones, en dos ciclos; se despliega la que toca;
 - `#semana/N`: la semana para leer de corrido, con un índice interno de
   secciones (lo esencial, la lección, el texto, el argumento, una lectura
-  posible, un caso, los conceptos, la literatura) y «Terminé de leer» al
-  final. `#semana/N/sec` abre en una sección (o en un concepto,
-  `c-N-i`). Las semanas 13, 26, …, 117 son el repaso de su estación: lo
+  posible, un caso, los conceptos, la literatura, para seguir, quién es
+  quién, tu cuaderno) y «Terminé de leer» al final. `#semana/N/sec` abre en una sección (o en un concepto,
+  `c-N-i`). Las semanas 13, 26, …, 234 son el repaso de su estación: lo
   esencial de cada semana, con su enlace;
 - `#repaso`: las tarjetas que vencen hoy, para releer;
 - `#glosario`: todos los conceptos, con buscador;
+- `#explorar`: el buscador de todo (semanas, pensadores, hilos, conceptos y
+  el texto entero de cada semana, que arma en memoria la primera vez);
+- `#hilos` y `#hilo/ID`; `#linea`, con filtro por tradición; `#recorridos` y
+  `#recorrido/ID`; `#cuaderno`, con lo anotado, para releer y descargar;
 - `#ajustes`: tema, tamaño de letra, exportar, importar y borrar el
   progreso.
 
 **Los datos.** `build_course.py` arma, por edición, el índice
-(`course.json`, unos 40 KB: lo único que hace falta para la primera
-pantalla) y un archivo por estación (`estacion-N.json`, de 390 a 480 KB),
+(`course.json`, unos 90 KB: lo único que hace falta para la primera
+pantalla) y un archivo por estación (`estacion-N.json`, de 400 a 600 KB),
 que la app pide cuando abre una semana de esa estación. Llevan solo lo que
 se lee: ni los ejercicios ni los chequeos ni las preguntas, la consigna, la
 rúbrica o las socráticas del seminario, que siguen en la fuente.
@@ -72,6 +85,17 @@ nada de eso.
 ediciones de `EDITIONS` y se niega a armar una a la que le falte algún
 texto. Hoy está solo la castellana.
 
+**Los números no se mueven.** El progreso guardado y las referencias del
+texto («semana 22») dependen del número de cada semana. Por eso el segundo
+ciclo va a continuación del primero, y leer las dos vueltas trenzadas por
+época es un **recorrido**: una lista ordenada de semanas en
+`recorridos.py`. «Lo que sigue» y las flechas de una semana salen del
+recorrido elegido (`ajustes.recorrido`; de fábrica, «todo»).
+
+**El cuaderno** guarda en `notas` un texto por semana (`w12`), por hilo
+(`h-yo`) y uno suelto (`suelta`). En la semana hay solo un botón: el lugar
+para escribir aparece si se lo pide.
+
 **El repaso** (`nucleo.js`) es de relectura, sin preguntas ni puntaje. Al
 marcar una semana como leída se agenda una tarjeta de resumen (sus claves)
 y una por concepto, que vencen al día siguiente. Cada «Releído» la pasa al
@@ -83,8 +107,8 @@ cambia de nombre, su tarjeta vieja se borra sola.
 
 **Guardado y origen compartido.** Todo lo que se guarda va en una sola
 clave, `agora.lector.v1`: las semanas leídas, dónde quedaste en cada una
-(la sección y cuánto adentro), las tarjetas, el tema, la letra y la última
-época. La app vive en el mismo origen que La Via C1 (`auparrino.github.io`)
+(la sección y cuánto adentro), las tarjetas, el cuaderno, el tema, la letra, el recorrido y la
+última época. La app vive en el mismo origen que La Via C1 (`auparrino.github.io`)
 y nunca lee ni borra una clave que no empiece con `agora`; «Borrar el
 progreso» borra solo la suya. Las copias exportadas son
 `{app: "agora", tipo: "lector", version: 1, exportado, estado}`. El
@@ -98,7 +122,8 @@ llama `agora-v<versión>` y al activarse borra solo las cachés viejas que
 empiezan con `agora-`. Se registra con ruta relativa (`sw.js`).
 
 **Las épocas.** La estética avanza con la historia. `tools/curso/curso.py`
-define ocho épocas (`ERAS`) y cada semana lleva la suya. La app pone
+define diecisiete épocas (`ERAS`: ocho en el primer ciclo y una por
+estación en el segundo) y cada semana lleva la suya. La app pone
 `<html data-era="N">`: en una semana, la de esa semana; en las otras
 pantallas, la de la última semana leída. `?era=N` en la URL la fija, para
 mirarlas. `theme.css` redefine para cada época, en claro y en oscuro, los
@@ -135,7 +160,9 @@ con `APP_VERSION` de `docs/js/lector.js` y con `VERSION = "agora-v…"` de
   Playwright, que no instala) en un celular, servida bajo `/Filosofia/`
   como en GitHub Pages, y la recorre entera: el índice, la semana 1 sección
   por sección, «Terminé de leer», el repaso con el reloj adelantado, el
-  glosario con y sin tilde, un repaso de estación, las ocho épocas, el tema
+  buscador, los hilos, la línea de tiempo, los recorridos, el cuaderno, el
+  glosario con y sin tilde, un repaso de estación, todas las semanas del
+  segundo ciclo, las diecisiete épocas, el tema
   y la letra, exportar, importar y borrar, y la recarga sin red. Después,
   una pasada en la raíz. Falla con cualquier error de consola, respuesta
   404, «undefined» o «NaN» en pantalla o scroll horizontal.

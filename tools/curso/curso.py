@@ -20,6 +20,7 @@ sys.path.insert(0, HERE)
 from ej import ch, cz, q, ty  # noqa: E402,F401  (las semanas los importan de ej)
 
 
+import literatura  # noqa: E402
 import temario  # noqa: E402
 
 # Las estaciones: de a 13 semanas, la última de cada una es de examen.  El
@@ -42,7 +43,17 @@ ERAS = [
     {"n": 5, "id": "ilustrada", "name": "El salón", "weeks": [53, 66]},
     {"n": 6, "id": "industrial", "name": "La imprenta de vapor", "weeks": [67, 78]},
     {"n": 7, "id": "vanguardia", "name": "La vanguardia", "weeks": [79, 91]},
-    {"n": 8, "id": "hoy", "name": "La red", "weeks": [92, NWEEKS]},
+    {"n": 8, "id": "hoy", "name": "La red", "weeks": [92, 117]},
+    # el segundo ciclo: una época por estación
+    {"n": 9, "id": "india", "name": "El bosque de los sabios", "weeks": [118, 130]},
+    {"n": 10, "id": "asia-oriental", "name": "La tinta y el papel", "weeks": [131, 143]},
+    {"n": 11, "id": "islam", "name": "La casa de la sabiduría", "weeks": [144, 156]},
+    {"n": 12, "id": "africa", "name": "El árbol de la palabra", "weeks": [157, 169]},
+    {"n": 13, "id": "abya-yala", "name": "El telar", "weeks": [170, 182]},
+    {"n": 14, "id": "icono", "name": "El ícono", "weeks": [183, 195]},
+    {"n": 15, "id": "vitral", "name": "El vitral", "weeks": [196, 208]},
+    {"n": 16, "id": "cafe", "name": "El café", "weeks": [209, 221]},
+    {"n": 17, "id": "escritorio", "name": "El escritorio", "weeks": [222, NWEEKS]},
 ]
 EXAMS = [t["n"] for t in temario.TEMARIO if t["exam"]]
 
@@ -79,6 +90,13 @@ def _load():
         if t["n"] not in weeks:
             break
         out.append(weeks[t["n"]])
+    # the literature of the second cycle is written inside its week
+    for n, w in weeks.items():
+        if w.get("literatura"):
+            literatura.LITERATURA[n] = list(w["literatura"])
+    for t in temario.TEMARIO:
+        if t["exam"]:
+            literatura.LITERATURA.setdefault(t["n"], [])
     return out, [weeks[n] for n in sorted(weeks)]
 
 
