@@ -129,7 +129,7 @@ WEEK = {
                     ["«Una cosa es lo mejor y otra lo agradable; las dos, con fines distintos, atan a la persona. Al que toma lo mejor le va bien; el que elige lo agradable pierde la meta.»", "la Muerte, *Katha Upanishad* II 1, en traducción nuestra"],
                     ["El sí-mismo es el que viaja en el carro, el cuerpo es el carro, la inteligencia es el cochero, la mente las riendas y los sentidos los caballos.", "*Katha Upanishad* III 3-4, en resumen"],
                 ],
-                "table": {"head": ["", "El carro de la Katha", "El carro de Platón (*Fedro* 246a, semana 9)"], "rows": [
+                "table": {"head": ["", "El carro de la Katha", "El carro de Platón (*Fedro* 246a)"], "rows": [
                     ["quién maneja", "la inteligencia (*buddhi*)", "la razón"],
                     ["los caballos", "los cinco sentidos", "el ánimo y el deseo"],
                     ["quién más va", "el sí-mismo, un pasajero que no maneja", "nadie: el auriga es la parte mejor del alma"],
@@ -241,7 +241,7 @@ WEEK = {
         ["akṣara", "«lo imperecedero», y también «la sílaba»: aquello sobre lo que está tejido el espacio, según Yajnavalkya", "La respuesta a Gargi, *Brihadaranyaka Upanishad* III 8.", "No es una sustancia que se pueda describir: el texto lo dice con una lista de negaciones."],
         ["sat", "«lo que es», en la *Chandogya*: el ser único del que todas las cosas son nombres y transformaciones", "«Al principio esto era solo lo que es, uno, sin segundo» (VI 2, 1).", "No es inmóvil como el ser de Parménides (semana 3): quiso ser muchos y se multiplicó."],
         ["śreyas y preyas", "lo mejor y lo agradable: los dos fines que la Muerte le enseña a distinguir a Nachiketas", "*Katha Upanishad* II 1-2.", "No dice que todo lo agradable sea malo: dice que son dos criterios, y que hay que elegir cuál manda."],
-        ["alegoría del carro (Katha)", "la imagen en que el sí-mismo viaja, la inteligencia conduce, la mente es la rienda y los sentidos son los caballos", "*Katha Upanishad* III 3-9.", "No es el carro alado de Platón (semana 9) ni el de Nagasena (semana 5), que prueba lo contrario: que no hay un yo."],
+        ["alegoría del carro (Katha)", "la imagen en que el sí-mismo viaja, la inteligencia conduce, la mente es la rienda y los sentidos son los caballos", "*Katha Upanishad* III 3-9.", "No es el carro alado de Platón (*Fedro* 246a) ni el de Nagasena (semana 5), que prueba lo contrario: que no hay un yo."],
         ["turīya", "«el cuarto»: en la *Mandukya*, lo que no es vigilia, sueño ni sueño profundo, y está presente en los tres", "*Mandukya Upanishad* 7.", "No es un desmayo ni un cuarto turno: no viene después de los otros."],
         ["om", "la sílaba sagrada que la *Mandukya* analiza en tres sonidos y un silencio, y hace corresponder con los estados de la conciencia", "a, u, m: vigilia, sueño, sueño profundo.", "No es una palabra con traducción: vale por su sonido y por lo que se asocia a él."],
         ["renuncia (saṃnyāsa)", "el abandono de la casa, los bienes y los ritos para buscar la liberación", "Yajnavalkya le anuncia a Maitreyi que se va.", "No es la acción sin apego de la *Gita* (semana 120), que propone soltar los frutos sin dejar el puesto."],

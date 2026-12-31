@@ -31,7 +31,7 @@ WEEK = {
                 "r": "En 1675 el pastor luterano **Philipp Jakob Spener** publicó *Pia desideria* («Deseos piadosos»), un diagnóstico y seis remedios. Los principales: que los laicos se junten en grupos chicos a leer la Biblia, que el sacerdocio de todos se practique, y que se entienda que el cristianismo es una **práctica** y no un saber. A los que lo siguieron los llamaron **pietistas**, para burlarse. **August Hermann Francke** levantó en Halle un orfanato, escuelas, una imprenta y una farmacia. El conde **Zinzendorf** alojó en sus tierras a unos refugiados moravos y armó con ellos una comunidad, Herrnhut, que cantaba, se confesaba en grupos y mandó misioneros a las colonias a predicarles a los esclavos.",
                 "ex": [
                     ["Una maestra que sabe toda la teoría del buen trato y a la que los chicos le tienen miedo: Spener diría que no sabe.", "un ejemplo nuestro para su tesis de que la fe consiste en la práctica"],
-                    ["**Rebecca Protten** (1718-1780), hija de una esclava, liberta, recorrió de noche las plantaciones de Saint Thomas predicando con los moravos.", "una de las primeras mujeres negras ordenadas en una iglesia protestante (1746)"],
+                    ["**Rebecca Protten** (1718-1780), hija de una esclava, liberta, recorrió de noche las plantaciones de Saint Thomas predicando con los moravos.", "la hicieron diaconisa en 1746: una de las primeras mujeres negras con un ministerio reconocido en una iglesia protestante"],
                 ],
                 "warn": "«Pietista» y «puritano» no son lo mismo que mojigato. Tuvieron su rigor (Halle prohibía el teatro y las cartas), y también le deben a esa gente la autobiografía moderna, la escuela popular y mucho de lo que después se llamó interioridad.",
                 "tip": "El método deja huella en gente que perdió la fe: revisar cada día el propio corazón y escribirlo. Kant salió de esa escuela con horror a la devoción fingida; Schleiermacher (semana 196) dijo que era un moravo «de un orden superior».",
@@ -68,7 +68,7 @@ WEEK = {
                     ["Occom, el destinatario, era pastor y del pueblo mohegan: dos lectores de la Biblia a los que la Biblia no les estaba destinada, escribiéndose.", "la escena, para pensar quién hace teología"],
                 ],
                 "warn": "A Wheatley se le reprochó después ser demasiado agradecida («por misericordia me trajeron de mi tierra pagana»). Leé el poema entero dos veces: quien habla con ese tono necesita que la publiquen los dueños de otros como ella.",
-                "tip": "Los amos imprimían para los esclavos una Biblia recortada, sin el Éxodo. El recorte es una confesión: sabían qué decía. De esa lectura sale la teología negra (semana 204) y, antes, Frederick Douglass (semana 167).",
+                "tip": "En 1807 unos misioneros imprimieron en Londres una Biblia para los esclavos del Caribe, recortada: la salida de Egipto no está. El recorte es una confesión: sabían qué decía. De esa lectura sale la teología negra (semana 204) y, antes, Frederick Douglass (semana 167).",
             },
             {
                 "h": "El deísmo: lo que todos podrían pensar solos",
@@ -134,7 +134,7 @@ WEEK = {
                 "r": "En *Natán el sabio* (1779), Saladino le pregunta a un comerciante judío cuál de las tres religiones es la verdadera. Natán contesta con un cuento que Lessing toma de Boccaccio y mejora: un anillo que hace **agradable ante Dios y los hombres** a quien lo lleva confiado, un padre con tres hijos, dos copias perfectas y un juez. El consejo del juez: que cada uno crea que el suyo es el verdadero, y que lo **demuestre** siendo mejor. La verdad de una religión deja de ser un título y pasa a ser una tarea. En *La educación del género humano* (1780) agrega el tiempo: la revelación le da a la humanidad antes lo que la razón encontraría después, como una maestra. Los libros sagrados serían manuales, y uno crece.",
                 "ex": [
                     ["Si Dios me ofreciera en la mano derecha toda la verdad y en la izquierda solo el impulso siempre vivo de buscarla, con la condición de equivocarme siempre, elegiría la izquierda.", "Lessing, *Una dúplica* (1778), en resumen"],
-                    ["«Todos somos la misma cosa: ¿somos cristianos y judíos antes que hombres?»", "*Natán el sabio* II 5, en resumen de las palabras de Natán al templario"],
+                    ["«¿Son el cristiano y el judío antes cristiano y judío que hombre?»", "*Natán el sabio* II 5, en traducción nuestra: Natán, al templario que lo desprecia"],
                 ],
                 "warn": "El modelo de Natán fue su amigo Moses Mendelssohn (semana 152). Y ojo con leer el cuento como «todas son iguales»: el juez dice que quizás el anillo verdadero **se perdió**, y que si ninguno de los tres se hace querer, los tres están engañados.",
                 "tip": "Los nazis prohibieron la obra. En septiembre de 1945 el Deutsches Theater de Berlín reabrió con ella. Antes de la guerra la había montado para un público solo de judíos la compañía de la Kulturbund.",
@@ -241,7 +241,7 @@ WEEK = {
         ["afectos religiosos", "en Edwards, las inclinaciones vivas de la voluntad en las que consiste gran parte de la religión verdadera", "*Los afectos religiosos* (1746).", "No son emociones pasajeras: mueven la conducta, y por ella se los reconoce."],
         ["sentido del corazón", "en Edwards, la percepción de la belleza de lo santo, distinta de la opinión sobre ella", "Saber que la miel es dulce y haberla probado.", "No es un sexto sentido que dé datos nuevos sobre el mundo."],
         ["nociones comunes (Herbert de Cherbury)", "las cinco verdades religiosas que, según él, reconocen todos los pueblos sin revelación", "*De veritate* (1624).", "No son las nociones comunes de los estoicos ni las de Spinoza, aunque el nombre viene de los primeros."],
-        ["religión natural", "la que puede alcanzar la razón sola, sin revelación", "Tindal, *El cristianismo tan antiguo como la creación* (1730).", "No es el culto de la naturaleza; tampoco es lo mismo que la teología natural (semana 36), que prepara para la revelada."],
+        ["religión natural (en los deístas)", "la que puede alcanzar la razón sola, sin revelación", "Tindal, *El cristianismo tan antiguo como la creación* (1730).", "No es el culto de la naturaleza; tampoco es lo mismo que la teología natural (semana 36), que prepara para la revelada."],
         ["ateo virtuoso", "la figura con que Bayle defiende que se puede ser buena persona, y tener una sociedad ordenada, sin creer en Dios", "*Pensamientos diversos sobre el cometa* (1682).", "Bayle no dice que el ateísmo haga virtuoso, sino que no lo impide."],
         ["conciencia errónea (en Bayle)", "la que se equivoca de buena fe y, según él, tiene el mismo derecho a ser seguida que la que acierta", "*Comentario filosófico* (1686).", "Tomás también dice que obliga (semana 37), pero no saca de ahí un derecho a la tolerancia."],
         ["crítica bíblica", "el estudio de la Biblia con las mismas herramientas que cualquier texto antiguo: autores, fechas, fuentes, copias", "Richard Simon (1678), Astruc (1753).", "No es atacar la Biblia: la inició un cura para defender la tradición."],
@@ -254,7 +254,7 @@ WEEK = {
     ],
     "literatura": [
         obra("Johann Wolfgang von Goethe", "«Prometeo»", 1774, "poema",
-             "«Acá estoy, formo hombres a mi imagen»: el poema que Jacobi le mostró a Lessing y que hizo estallar la disputa. Rabia contra un dios que duerme, en versos que no riman.", dp=True),
+             "«Acá estoy sentado, formo hombres a mi imagen»: el poema que Jacobi le mostró a Lessing y que hizo estallar la disputa. Rabia contra un dios que duerme, en versos que no riman.", dp=True),
         obra("Phillis Wheatley", "«De cómo me trajeron de África a América»", 1773, "poema",
              "Ocho versos. En los seis primeros agradece y en los dos últimos corrige a los que la leen. Escrito cuando tenía unos catorce años.", dp=True),
         obra("Jorge Luis Borges", "«El evangelio según Marcos» (El informe de Brodie)", 1970, "cuento",

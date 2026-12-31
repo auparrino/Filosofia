@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "La Ilustración de este lado",
-                "r": "La Ilustración americana tuvo laboratorio y sótano. En Bogotá, el médico y botánico José Celestino **Mutis** enseñó a Copérnico desde 1762 y dirigió una expedición que dibujó miles de plantas; varios de sus discípulos terminaron fusilados por patriotas. En Quito, Eugenio **Espejo** (1747-1795), médico, hijo de un indígena y de una mulata según se dice, escribió diálogos que se burlaban de la enseñanza colonial, propuso que la viruela se transmite por cuerpitos vivos en el aire y fundó el primer periódico de la ciudad. Murió al salir de la cárcel. En la aduana se secuestraban libros de Voltaire, que entraban igual, a veces en el equipaje de los curas.",
+                "r": "La Ilustración americana tuvo laboratorio y sótano. En Bogotá, el médico y botánico José Celestino **Mutis** enseñó a Copérnico desde 1762 y dirigió una expedición que dibujó miles de plantas; varios de sus discípulos se hicieron patriotas y los fusilaron los españoles en 1816. En Quito, Eugenio **Espejo** (1747-1795), médico, hijo de un indígena y de una mulata según se dice, escribió diálogos que se burlaban de la enseñanza colonial, propuso que la viruela se transmite por cuerpitos vivos en el aire y fundó el primer periódico de la ciudad. Murió al salir de la cárcel. En la aduana se secuestraban libros de Voltaire, que entraban igual, a veces en el equipaje de los curas.",
                 "ex": [
                     ["Con *El nuevo Luciano de Quito* (1779), Espejo critica una educación que enseña a hablar mucho para no decir nada.", "un diálogo satírico, en resumen"],
                 ],
@@ -171,7 +171,7 @@ WEEK = {
              "Es cierto que la urgencia existía. Pero los gobiernos fuertes que se justificaron con ella duraron un siglo, y la escuela siguió esperando. La provisoriedad es el argumento que nunca vence. Además Rodríguez no pide esperar: pide empezar por ahí, y con los de abajo, mientras lo demás se arregla.",
              implicita="Que nadie nace apto o inapto para la libertad: la aptitud política se aprende ejerciéndola."),
         "Bolívar y Rodríguez parten del mismo diagnóstico y se separan en una palabra: *infancia*. Para Bolívar, si el pueblo es chico, alguien tiene que cuidarlo; de ahí salen el senado hereditario y el presidente vitalicio. Para el maestro, si es chico, hay que enseñarle a preguntar. A mí me convence el maestro, y no por simpatía. Creo que Bolívar comete un error de lógica que él mismo había visto: España nos hizo incapaces de gobernarnos **porque** no nos dejó gobernarnos. Si la causa fue esa, repetirla no puede ser el remedio. Alguien me va a decir que en 1819 había que ganar una guerra y no abrir jardines de infantes. Es verdad, y no sé qué hubiera hecho yo en Angostura, con fiebre y sin zapatos para la tropa. Pero me acuerdo de la cantidad de veces que en la Argentina escuché que la gente «todavía no está preparada»: para votar, para manejar un sindicato, para discutir su propia escuela. Nunca oí que alguien pusiera la fecha en que iba a estarlo. Y me queda la última línea de Rodríguez, la de Ovidio. Es la única, en toda la semana, donde un criollo se da cuenta de que el que no entiende es él.",
-        traduccion="propia",
+        traduccion="original",
     ),
     "dilemas": [
         dilema("En un barrio nuevo, trescientas familias que ocuparon un terreno forman una cooperativa para conseguir el agua y la luz. Hay que elegir cómo se gobierna. Muchos no saben leer bien un balance y hay punteros que ofrecen favores. Un grupo de cinco vecinos con experiencia propone hacerse cargo por cuatro años, «hasta que la gente aprenda».",
@@ -235,7 +235,7 @@ WEEK = {
              "El último viaje de Bolívar por el Magdalena, tosiendo y sin poder. Un hombre que quiso una nación inmensa y se va dejando las botas en cada puerto.", arg=True),
         obra("Esteban Echeverría", "El matadero", 1871, "cuento",
              "Escrito hacia 1838 y publicado después de su muerte: un unitario cae en manos de los carniceros federales. Mirá con cuidado cómo describe al pueblo el autor que quería una democracia.", dp=True, arg=True),
-        obra("Machado de Assis", "«Padre contra madre» (Relicario de la casa vieja)", 1906, "cuento",
+        obra("Machado de Assis", "«Padre contra madre» (Reliquias de la casa vieja)", 1906, "cuento",
              "Un hombre pobre caza a una esclava fugitiva embarazada para poder conservar a su propio hijo. Lo que Nabuco llamaba la obra de la esclavitud, en diez páginas sin un adjetivo de más.", dp=True, arg=True),
         obra("Andrés Bello", "«Silva a la agricultura de la zona tórrida»", 1826, "poema",
              "Un catálogo enamorado de plantas americanas y un consejo a las repúblicas nuevas: dejar las armas y volver al campo.", dp=True, arg=True),

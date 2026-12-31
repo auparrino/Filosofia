@@ -51,9 +51,9 @@ WEEK = {
                 "r": "En el poema babilónico ***Enuma Elish***, el dios Marduk mata a Tiamat, el mar primordial, parte su cuerpo en dos para hacer el cielo y la tierra, y fabrica a los humanos con la sangre de un dios vencido para que trabajen en lugar de los dioses. Génesis 1 conoce ese mundo y le contesta. También empieza con aguas oscuras (el **abismo**, *tehom*, es pariente lejano de Tiamat), pero no hay combate: Dios dice y las cosas son. El sol y la luna, dioses en Babilonia, son dos lámparas. Y el humano, varón y mujer, es **imagen de Dios** (1, 27), un título que en Oriente solía llevar el rey. Génesis 2-3 hace otra pregunta: por qué, si la tierra es buena, la vida cuesta tanto. Ahí los humanos quieren decidir por su cuenta qué es bueno y malo, y descubren la vergüenza, el sudor y la muerte.",
                 "table": {"head": ["", "*Enuma Elish*", "Génesis 1"], "rows": [
                     ["el comienzo", "dos aguas que son dioses", "aguas y oscuridad, sin voluntad propia"],
-                    ["cómo se hace el mundo", "con un cadáver, después de una guerra", "con la palabra, en siete días"],
+                    ["cómo se hace el mundo", "con un cadáver, después de una guerra", "con la palabra, en seis días y uno de descanso"],
                     ["los astros", "imágenes de los dioses", "lámparas para medir el tiempo"],
-                    ["para qué hay humanos", "para que los dioses descansen", "para cuidar y gobernar la tierra, como imagen"],
+                    ["para qué hay humanos", "para que los dioses descansen", "para gobernar la tierra, como imagen de Dios; cuidarla aparece en el segundo relato (2, 15)"],
                 ]},
                 "warn": "Lo que muchos creen que está en Génesis 3 no está: no hay manzana (dice «fruto»), no se dice que la serpiente sea el diablo y no aparece la palabra «pecado», que llega recién con Caín (4, 7). La doctrina del pecado original es una lectura posterior (semanas 28 y 188). El judaísmo rabínico leyó otra cosa en la misma página.",
                 "tip": "La primera línea admite dos traducciones: «En el principio Dios creó…» o «Cuando Dios empezó a crear…». Con la segunda, que ya defendía Rashi en el siglo XI, el texto no dice nada sobre si antes había algo (semana 27).",
@@ -62,7 +62,7 @@ WEEK = {
                 "h": "El nombre que se escapa",
                 "r": "Desde una zarza que arde sin quemarse, Dios manda a Moisés a sacar de Egipto a los esclavos. Moisés pregunta en nombre de quién va. La respuesta es ***ehyeh asher ehyeh*** (Éxodo 3, 14). El verbo es «ser» o «estar» en una forma que indica acción no terminada: «soy el que soy», «seré el que seré», «estaré siendo el que esté». Los traductores griegos pusieron «yo soy el que es», y con esa llave entraron Filón, Agustín y Tomás: Dios es el ser mismo (semana 36). El hebreo parece decir algo menos metafísico y más esquivo. Puede ser una promesa, porque dos versículos antes Dios dijo «estaré con vos» con el mismo verbo. Y puede ser una negativa cortés: soy el que soy, no me vas a manejar con un nombre. De ese verbo la Biblia hace derivar las cuatro letras, **YHWH**, que los judíos no pronuncian.",
                 "ex": [
-                    ["«Estaré presente como el que estaré presente.»", "así entendieron la frase Buber y Rosenzweig al traducir el libro al alemán (semana 152), según su explicación, en resumen"],
+                    ["«Estaré presente como el que estaré presente.»", "así tradujeron la frase al alemán Buber y Rosenzweig (semana 152); la versión castellana es nuestra"],
                 ],
                 "warn": "«Jehová» es un malentendido de lectura: junta las consonantes de YHWH con las vocales de *Adonai* («mi Señor»), que los copistas anotaban para avisar que había que decir esa palabra. «Yahvé» es una reconstrucción probable.",
                 "tip": "En castellano tenemos «ser» y «estar», y el griego y el latín, no. Kusch sacó de ahí una filosofía (semana 112). ¿Qué cambia si Dios dice «estoy» en lugar de «soy»?",
@@ -72,7 +72,7 @@ WEEK = {
                 "r": "Los libros de la Biblia no fueron monoteístas desde la primera página. «No tengas otros dioses frente a mí» (Éxodo 20, 3) prohíbe servirles; no dice que no existan. En Deuteronomio 32, 8, según el griego y un manuscrito del Mar Muerto, el Altísimo reparte las naciones según el número de los **hijos de Dios** y a YHWH le toca Israel. Y unas inscripciones de hacia 800 a. C., halladas en Kuntillet Ajrud, en el Sinaí, bendicen «por YHWH de Samaría y su *asherá*», que puede ser una diosa o su símbolo. A venerar a un solo dios sin negar los otros se lo llama **henoteísmo** o monolatría. El paso siguiente se da en la derrota. Con Jerusalén destruida (587 a. C.) y la élite deportada, el **Segundo Isaías** saca una conclusión inesperada: si perdimos, no es porque Marduk sea más fuerte. No hay ningún otro.",
                 "ex": [
                     ["Yo formo la luz y creo la oscuridad, hago la paz y creo el mal: yo, YHWH, hago todo esto.", "Isaías 45, 7, en traducción nuestra: el precio de que haya un solo Dios"],
-                    ["El carpintero que con media madera se hace un asado y con la otra mitad, un dios al que le pide que lo salve.", "Isaías 44, 14-17, en resumen: la primera burla larga de los ídolos"],
+                    ["El carpintero que con media madera se hace un asado y con la otra mitad, un dios al que le pide que lo salve.", "Isaías 44, 14-17, en resumen: una burla de los ídolos que después se imitó mucho"],
                 ],
                 "warn": "La historia de cómo se llegó al monoteísmo se sigue discutiendo: para unos fue un proceso lento con muchas etapas; para otros hubo una minoría que lo sostuvo desde temprano. Lo que casi nadie discute es que la religión de la gente fue, durante siglos, más variada de lo que el texto final quisiera.",
             },
@@ -114,7 +114,7 @@ WEEK = {
             },
             {
                 "h": "Job I: los amigos y la teoría del castigo",
-                "r": "El libro tiene un marco en prosa y un centro en verso. En el marco, Job es un hombre íntegro y riquísimo de un país extranjero, y **el satán**, que acá es un cargo en la corte de Dios, una especie de fiscal, apuesta a que solo es bueno porque le conviene. Dios acepta la prueba. Job pierde los hijos, los bienes y la salud. Vienen tres amigos a consolarlo y defienden la **retribución**: Dios es justo, vos sufrís, algo habrás hecho. El razonamiento es válido. Job conoce la premisa que falla, porque sabe que no hizo nada que explique eso. En lugar de confesar una culpa inventada, acusa: Dios destruye por igual al íntegro y al malvado (9, 22). Y le pide un juicio.",
+                "r": "El libro tiene un marco en prosa y un centro en verso. En el marco, Job es un hombre íntegro y riquísimo de un país extranjero, y **el satán**, que acá es un cargo en la corte de Dios, una especie de fiscal, apuesta a que solo es bueno porque le conviene. Dios acepta la prueba. Job pierde los hijos, los bienes y la salud. Vienen tres amigos a consolarlo y defienden la **retribución**: Dios es justo, vos sufrís, algo habrás hecho. Si se acepta que un Dios justo reparte según el mérito, el razonamiento es válido. Job sabe que algo falla en esa premisa, porque no hizo nada que explique lo que le pasa. En lugar de confesar una culpa inventada, acusa: Dios destruye por igual al íntegro y al malvado (9, 22). Y le pide un juicio.",
                 "table": {"head": ["", "Los amigos", "Job"], "rows": [
                     ["Dios es justo", "sí, y por eso nadie sufre sin causa", "quiere creerlo, y pide que se lo muestren"],
                     ["Job es inocente", "no puede ser", "lo sabe, y lo jura (cap. 31)"],
@@ -125,7 +125,7 @@ WEEK = {
                     ["El *Diálogo del sufriente y su amigo* (la «Teodicea babilónica») plantea un debate parecido siglos antes.", "la pregunta por el justo que sufre era de toda la región; la audacia del desenlace es de Job"],
                 ],
                 "warn": "«La paciencia de Job» sale de los dos primeros capítulos y de una frase de la Carta de Santiago (5, 11). En los cuarenta que siguen, Job es el personaje menos paciente de la Biblia.",
-                "tip": "«Algo habrán hecho» fue la frase con que mucha gente se explicó las desapariciones durante la última dictadura argentina. Los amigos de Job inventaron la fórmula. Protege al que la dice: si las víctimas tenían la culpa, a mí no me va a pasar.",
+                "tip": "«Algo habrán hecho» fue la frase con que mucha gente se explicó las desapariciones durante la última dictadura argentina. Es el razonamiento de los amigos de Job. Protege al que lo dice: si las víctimas tenían la culpa, a mí no me va a pasar.",
             },
             {
                 "h": "Job II: qué contesta el torbellino",

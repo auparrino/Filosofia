@@ -83,18 +83,18 @@ WEEK = {
                 "h": "Walda Heywat: pensar para vivir con otros",
                 "r": "El discípulo, **Walda Heywat**, escribe su propio *Hatata* cuando ya es viejo. El maestro buscaba solo; él enseña. Su primera regla es de epistemología: no creas nada que te hayan enseñado ni nada escrito en los libros hasta examinarlo, porque **la investigación es la puerta de la sabiduría y la razón es la llave**. Observa que los hijos de cristianos son cristianos y los de musulmanes, musulmanes, y que eso no es una prueba de ninguna de las dos cosas. Después baja a la vida diaria: el trabajo, la ira, la calumnia, el matrimonio, el trato a los que uno manda. A quien gobierna le pide que no someta a nadie a una amarga servidumbre, sino que lo cuide como a un hijo.",
                 "ex": [
-                    ["«Todos los hombres son nuestro prójimo, sean buenos o malos, cristianos, musulmanes, judíos o paganos; todos son iguales a nosotros y hermanos nuestros.»", "*Hatata* de Walda Heywat, traducción nuestra desde la versión latina de Littmann (1904)"],
+                    ["«Todos los hombres son nuestro prójimo, sean buenos o malos, cristianos, musulmanes, judíos o paganos; todos son iguales a nosotros y hermanos nuestros.»", "*Hatata* de Walda Heywat, cap. 13, traducción nuestra desde la versión latina de Littmann (1904)"],
                     ["Un sabio al que le piden el secreto de la paz contesta sin hablar: se tapa la boca con una mano y con la otra las partes íntimas. La tercera causa de pelea eran las manos.", "*Hatata* de Walda Heywat, cap. 23, en resumen"],
                 ],
                 "warn": "No todo es luminoso. Walda Heywat manda negarle ayuda al pobre que puede trabajar y no quiere, y es más conservador que su maestro en la vida de la familia. Conviene leerlo entero y no solo la cita sobre los hermanos.",
             },
             {
                 "h": "¿Quién lo escribió? La acusación",
-                "r": "Los manuscritos aparecen entre 1852 y 1854, cuando el capuchino italiano **Giusto da Urbino**, misionero en Etiopía, se los manda desde allá al coleccionista Antoine d'Abbadie. No se conoce ninguna copia anterior ni independiente. En 1920 el etiopista Carlo **Conti Rossini** publicó el testimonio de un monje que decía que el italiano había fabricado el libro, y Eugen Mittwoch lo apoyó en 1934. La historiadora francesa Anaïs **Wion** rehízo la investigación desde 2013, con las cartas de Giusto y los dos manuscritos sobre la mesa, y para ella la autoría del misionero no deja dudas.",
+                "r": "El libro aparece entre 1852 y 1854 en las cartas del capuchino italiano **Giusto da Urbino**, misionero en Etiopía, al coleccionista Antoine d'Abbadie: primero le anuncia el hallazgo, después le manda una copia de su propia mano y por último un códice más completo, con el segundo *Hatata*. No se conoce ninguna copia anterior ni independiente. En 1920 el etiopista Carlo **Conti Rossini** publicó el testimonio de un monje católico etíope que daba al italiano por autor probable, aunque no había leído el libro, y Eugen Mittwoch lo apoyó en 1934. La historiadora francesa Anaïs **Wion** rehízo la investigación desde 2013, con las cartas de Giusto y los dos manuscritos sobre la mesa, y para ella la autoría del misionero no deja dudas.",
                 "table": {"head": ["Indicio", "Qué sugiere"], "rows": [
                     ["Giusto había sido bautizado Jacobo (Yacob), y su cumpleaños cae casi el mismo día que el del personaje", "que el autor se retrató"],
                     ["Frases en ge'ez de sus cartas reaparecen en el libro", "que el estilo es suyo"],
-                    ["Entre la primera copia y la segunda hay cambios de autor, y no de copista", "que el texto se estaba escribiendo"],
+                    ["Entre la primera copia y la segunda hay cambios de autor, y no de copista", "que el texto se estaba escribiendo, según Wion"],
                     ["Ningún otro autor etíope lo menciona en dos siglos", "que no existía"],
                 ]},
                 "warn": "Un argumento de aquella época no vale nada y hay que separarlo de los otros: que un africano no podía haber pensado eso. Estaba en el aire de la discusión, y todavía hoy enturbia la lectura de las pruebas que sí hay que contestar.",
@@ -109,7 +109,7 @@ WEEK = {
                 "ex": [
                     ["Cuando se probó que los escritos de Dionisio Areopagita no eran de un discípulo de Pablo, nadie dejó de leerlos.", "el Pseudo-Dionisio, semana 30"],
                 ],
-                "warn": "En redes circula como un hecho que «un etíope inventó la Ilustración antes que Locke y Kant». Es una de las dos hipótesis, y está en minoría entre los historiadores que trabajaron con los manuscritos, aunque la defienden especialistas serios del ge'ez. Decilo así.",
+                "warn": "En redes circula como un hecho que «un etíope inventó la Ilustración antes que Locke y Kant». Es una de las dos hipótesis: la rechazan historiadores que siguieron el rastro de los manuscritos y la defienden especialistas serios del ge'ez. Decilo así.",
                 "tip": "Hacé el experimento: leé el texto de la semana dos veces, una como si fuera de 1667 y otra como si fuera de 1852. Anotá qué frases cambian de sentido.",
             },
             {
@@ -157,7 +157,7 @@ WEEK = {
         "Hatata (La investigación)",
         "selección de los capítulos 3 a 8: la oración en la cueva, la pregunta por el juez, la razón y la ley, el ayuno y la igualdad",
         "dp",
-        "El libro cuenta que Zera Yacob lo escribió hacia 1667, a los 68 años, en Enfraz, a pedido de su discípulo. Los únicos manuscritos antiguos, en ge'ez, llegaron a Europa en 1853 y 1854 de la mano de Giusto da Urbino (1814-1856), a quien muchos investigadores consideran el verdadero autor; otros defienden el origen etíope. Con cualquiera de los dos, el texto es de dominio público. La traducción es nuestra, abreviada, y está hecha desde la versión latina que publicó Enno Littmann en 1904 junto con el original. «Francos» son los católicos; «coptos», los cristianos etíopes ligados a Alejandría.",
+        "El libro cuenta que Zera Yacob lo escribió hacia 1667, a los 68 años, en Enfraz, a pedido de su discípulo. Los únicos manuscritos antiguos son dos, en ge'ez: Giusto da Urbino (1814-1856) copió uno en 1853 y consiguió el otro en 1854, y los dos fueron a parar a la colección de Antoine d'Abbadie. A Giusto muchos investigadores lo consideran el verdadero autor; otros defienden el origen etíope. Con cualquiera de los dos, el texto es de dominio público. La traducción es nuestra, abreviada, y está hecha desde la versión latina que publicó Enno Littmann en 1904 junto con el original. «Francos» son los católicos; «coptos», los cristianos etíopes ligados a Alejandría.",
         [
             tramo_l("Como después de rezar no tenía otro trabajo, pensaba días enteros en las peleas de los hombres y en su maldad, y en la sabiduría de Dios, su creador, que calla mientras los hombres obran mal en su nombre, persiguen a su prójimo y matan a sus hermanos. En esos días habían ganado los francos. Pero no eran solo los francos: la gente de nuestra tierra era peor que ellos. Los que habían aceptado la fe de los francos decían que los coptos eran enemigos de Dios, y por eso los perseguían; y lo mismo hacían los coptos por la fe suya.\n\nY yo pensaba: si Dios es el que cuida a los hombres, ¿por qué está tan corrompida su naturaleza? ¿Sabe Dios? ¿Hay en el cielo alguien que sepa? Y si hay quien sepa, ¿por qué calla ante la maldad de los hombres, que manchan su nombre y cometen iniquidad en su santo nombre? Pensé mucho y no entendí nada. Y rezaba: Señor y creador mío, que me hiciste racional, haceme inteligente y mostrame tu sabiduría secreta.",
                     [["en esos días habían ganado los francos", "el rey Susenyos se había hecho católico y perseguía a los que no lo siguieron"], ["iniquidad", "injusticia grave"]]),
@@ -221,12 +221,12 @@ WEEK = {
     ],
     "vocab": [
         ["ge'ez", "la lengua clásica de Etiopía y Eritrea, con escritura propia, hoy solo litúrgica", "En ge'ez están los dos *Hatata* y el libro de *Enoc* completo.", "No es el amárico, la lengua más hablada en la Etiopía de hoy."],
-        ["hatata", "en ge'ez, «investigación» o «examen»: el título de los tratados de Zera Yacob y de Walda Heywat", "«No creas nada hasta examinarlo» (Walda Heywat).", "No es una duda para llegar a una certeza, como la de Descartes (semana 46): es un examen que se hace rezando y viviendo."],
+        ["hatata", "en ge'ez, «investigación» o «examen»: el título de los tratados de Zera Yacob y de Walda Heywat", "No creas nada de lo escrito en los libros hasta examinarlo (Walda Heywat, en resumen).", "No es una duda para llegar a una certeza, como la de Descartes (semana 46): es un examen que se hace rezando y viviendo."],
         ["traducción creadora", "en Sumner, la práctica etíope de rehacer el texto que se traduce, con cortes, agregados y cambios de sentido", "*El libro de los filósofos* (1510-1522), vertido del árabe.", "No es una mala traducción ni un plagio: es un modo reconocido de componer."],
         ["luz de la razón (en el Hatata)", "el entendimiento que Dios puso en todos los hombres y que sirve de juez entre las religiones", "Distingue lo permitido y lo prohibido, lo verdadero y lo falso.", "No es la iluminación de Agustín (semana 29), que depende de una ayuda divina en cada acto de conocer."],
         ["orden de la creación (en el Hatata)", "lo que la naturaleza muestra del querer de Dios, y que sirve para probar si una ley religiosa es de él", "Nacen tantos varones como mujeres: la poligamia no es ley de Dios.", "No es una ley científica: es una naturaleza con intenciones, y ahí está su punto débil."],
         ["religión natural", "la que se conoce solo con la razón, sin libros revelados: un creador, el alma, la conducta justa", "Zera Yacob, Voltaire (semana 58), el vicario de Rousseau (semana 60).", "No es adorar a la naturaleza ni una religión de pueblos «primitivos»."],
-        ["disimulo religioso", "vivir por fuera según la fe del lugar y creer otra cosa, para evitar la persecución", "«Voy a estar con los hombres como uno de ellos» (en resumen, *Hatata*, cap. 15).", "No es la conversión forzada: el que disimula conserva su juicio, y paga con la soledad."],
+        ["disimulo religioso", "vivir por fuera según la fe del lugar y creer otra cosa, para evitar la persecución", "«Voy a estar con los hombres como uno de ellos» (*Hatata*, cap. 15).", "No es la conversión forzada: el que disimula conserva su juicio, y paga con la soledad."],
         ["pseudoepígrafo", "un texto que lleva el nombre de un autor que no lo escribió", "Las obras del Pseudo-Dionisio; quizás el *Hatata*.", "No equivale a falsificación: puede hacerse por homenaje, por escuela o por prudencia."],
         ["ajami", "la escritura de lenguas africanas, como el hausa, el fulfulde o el suajili, con alfabeto árabe", "Los poemas de Nana Asma'u.", "No es árabe: el alfabeto lo es, la lengua no."],
         ["ijaza", "la licencia que un maestro da a su alumno para enseñar un libro determinado, con la cadena de quienes lo transmitieron", "Así circulaba el saber en Tombuctú.", "No es un título de una institución: lo da una persona sobre un texto."],
@@ -235,7 +235,7 @@ WEEK = {
         ["yan taru", "las maestras viajeras organizadas por Nana Asma'u, que enseñaban en las aldeas con poemas memorizados", "Hacia 1830, en el califato de Sokoto; el movimiento sigue vivo.", "No era una escuela para la élite: buscaba a las mujeres del campo."],
     ],
     "literatura": [
-        obra("Sayyid Abdallah bin Ali bin Nasir", "Al-Inkishafi", 1810, "poema",
+        obra("Sayyid Abdallah bin Ali bin Nasir", "Al-Inkishafi", 1820, "poema",
              "Un hombre le pregunta a su corazón por qué se aferra al mundo mientras camina entre las casas vacías de Pate. Fecha aproximada; el gran poema de meditación en suajili.", dp=True),
         obra("Mwana Kupona binti Mshamu", "Utendi wa Mwana Kupona", 1858, "poema",
              "Una madre enferma le deja a su hija todo lo que sabe sobre rezar, hablar y convivir con un marido: se lo puede leer como obediencia o como astucia.", dp=True),

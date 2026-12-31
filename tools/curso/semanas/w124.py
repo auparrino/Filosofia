@@ -22,9 +22,9 @@ WEEK = {
     "lesson": {
         "intro": "En la semana 5 viste que las escuelas que rechazan la autoridad de los Vedas se llaman *nāstika*, y conociste a tres: budistas, jainas y materialistas. De los materialistas apenas apareció el nombre. Esta semana entrás en su discusión con todos los demás, seguís hasta el escéptico que los dejó atrás y después volvés al jainismo, que tenía bastante más para decir que la fábula de los ciegos. El hilo es una pregunta: ¿cuánto se puede afirmar con lo que un ser humano llega a ver?",
         "parts": [
-            {"title": "Solo lo que se ve: los cārvāka", "blocks": [0, 1, 2, 3, 4]},
-            {"title": "Ni siquiera lo que se ve: Jayarashi", "blocks": [5]},
-            {"title": "Todo lo que se ve, desde algún lado: los jainas", "blocks": [6, 7, 8, 9, 10, 11]},
+            {"h": "Solo lo que se ve: los cārvāka", "blocks": [0, 1, 2, 3, 4]},
+            {"h": "Ni siquiera lo que se ve: Jayarashi", "blocks": [5]},
+            {"h": "Todo lo que se ve, desde algún lado: los jainas", "blocks": [6, 7, 8, 9, 10, 11]},
         ],
         "blocks": [
             {
@@ -54,13 +54,6 @@ WEEK = {
             {
                 "h": "¿Quién vio la regla? El ataque a la inferencia",
                 "r": "El golpe más fuerte de la escuela es epistemológico. Todos los demás aceptan la **inferencia**: veo humo en el monte, luego hay fuego. Para eso hace falta la **vyāpti**, la conexión sin excepciones entre humo y fuego (la viste con los lógicos de la semana 121). Y el cārvāka pregunta cómo se conoce esa conexión. Por **percepción**, imposible: nadie percibió los humos pasados, los futuros y los lejanos. Por otra **inferencia**, tampoco: pediría otra regla, y así al infinito. Por el **testimonio** de un maestro, menos: hay que inferir que dice la verdad. Queda la percepción sola. Y con la inferencia se caen el alma, el karma, el otro mundo y Dios, que nadie ve y que todos sostienen por argumentos.",
-                "table": {"head": ["¿De dónde sale la regla «donde hay humo hay fuego»?", "El problema según el cārvāka"], "rows": [
-                    ["de los sentidos", "solo muestran este humo y este fuego"],
-                    ["de la mente", "sobre las cosas de afuera depende de los sentidos"],
-                    ["de otra inferencia", "que necesita otra regla: regreso al infinito"],
-                    ["de la palabra de otro", "creerle ya es inferir"],
-                    ["de comprobar que no hay condiciones ocultas", "las condiciones que no se ven no se pueden descartar mirando"],
-                ]},
                 "ex": [
                     ["El humo no siempre acompaña al fuego: un hierro al rojo no humea. Hace falta además leña húmeda. ¿Y si hubiera otra condición que nadie notó?", "el ejemplo indio de la *upādhi*, la condición oculta que arruina una regla"],
                 ],
@@ -225,28 +218,10 @@ WEEK = {
                           "Convertir un rito en un protocolo puede traicionarlo; y verificar la libertad de alguien que depende de su familia es más fácil de decir que de hacer."),
                ],
                "El caso legal existió: en agosto de 2015 el tribunal de Rajasthan declaró ilegal la práctica, y tres semanas después la Corte Suprema de la India suspendió ese fallo. Ahora cambiá un dato: la mujer tiene 50 años y está sana. ¿Tu respuesta se mantiene? Si cambia, encontraste la condición oculta de tu regla."),
-        dilema("Tu abuela, muy creyente, se está muriendo y te pide que le prometas que le vas a hacer decir una misa cada mes. Vos sos materialista: pensás que cuando muera no va a quedar nadie que se entere. La misa cuesta poco. Nadie más sabe del pedido.",
-               "¿Prometés? Y si prometés, ¿cumplís?",
-               [
-                   opcion("Prometer y cumplir.",
-                          "un lector de la ahimsa jaina, y también Kant por otra razón (semana 64)",
-                          "La promesa se la hacés a una persona que hoy está viva y te mira; romperla después convierte en mentira algo que ella recibió de verdad.",
-                          "Estás pagando un rito en el que no creés: si todos hicieran lo mismo, los curas del cārvāka vivirían para siempre de eso."),
-                   opcion("Prometer y no cumplir.",
-                          "un hedonista estricto, el cārvāka de la caricatura",
-                          "El único bien en juego es que ella muera tranquila. Eso ya se logró. A los muertos no se les debe nada, porque no hay nadie a quien deberle.",
-                          "Entonces tus promesas valen mientras el otro pueda controlarte, y los vivos que lo sepan dejarán de creerte."),
-                   opcion("Decirle la verdad con cuidado y ofrecerle otra cosa: ir a su iglesia el día de su cumpleaños, contarles de ella a tus hijos.",
-                          "Haribhadra: el discurso razonable, dicho sin herir",
-                          "La tratás como alguien capaz de escuchar una diferencia, y le prometés algo que podés sostener entero.",
-                          "En la última conversación, tu coherencia quizás le importa menos a ella que a vos."),
-               ],
-               "Supongamos que cumplís durante diez años y un día te das cuenta de que esa misa mensual te hace bien. ¿Era falso lo que pensabas, o era falso que el rito solo le sirviera a quien lo cobra?"),
     ],
     "vocab": [
         ["Cārvāka (Lokāyata)", "la escuela materialista de la India: solo existen los cuatro elementos, el alma es el cuerpo con conciencia y la percepción es la única prueba segura", "«El alma es el cuerpo mismo, caracterizado por la conciencia» (Madhava, *Sarvadarśanasaṃgraha* 1).", "«Materialista» no quiere decir acá codicioso; y el retrato del vividor endeudado viene de sus rivales."],
         ["aniquilacionismo (ucchedavāda)", "nombre budista para la doctrina de que la persona se destruye por completo al morir", "Ajita Kesakambali en *Dīgha Nikāya* 2.", "Buda también niega un yo eterno, pero rechaza el aniquilacionismo: la corriente de causas sigue (semana 125)."],
-        ["fuerza embriagante (argumento de la)", "la comparación cārvāka: la conciencia surge de los elementos combinados como el poder de emborrachar surge de la fermentación", "Los granos solos no emborrachan a nadie; la bebida sí.", "No dice que cada elemento tenga un poco de conciencia: eso sería panpsiquismo."],
         ["upādhi (condición oculta)", "en la lógica india, el factor adicional del que depende una conexión que parecía universal", "Hay fuego sin humo; con leña húmeda, hay humo: la leña húmeda es la *upādhi*.", "En el Vedanta la misma palabra nombra otra cosa: el límite aparente que hace ver muchos donde hay uno (semana 127)."],
         ["svabhāva (naturalismo cārvāka)", "la explicación de la variedad del mundo por la naturaleza de cada cosa, sin karma ni creador", "«¿Quién hizo esta variedad? Está en la naturaleza de cada cosa».", "No es el *svabhāva* o ser propio que niega Nagarjuna (semana 114), que es existencia independiente."],
         ["Tattvopaplavasiṃha", "«El león que devora los principios», la obra de Jayarashi que refuta todas las definiciones de los medios de conocimiento", "El único manuscrito apareció en 1926 y se publicó en 1940.", "Tiene un aire cārvāka, pero ataca también la percepción y los elementos: si su autor era cārvāka se discute."],
@@ -281,7 +256,6 @@ WEEK = {
         leer("Umasvati", "Tattvārtha-sūtra", "Los capítulos V (qué hay) y VII (los votos). Son aforismos de una línea, así que buscá una edición con comentario: sin él se entienden a medias."),
         leer("Colección budista antigua", "Udāna 6.4 y Dīgha Nikāya 2", "El cuento del elefante en su versión más vieja y el catálogo de los seis maestros, con el discurso de Ajita. Están completos y gratis en SuttaCentral."),
         leer("Ramkrishna Bhattacharya", "Studies on the Cārvāka/Lokāyata (2009, en inglés)", "Los capítulos sobre los fragmentos y sobre el verso del *ghee*: una lección de cómo se reconstruye una escuela que perdió todos sus libros."),
-        leer("Jayarashi", "Tattvopaplavasiṃha", "La introducción y la crítica a la definición de percepción de Nyaya, en la traducción inglesa y con el estudio de Eli Franco (*Perception, Knowledge and Disbelief*, 1987). Es difícil: alcanza con seguir un solo argumento hasta el final."),
     ],
     "pensadores": [
         pensador("Ajita Kesakambali", -550, -480, "Valle del Ganges", "India", "Estamos hechos de cuatro elementos y al morir cada uno vuelve a lo suyo. Fechas aproximadas: contemporáneo de Buda."),

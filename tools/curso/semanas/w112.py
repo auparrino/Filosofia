@@ -409,6 +409,7 @@ WEEK = {
          "Si el ser argentino es una tarea, como dice Astrada, ¿qué lo distingue de un programa político?",
          "¿Qué diría Kusch de este gaucho: está más del lado del ser o del estar?",
          "¿Un pueblo necesita un mito común? ¿Qué le pasa a uno que no tiene ninguno?"],
+        traduccion="original",
     ),
     "dilemas": [
         dilema(

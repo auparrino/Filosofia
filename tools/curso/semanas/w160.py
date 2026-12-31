@@ -73,7 +73,7 @@ WEEK = {
             },
             {
                 "h": "La Comisión de la Verdad y los que dijeron que no",
-                "r": "La Comisión que presidió Desmond **Tutu** (1931-2021) daba amnistía a quien confesara toda la verdad de un crimen político. Hubo unas siete mil solicitudes y se concedieron menos de novecientas. Escenas de perdón dieron la vuelta al mundo. Otras familias, las de **Steve Biko**, Griffiths Mxenge y Fabian Ribeiro, asesinados por la policía, fueron a la Corte Constitucional en 1996: el Estado no tenía derecho a perdonar en nombre de ellas. La Corte reconoció que la amnistía les quitaba algo grave y la convalidó, porque sin ella, dijo, quizás no habría habido transición. Los amnistiados dejaron de responder ante la justicia, civil y penal.",
+                "r": "La Comisión que presidió Desmond **Tutu** (1931-2021) daba amnistía a quien confesara toda la verdad de un crimen político. Hubo unas siete mil solicitudes y se concedieron menos de novecientas. Escenas de perdón dieron la vuelta al mundo. Otras familias, las de **Steve Biko**, Griffiths Mxenge y Fabian Ribeiro, asesinados por agentes del régimen, fueron a la Corte Constitucional en 1996: el Estado no tenía derecho a perdonar en nombre de ellas. La Corte reconoció que la amnistía les quitaba algo grave y la convalidó, porque sin ella, dijo, quizás no habría habido transición. Los amnistiados dejaron de responder ante la justicia, civil y penal.",
                 "table": {"head": ["La crítica", "Lo que señala"], "rows": [
                     ["las familias", "la reconciliación se la pidieron a las víctimas; a los beneficiarios del sistema, casi nada"],
                     ["Mahmood Mamdani", "la Comisión buscó torturadores y torturados, y dejó afuera al apartheid mismo: los pases, los desalojos, la tierra"],
@@ -250,8 +250,8 @@ WEEK = {
         pensador("Emmanuel Chukwudi Eze", 1963, 2007, "Nigeria y Estados Unidos", "África", "La democracia es un acuerdo sobre cómo estar en desacuerdo."),
         pensador("Desmond Tutu", 1931, 2021, "Sudáfrica", "África", "Mi humanidad está atada a la tuya: también a la de quien me hizo daño."),
         pensador("Ifeanyi Menkiti", 1940, 2019, "Nigeria y Estados Unidos", "África", "Persona se llega a ser, y es la comunidad la que lo reconoce."),
-        pensador("Thaddeus Metz", 1971, None, "Estados Unidos y Sudáfrica", "África", "Es correcto lo que honra nuestra capacidad de vivir en comunión. Año de nacimiento sin confirmar."),
+        pensador("Thaddeus Metz", 1968, None, "Estados Unidos y Sudáfrica", "África", "Es correcto lo que honra nuestra capacidad de vivir en comunión."),
         pensador("John Mbiti", 1931, 2019, "Kenia", "África", "Soy porque somos; y los que recordamos por su nombre todavía son de los nuestros."),
-        pensador("Yvonne Mokgoro", 1950, 2024, "Sudáfrica", "África", "Llevó el ubuntu a una sentencia: ningún Estado puede matar para enseñar que matar está mal."),
+        pensador("Yvonne Mokgoro", 1950, 2024, "Sudáfrica", "África", "Llevó el ubuntu a la sentencia que abolió la pena de muerte en Sudáfrica: humanidad, respeto y compasión como razones de derecho."),
     ],
 }

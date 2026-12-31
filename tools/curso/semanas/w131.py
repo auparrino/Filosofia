@@ -203,7 +203,7 @@ WEEK = {
                    opcion("Lo denunciás.",
                           "el hombre recto del gobernador de She; también Mozi, con su medida igual para todos (semana 132)",
                           "Si el que manejaba fuera un desconocido, exigirías que apareciera. Que sea tu papá cambia lo que sentís, no lo que le hizo al otro.",
-                          "La propia ley argentina prohíbe denunciar a un padre por un delito contra un tercero: por algo será. Y hubo regímenes que alentaron a los hijos a delatar en casa."),
+                          "La propia ley argentina prohíbe denunciar a un padre por un delito contra un tercero: le reconoce un peso a ese lazo. Y hubo regímenes que alentaron a los hijos a delatar en casa."),
                    opcion("Te hacés cargo: buscás al ciclista, pagás y te bancás las consecuencias con él.",
                           "el rey Shun de *Mencio* 7A35, que deja el trono y se lleva al padre",
                           "Ni traiciona al padre ni usa su posición para salvarlo: asume el costo del lazo.",

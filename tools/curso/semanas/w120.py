@@ -111,7 +111,7 @@ WEEK = {
             },
             {
                 "h": "¿Kant en sánscrito? ¿Un estoico en un carro?",
-                "r": "La comparación tienta. Como Kant (semana 64), Krishna dice que el valor de un acto no depende de lo que se consigue. Como los estoicos (semana 22), separa lo que depende de uno de lo que no. El arquero estoico hace todo por dar en el blanco, y que la flecha llegue ya no es asunto suyo: la imagen parece escrita para Arjuna. Pero el parecido se corta. Kant pregunta si la máxima vale para cualquier ser racional; en la *Gita*, «es mejor el propio deber mal hecho que el ajeno bien hecho» (III 35), y el propio deber depende de haber nacido guerrero.",
+                "r": "La comparación tienta. Como Kant (semana 64), Krishna dice que el valor de un acto no depende de lo que se consigue. Como los estoicos (semana 22), separa lo que depende de uno de lo que no. El arquero estoico (Cicerón, *De los fines* III 22) hace todo por dar en el blanco, y que la flecha llegue ya no es asunto suyo: la imagen parece escrita para Arjuna. Pero el parecido se corta. Kant pregunta si la máxima vale para cualquier ser racional; en la *Gita*, «es mejor el propio deber mal hecho que el ajeno bien hecho» (III 35), y el propio deber depende de haber nacido guerrero.",
                 "table": {"head": ["", "La Gita", "Kant", "Los estoicos"], "rows": [
                     ["por qué no mirar el resultado", "porque el apego ata a quien actúa", "porque solo la buena voluntad vale sin condiciones", "porque el resultado no depende de uno"],
                     ["qué es mi deber", "lo que corresponde a mi lugar", "lo que todos podrían querer como ley", "lo que pide mi papel en la ciudad del mundo"],

@@ -244,8 +244,8 @@ WEEK = {
     "literatura": [
         obra("Sara Gallardo", "Eisejuaz", 1971, "novela",
              "Un wichí de Salta, trabajador de aserradero y elegido por un dios que le habla, cuenta su historia en un castellano torcido e inolvidable. Una voz ch'ixi veinte años antes de que existiera el concepto.", arg=True),
-        obra("Juan José Saer", "El entenado", 1983, "novela",
-             "Un grumete español pasa diez años con los indios que se comieron a sus compañeros y dedica la vejez a preguntarse qué hacía él ahí. El lugar de enunciación convertido en novela.", arg=True),
+        obra("Libertad Demitrópulos", "Río de las congojas", 1981, "novela",
+             "La fundación de Santa Fe, en el siglo XVI, contada por los mestizos que la hicieron y que los libros no nombran, con María Muratore al frente. Cambia quién habla y cambia la historia.", arg=True),
         obra("Gamaliel Churata", "El pez de oro", 1957, "poema",
              "Libro inclasificable del altiplano peruano y boliviano, en castellano mezclado con quechua y aymara. Rivera Cusicanqui lo cita: para ella, ahí hay «una lengua con patria». Difícil; se lee de a páginas."),
         obra("Jean Rhys", "Ancho mar de los Sargazos", 1966, "novela",

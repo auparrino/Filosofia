@@ -7,7 +7,7 @@ WEEK = {
     "title": "Escribir filosofía",
     "level": "Nivel 18",
     "rama": ["método", "estética"],
-    "focus": "Escribir es la manera más exigente de pensar: el papel no asiente con la cabeza. Esta semana muestra el trabajo completo, de la idea suelta a la última corrección, con un ensayo corto escrito para la ocasión y comentado párrafo por párrafo: por qué cada uno está ahí, qué hace y qué se tachó.",
+    "focus": "Escribir es la manera más exigente de pensar: el papel no asiente con la cabeza. Esta semana muestra el trabajo completo, de la idea suelta a la última corrección, con un ensayo corto escrito para la ocasión, sobre una anécdota inventada, y comentado párrafo por párrafo: por qué cada uno está ahí, qué hace y qué se tachó.",
     "tema": "Tesis y no tema, el plan, un ensayo entero comentado, la objeción, el estilo, los géneros, citar, la IA, el cuaderno",
     "keys": [
         "Un **tema** es aquello de lo que se habla; una **tesis** es lo que se sostiene. Si nadie podría estar en desacuerdo, todavía no hay tesis.",
@@ -19,7 +19,7 @@ WEEK = {
         "Revisar es leerse con los ojos de un **lector enemigo**: inteligente, apurado y con ganas de tener razón.",
     ],
     "lesson": {
-        "intro": "Un pensamiento que no se escribió suele estar menos terminado de lo que parece. En la cabeza, las transiciones se hacen solas; en la página hay que ponerlas, y a veces no existen. Por eso casi todos los filósofos que leíste escribieron para averiguar qué pensaban, y no para comunicar lo que ya sabían. Esta semana no te pide que escribas. Te deja mirar cómo se hace, desde el primer renglón del plan hasta las frases tachadas. El ensayo de la segunda parte trata de algo menor, un pésame, y es a propósito: la filosofía no necesita un tema enorme, necesita un problema que a uno no lo deje en paz.",
+        "intro": "Un pensamiento que no se escribió suele estar menos terminado de lo que parece. En la cabeza, las transiciones se hacen solas; en la página hay que ponerlas, y a veces no existen. Por eso casi todos los filósofos que leíste escribieron para averiguar qué pensaban, y no para comunicar lo que ya sabían. Esta semana no te pide que escribas. Te deja mirar cómo se hace, desde el primer renglón del plan hasta las frases tachadas. El ensayo de la segunda parte lo escribimos para esta semana, y la historia que cuenta (la tía Elsa, el compañero de trabajo) es inventada. Trata de algo menor, un pésame, y es a propósito: la filosofía no necesita un tema enorme, necesita un problema que a uno no lo deje en paz.",
         "parts": [
             {"h": "Antes de la primera frase", "blocks": [0, 1, 2, 3]},
             {"h": "Un ensayo entero: «El pésame que no escribiste»", "blocks": [4, 5, 6, 7]},
@@ -38,7 +38,7 @@ WEEK = {
             },
             {
                 "h": "El plan, en seis renglones",
-                "r": "El plan no es un índice («1. Introducción, 2. Desarrollo»): es el **argumento** contado en oraciones completas. Si no se puede escribir en seis renglones, el problema no es de redacción. Escribirlo así tiene una ventaja: cada renglón se puede atacar antes de haberle dedicado una tarde. El que sigue es el plan real del ensayo que vas a leer; el renglón 4 es el que lo obligó a cambiar, porque la primera versión decía «las palabras prestadas no valen», y era falso.",
+                "r": "El plan no es un índice («1. Introducción, 2. Desarrollo»): es el **argumento** contado en oraciones completas. Si no se puede escribir en seis renglones, el problema no es de redacción. Escribirlo así tiene una ventaja: cada renglón se puede atacar antes de haberle dedicado una tarde. El que sigue es el plan del ensayo que vas a leer; el renglón 4 es el que lo obligó a cambiar, porque la primera versión decía «las palabras prestadas no valen», y era falso.",
                 "ex": [
                     ["1. Un pésame no informa ni consuela: hace presente al que lo da.", "aclarar el concepto (semana 228)"],
                     ["2. Un texto detallado se lee como huella de que alguien se detuvo en uno.", "la premisa que hace todo el trabajo"],
@@ -69,7 +69,7 @@ WEEK = {
             },
             {
                 "h": "El ensayo: del caso a la tesis",
-                "r": "Acá empieza. A la derecha de cada párrafo va el comentario: qué trabajo hace y qué decisión se tomó. Conviene leer primero los ocho párrafos salteando los comentarios, y volver.",
+                "r": "Acá empieza. El que dice «yo» es un personaje: ni la tía ni el mensaje existieron. A la derecha de cada párrafo va el comentario: qué trabajo hace y qué decisión se tomó. Conviene leer primero los ocho párrafos salteando los comentarios, y volver.",
                 "ex": [
                     ["Cuando murió mi tía Elsa recibí cuarenta mensajes. Uno era hermoso. Hablaba de las manos de los que nos enseñaron a leer y de la luz que queda en las casas. Lo leí dos veces y le contesté al que me lo había mandado, un compañero de trabajo, que me había hecho llorar. «Qué bueno», me puso. «Lo hice con la IA, yo para estas cosas soy un desastre.» Desde entonces quiero saber qué me pasó, porque algo se cayó y no estoy seguro de tener derecho a quejarme.",
                      "§ 1. El caso. Un hecho, con un detalle que después va a hacer falta (las manos, la luz). La última oración convierte la anécdota en problema: no pregunta si la IA es buena o mala, pregunta si *mi queja* es justa. Es una pregunta chica que se puede contestar."],
@@ -177,7 +177,7 @@ WEEK = {
             tramo_l("[Schopenhauer, §§ 272-273] Ante todo, hay dos clases de escritores: los que escriben por el asunto y los que escriben por escribir. Los primeros tuvieron pensamientos o hicieron experiencias que les parecen dignos de comunicarse; los otros necesitan dinero, y por eso escriben, por dinero. Piensan para escribir. Se los reconoce en que estiran sus pensamientos todo lo posible, y en que desarrollan pensamientos verdaderos a medias, torcidos, forzados y vacilantes. […] Apenas uno lo nota, tiene que tirar el libro, porque el tiempo es precioso. […]\nTambién se puede decir que hay tres clases de autores. Primero, los que escriben sin pensar. Escriben de memoria, con recuerdos, o incluso directamente de libros ajenos. Esta clase es la más numerosa. Segundo, los que piensan mientras escriben. Piensan para escribir. Son muy frecuentes. Tercero, los que pensaron antes de ponerse a escribir. Escriben solo porque pensaron. Son raros. […] Pero incluso entre los pocos que piensan de verdad y de antemano, son poquísimos los que piensan sobre *las cosas mismas*: los demás piensan solo sobre *libros*, sobre lo que otros dijeron.",
                     [["por el asunto", "en alemán, *der Sache wegen*: por la cosa misma"], ["sobre libros", "un peligro para quien pasó 231 semanas leyendo: la filosofía sobre la filosofía"]]),
             tramo_l("[Schopenhauer, §§ 282-283] El estilo es la fisonomía del espíritu. Es más difícil que engañe que la del cuerpo. Imitar un estilo ajeno es llevar una máscara. Por linda que sea, pronto se vuelve insípida e insoportable, por lo que tiene de muerto; hasta la cara viva más fea es mejor. […] No hay nada más fácil que escribir de manera que nadie entienda; y nada más difícil, al contrario, que expresar pensamientos importantes de manera que todos los tengan que entender. […] El estilo recibe la belleza del pensamiento; en cambio, en los que simulan pensar, los pensamientos tienen que volverse bellos por el estilo. El estilo no es más que la silueta del pensamiento: escribir de modo oscuro o malo quiere decir pensar de modo turbio o confuso.\nPor eso la primera regla del buen estilo, que casi alcanza por sí sola, es *que uno tenga algo que decir*. ¡Con eso se llega lejos! […] A los escritores alemanes les vendría bien comprender que, si bien hay que pensar en lo posible como un gran espíritu, hay que hablar la misma lengua que cualquiera. Que se usen palabras corrientes y se digan cosas poco corrientes; ellos lo hacen al revés.",
-                    [["fisonomía", "los rasgos de la cara en los que se creía leer el carácter"], ["los que simulan pensar", "*Scheindenker*: el blanco es Hegel y su escuela; la acusación era injusta en parte, y Schopenhauer nunca la moderó"], ["silueta", "*Schattenriss*: el perfil recortado en papel negro, un retrato barato de la época"]]),
+                    [["fisonomía", "los rasgos de la cara en los que se creía leer el carácter"], ["los que simulan pensar", "*Scheindenker*: los filósofos alemanes desde Fichte, y Hegel más que ninguno; la acusación era injusta en parte, y Schopenhauer nunca la moderó"], ["silueta", "*Schattenriss*: el perfil recortado en papel negro, un retrato barato de la época"]]),
         ],
         mapa("Escribir bien es tener algo que decir y decirlo de manera que se vea quién lo piensa y hasta dónde llega.",
              [
@@ -210,7 +210,7 @@ WEEK = {
                           "Treinta alumnos, un sueldo, ningún horario para treinta conversaciones."),
                ],
                "El profesor usa la misma herramienta para corregir los ensayos, y no lo avisó. ¿Cambia lo que le debe a la estudiante?"),
-        dilema("El ensayo sobre el pésame está por salir en una revista. El autor contó un mensaje privado y se reservó el nombre, pero en la oficina todos van a saber quién es el compañero. Si le pregunta, puede ser que él diga que no, y el ensayo sin la anécdota no se sostiene.",
+        dilema("El ensayo sobre el pésame está por salir en una revista. Supongamos, ahora, que la historia fuera real. El autor contó un mensaje privado y se reservó el nombre, pero en la oficina todos van a saber quién es el compañero. Si le pregunta, puede ser que él diga que no, y el ensayo sin la anécdota no se sostiene.",
                "¿Lo publica sin avisarle?",
                [
                    opcion("Le avisa, y si él dice que no, no lo publica.",
@@ -226,7 +226,7 @@ WEEK = {
                           "El que recibe un mensaje también es dueño de lo que le pasó al leerlo. Y nadie queda mal: el ensayo termina en su casa, lavando los platos.",
                           "Montaigne escribía sobre Montaigne. El compañero no pidió ser personaje."),
                ],
-               "¿Y si el ensayo que acabás de leer no contara un hecho real, y lo hubiéramos inventado para mostrar cómo se escribe? Es lo que pasó. ¿Tendríamos que haberlo avisado antes?"),
+               "El ensayo que leíste es inventado, y lo avisamos antes de empezar. Si nos hubiéramos callado hasta ahora, ¿el argumento valdría menos, o te habríamos dado una señal falsa, como la del pésame?"),
     ],
     "vocab": [
         ["tesis (de un ensayo)", "la oración que el texto sostiene y que una persona sensata podría negar", "Un pésame hecho por una máquina falla solo si se hace pasar por atención.", "No es el tema, que se puede nombrar sin afirmar nada; ni la tesis universitaria, que es un trabajo largo."],
@@ -246,7 +246,7 @@ WEEK = {
         obra("Virginia Woolf", "Un cuarto propio", 1929, "ensayo literario",
              "Una tesis en la primera página (hace falta dinero y un cuarto con llave), una hermana de Shakespeare inventada para probarla y una prosa que piensa mientras camina. El mejor manual de ensayo es este ensayo.", dp=True),
         obra("Rodolfo Walsh", "Carta abierta de un escritor a la Junta Militar", 1977, "testimonio",
-             "Datos, orden y una frase final sin adornos, enviada un día antes de que lo mataran. Muestra que la claridad puede ser una forma de coraje.", arg=True),
+             "Está fechada un día antes de que lo mataran. Datos, orden y una frase final sin adornos: muestra que la claridad puede ser una forma de coraje.", arg=True),
         obra("Jorge Luis Borges", "Borges y yo", 1960, "cuento",
              "Una página sobre el que vive y el que firma. «No sé cuál de los dos escribe esta página»: la primera persona, puesta en duda por alguien que la usaba muy bien.", arg=True),
         obra("Clarice Lispector", "La hora de la estrella", 1977, "novela",

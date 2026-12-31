@@ -22,9 +22,9 @@ WEEK = {
     "lesson": {
         "intro": "La semana pasada el Abhidharma dejó el mundo reducido a sucesos mentales y materiales que duran un instante. El paso siguiente lo dio alguien que venía de ahí adentro: ¿por qué seguir contando los materiales? Esta semana es la más técnica de la estación. Vale la pena, porque los problemas son los que ya conocés de Berkeley, Hume y Frege, encarados por gente que no los leyó y que a veces llegó más lejos.",
         "parts": [
-            {"title": "Solo representación: Asanga y Vasubandhu", "blocks": [0, 1, 2, 3, 4]},
-            {"title": "Percibir, inferir, nombrar: Dignaga", "blocks": [5, 6, 7]},
-            {"title": "Lo que no engaña: Dharmakirti", "blocks": [8, 9, 10]},
+            {"h": "Solo representación: Asanga y Vasubandhu", "blocks": [0, 1, 2, 3, 4]},
+            {"h": "Percibir, inferir, nombrar: Dignaga", "blocks": [5, 6, 7]},
+            {"h": "Lo que no engaña: Dharmakirti", "blocks": [8, 9, 10]},
         ],
         "blocks": [
             {

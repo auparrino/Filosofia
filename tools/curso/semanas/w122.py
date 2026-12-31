@@ -164,7 +164,7 @@ WEEK = {
                 "r": "El último miembro tiene grados. Al principio la mente se absorbe *en* algo; después queda sin apoyo, y solo restan las huellas (*saṃskāra*) de lo vivido, hasta que también se gastan. La meta es ***kaivalya***, el aislamiento del que mira. En el camino, dice el libro III, aparecen **poderes**: entender a los animales, hacerse liviano, conocer vidas pasadas. Patanjali los lista con seriedad y después avisa que son obstáculos para la absorción, y que si los dioses te invitan a disfrutar no hay que sonreír demasiado. También hay un **Señor** (*Īśvara*): un espíritu que nunca estuvo atado, maestro de los antiguos, y en el que conviene apoyarse.",
                 "ex": [
                     ["«Son estorbos para la absorción; cuando la mente vuelve afuera, son logros.»", "Patanjali, *Yoga-sutra* III 37, sobre los poderes, en traducción nuestra"],
-                    ["Alegrarse con el que es feliz, compadecer al que sufre, celebrar al que hace el bien y no engancharse con el que hace el mal: así se aclara la mente.", "*Yoga-sutra* I 33, en resumen; las cuatro actitudes vienen también del budismo (semana 125)"],
+                    ["Alegrarse con el que es feliz, compadecer al que sufre, celebrar al que hace el bien y no engancharse con el que hace el mal: así se aclara la mente.", "*Yoga-sutra* I 33, en resumen; las cuatro actitudes aparecen también en los textos budistas"],
                 ],
                 "warn": "El Señor de Patanjali no crea el mundo, no castiga ni salva: es un modelo y un punto de apoyo. Compará con el organizador de átomos de Udayana (semana 121). Las dos escuelas dicen *Īśvara* y hablan de cosas distintas.",
             },

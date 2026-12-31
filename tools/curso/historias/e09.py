@@ -1,0 +1,79 @@
+# -*- coding: utf-8 -*-
+"""Historia de la estación 9: Hannah Arendt y el juicio a Eichmann."""
+
+HISTORIA = {
+    "id": "arendt",
+    "estacion": 9,
+    "titulo": "El hombre de la cabina de vidrio",
+    "bajada": "Hannah Arendt viajó a Jerusalén para ver de cerca a un monstruo y encontró a un hombre resfriado que hablaba en frases hechas. Contarlo le costó la mitad de sus amigos.",
+    "episodios": [
+        {
+            "t": "El colectivo de las seis y media",
+            "r": """El 11 de mayo de 1960, a las seis y media de la tarde, un hombre bajó del colectivo en San Fernando, en el norte del Gran Buenos Aires. Volvía del trabajo. En el documento decía Ricardo Klement, y los vecinos lo tenían por un alemán callado. Tres hombres lo agarraron y en menos de un minuto lo metieron en un auto.
+Le preguntaron quién era. «Soy Adolf Eichmann», contestó en alemán, y agregó que sabía que estaba en manos de israelíes. Había sido el encargado de organizar los trenes: quién subía, cuántos, desde qué ciudad y hacia qué campo de exterminio. Lo tuvieron ocho días atado a una cama, en una casa alquilada, y lo sacaron de Ezeiza en un avión de El Al. La Argentina protestó ante las Naciones Unidas. Israel anunció que lo iba a juzgar en Jerusalén.
+En Nueva York, una profesora de filosofía política leyó la noticia y reacomodó todo su año. Hannah Arendt era judía y alemana. En 1933 la había detenido la policía en Berlín; se fue sin papeles, pasó por un campo francés, cruzó por Portbou, llegó a los Estados Unidos en 1941. Fue apátrida dieciocho años. Había escrito un libro enorme sobre cómo se fabrica un régimen como el nazi, y en todo ese tiempo no había visto de cerca a ninguno de los que lo hicieron funcionar.
+Le ofreció a la revista *The New Yorker* cubrir el juicio. A una universidad donde tenía que dar una conferencia le pidió disculpas: ir era una obligación que tenía con su pasado. A una fundación que le había dado una beca le explicó que se había perdido los juicios de Núremberg, que nunca había visto a esa gente en carne y hueso, y que esta era probablemente su única oportunidad.
+Su maestro y amigo Karl Jaspers le escribió, preocupado, desde Suiza. Temía que el juicio saliera mal. Ella también tenía dudas, pero de otra clase.
+El 11 de abril de 1961 estaba en su asiento de la sala, un teatro recién construido. Un ujier gritó dos palabras en hebreo, tan fuerte que todos saltaron de las sillas: «*Beth Hamishpath!*». La casa de la justicia. Entraron los tres jueces. Y a un costado, dentro de una cabina de vidrio blindado, ya estaba sentado él.""",
+            "idea": "¿Para qué se juzga a alguien que mató a millones, si ninguna pena alcanza? Para Arendt, un juicio sirve para una sola cosa: establecer qué hizo esa persona. Otros esperaban que enseñara historia o que uniera a un país. Qué es la justicia de un tribunal se piensa en la semana 216; Arendt está en la 108.",
+        },
+        {
+            "t": "Un fantasma resfriado",
+            "r": """Lo que vio la descolocó. Era un hombre de estatura mediana, flaco, medio calvo, con anteojos, dientes mal puestos y un tic en la boca. Estaba resfriado y estornudaba detrás del vidrio. Estiraba el cuello hacia los jueces y no miró al público ni una vez. Ni siquiera es siniestro, escribió Arendt en una carta. Parecía un fantasma.
+Leyó miles de páginas con el interrogatorio policial. Eichmann había hablado semanas enteras, con ganas, frente a un capitán que era un judío alemán. Le contaba su vida como quien se queja en una oficina: que nunca lo ascendieron más allá de teniente coronel, que no fue culpa suya, que tuvo mala suerte. Se disculpó una vez con los jueces por su manera de hablar. «Mi único idioma es el de la administración.»
+Había momentos en que Arendt no sabía si reírse. Eichmann juró que toda su vida había obedecido a la moral de Kant. Un juez, indignado o curioso, le pidió que la explicara, y Eichmann recitó una versión aceptable del imperativo categórico. Después aclaró que, cuando le encargaron la Solución Final, supo que dejaba de vivir según Kant, y se consoló pensando que ya no era dueño de sus actos.
+Y estaba la historia de Storfer. Storfer era un dirigente judío de Viena que había trabajado con él. Cuando lo mandaron a Auschwitz, pidió ver a Eichmann, y Eichmann fue. Le explicó que no podía sacarlo, que las órdenes eran las órdenes. Le consiguió, eso sí, un trabajo liviano: barrer con una escoba los senderos de pedregullo, con permiso para sentarse en un banco. Se dieron la mano. «Tuvimos un encuentro normal, humano», contó ante la policía, y dijo que haberlo visto le había dado una gran alegría. Seis semanas después Storfer estaba muerto; parece que lo fusilaron.
+¿Era una mentira para defenderse?, se preguntaba Arendt. Lo raro es que sonaba como alguien que se la creía.
+Media docena de psiquiatras lo habían declarado normal. Uno habría dicho que más normal que él mismo después de examinarlo. El fiscal, mientras tanto, describía a un sádico, a un demonio. Arendt miraba la cabina y empezaba a pensar en algo peor.""",
+            "idea": "¿Se puede cumplir con el deber y hacer el mal? Eichmann citaba a Kant para decir que obedecía, y Kant pedía exactamente lo que él dejó de hacer: pensar por cuenta propia si esa regla podía valer para todos. El imperativo categórico está en la semana 64, y el deber de pensar por uno mismo, en la 58.",
+        },
+        {
+            "t": "Dos minutos",
+            "r": """El juicio avanzaba con testigos que contaban lo que habían sufrido. Muchos nunca habían visto a Eichmann. El fiscal, Gideon Hausner, les hacía una pregunta que a Arendt le parecía cruel: ¿por qué no se rebelaron? Y uno de los jueces hacía otra: ¿alguien los ayudó?
+Un día subió al estrado Abba Kovner, poeta y partisano. En medio de su relato nombró a un sargento del ejército alemán, Anton Schmidt. Schmidt estaba a cargo de una patrulla que juntaba soldados perdidos. Se cruzó con la resistencia judía, y durante cinco meses les consiguió documentos falsos y camiones militares. No lo hizo por plata. En marzo de 1942 lo descubrieron y lo ejecutaron.
+La sala quedó en silencio. Era, escribió Arendt, como si la gente hubiera decidido por su cuenta guardar los dos minutos de homenaje. Y en esos dos minutos, «como un estallido de luz en medio de una oscuridad impenetrable», a ella se le apareció una sola idea: qué distinto sería todo hoy, en esa sala, en Israel, en Alemania, en Europa, si se hubieran podido contar más historias como esa.
+Otra parte de la historia, en cambio, casi no se tocaba, y ella tomó nota. Los nazis habían armado consejos con los dirigentes de cada comunidad judía. Esos consejos hicieron las listas, juntaron el dinero, entregaron las llaves de las casas. Muchos creían que así ganaban tiempo o salvaban a algunos. Los historiadores lo sabían, y en Israel ya había habido un juicio escandaloso por ese tema. En el tribunal se pasó casi de largo.
+Arendt se fue a principios de mayo. Avisó que volvía en junio, a ver los primeros días de la declaración de Eichmann. El interrogatorio duro del fiscal, el que mostró a un acusado rápido y combativo, no lo presenció. Lo leyó en Nueva York, en las transcripciones que un amigo le mandaba desde Jerusalén. Sus críticos no se lo iban a perdonar.
+Con esas pilas de papel en el escritorio se puso a escribir. Le confesó más tarde a una amiga que lo había hecho en un raro estado de euforia. Le faltaba ver cómo terminaba.""",
+            "idea": "Un sargento cualquiera, sin plan y sin partido, dijo que no. Con eso alcanza para que nadie pueda decir que era imposible. Qué hace que alguien juzgue por su cuenta cuando todos alrededor obedecen es la pregunta de Arendt en la semana 108, y la responsabilidad ante la cara del otro, la de Levinas en la 153.",
+        },
+        {
+            "t": "Las últimas palabras",
+            "r": """En diciembre de 1961 el tribunal lo encontró culpable y lo condenó a muerte. Apeló y perdió. El 31 de mayo de 1962, poco antes de la medianoche, lo fueron a buscar a la celda.
+Arendt reconstruyó la escena con los informes. Eichmann había pedido una botella de vino tinto y se había tomado la mitad. Rechazó al pastor que quería leerle la Biblia: le quedaban dos horas y no tenía tiempo que perder. Caminó derecho los cincuenta metros. Cuando le ofrecieron la capucha dijo que no la necesitaba. Aclaró que no era cristiano y que no creía en otra vida. Y enseguida anunció: «Dentro de poco, señores, *nos volveremos a ver todos*. Ese es el destino de todos los hombres. Viva Alemania, viva Argentina, viva Austria. No las voy a olvidar».
+No las iba a olvidar. Arendt se detuvo en eso. Frente a su propia muerte, el hombre había echado mano de las frases que se dicen en los velorios, y no se dio cuenta de que el velorio era el suyo. Quemaron el cuerpo y tiraron las cenizas al Mediterráneo, fuera de las aguas de Israel.
+Ahí escribió ella las tres palabras que la iban a perseguir. Era como si en esos minutos Eichmann hubiera resumido la lección de toda aquella maldad: la lección de «la temible *banalidad del mal*, que desafía a las palabras y al pensamiento».
+No quería decir que el crimen fuera poca cosa. Ella estaba de acuerdo con la condena; hasta escribió, al final, el discurso que le habría gustado oír de los jueces. Vos quisiste decidir quién podía habitar la tierra y quién no, dice ahí, y entonces nadie puede querer compartir la tierra con vos. Lo que la asustaba era otra cosa: que un crimen de ese tamaño no tuviera detrás ninguna profundidad. Eichmann no era tonto. No pensaba, en el sentido de que era incapaz de ponerse en el lugar de otro. Y resulta que con eso alcanza.
+El primero de los cinco artículos salió en *The New Yorker* en febrero de 1963. Arendt se fue de vacaciones a Europa. Al poco tiempo le llegó un telegrama del director de la revista: en la ciudad no se hablaba de otra cosa.""",
+            "idea": "Agustín pensaba que el mal no es una cosa, que es una falta (semana 28). Arendt llega a algo parecido por otro camino: el mal puede ser extremo y no tener raíz, extenderse como un hongo sobre la superficie. ¿Es una explicación, o una manera de no ver el odio? La semana 108 trae las dos lecturas.",
+        },
+        {
+            "t": "La guerra civil",
+            "r": """Fue una guerra civil entre intelectuales, dijo después uno de los que pelearon. Había familias en Nueva York que no se podían sentar a comer sin discutir a Arendt.
+Le reprochaban tres cosas. Que su Eichmann fuera un burócrata sin odio. Que se burlara del fiscal y del Estado que lo juzgaba. Y sobre todo una frase sobre los consejos judíos: si el pueblo judío hubiera estado desorganizado y sin líderes, habría habido caos y miseria, pero los muertos no habrían llegado a ser entre cuatro millones y medio y seis millones. Eran unas doce páginas en más de trescientas. Muchos lectores, algunos de ellos sobrevivientes, sintieron que acusaba a los muertos.
+El *New York Times* le dio el libro para reseñar a Michael Musmanno, un juez que había sido testigo de la acusación en el mismo juicio, y Musmanno lo destrozó. Una liga judía mandó una circular a los rabinos para que hablaran contra ella en las fiestas. Un diario tituló que una judía que se odiaba a sí misma había escrito un libro a favor de Eichmann. En París, una revista preguntó si era nazi. Un viejo conocido, Siegfried Moses, viajó de Israel a Suiza para pedirle que no publicara el libro. Ella le dijo que no.
+Se había ganado algunas de las críticas. El tono era irónico donde otros esperaban duelo. Había llamado a Leo Baeck, un rabino venerado, el «Führer judío»; sacó la expresión en la edición siguiente. Pero también le atribuían cosas que no había escrito: que Eichmann era inocente, que el juicio era ilegal, que las víctimas tenían la culpa por no resistir. Eso último lo insinuaba el fiscal, y a ella la había indignado.
+Lo que más le dolió pasó lejos de los diarios. Kurt Blumenfeld, un amigo de más de treinta años, casi un padre, se estaba muriendo en Jerusalén. Le habían contado el libro y estaba furioso. Arendt trató de arreglarlo. Blumenfeld murió en mayo de 1963 sin reconciliarse.
+En junio llegó otra carta de Jerusalén. La firmaba Gershom Scholem, el amigo al que ella le había escrito para contarle la muerte de Walter Benjamin. «Querida Hannah», empezaba.""",
+            "idea": "¿Se les puede pedir cuentas a los que decidieron bajo una amenaza que nosotros nunca conocimos? Scholem contestaba que él no había estado ahí y no se atrevía a juzgar. Arendt creía que sin juzgar no hay ni historia ni justicia. Cómo discutir algo así sin destruirse es el tema de la semana 232.",
+        },
+        {
+            "t": "Querida Hannah",
+            "r": """Scholem no discutía que el tema fuera real. Le reprochaba el corazón. En la tradición judía, le escribió, hay algo difícil de definir y muy concreto, *ahavat Israel*, el amor al pueblo judío. «En vos, querida Hannah, encuentro poco rastro de eso.» Y lo de la banalidad del mal le sonaba a eslogan.
+Ella le contestó el 24 de julio. Tenía razón, le dijo: no la movía ningún amor de esa clase. «Nunca en mi vida *amé* a ningún pueblo ni a ninguna colectividad»; ni al alemán, ni al francés, ni al norteamericano, ni a la clase obrera. Solo quería a sus amigos, y era la única clase de amor que conocía. A los judíos pertenecía, y eso no estaba en discusión. En cuanto al mal, había cambiado de idea: ya no lo creía radical. Es extremo, pero no tiene profundidad; por eso puede arrasar el mundo entero, como un hongo. Solo el bien es profundo.
+Las cartas se publicaron, y la amistad se terminó.
+¿Quién tenía razón sobre Eichmann? Con los años aparecieron papeles que Arendt no pudo ver completos. En 1957, en Buenos Aires, Eichmann se había juntado durante meses con un periodista holandés, Willem Sassen, y otros nazis, y habían grabado las charlas. Ahí no hay ningún empleado gris. Dice que, si hubieran matado a los más de diez millones de judíos que contaban las estadísticas, él estaría satisfecho. La filósofa alemana Bettina Stangneth estudió ese material y concluyó que en Jerusalén actuó: hizo de funcionario insignificante para salvarse, y Arendt le creyó.
+Muchos historiadores piensan hoy que se equivocó con el hombre. Otros responden que un fanático también puede ser alguien que no piensa, que habla con frases prestadas de su grupo, y que la pregunta de ella sigue en pie para los miles que ni siquiera odiaban y que igual anotaron los nombres.
+Arendt dijo en una entrevista, años más tarde, que no volvería a usar aquella expresión. No se retractó de lo demás. Se dedicó hasta su muerte, en 1975, a averiguar qué relación hay entre pensar y no hacer el mal. En la máquina de escribir quedó una hoja con el título de la última parte: *El juicio*. Abajo, dos epígrafes. El resto estaba en blanco.""",
+            "idea": "¿Pensar nos protege de hacer el mal? Arendt sospechaba que sí: quien conversa consigo mismo no querrá convivir con un asesino. La idea viene de Sócrates (semana 8) y ella la desarrolla en la semana 108. En contra está el caso de su maestro Heidegger, que pensaba mucho y apoyó a los nazis (semana 84).",
+        },
+    ],
+    "fuentes": [
+        "Hannah Arendt, Eichmann en Jerusalén. Un informe sobre la banalidad del mal (1963; edición ampliada, 1965).",
+        "Amos Elon, «The Excommunication of Hannah Arendt», introducción a la edición Penguin de 2006.",
+        "«Eichmann in Jerusalem: An Exchange of Letters between Gershom Scholem and Hannah Arendt», Encounter, enero de 1964.",
+        "Elisabeth Young-Bruehl, Hannah Arendt: For Love of the World (Yale University Press, 1982).",
+        "David Cesarani, Becoming Eichmann (2006), sobre lo que Arendt vio y no vio del juicio.",
+        "Bettina Stangneth, Eichmann vor Jerusalem (2011), sobre las grabaciones de Sassen en Buenos Aires.",
+    ],
+}

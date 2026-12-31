@@ -22,9 +22,9 @@ WEEK = {
     "lesson": {
         "intro": "La semana 5 te dejó las cuatro nobles verdades, el no-yo y el carro de Nagasena. Con eso se puede contar el budismo en una sobremesa. Lo que sigue es lo que pasa cuando alguien se lo toma en serio y empieza a preguntar: si no hay yo, ¿quién recuerda?, ¿quién renace?, ¿a quién le pago lo que le debo? Las respuestas ocuparon a escuelas enteras, que se leyeron y se refutaron durante más de mil años.",
         "parts": [
-            {"title": "El fuego y la flecha: los discursos", "blocks": [0, 1, 2, 3]},
-            {"title": "Cómo se arma y se desarma una vida", "blocks": [4, 5, 6]},
-            {"title": "Analizar hasta el fondo: las escuelas", "blocks": [7, 8, 9, 10, 11]},
+            {"h": "El fuego y la flecha: los discursos", "blocks": [0, 1, 2, 3]},
+            {"h": "Cómo se arma y se desarma una vida", "blocks": [4, 5, 6]},
+            {"h": "Analizar hasta el fondo: las escuelas", "blocks": [7, 8, 9, 10, 11]},
         ],
         "blocks": [
             {
@@ -53,12 +53,6 @@ WEEK = {
             {
                 "h": "Lo que Buda no contestó",
                 "r": "Hay **diez preguntas** que en los discursos quedan apartadas: si el mundo es eterno o no, si es finito o infinito, si el alma y el cuerpo son lo mismo o dos cosas, y si el liberado existe, no existe, las dos cosas o ninguna después de morir. ¿Por qué el silencio? Los intérpretes dieron tres respuestas. La **práctica**: contestarlas no cura (es la del texto de la semana). La **lógica**: la pregunta trae un supuesto falso, como la del fuego y el este, y cualquier respuesta lo confirma. Y la **pedagógica**: una respuesta verdadera puede hacer daño a quien no está listo.",
-                "table": {"head": ["El silencio de Buda se explica porque…", "Dónde se apoya"], "rows": [
-                    ["no sirve para dejar de sufrir", "la flecha, *Majjhima Nikāya* 63"],
-                    ["la pregunta está mal hecha", "el fuego, *Majjhima Nikāya* 72"],
-                    ["la respuesta confundiría a esa persona", "Vacchagotta y Ananda, *Saṃyutta Nikāya* 44.10"],
-                    ["no lo sabía", "ningún discurso lo dice; Malunkyaputta lo sugiere"],
-                ]},
                 "ex": [
                     ["Vacchagotta pregunta si hay un yo. Buda calla. Pregunta si no hay un yo. Buda calla. Después le explica a Ananda: un sí le daba la razón a los que creen en un alma eterna; un no lo habría dejado pensando que perdió un yo que antes tenía.", "*Saṃyutta Nikāya* 44.10, en resumen"],
                 ],
@@ -98,7 +92,7 @@ WEEK = {
             },
             {
                 "h": "Vajira, Soma, Dhammadinna: maestras",
-                "r": "En los *Discursos agrupados* hay una serie de diez monjas a las que **Mara**, la tentación en persona, trata de asustar mientras meditan. A **Soma** le dice que lo que los sabios alcanzan con esfuerzo no lo alcanza una mujer, con su «saber de dos dedos» (el que alcanza para medir el arroz). A **Vajira** le pregunta quién hizo a este ser. Las dos lo desarman con doctrina. Y la imagen del carro, que en la semana 5 aparecía en boca de Nagasena frente al rey Milinda, es de Vajira: Nagasena la cita. En otro discurso (*Majjhima Nikāya* 44), la monja **Dhammadinna** le contesta preguntas dificilísimas a su exmarido, y Buda dice que él habría contestado igual.",
+                "r": "En los *Discursos agrupados* hay una serie de diez monjas a las que **Mara**, la tentación en persona, trata de asustar mientras meditan. A **Soma** le dice que lo que los sabios alcanzan con esfuerzo no lo alcanza una mujer, con su «saber de dos dedos» (el que alcanza para medir el arroz). A **Vajira** le pregunta quién hizo a este ser. Las dos lo desarman con doctrina. Y la imagen del carro, que en la semana 5 aparecía en boca de Nagasena frente al rey Milinda, es de Vajira: Nagasena la cita. En otro discurso (*Majjhima Nikāya* 44), la monja **Dhammadinna** le contesta preguntas dificilísimas a un laico (su exmarido, según el comentario tradicional), y Buda dice que él habría contestado igual.",
                 "ex": [
                     ["«¿Por qué suponés que hay “un ser”? Mara, ¿esa es tu teoría? Esto es un montón de formaciones; acá no se encuentra ningún ser. Como cuando se juntan las partes se usa la palabra “carro”, así, cuando están los agregados, se acuerda decir “un ser”.»", "Vajira, *Saṃyutta Nikāya* 5.10, traducción nuestra"],
                     ["«¿Qué importa ser mujer cuando la mente está bien reunida? Al que piense “soy mujer” o “soy varón” o “soy” cualquier cosa, a ese puede hablarle Mara.»", "Soma, *Saṃyutta Nikāya* 5.2, traducción nuestra abreviada"],
@@ -260,7 +254,6 @@ WEEK = {
         ["doce eslabones (nidāna)", "la aplicación del origen dependiente al sufrimiento, de la ignorancia a la vejez y la muerte", "*Saṃyutta Nikāya* 12.2.", "No es una cadena de causas como fichas de dominó: varios eslabones se condicionan entre sí."],
         ["karma como intención (cetanā)", "la tesis budista de que la acción que cuenta es la intención con que se hace", "«Es la intención lo que llamo karma» (*Aṅguttara Nikāya* 6.63).", "Se opone al karma como materia de los jainas (semana 124)."],
         ["satipaṭṭhāna", "la práctica de tener presentes el cuerpo, las sensaciones, la mente y los fenómenos", "*Majjhima Nikāya* 10; *sati* viene de «recordar».", "El mindfulness clínico tomó de acá una parte; la práctica original incluye juzgar qué conviene y qué no."],
-        ["Mara", "en los textos budistas, la personificación de la tentación, el miedo y la muerte", "Asusta a Vajira y a Soma en *Saṃyutta Nikāya* 5.", "No es Satanás: no es un ángel caído ni el origen del mal, y muchas veces funciona como imagen de la propia mente."],
         ["Abhidharma", "el análisis sistemático de la enseñanza en listas de factores y sus relaciones, desarrollado por cada escuela", "El *Abhidhamma* pali y el *Abhidharmakośa* de Vasubandhu.", "No es un comentario más: propone una ontología, y por eso Nagarjuna la discute."],
         ["dharma (como factor)", "en el Abhidharma, cada tipo de suceso básico, mental o físico, que no se puede analizar más", "82 en la escuela theravada, 75 en la sarvastivada.", "No es el dharma como deber (semana 120) ni como enseñanza de Buda, aunque es la misma palabra."],
         ["existencia convencional (saṃvṛti-sat)", "en Vasubandhu, la de lo que deja de concebirse cuando se lo rompe o se lo analiza", "El jarro, el agua, la persona (*Abhidharmakośa* VI 4).", "Las dos verdades de Nagarjuna (semana 114) usan el mismo par, pero para él nada pasa la prueba de lo último."],

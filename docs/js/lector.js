@@ -282,7 +282,7 @@
 
   function derechos(sm) {
     return sm.derechos === "dp"
-      ? "Texto de dominio público, " + (sm.traduccion === "resumen" ? "contado en nuestras palabras." : "en traducción propia, abreviada donde hace falta.")
+      ? "Texto de dominio público, " + (sm.traduccion === "original" ? "en su castellano original, con la ortografía de hoy." : sm.traduccion === "resumen" ? "contado en nuestras palabras." : "en traducción propia, abreviada donde hace falta.")
       : "El texto no es de dominio público: va contado en nuestras palabras, con citas textuales breves entre comillas.";
   }
   function tramoHTML(tr) {
@@ -336,7 +336,7 @@
         '<div class="debate"><div class="objecion"><h3>La objeción</h3>' + parrafos(mp.objecion) + "</div>" +
         '<div class="replica"><h3>La réplica</h3>' + parrafos(mp.replica) + "</div></div>"]);
       if (sm.modelo) {
-        secs.push(["lectura", '<p class="muted">Una manera de tomar posición frente al texto, con sus razones. No es la única.</p>' +
+        secs.push(["lectura", '<p class="muted">Una manera de tomar posición frente al texto, con sus razones. Habla un lector inventado, y no es la única manera.</p>' +
           '<div class="modelo">' + parrafos(sm.modelo) + "</div>"]);
       }
     }

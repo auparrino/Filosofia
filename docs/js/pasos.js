@@ -56,7 +56,7 @@ window.Pasos = function (L) {
         { html: argumentoHTML(sm.mapa), on: destapar },
         cab("El argumento", "La objeción y la réplica") + '<div class="objecion"><h3>La objeción</h3>' + L.parrafos(sm.mapa.objecion) +
         '</div><div class="replica"><h3>La réplica</h3>' + L.parrafos(sm.mapa.replica) + "</div>"].concat(sm.modelo ? [
-        cab("Una lectura posible", "Alguien toma posición") + '<div class="modelo">' + L.parrafos(sm.modelo) + "</div>"] : []));
+        cab("Una lectura posible", "Alguien toma posición") + '<p class="muted">Habla un lector inventado. Es una manera de contestarle al texto, no la única.</p>' + '<div class="modelo">' + L.parrafos(sm.modelo) + "</div>"] : []));
     }
     paso("caso", "caso", w.dilemas.length > 1 ? "Los casos" : "Un caso", "caso", "casos", w.dilemas.map(function (d, i) {
       return { html: casoHTML(w, d, i), on: function (box) { conectarCaso(box, w, d, i); } };

@@ -21,9 +21,9 @@ WEEK = {
     "lesson": {
         "intro": "En la semana 5 oíste «tú eres eso», y en la 119 leíste las Upanishads que lo dicen. Quedaba una pregunta: ¿qué quiere decir, exactamente? Si yo soy el fundamento del universo, ¿por qué me duele la muela? Durante más de mil años los vedánticos dieron respuestas incompatibles. La más famosa es la de Shankara, que resolvió la dificultad de la manera más radical: el que tiene la muela no sos vos.",
         "parts": [
-            {"title": "Antes de Shankara y alrededor de él", "blocks": [0, 1, 2]},
-            {"title": "Un solo error y una sola realidad", "blocks": [3, 4, 5, 6]},
-            {"title": "Salir del error, y las objeciones", "blocks": [7, 8, 9, 10]},
+            {"h": "Antes de Shankara y alrededor de él", "blocks": [0, 1, 2]},
+            {"h": "Un solo error y una sola realidad", "blocks": [3, 4, 5, 6]},
+            {"h": "Salir del error, y las objeciones", "blocks": [7, 8, 9, 10]},
         ],
         "blocks": [
             {

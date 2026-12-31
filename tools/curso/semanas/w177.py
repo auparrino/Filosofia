@@ -249,8 +249,8 @@ WEEK = {
     "literatura": [
         obra("Mário de Andrade", "Macunaíma", 1928, "novela",
              "El «héroe sin ningún carácter» nace negro en la selva, se vuelve blanco y va a San Pablo a recuperar un amuleto. Mitos indígenas y tranvías en la misma frase: la antropofagia hecha novela, el mismo año del manifiesto.", dp=True),
-        obra("Rosario Castellanos", "Balún Canán", 1957, "novela",
-             "Una nena de una familia de hacendados de Chiapas y su nodriza tzeltal, en plena reforma agraria. Muestra quién quedaba afuera cuando los filósofos decían «el mexicano»."),
+        obra("Rosario Castellanos", "Oficio de tinieblas", 1962, "novela",
+             "Una rebelión tzotzil en Chiapas, con una sacerdotisa indígena como protagonista y una sociedad de hacendados que no entiende nada. Muestra quién quedaba afuera cuando los filósofos decían «el mexicano»."),
         obra("Rodolfo Usigli", "El gesticulador", 1938, "teatro",
              "Un profesor fracasado se hace pasar por un héroe muerto de la Revolución, y resulta mejor político que los verdaderos. Las máscaras de Paz doce años antes, con una pregunta incómoda sobre la mentira que funciona."),
         obra("Carlos Fuentes", "La región más transparente", 1958, "novela",

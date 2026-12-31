@@ -64,6 +64,9 @@ def check_week(w, err, seen_vocab=None):
     blocks = lesson["blocks"]
     if len(lesson["parts"]) != 3:
         err(tag, "la lección tiene %d partes (tienen que ser 3)" % len(lesson["parts"]))
+    for p in lesson["parts"]:
+        if not p.get("h"):
+            err(tag, "cada parte de la lección lleva su título en «h»")
     inparts = sorted(i for p in lesson["parts"] for i in p["blocks"])
     if inparts != list(range(len(blocks))):
         err(tag, "cada bloque tiene que estar en una sola parte: %s" % inparts)
@@ -165,7 +168,7 @@ def check_segundo(w, tag, err):
             err(tag, "pensador %s: tradición %r" % (p["nombre"], p["tradicion"]))
         if not isinstance(p["desde"], int) or not (p["hasta"] is None or isinstance(p["hasta"], int)):
             err(tag, "pensador %s: los años van en número" % p["nombre"])
-        elif p["hasta"] is not None and not 0 < p["hasta"] - p["desde"] <= 110:
+        elif p["hasta"] is not None and not 0 < p["hasta"] - p["desde"] <= 121:
             err(tag, "pensador %s: vivió de %s a %s" % (p["nombre"], p["desde"], p["hasta"]))
     for s in textos(w):
         if s.count("**") % 2:

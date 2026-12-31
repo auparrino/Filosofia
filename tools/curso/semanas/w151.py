@@ -144,7 +144,7 @@ WEEK = {
                     ["«El ser humano tiene que cruzar un puente muy, muy angosto; y la regla, y lo principal, es que no se asuste para nada.»", "Najman de Breslov, *Likutey Moharán* II 48, en traducción nuestra"],
                 ],
                 "warn": "La canción que se canta en todo el mundo dice «el mundo entero es un puente muy angosto». Es una adaptación del siglo XX. Najman habla de un puente que la persona tiene que cruzar, y su verbo sugiere no **asustarse** a uno mismo, más que no sentir miedo.",
-                "tip": "Al final de su vida dejó de dar lecciones y contó cuentos larguísimos, llenos de princesas perdidas y mendigos. Los parientes literarios vienen después: Kafka no leyó a Najman como maestro, pero lo conoció por Buber.",
+                "tip": "Al final de su vida dejó de dar lecciones y contó cuentos larguísimos, llenos de princesas perdidas y mendigos. Buber los hizo leer en alemán en 1906, y muchos les encuentran un aire de familia con Kafka.",
             },
             {
                 "h": "Scholem, Idel y la pregunta por el historiador",

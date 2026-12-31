@@ -407,6 +407,7 @@ WEEK = {
          "¿Ves alguna tensión entre pedir una filosofía propia y adoptar la «marcha única» de la humanidad del siglo XIX?",
          "¿Qué pasa con la verdad de una filosofía si su prueba es «lo que ayuda a hacer»?",
          "¿A quién deja afuera la «necesidad» de América que define Alberdi? ¿Quién decide cuáles son las necesidades?"],
+        traduccion="resumen",
     ),
     "dilemas": [
         dilema(

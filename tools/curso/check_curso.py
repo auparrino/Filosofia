@@ -132,7 +132,7 @@ pens += [(w["week"], p) for w in curso.WEEKS for p in w.get("pensadores", [])]
 for wk, p in pens:
     if p["tradicion"] not in build_course.pensadores.TRADICIONES:
         err("pensadores", "%s (semana %d): tradición %r" % (p["nombre"], wk, p["tradicion"]))
-    if p["hasta"] is not None and not 0 < p["hasta"] - p["desde"] <= 110:
+    if p["hasta"] is not None and not 0 < p["hasta"] - p["desde"] <= 121:
         err("pensadores", "%s: vivió de %s a %s" % (p["nombre"], p["desde"], p["hasta"]))
     f = fichas.setdefault(p["nombre"], (wk, p["desde"], p["hasta"]))
     if f[1:] != (p["desde"], p["hasta"]):

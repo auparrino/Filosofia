@@ -22,9 +22,9 @@ WEEK = {
     "lesson": {
         "intro": "La semana 127 terminó con una sola realidad y con una pregunta que Shankara no quiso contestar. Los que siguen la contestan todos los días, porque tenían algo que perder: si el mundo es un error, también lo son la persona que reza y el Dios al que le reza. Esta semana junta dos cosas que los manuales separan, la discusión en sánscrito y los poemas de un tejedor. Hablaban de lo mismo, y a veces los poetas argumentaban mejor.",
         "parts": [
-            {"title": "Hacen falta dos: la filosofía de la devoción", "blocks": [0, 1, 2, 3, 4]},
-            {"title": "En la lengua de todos: los poetas", "blocks": [5, 6, 7, 8]},
-            {"title": "Reconocer y saborear: Cachemira", "blocks": [9, 10]},
+            {"h": "Hacen falta dos: la filosofía de la devoción", "blocks": [0, 1, 2, 3, 4]},
+            {"h": "En la lengua de todos: los poetas", "blocks": [5, 6, 7, 8]},
+            {"h": "Reconocer y saborear: Cachemira", "blocks": [9, 10]},
         ],
         "blocks": [
             {
@@ -99,7 +99,7 @@ WEEK = {
                 "h": "Kabir, el tejedor que no era de nadie",
                 "r": "**Kabir** (siglo XV; las fechas van de 1398 a 1518) nació en Benarés en una familia de tejedores que se había hecho musulmana hacía poco. No escribía, y probablemente no sabía leer. Sus poemas son golpes: le habla en la cara al brahmán, al *qazi*, al yogui, al que se afeita la cabeza. Su Dios se llama Ram y se llama Alá, y no tiene **forma**: ni avatar ni imagen. Es la bhakti *nirguṇa*, sin cualidades, que comparte palabra con Shankara y nada del tono. Vas a leer dos poemas en el texto de la semana. La leyenda dice que al morir hindúes y musulmanes se pelearon por el cadáver, levantaron la sábana y encontraron flores.",
                 "ex": [
-                    ["«Si andando desnudo se llegara a la unión, todos los ciervos del monte estarían liberados. […] Si por raparse se llegara a la perfección, ¿por qué ninguna oveja llegó al cielo?»", "Kabir, en el *Gurú Granth Sahib*, p. 324, traducción nuestra"],
+                    ["«Si andando desnudo se llegara a la unión, todos los ciervos del monte estarían liberados. […] Si por raparse se llegara a la perfección, ¿por qué no se liberó ninguna oveja?»", "Kabir, en el *Gurú Granth Sahib*, p. 324, traducción nuestra"],
                 ],
                 "warn": "Hay por lo menos tres Kabir: el de las colecciones sijs, el de Rajasthan y el del *Bījak*, del este, más áspero. El que hizo famoso Tagore con sus *Cien poemas* (1915) sale de recopilaciones orales tardías, y la mayoría de esos textos no aparece en los manuscritos antiguos. Es un Kabir más dulce de lo que parece haber sido.",
             },
@@ -117,7 +117,7 @@ WEEK = {
             },
             {
                 "h": "Nanak: comer sentados en el mismo piso",
-                "r": "**Gurú Nanak** (1469-1539), hijo de un contador del Punjab, desapareció tres días en un río y volvió diciendo: «No hay hindú ni musulmán». Enseñó un Dios único, sin forma y sin imagen, al que no se llega pensando ni callando ni haciendo peregrinaciones, y resumió la vida en tres verbos: **recordar** el Nombre, **trabajar** con honestidad y **compartir**. La cocina comunitaria (*langar*), donde reyes y peones se sientan en fila en el piso, es una tesis social servida en un plato. Lo siguieron nueve gurús; el décimo, Gobind Singh, dejó como maestro definitivo un **libro**, el *Gurú Granth Sahib*, que incluye poemas de Kabir, de Ravidas y del sufí Farid.",
+                "r": "**Gurú Nanak** (1469-1539), hijo de un contador del Punjab, desapareció tres días en un río y volvió diciendo: «No hay hindú ni musulmán». Enseñó un Dios único, sin forma y sin imagen, al que no se llega pensando ni callando ni haciendo peregrinaciones, y resumió la vida en tres verbos: **recordar** el Nombre, **trabajar** con honestidad y **compartir**. La cocina comunitaria (*langar*), donde reyes y peones se sientan en fila en el piso, es una tesis social servida en un plato. Lo siguieron nueve gurús; el último, Gobind Singh, dejó como maestro definitivo un **libro**, el *Gurú Granth Sahib*, que incluye poemas de Kabir, de Ravidas y del sufí Farid.",
                 "ex": [
                     ["«Pensando no se lo piensa, aunque se lo piense cien mil veces; callando no llega el silencio…»", "Gurú Nanak, *Japji* 1, traducción nuestra abreviada"],
                     ["«¿Por qué llamar mala a la mujer, si de ella nacen los reyes?»", "Gurú Nanak, *Āsā dī Vār*, *Gurú Granth Sahib* p. 473, traducción nuestra"],
@@ -134,7 +134,7 @@ WEEK = {
                     ["liberarse", "ver que la serpiente no estaba", "ver que el desconocido era él"],
                 ]},
                 "ex": [
-                    ["El deseado está cerca y no da alegría mientras no se lo reconozca; igual el Señor, que es el propio sí-mismo de todos.", "Utpaladeva, *Īśvarapratyabhijñākārikā*, versos finales, en resumen"],
+                    ["El deseado está cerca y no da alegría mientras no se lo reconozca; igual el Señor, que es el propio sí-mismo de todos.", "Utpaladeva, *Īśvarapratyabhijñākārikā* IV 17, en resumen"],
                 ],
                 "warn": "Es también una respuesta a los budistas (semana 126). Si todo son instantes sueltos, ¿cómo puedo decir «este es el mismo que vi ayer»? Reconocer une dos momentos, y eso, dicen los de Cachemira, pide una conciencia que los abarque.",
             },

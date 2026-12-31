@@ -150,9 +150,9 @@ WEEK = {
                 "h": "Anna Julia Cooper: donde yo entro",
                 "r": "Anna Julia **Cooper** (1858-1964) nació esclava, fue directora de escuela en Washington y se doctoró en la Sorbona en 1925, a los sesenta y seis años, con una tesis sobre Francia y la revolución de Saint-Domingue. En *Una voz desde el Sur* (1892) razona así: la medida de un pueblo está en la condición de quienes están más abajo. Los líderes negros dicen «la raza avanza» cuando avanzan ellos; las sufragistas blancas dicen «la mujer» y cierran la puerta. La mujer negra está en el cruce, y por eso ve lo que ninguno de los dos quiere ver. De ahí su frase más conocida: solo la mujer negra puede decir que cuando y donde ella entra, sin violencia y sin pedir favores, entra con ella toda la raza. Es una tesis sobre la justicia y también sobre el **conocimiento**.",
                 "ex": [
-                    ["Un mundo que solo escucha la mitad de sus voces camina como quien tiene un ojo vendado: cuando se saca la venda, ve más, no ve otra cosa.", "Cooper, *A Voice from the South* (1892), en resumen de su imagen"],
+                    ["Un mundo que solo escucha a la mitad de los suyos camina rengueando, como quien tiene un ojo vendado: cuando se saca la venda, ve un círculo donde antes veía un segmento.", "Cooper, *A Voice from the South* (1892), en resumen de su imagen"],
                 ],
-                "warn": "Cooper comparte algunos ideales de clase media de su época (el refinamiento, la misión educadora de la mujer), y sus críticas se los marcaron. Leída entera es menos cómoda que la frase suelta, que hasta figura en los pasaportes estadounidenses en otra versión.",
+                "warn": "Cooper comparte algunos ideales de clase media de su época (el refinamiento, la misión educadora de la mujer), y sus críticas se los marcaron. Los pasaportes estadounidenses llevan impresa una frase suya; leída entera es menos cómoda que en las citas sueltas.",
                 "tip": "Casi un siglo después esto se llamó interseccionalidad y epistemología del punto de vista (semana 110). Nombrar a Cooper cuando se las explica es cuestión de exactitud.",
             },
         ],

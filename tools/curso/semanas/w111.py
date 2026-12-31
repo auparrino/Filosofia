@@ -411,6 +411,7 @@ WEEK = {
          "¿Martí está en contra de Europa, o en contra de una manera de usarla?",
          "¿Alcanza con que el vecino nos conozca para que no nos desdeñe? ¿Conocer a alguien garantiza respetarlo?",
          "¿Hay alguna idea «importada» que hoy consideres tan nuestra que ya es tronco?"],
+        traduccion="original",
     ),
     "dilemas": [
         dilema(

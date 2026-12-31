@@ -136,7 +136,7 @@ WEEK = {
                     ["la lógica", "leyes del pensamiento", "herramientas para hacer explícitas nuestras reglas"],
                 ]},
                 "ex": [
-                    ["Hay palabras cuyas inferencias no querés aceptar. A Oscar Wilde le preguntaron en el juicio si un texto era blasfemo, y contestó que «blasfemo» no era una palabra suya.", "el ejemplo de Brandom sobre los términos cargados, en resumen"],
+                    ["Hay palabras cuyas inferencias no querés aceptar. Cuenta Brandom, como anécdota oída, que a Oscar Wilde le preguntaron en el juicio si un texto era blasfemo, y contestó que esa no era una de sus palabras.", "*La articulación de las razones* (2000), sobre los términos cargados, en resumen"],
                 ],
                 "warn": "¿Y el mundo, dónde queda? Si todo es inferencia de una frase a otra, parece un juego que podría jugarse en el aire. Brandom responde que se entra por la percepción y se sale por la acción. McDowell cree que eso no alcanza, y por eso escribió el libro que sigue.",
             },

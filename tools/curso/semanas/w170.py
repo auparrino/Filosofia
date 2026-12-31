@@ -129,7 +129,7 @@ WEEK = {
                     ["*in ixtli in yollotl*", "la cara, el corazón", "la persona"],
                 ]},
                 "ex": [
-                    ["Sahagún compara al que escucha estas parejas con el que mira un cofre cerrado: *in topco in petlacalco*, «en la bolsa, en la caja», es el secreto.", "la expresión aparece en la respuesta de los sacerdotes, en el texto de la semana"],
+                    ["*In topco in petlacalco*, «en la bolsa, en la caja»: el secreto, lo que está guardado.", "la expresión aparece en la respuesta de los sacerdotes, en el texto de la semana: van a entreabrir «el cofre de las riquezas»"],
                 ],
                 "warn": "Las flores no son un adorno delicado. En estos cantos hay flores de escudo y flores de guerra: morir en batalla es también «flor». La imagen de los mexicas como poetas suaves es tan parcial como la que solo ve los sacrificios.",
             },

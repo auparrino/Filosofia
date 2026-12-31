@@ -7,7 +7,7 @@ WEEK = {
     "title": "Pensadores árabes, iraníes y turcos de hoy",
     "level": "Nivel 12",
     "rama": ["pensamiento islámico y judío", "hermenéutica", "filosofía política"],
-    "focus": "Un palestino criado en El Cairo y profesor en Nueva York mostró que «Oriente» era, en buena parte, una obra europea. Mientras tanto, de Rabat a Teherán, otros hacían la crítica desde adentro: cómo se lee un libro sagrado cuando se sabe que toda lectura es humana, y quién quedó afuera de la sala donde se lo leía.",
+    "focus": "Un palestino criado en El Cairo y profesor en Nueva York hizo la lista de lo que Europa había puesto en la palabra «Oriente», y en él mismo. Mientras tanto, de Rabat a Teherán, otros hacían la crítica desde adentro: cómo se lee un libro sagrado cuando se sabe que toda lectura es humana, y quién quedó afuera de la sala donde se lo leía.",
     "tema": "Said y el orientalismo, al-Jabri, Arkoun, Abu Zayd, Fazlur Rahman, Shariati, Soroush, Nasr, Mernissi, Wadud, Mahmood, Kuçuradi",
     "keys": [
         "**Edward Said** (*Orientalismo*, 1978): Oriente como objeto de saber y de dominio a la vez; una manera de hablar que produce lo que dice describir.",
@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Said: el saber que manda",
-                "r": "**Edward Said** nació en Jerusalén en 1935, en una familia cristiana palestina; creció en El Cairo y enseñó literatura en Columbia. Después de 1967 empezó a mirar cómo aparecían los árabes en los diarios y en los libros serios, y encontró la misma figura en todas partes. *Orientalismo* (1978) usa a Foucault (semana 109) y a Gramsci para mostrar que el estudio europeo del Oriente, las novelas y la administración colonial formaban un solo **discurso**: una red que decide qué se puede decir. El Oriente ahí es siempre lo quieto, lo sensual, lo déspota. Y Europa se dibuja a sí misma por contraste.",
+                "r": "**Edward Said** nació en Jerusalén en 1935, en una familia cristiana palestina; creció en El Cairo y enseñó literatura en Columbia. La semana 118 ya te presentó *Orientalismo* (1978) y su tesis: un «Oriente» hecho por quienes lo estudiaban y lo gobernaban. Acá interesa cómo lo prueba. Said no compara el retrato con el modelo para ver si se parece. Lee libros muy distintos (una gramática, una novela, el informe de un gobernador) y muestra que se citan unos a otros, que repiten la misma figura y que esa repetición es lo que les da **autoridad**. Y nota que el que habla siempre está afuera de lo que describe. A Europa ese espejo le devuelve su propio retrato favorecido.",
                 "table": {"head": ["El Oriente del orientalismo", "La Europa que se deduce de él"], "rows": [
                     ["eterno, sin historia", "la que avanza"],
                     ["sensual, femenino", "racional, viril"],
@@ -81,7 +81,7 @@ WEEK = {
             },
             {
                 "h": "Abu Zayd: el texto y el tribunal",
-                "r": "**Nasr Hamid Abu Zayd**, hijo de un almacenero de una aldea egipcia, sabía el Corán de memoria a los ocho años. En *El concepto del texto* (1990) sostiene que el Corán fue enviado por Dios y, al mismo tiempo, es un **producto cultural**: Dios quiso hablarles a personas, y habló en su lengua, con sus imágenes y sus preguntas. Para entenderlo hay que conocer ese mundo y distinguir el **significado** que tuvo de la **significación** que tiene hoy. No dice que sea obra de Mahoma. Dice que, una vez dicho, todo texto se entiende humanamente.",
+                "r": "**Nasr Hamid Abu Zayd** nació en una aldea del Delta egipcio y aprendió el Corán de memoria cuando era un chico. En *El concepto del texto* (1990) sostiene que el Corán fue enviado por Dios y, al mismo tiempo, es un **producto cultural**: Dios quiso hablarles a personas, y habló en su lengua, con sus imágenes y sus preguntas. Para entenderlo hay que conocer ese mundo y distinguir el **significado** que tuvo de la **significación** que tiene hoy. No dice que sea obra de Mahoma. Dice que, una vez dicho, todo texto se entiende humanamente.",
                 "ex": [
                     ["Si el Corán es eterno y cerrado, solo puede custodiarse. Si es un discurso, entonces conversa: pregunta, discute, contesta a gente concreta.", "la idea que desarrolló en sus últimos años, en resumen"],
                 ],
@@ -237,7 +237,8 @@ WEEK = {
                "Cambiá el Corán por la constitución de tu país, y el versículo por un artículo que te parece injusto. ¿Elegís la misma salida?"),
     ],
     "vocab": [
-        ["orientalismo (en Said)", "en Said, el modo de pensar y de escribir sobre Oriente que lo construye como lo contrario de Occidente y sirve para dominarlo", "*Orientalismo* (1978).", "Antes de Said era solo el nombre de una disciplina y de un estilo de pintura. No es cualquier crítica hecha desde afuera."],
+        ["exterioridad (en Said)", "la posición del que hace hablar a Oriente estando siempre afuera de él: su producto es una representación, y no una presencia", "Flaubert y Kuchuk Hanem: «él habló por ella».", "No es que solo pueda hablar el de adentro: es que la representación tiene que mostrarse como tal."],
+        ["inventario de huellas", "en Said, que lo toma de Gramsci, la lista de lo que la historia dejó en uno, con la que empieza toda crítica", "*Orientalismo*, introducción.", "No es buscar una identidad pura debajo de las huellas: las huellas son lo que hay."],
         ["orientalismo al revés", "en Sadiq al-Azm, aceptar que Oriente tiene una esencia espiritual e inmutable, y celebrarla", "Nacionalistas e islamistas que repiten el retrato con signo positivo.", "No es estudiar a Occidente: es quedarse con el mismo molde."],
         ["poscolonial", "relativo a los efectos culturales y políticos de la colonización, que siguen después de la independencia", "Los estudios poscoloniales nacen en gran parte de *Orientalismo*.", "No quiere decir «después de la colonia, ya terminada»: el prefijo señala lo que persiste."],
         ["bayan, irfan y burhan", "en al-Jabri, los tres sistemas de la razón árabe: la explicación del texto, la iluminación y la demostración", "Los juristas; los gnósticos; Averroes.", "No son etapas históricas: conviven, y para al-Jabri el problema es su mezcla."],
@@ -269,7 +270,7 @@ WEEK = {
              "La pampa explicada con beduinos y tártaros que el autor conocía de los libros: el orientalismo argentino, escrito con una prosa que todavía da envidia.", dp=True, arg=True),
     ],
     "leer": [
-        leer("Edward Said", "Orientalismo (1978)", "La introducción entera y el primer capítulo. Si la edición trae el epílogo de 1994, leelo también: contesta a quienes lo usaron mal."),
+        leer("Edward Said", "Orientalismo (1978)", "El primer capítulo y el apartado sobre Renan del segundo, si ya leíste la introducción (semana 118). Después el epílogo de 1994, donde les contesta a quienes lo usaron mal."),
         leer("Nasr Hamid Abu Zayd", "El Corán y el futuro del islam", "Un libro de conversaciones, muy claro, donde cuenta su vida, el juicio y cómo lee. Es la mejor puerta de entrada en castellano."),
         leer("Mohammed Abed al-Jabri", "Crítica de la razón árabe", "La selección traducida al castellano, que presenta el proyecto y su lectura de Averroes. Leela con la semana 34 a mano."),
         leer("Fatema Mernissi", "El harén político (1987)", "Los capítulos sobre los hadices contra las mujeres: se leen como una novela policial, con testigos y coartadas."),
