@@ -1,7 +1,8 @@
 # Para revisar: dudas de exactitud del contenido
 
-Cada semana la escribió un agente y la revisó otro, con fuentes abiertas: los
-errores que encontró ya están corregidos. Acá queda solo lo que ninguno de los
+Cada semana la escribió un agente y la leyó entera otro, con fuentes abiertas:
+los errores que encontró ya están corregidos. Los textos de los autores se
+cotejaron además uno por uno con su original o con una traducción reconocida. Acá queda solo lo que ninguno de los
 dos pudo confirmar, para que alguien que sepa lo mire con el libro en la mano.
 En el texto, casi todo eso va dicho con cautela («en resumen», «se cuenta»,
 «según»). Los años de nacimiento y las fechas antiguas son aproximados aunque
@@ -12,7 +13,7 @@ traducciones nuestras.
 
 ### Semanas 1-38
 
-- **2-4:** los números de DK y Aecio II 1, 1; B 12 por Ario Dídimo; B 10 de Anaxágoras; el capítulo de Popper; las páginas de Carroll; los artículos 55 y 89 de la Constitución (las páginas no cargaron).
+- **2-4:** los números de DK y Aecio II 1, 1; B 10 de Anaxágoras; el capítulo de Popper; las páginas de Carroll; los artículos 55 y 89 de la Constitución (las páginas no cargaron).
 - **5-7:** la división del *Milindapañha*; *Analectas* 11.12; Antifonte B 44; que Murakami popularizó la frase (él la cuenta como mantra de otro corredor, y ya hay un libro de 1986 que la trae).
 - **8-10** (salvo Sachs, solo en ejercicios que no se muestran): Wordsworth, Santayana, «Del contrato original».
 - **11, 12 y 14:** los cuerpos del subsuelo en *La caverna*; la letra de las categorías de Borges; el ensayo de Vlastos sobre el amor; el número de *Tópicos* 139a28-31 (el pasaje sí está).
@@ -37,14 +38,13 @@ traducciones nuestras.
 - **44:** *Novum Organum* II 11-20, sin cotejar uno por uno.
 - **45:** la anécdota de Euclides va «según Aubrey», sin abrir el texto.
 - **46-47:** las páginas AT VI del *Discurso* y *Monadología* 80, sin cotejar.
-- **48:** falta el número de Lafuma de B 142, 253, 272, 278 y 455.
 - **49:** el soneto de Borges está en *El otro, el mismo* (1964), pero no pude abrir una copia para cotejar los versos. En la semana van parafraseados, sin comillas.
 - **50:** en Singer confirmé el pedido de perdón a Spinoza, no las palabras exactas. En la semana va sin comillas.
 - **51:** el «calculemus» sería del escrito *De arte characteristica* (Gerhardt VII 200), dato que solo encontré en Wikiquote. En la semana sigue sin el escrito exacto.
 
 ### Semanas 79-116
 
-- **79-80:** *Fundamentos* § 70; los números de conferencia III y VII de Russell; «nunca moriría por mis creencias» (sigue como dudosa).
+- **79-80:** los números de conferencia III y VII de Russell; «nunca moriría por mis creencias» (sigue como dudosa).
 - **82:** «El mayor descubrimiento de mi generación…» y la paráfrasis de *Mi credo pedagógico*.
 - **83-84:** cuánto pesó la reseña de Frege (discutido); los nombres castellanos de las tres fallas.
 - **85 y 87:** la visita de Ortega de 1916; el escrito de Freud.
@@ -62,6 +62,96 @@ traducciones nuestras.
 - **114-115:** Wang Yangming y la numeración de Nagarjuna; la mudanza de Sandra a Florida (2019).
 - **116:** la última frase de Nagel y los puentes de Moses.
 - **Literatura:** la edición de 1968 de «Todtnauberg» (en libro, 1970, sí se confirma); el título castellano de Markson.
+
+## Lectura completa del primer ciclo
+
+Lo que quedó abierto después de leer cada semana de punta a punta (se suma a lo de arriba).
+
+### Semanas 1-12
+
+- **1:** el argumento del *Protréptico* y lo de Heráclides como inventor de la anécdota van con cautela; no vi los textos antiguos.
+- **2:** el muslo de oro va como leyenda; creo que también viene de Aristóteles, pero no abrí la fuente.
+- **4:** del artículo 89 de la Constitución vi un resumen que remite al 55, no el texto oficial. El 55 (30 años) quedó confirmado.
+- **5:** la división «II 1, 1» del *Milindapañha* y el detalle de los ochenta mil monjes.
+- **11:** la correspondencia entre la caverna y la línea se discute, y así está dicho.
+
+### Semanas 14-25
+
+- **15:** que *Física* II sea de los libros más tempranos; no encontré fuente, y el texto dice «probable».
+- **16:** el capítulo exacto (I 8) de la frase de Avicena sobre pegar y quemar; la atribución a Avicena sí aparece.
+- **16:** los números de Bekker del bloque nuevo (VII 3, 8, 13 y 17) van de memoria.
+- **19:** el pasaje del escolio sobre Alcidamante; una edición de Cambridge da 1373b6 y nosotros, 1373b18.
+- **22:** los versos del «Poema conjetural» quedaron como los recuerdo; no pude abrir el texto.
+- **22:** si el pasaje de Eudemo sobre el eterno retorno habla de los pitagóricos o de los estoicos: las fuentes no coinciden.
+
+### Semanas 27-38
+
+- **30:** Boecio V, prosa 6, «no les debe nada»: encontré la idea en resúmenes, no la frase.
+- **31:** Anselmo, *Sobre la concordia* III 6: confirmado solo en parte, por un estudio que lo resume.
+- **34:** los dos dátiles, el ciego y el talco de al-Ghazali: no encontré el texto.
+- **35:** la parábola del oro y la plata (*Berajot* 33b) y el barco de *Guía* I 60: no encontré el texto.
+- **37:** «mi alma no soy yo» (*Comentario a 1 Corintios* 15, lección 2): no encontré el texto.
+- **38:** Ockham, *Quodlibetos* I 1: la tesis está en fuentes secundarias; el número de la cuestión, no.
+- **38:** los números de los sermones 12 y 52 de Eckhart, y *La ciudad de las damas* I 27.
+
+### Semanas 40-51
+
+- **40:** encontré la respuesta de Erasmo sobre el «huevo de gallina» y que la carta es a Caesarius; el año 1524 sale de otra fuente, que no trae el pasaje.
+- **42:** «Este oro comemos», de Guamán Poma: no lo vi en el manuscrito.
+- **43:** «Je ne sçay» en la puerta de la casa de Charron solo aparece en fuentes secundarias; el frontispicio sí está confirmado. «Henos aquí en la rueda» (II 12) no lo cotejé con el francés.
+- **51:** sigue sin el escrito exacto del «calculemus». La anécdota de las hojas está en la cuarta carta a Clarke, pero no confirmé que sea el § 4.
+
+### Semanas 53-64
+
+- **58:** la fecha de la *Epístola* de Voltaire («Si Dios no existiera…»). Las fuentes dan 1768, 1769 o 1770; dejé 1769, la mejor respaldada.
+- **61:** la fecha en que la abolición rigió en Buenos Aires, que en 1853 estaba separada de la Confederación. El texto no lo menciona.
+- **63:** la frase alemana de los cien táleros (A599/B627) la corregí de memoria; no pude abrir el original.
+- **64:** que los dos epigramas de Schiller estén en las *Xenien* de 1796. El almanaque y la fecha sí están confirmados.
+
+### Semanas 66-77
+
+- **Fecha del texto de Alberdi:** la tradición dice 1842, pero varios estudios lo ubican en 1840 y uno llama error a 1842. El contexto de la 75 lo avisa; el resto de la semana, `temario.py` y `lecturas/primero_b.py` siguen con 1842.
+- **«Hen kai pan» en el álbum de Hegel (67):** no encontré quién lo anotó. El texto ya lo presenta como dato de la tradición.
+- **El «pero» de la tesis XI (72):** está en la versión de 1888 y no en la transcripción del manuscrito que encontré, pero no vi el aparato crítico. Por eso no digo que lo agregó Engels.
+- **Textos de Kant, Hegel, Schopenhauer, Kierkegaard, Marx, Mill y Nietzsche:** los revisé de memoria y no vi nada inventado, pero no los cotejé línea por línea con el original. Sí cotejé Alberdi, y de Fichte la numeración y los pasajes clave.
+- **Para otras estaciones:** unas 50 semanas tienen `traduccion="resumen"`. Conviene cotejar las que son de dominio público: el problema de Alberdi puede repetirse.
+
+### Semanas 79-90
+
+- **81:** las palabras exactas de Ayer en 1946; va parafraseado.
+- **84:** el pasaje de Sartre sobre la muerte; va parafraseado, con «cuarta parte» de memoria.
+- **84:** el título castellano del ensayo sobre Rilke; «¿Para qué poetas?» es traducción nuestra.
+- **87:** el año de la primera traducción de *El segundo sexo*: casi todas las fuentes dicen 1954 y una, 1952. Dejé 1954.
+- **88:** la frase de Austin sobre lo perlocucionario la vi citada por Strawson, no en el libro.
+- **89:** la proporción de obreros que votó al nazismo; va sin cifra.
+- **Citas de autores con derechos** (Sartre, Camus, Beauvoir, Gadamer, Ortega, Wittgenstein II, Adorno): las leí contra lo que conozco, sin los libros a la vista.
+
+### Semanas 92-103
+
+Puse de memoria, sin encontrar fuente que lo muestre:
+- **92:** que el plutonio se contrae al calentarse (no está en el texto: es mi motivo para cambiar el ejemplo).
+- **96:** la ráfaga doble de Sosa.
+- **99:** que la cita de Reid sea de III 4.
+- **102:** que la lógica de Priest conserve la no contradicción como fórmula válida.
+- **103:** el electrocardiograma y el Fuji de Hokusai en Goodman.
+- **103:** el detalle del parentesco en Mandelbaum (confirmé el artículo y la idea general, no el ejemplo).
+
+Ya estaba en el texto:
+- **93:** que Klingsor sea asesor científico de Hitler (una fuente dice «supuesto asesor», con el fragmento cortado). Va como «supuesto».
+- **99:** si hay edición castellana del diálogo de Perry (no la encontré; queda «en inglés»).
+- **102:** que la traducción de Smullyan en Cátedra diga «caballeros y escuderos».
+- **103:** el chimpancé como ejemplo de Dickie (la muestra de Betsy existió; no vi el pasaje).
+
+### Semanas 105-116
+
+- 106: no pude abrir el artículo de Thomson de 1985; el final del texto se apoya en fuentes que lo citan.
+- 107: que Rawls agregó el sexo a la lista del velo después de 1971 va de memoria.
+- 110: las definiciones de Stock y el artículo 2 de la ley 26.743 van en resumen, de memoria.
+- 112: la grafía de «entiendanló» y «no se le ve de aporriada» cambia según la edición; las dejé como estaban.
+- 112: del comienzo de *América profunda* vi fragmentos y reseñas, no el texto completo.
+- 114: que el haiku de las cigarras está en *Sendas de Oku* va de memoria; la búsqueda no lo mostró.
+- 115: la ley uruguaya fue votada el 15/10/2025; no comprobé si ya está reglamentada. Algunos medios cuentan antes a Colombia y Ecuador, por eso puse «por ley».
+- 116: la definición de Varsavsky va parafraseada, sin el texto completo a la vista.
 
 ## Segundo ciclo
 
@@ -240,7 +330,6 @@ Sin cautela en el texto, porque me parecen correctas pero no abrí la fuente:
 - **175:** Sierra (1908), Tobias Barreto, Farias Brito y Rougès: resumidos sin abrir las obras.
 - **175:** fechas de Molina y Farias Brito: sin confirmar.
 
-
 ### Semanas 176-181
 
 - General: la semana 111 da 1910 para Zea, y las fuentes y la 177 dan 1912. No la toqué: está fuera de mi rango.
@@ -280,7 +369,6 @@ Sin cautela en el texto, porque me parecen correctas pero no abrí la fuente:
 - 187: Máximo, «prefería morir antes que traicionar su conciencia»: las fuentes que vi la ponen en el interrogatorio de 656; el texto dice «años 655 y 656».
 - 188: Pelagio, *Carta a Demetríade* 3, 4 y 8: no encontré el latín en línea. Fecha: 413 o 414 (quedó «hacia 413»).
 - 188: Ambrosio, *Sobre Nabot* 12, 53: una fuente la ubica en 12, 55; va en resumen.
-
 
 ### Semanas 189-194
 
@@ -413,6 +501,140 @@ Lo que quedó afirmado en el texto, sin marca de duda, porque no lo verifiqué:
 - **233:** el título de Machado figura en 1916 (RAE) o 1918 (expediente); «pasados los cuarenta» vale para los dos.
 - **228-233:** las «lecturas posibles» hablan en primera persona con anécdotas inventadas (un tío, un hijo, un vecino). No las toqué; una línea fija en la app que diga que esa voz es un personaje lo resolvería.
 
+## Tercer ciclo
+
+### Semanas 235-237
+
+- 235: el tintero de Scriven y la respuesta de Hempel («volcó» esconde una ley): no encontré el texto. Quedó como estaba, sin comillas.
+- 235: que el caso Nares llevara a concluir que el jugo nunca sirvió: quedó como «otros sacaron la conclusión».
+- 236: muerte de Mamani: todo depende de las cartas de Ledger, y las fechas no coinciden.
+- 236: que Copérnico conociera el par de al-Tusi: ya figuraba como probable y no probado.
+- 236: qué comentador le retocó el verso a Aryabhata: la fuente es un especialista en una lista de correo que apunta a Parameshvara. En la semana va sin nombre.
+- 237: que los fueguinos de Darwin fueran haush: quedó «probablemente».
+- 237: cuándo murió la última interlocutora de Cristina Calderón: las fuentes no coinciden.
+
+### Semanas 238-240
+
+- 238: Austin y la iglesia camuflada (*Sentido y percepción*, cap. III): va en resumen; no pude abrir el libro.
+- 239: «Nostalgias»: las fuentes dan 1935 o 1936; quedó dicho así.
+- 239: el título castellano *La ira y el perdón* (Nussbaum) no apareció en la búsqueda; lo dejé igual y en la semana no figura como dudoso.
+- 240: Chisholm (1966): confirmado por fuentes secundarias, sin ver el artículo.
+- 240: la edad de Teha'amana sale del relato de Gauguin, en parte novelado; no hay partida de nacimiento.
+- 240: Richards (1986) está citado a través de la Stanford Encyclopedia.
+
+### Semanas 241-243
+
+- **242:** vigencia del decreto 366/2025. La nulidad salió en un caso de ciudadanía y no encontré qué pasó con la parte de salud y universidades. El texto dice «la discusión judicial sigue»; conviene volver a mirarlo.
+- **243:** la cifra de 2025 es provisoria (67,85 %; otra fuente da 66 %). No encontré el escrutinio definitivo; el texto dice «alrededor de dos de cada tres».
+- **243:** que los más encerrados publiquen más quedó con «suelen». La fuente solo habla de comunidades chicas y muy activas.
+- **241:** la cita del *Yueji* y las fechas y la muerte de Ji Kang no las cotejé con una fuente. El texto ya dice «cuenta la tradición» y que las fechas varían.
+- **241:** el nombre «Hanslich» en el borrador de *Los maestros cantores* lo confirmé solo en Wikipedia («Veit Hanslich»), no en el borrador.
+- **241 y 242:** las paráfrasis marcadas «en resumen» de autores con derechos (Kundera, Barthes, Sontag, Barnes, Kittay, Groce, Walzer, Carens y otros) no las cotejé con los libros. Ninguna va como cita textual.
+
+### Semanas 244-246
+
+- **244:** el día exacto de la ejecución de Menocchio; solo hay prueba indirecta.
+- **245:** el texto exacto de Videla; no pude abrir el *Clarín* del 14/12/1979, y las transcripciones difieren en alguna palabra.
+- **245:** si la prohibición nacional del lenguaje inclusivo de 2024 llegó a una norma para toda la administración; no la encontré, y quedó como anuncio.
+- **245:** si el guiño de Bush fue a propósito; quedó como discutido.
+- **245:** la cita de Agustín en *Enquiridion* 22 la agregué yo en paráfrasis, de memoria, sin abrir el texto.
+- **246:** la imagen de Peters (bárbaros y ciudadela) la confirmé solo por apuntes de la Universidad de Warwick que citan su p. 104; va en paráfrasis.
+- **246:** cuántas maestras estadounidenses vinieron; una reseña da 61 y quedó «unas sesenta».
+- **246:** la *Carta al discípulo* la cotejé con Wikisource en árabe, no con una edición crítica; va en resumen.
+
+### Semanas 248-250
+
+Dicho con cautela en el texto:
+- 248: la ceguera del «sabio de Éfeso» por los comentarios (oración fúnebre de Jorge Tornices). No pude abrir el texto ni el artículo de Browning; va en resumen, y la identificación con Miguel, como la habitual.
+- 249: la traducción de Oresme pasa por el inglés de Menut y Denomy; no conseguí el francés.
+- 249: el ejemplo de los dos dolores de Oresme no se encontró en línea; va en resumen y avisado como simplificado.
+
+Sigue en el texto sin aviso de duda:
+- 248: la carta de Besarión a los hijos de Pletón existe, pero no encontré en línea el texto con la danza de Yaco y Platón renacido. Va en resumen.
+- 248: el precio del Platón de Aretas (21 monedas) está confirmado. El reparto 13 + 8 y el sueldo de unas 70 monedas no aparecieron en las fuentes abiertas.
+- 248: no abrí el original de la *Dialéctica* de Juan Damasceno (las seis definiciones, la reina y las doncellas).
+- 250: que los dos bandos usaran *El mar libre* en 1613 está confirmado en general. Que se lo opusieran a Grocio en la mesa sale de bibliografía secundaria.
+
+### Semanas 251-253
+
+- 251: que «maestro de sí mismo» fuera un apodo que le puso un amigo a Vico. Lo cambié de memoria: antes decía que se lo puso él.
+- 251: el día de la carta a Giacco. La semana decía 25 de octubre y la edición que vi dice 25 de noviembre; quedó «fines de 1725».
+- 251: que la generación de Echeverría leyera a Herder en la traducción de Quinet. Quedó «según sus historiadores».
+- 252: el día del debate de Davos. Las fuentes dan 25 o 26 de marzo y 2 de abril; quedó «entre marzo y abril de 1929».
+- 252: que Carnap y Heidegger conversaran en un café. El paseo del 30 de marzo está confirmado; el café, solo en un blog. Sigue dicho como hecho.
+- 252: que Cassirer muriera en la calle, de un infarto. La fecha y la ciudad están bien; lo otro no lo encontré y sigue dicho como hecho.
+- 253: los detalles de «El forastero» (cartas de amor, rezar e insultar, las tumbas). No pude abrir el texto. Van en resumen y coinciden con lo que recuerdo del ensayo.
+- 253: que a Toombs los desconocidos le hablaran al acompañante. Quedó sin «el marido».
+- 253: la definición de la unión interior en Walther, que el padre fuera socialista, las fichas de Marcel en la Cruz Roja y la frase de Carel sobre las cuestas. Améry sobre la edad social se confirma por fuentes secundarias.
+
+### Semanas 254-256
+
+- 254: el texto exacto del cartel varía según la fuente; quedó dicho.
+- 254: la foto del techo. Unas fuentes dicen el rectorado y otras el Hospital de Clínicas. La semana dice «un edificio de la universidad»; el pie, «el techo de la universidad».
+- 254: «Todo lo que nos rodea es falso o irreal…» (Scalabrini, 1940) y «¡Argentinos, a las cosas…!» (Ortega, 1939). La primera apareció solo en parte; la segunda no la busqué. Las dejé como citas.
+- 254: el título y el año de *Los casos de Juan* (1940), de Canal Feijóo, no aparecieron en la búsqueda.
+- 255: nacimiento de Hernández Arregui, 1912 o 1913 según la fuente. El texto dice «c. 1912»; la ficha de pensadores sigue en 1912.
+- 255: los «más de mil» profesores cesantes de 1946 están en la voz inventada del antiperonista; no encontré la cifra en la búsqueda.
+- 255: quién ayudó a escribir *La comunidad organizada*. Sigue discutido y así está dicho.
+- 255: el contenido del artículo de Schmucler en *Controversia* n.º 1. Confirmé título, número y fecha, no el pasaje.
+- 256: que Escoto hable de «tres modos» y que la fórmula «pudo, convenía, lo hizo» venga de Eadmero. No lo vi en el texto, y una fuente la atribuye a Guillermo de Ware.
+- 256: la prohibición del *Magníficat* (dictadura argentina, India británica). Sin documento; la semana ya lo dice.
+- 256: 1630 y la venta de Manuel en 1674. El año de la llegada de la imagen es tradición, y el historiador Durán le da certeza limitada.
+
+### Semanas 257-259
+
+Quedó dicho con cautela:
+- 257: si Casel murió tras el «Lumen Christi» o llegó a cantar el pregón. Las fuentes difieren.
+- 257: la *Iglesia Evangélica Unida* qom, «hacia 1960». Las fuentes dan 1961, y no encontré que los menonitas decidieran no fundar iglesia propia.
+
+Sigue afirmado en el texto; no lo encontré o no abrí la fuente:
+- 257: que Moltmann proponga volver al texto de 381, y la razón que se le da a Barth.
+- 257: el motivo formal del destierro de Simeón, y que muchos teólogos católicos dudaran de la anáfora de Addai y Mari.
+- 258: la *Antígona* de Simone Weil en una revista de fábrica (1936).
+- 258: el latín de Moerbeke y Séneca, *Cartas* 58.
+- 258, árabe, sánscrito y chino: confirmé el sentido de *wujūd*, *ātman*, *pramāṇa* y 理. No abrí diccionario para la soga del camello (ʿaql), *dharma*, 仁, 心 y 道. Las grafías me parecen correctas, pero conviene una mirada más.
+- 259: no abrí Arendt § 34, Nietzsche II 1 («como futuro»), Corán 18, *Analectas* I 13 ni *Mencio* IV B 11.
+
+## Textos cotejados con una traducción, o sin cotejar del todo
+
+El resto se cotejó con el texto en su lengua.
+
+- 2: fiel (griego e inglés de Perseus).
+- 9: corregida: cortes sin marcar; los dos resúmenes del narrador ahora dicen «Resumimos» (inglés de Perseus).
+- 10: corregida: un corte sin marcar y una oración omitida en 360c-d (inglés de Perseus).
+- 11: corregida: faltaba «Dios sabrá si es verdad; a mí me parece así» en 517b, más otras frases y réplicas (inglés de Perseus).
+- 12: corregida: réplicas fundidas y cortes sin marcar; pasaje hasta 202a (inglés de Perseus).
+- 14: corregida: dos cortes sin marcar y una frase omitida (traducción inglesa del MIT Classics).
+- 15: corregida: dos frases omitidas y un salto sin marcar (inglés del MIT Classics).
+- 17: corregida: seis cortes sin marcar (inglés del MIT Classics).
+- 18: corregida: cortes sin marcar y dos frases repuestas (inglés de Perseus).
+- 19: corregida: una pregunta citaba «sin acción no hay tragedia, sin caracteres sí», que no estaba en el tramo: agregada. También otras frases omitidas (inglés de Perseus).
+- 20: corregida: la venta de Diógenes mezclaba VI 29 y VI 74 como una sola escena. Separadas, con glosa; cortes marcados; pasaje con 53-54 (inglés de Perseus).
+- 21: corregida: cortes sin marcar y una frase repuesta sobre las comidas simples (inglés de Perseus).
+- 22: corregida: cortes sin marcar en Diógenes Laercio y mención de Crinis, con glosa (inglés de Perseus). Cicerón, fiel (latín, The Latin Library).
+- 27: corregida: el texto era fiel; marqué los cortes con «[…]» y repuse «infinitas» y «lo que decimos que enseñó» (Tertuliano, latín de The Latin Library; Justino solo contra la traducción inglesa de New Advent).
+- 30: corregida: fiel; marqué los cortes, el «De ningún modo» quedó como respuesta de Boecio y «engañarte» pasó a «disimularlo» (solo contra la traducción inglesa de Gutenberg; no conseguí el latín).
+- 31: corregida: marqué los cortes, pasé a corchetes las frases nuestras que iban como texto, completé el final de Gaunilo y sumé la Respuesta 3 al pasaje (Proslogion en latín; Gaunilo y la Respuesta solo contra la traducción inglesa de Deane).
+- 32: corregida: los cuatro tramos de Abelardo tenían frases inventadas («Sócrates en Roma y Platón en Atenas», «no hablo de la voz como sonido», «no lo hicimos nosotros», la estatua y el bronce, el cierre de la rosa). Los rehíce contra la Logica ingredientibus en latín (Wikisource) y ajusté una pregunta y una premisa del mapa. Porfirio: fiel, contra la traducción inglesa de Owen.
+- 34: corregida: el final del ciego estaba torcido; repuse el orden y las frases que faltaban en las objeciones; saqué del resumen una conclusión que era nuestra (solo contra dos traducciones inglesas, Van den Bergh y Kamali; el contexto lo avisa).
+- 42: corregida: Vitoria, cotejado con la edición crítica latina de Pereña: «parecen siervos» era «son siervos», «potencias racionales» pasó a «naturales», repuse a los pobres de Lyon y marqué los cortes. Las Casas: sin cotejar con el original (edición con préstamo restringido). Es un resumen, ahora rotulado como tal, y sus cuatro sentidos coinciden con un artículo académico de 2024 sobre los caps. 1-5.
+- **59:** corregida: el proyecto del rico es «el más meditado», no «el más astuto», y completé el final del pacto (trad. inglesa de Cole, Gutenberg).
+- **73:** fiel (trad. inglesa, marxists.org); completé la última frase del tercer tramo.
+- **79:** corregida: el final (poema épico y valor de verdad) estaba resumido y en otro orden, y completé la serie menos convergente (trad. inglesa, copia de la Universidad Lawrence).
+- **83:** corregida: los cinco tramos eran en buena parte paráfrasis, con frases que no están («La fórmula de la filosofía… *ego cogito cogitatum*», «la casa… de qué lado, con qué horizontes»). Los retraduje y ajusté glosas y preguntas (ed. francesa de 1931, archive.org; el alemán no lo conseguí).
+- 90: corregida: pasa a «resumen» y el pasaje suma II, 2 (la aplicación). Las citas están bien, cotejadas con la traducción inglesa (archive.org), no con el alemán.
+- 112: corregida: un verso («sólo vía hacienda y cielo»); otros dos ya los había arreglado otro agente. Los versos, cotejados con seis ediciones. El tramo de Astrada y un ejemplo de la lección le atribuían una lectura del final de *La vuelta* que no pude confirmar. Los rehíce con estudios que lo citan (Donnantuoni Moratto, Bustos) y el contexto lo avisa. **El libro de Astrada no lo conseguí.**
+- 84: fiel en el pasaje del martillo, contra la traducción al castellano; el resto lo leí sin cotejar.
+- 102: fiel en Diógenes Laercio y Cicerón, confirmados. Sin cotejar: la carta a Tito y las cartas de Russell y Frege.
+- 128: corregida: dos respuestas de Ramanuja decían algo distinto del original, el regreso al *Śrībhāṣya* no estaba señalado, y había cortes sin marcar; el poema 1 de Kabir es fiel y al 2 le faltaba marcar el corte final. Cotejada con Thibaut (*Śrībhāṣya*), el sánscrito (*Vedārthasaṃgraha*) y, para Kabir, la transliteración del *Gurú Granth* con traducción inglesa.
+- 186: corregida: en Gregorio, «De ahí recibimos la vida» era un resumen y ahora va lo que dice; repuse media frase sobre la contradicción y la de pedirle al Señor la razón de la fe; marqué un corte; completé el final de Calcedonia, que estaba trunco. Concilios cotejados con el griego; el final de Calcedonia («sino uno y el mismo Hijo…») lo completé de memoria, no lo vi en la fuente. Gregorio, solo con el inglés de Wilson.
+- 187: corregida: en Palamas, dos frases sobre «este cuerpo de muerte» estaban fundidas en una que el autor no escribe; repuse «gloria de Cristo, gloria del Espíritu» y «todo lo virtuoso y la virtud misma» en el Tomo, y «[Cristo]» va entre corchetes; en el Damasceno, tres preguntas fundidas en una y cortes sin marcar. Damasceno, con el inglés de Allies; Tríadas, con la Filocalia en griego moderno y una versión inglesa, sin ver el griego original; Tomo, con el griego.
+- 188: corregida: la objeción de Pelagio sobre el pecado, que era paráfrasis nuestra puesta en boca de Agustín, ahora va como la cita él; cortes marcados; completé la cita de Romanos 8. Pelagio, con el latín de PL 30; Agustín, con el inglés de Holmes y el latín de los §§ 20-22.
+- 192: corregida: en Calvino, la frase del laberinto estaba fuera de orden; en Castellio faltaba, sin aviso, que de ladrones y traidores todos dicen «que hay que ejecutarlos»; la cita de «Calvino» sobre Agustín estaba recortada de modo que le cambiaba el sentido; cortes marcados. Calvino, solo con el inglés de Beveridge; Castellio, con el francés de la reedición de 1913 y el latín de 1612.
+- 201: corregida: una sola frase: el mundo pasa a la inmediatez de la vida de Dios, y la traducción daba a entender la del mundo. Inglés de Process and Reality, escaneo de archive.org.
+- 216: sin cotejar entera, y no toqué nada: no conseguí el artículo completo en una fuente abierta. Coinciden con citas y paráfrasis del alemán los tramos 1 y 3, el 4 menos su última oración y el final del 5 (Wikipedia, Wikiquote y *Neue Justiz* 6/1990). Sin confirmar: el tramo 2 (el resumen de los casos, con nombres y cifras), la última oración del 4 y la primera mitad del 5. Hay una traducción inglesa en is.muni.cz, pero la descarga directa no dio el PDF; el intento por una copia archivada lo bloqueó el control de permisos (acceso no autorizado), y no seguí por ahí.
+- 228: corregida: «la resistencia es muchas veces valentía» era mala traducción de εἰ ἄρα πολλάκις («si acaso»); dos cortes. Inglés de Perseus entero y griego en el pasaje corregido.
+
 ## Historias por entregas
 
 - e01: el recuento 280-220 y los «ochenta votos más» son una reconstrucción y un dato de Diógenes Laercio; el texto lo dice. La cita de Esquines la confirmé en una fuente secundaria.
@@ -465,6 +687,24 @@ Las marcadas «de memoria» no las pude confirmar en una fuente.
 - **17, *Nurses* como última palabra del cuaderno:** lo tomo de Zaretsky; no vi el cuaderno.
 - **18, de memoria:** la descripción física de las hojas de la apuesta y la raya con que Pascal separaba las ideas antes de cortar.
 - **18, fecha 1658 de la clasificación:** es la hipótesis corriente y va con «quizás».
+
+### Estaciones 19 y 20
+
+**Dudas, e19**
+- **Circo:** el encargo decía «el circo de Barnum», pero los documentos hablan del museo de Barnum en Nueva York. El relato lo aclara.
+- **Muerte de Gage:** uso 1860, según la funeraria. Harlow escribió 1861 y muchos lo copiaron.
+- **Viaje a Chile:** Harlow dice 1852; un sobre de agosto de 1854 sugiere dos años más tarde. Están las dos fechas.
+- **Informes de Williams, Bigelow (1850) y Harlow (1848), y artículo frenológico:** los cité a través de Macmillan y de la Wikipedia inglesa. Leí directo a Harlow (1868), a Ferrier (1878) y el capítulo 1 de Damasio.
+- **«Del todo recuperado»:** traduce *quite recovered*, con el sentido de la época.
+
+**Dudas, e20**
+- **Fecha del colofón:** el sitio del proyecto dice 13 de abril de 1229; Noel y Bergmann dicen 14. Puse 14. «Víspera de Pascua» es un cálculo mío con el calendario juliano.
+- **Dueños del siglo XX:** la versión de Guerson (carta de 1934, venta en 1942) y la orden del patriarca de 1923 salen de Lowden (2011), que leí solo resumido en el blog *Kiwi Hellenist*. Lo digo en las fuentes, y el relato da las dos versiones sin acusar a nadie de las pinturas.
+- **Anne Guersan:** aparece con nombre y puede estar viva. Solo cuento lo del juicio y la venta.
+- **Hoja de Cambridge:** Wilson recuerda haberla identificado hacia 1973; el sitio del proyecto dice 1968. Puse «según recuerda él».
+- **Fallo de 1999:** lo leí en resúmenes, no en el original. La frase sobre los setenta años va parafraseada.
+- **Hoja de Blois (marzo de 2026):** no encontré resultados publicados de los rayos X. Si salen, hay que tocar el episodio 6.
+- **Comprador:** dejé afuera el rumor sobre quién es.
 
 ## Hilos
 

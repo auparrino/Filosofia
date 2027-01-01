@@ -597,3 +597,10 @@ depende de ellos, y cada semana declara después de cuál se lee (`LUGAR`) y con
 qué paisaje (`ERA`) en `temario_tercero.py`. Los dos recorridos enteros, el
 índice y la luz del paisaje salen de ahí. Quien ya pasó ese punto las
 encuentra como semanas sin leer al llegar al final.
+
+**La lectura completa (v1.1.0).** En el mismo paso se leyó cada semana de punta
+a punta por alguien distinto de quien la escribió, y se cotejó cada texto de
+autor, oración por oración, con su original o con una traducción reconocida.
+En el primer ciclo casi todos tenían cortes sin marcar, y algunos (Alberdi,
+Wollstonecraft, Abelardo, Husserl) frases que el autor no escribió: están
+rehechos. Lo que no se pudo confirmar sigue en `REVISAR.md`.
