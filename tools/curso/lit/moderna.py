@@ -294,7 +294,7 @@ EXTRA = {
         o("E. T. A. Hoffmann", "El puchero de oro", 1814, "cuento",
           "El estudiante Anselmo descubre, entre Dresde y la Atlántida, que la poesía revela el mundo verdadero: el arte como órgano de lo absoluto y la ironía romántica.", dp=True),
         o("Esteban Echeverría", "La cautiva", 1837, "poema",
-          "El poema que trajo el romanticismo al Río de la Plata: la pampa como naturaleza viva e inmensa, paisaje del espíritu.", dp=True, arg=True),
+          "El gran poema del primer romanticismo rioplatense: la pampa como naturaleza viva e inmensa, paisaje del espíritu.", dp=True, arg=True),
         o("Emily Brontë", "Cumbres borrascosas", 1847, "novela",
           "«Yo soy Heathcliff», dice Catherine: un amor que borra el límite entre el yo y el otro, en un páramo que es casi un personaje. La naturaleza salvaje del romanticismo.", dp=True),
         o("Gustavo Adolfo Bécquer", "Rimas", 1871, "poema",

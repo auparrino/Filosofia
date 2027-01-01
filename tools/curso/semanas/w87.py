@@ -68,7 +68,7 @@ WEEK = {
                 "ex": [
                     ["«Él es el Sujeto, él es lo Absoluto: ella es lo Otro.»", "Beauvoir, *El segundo sexo*, introducción"],
                     ["El cuerpo del hombre tiene sentido por sí mismo; el de la mujer parece no tenerlo si no se evoca al varón.", "Julien Benda, citado por Beauvoir en la introducción, en resumen"],
-                    ["La hembra es hembra por una cierta falta de cualidades; la mujer es un «hombre fallido».", "Aristóteles y Tomás de Aquino según Beauvoir (semanas 16 y 37), en resumen"],
+                    ["La hembra es hembra por una cierta falta de cualidades; la mujer es un «hombre fallido».", "Aristóteles y Tomás de Aquino, citados por Beauvoir en la introducción, en resumen"],
                 ],
                 "warn": "Lo Otro de Beauvoir no es el *tò héteron* de Platón (semana 12), que es una categoría lógica sin jerarquía. Acá «lo Otro» es lo que queda definido desde un sujeto que se pone como lo esencial.",
                 "q": [
@@ -83,7 +83,7 @@ WEEK = {
                     ["Los proletarios dicen «nosotros»; las mujeres no dicen «nosotras»: no tienen pasado, historia ni religión propios.", "*El segundo sexo*, introducción, en resumen"],
                     ["La pareja es una unidad cuyas dos mitades están remachadas una a la otra.", "*El segundo sexo*, introducción, en resumen: por qué la comparación con otras opresiones tiene un límite"],
                 ],
-                "warn": "La complicidad no es culpa ni dice que las mujeres «se lo buscan». Beauvoir dice que hay incentivos para aceptar el lugar de lo Otro (protección, evitar la angustia de la libertad), y que eso explica en parte por qué la opresión dura.",
+                "warn": "La complicidad no es culpa ni dice que las mujeres «se lo buscan». Beauvoir dice que hay incentivos para aceptar el lugar de lo Otro (protección, evitar la angustia de la libertad), y que eso explica en parte por qué la opresión dura. Una objeción seria le llegó después desde el feminismo negro: cuando compara a «las mujeres» con «los negros», ¿dónde quedan las mujeres negras? Su «mujer» se parece demasiado a una europea blanca de clase media (semana 110).",
                 "q": [
                     q("¿Por qué las mujeres no impusieron la reciprocidad, según Beauvoir?", "porque viven dispersas entre los varones y hay ventajas en la complicidad", ["porque viven dispersas entre los varones y hay ventajas en la complicidad", "porque son una minoría", "porque son naturalmente pasivas"]),
                     q("¿Qué es la complicidad en Beauvoir?", "aceptar el lugar de lo Otro por las ventajas que da", ["aceptar el lugar de lo Otro por las ventajas que da", "la culpa de las víctimas", "la solidaridad entre mujeres"]),
@@ -191,7 +191,7 @@ WEEK = {
                     ["Lo nuestro es un amor necesario; conviene que conozcamos también amores contingentes.", "Sartre a Beauvoir, según las memorias de ella (*La plenitud de la vida*, 1960), en resumen"],
                 ],
                 "warn": "La frase «Beauvoir, la mujer de Sartre» tiene dos errores: no fueron marido y mujer, y reduce su obra a una nota al pie de la de él.",
-                "tip": "*Orlando* (1928) de Virginia Woolf, la novela de la semana, juega con la misma idea: un noble que vive cuatro siglos amanece un día mujer y descubre que el mundo lo trata, de golpe, como a otra persona.",
+                "tip": "*Orlando* (1928) de Virginia Woolf, una de las novelas de esta semana, juega con la misma idea: un noble que vive cuatro siglos amanece un día mujer y descubre que el mundo lo trata, de golpe, como a otra persona.",
                 "q": [
                     q("¿En qué corrige Beauvoir a Sartre?", "la situación puede quitar posibilidades: la libertad no es igual para todos", ["la situación puede quitar posibilidades: la libertad no es igual para todos", "la existencia no precede a la esencia", "Dios existe"]),
                     q("¿Qué pactaron Beauvoir y Sartre en 1929?", "un amor necesario que admite amores contingentes", ["un amor necesario que admite amores contingentes", "casarse", "no escribir nunca el uno del otro"]),
@@ -331,7 +331,7 @@ WEEK = {
                   ["¿Se puede hablar de complicidad sin culpar a la víctima? ¿Cómo lo hace Beauvoir?",
                    "Si todos somos juez y parte, ¿desde dónde se puede escribir sobre la diferencia de los sexos?"],
                   glosas=[["casta", "grupo cerrado y jerárquico en el que se nace; Beauvoir lo usa para el sexo dominante"],
-                          ["Poulain de la Barre", "François Poulain de la Barre (1647-1725), cartesiano que defendió la igualdad de los sexos"]],
+                          ["Poulain de la Barre", "François Poulain de la Barre (1647-1723), cartesiano que defendió la igualdad de los sexos"]],
                   chequeo=[q("¿Por qué hay complicidad, según el tramo?", "porque aceptar ser lo Otro tiene ventajas y evita la angustia de la libertad", ["porque aceptar ser lo Otro tiene ventajas y evita la angustia de la libertad", "porque las mujeres son pasivas por naturaleza", "porque los varones las obligan siempre por la fuerza"])]),
             tramo("Al final, Beauvoir dice desde dónde habla: desde la moral existencialista. Todo sujeto se afirma concretamente por proyectos, como una trascendencia; solo realiza su libertad superándose hacia otras libertades. Cada vez que la trascendencia recae en inmanencia, la existencia se degrada en cosa, la libertad en mera facticidad. Si el sujeto lo consiente, es una falta moral; si se le inflige, es una frustración y una opresión; en los dos casos, un mal absoluto. El drama de la mujer es justamente ese conflicto: es, como todo ser humano, una libertad autónoma, y se descubre en un mundo en el que los varones le imponen asumirse como lo Otro, fijada como objeto y condenada a la inmanencia. Por eso las preguntas del libro no son si las mujeres son más o menos felices, sino estas: ¿cómo puede realizarse un ser humano en la situación de la mujer? ¿Qué caminos tiene? ¿Cuáles están cerrados?",
                   ["¿Por qué Beauvoir no pregunta si las mujeres son felices, sino si son libres? ¿Qué se pierde y qué se gana con ese cambio?",
@@ -365,7 +365,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "Ana y Pablo tienen un bebé. Ella gana menos que él, así que deciden, «de común acuerdo», que ella deje su trabajo durante unos años para criarlo. Ana dice que es su elección y que está contenta.",
+            "Ana y Pablo tienen un bebé. Ella gana menos que él, así que deciden, «de común acuerdo», que ella deje su trabajo durante unos años para criarlo. Ana dice que es su elección y que está contenta. ¿Es una elección libre?",
             "¿Es una elección libre?",
             [opcion("No del todo: la decisión parece libre, pero la situación (el salario menor, lo que se espera de una madre) ya eligió por ella.", "Beauvoir (*El segundo sexo*: situación, inmanencia y complicidad)",
                     "La diferencia de sueldo no es natural: viene de una historia que pone a las mujeres en lo inesencial. Elegir dentro de esa situación reproduce la situación.",
@@ -379,7 +379,7 @@ WEEK = {
              ],
             despues="Ahora es Pablo el que gana menos y deja el trabajo. ¿Tu respuesta cambia? Si cambia, ¿por qué?"),
         dilema(
-            "Una amiga tuya está en una pareja en la que él controla su plata, sus horarios y con quién se ve. Ella dice que está bien, que así se siente cuidada, y te pide que no te metas.",
+            "Una amiga tuya está en una pareja en la que él controla su plata, sus horarios y con quién se ve. Ella dice que está bien, que así se siente cuidada, y te pide que no te metas. ¿Intervenís?",
             "¿Intervenís?",
             [opcion("Sí, pero abriéndole posibilidades, no decidiendo por ella: querer su libertad es querer que pueda elegir de verdad.", "Beauvoir (*Para una moral de la ambigüedad*)",
                     "Querer la propia libertad es querer la de los otros; la opresión le cierra el futuro, aunque ella hoy la consienta.",

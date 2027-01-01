@@ -29,9 +29,9 @@ WEEK = {
         "blocks": [
             {
                 "h": "La pregunta y la partera",
-                "r": "**Teeteto** es un joven matemático, famoso por su trabajo sobre las magnitudes inconmensurables; el diálogo empieza cuando lo traen, herido y enfermo, del ejército de Corinto (probablemente en el 369 a. C.). Sócrates le pregunta **qué es el conocimiento** (*epistéme*). Teeteto responde primero con una lista (la geometría, la zapatería…), y Sócrates le pide una sola definición, como la del barro: tierra mezclada con agua (147c). Después se presenta como **partera**: él no da a luz ideas, ayuda a otros a parirlas y examina si son verdaderas o «huevos huecos».",
+                "r": "**Teeteto** es un joven matemático, famoso por su trabajo sobre las magnitudes inconmensurables (las que no tienen una medida común, como el lado y la diagonal de un cuadrado); el diálogo empieza cuando lo traen, herido y enfermo, del ejército de Corinto (probablemente en el 369 a. C.). Sócrates le pregunta **qué es el conocimiento** (*epistéme*). Teeteto responde primero con una lista (la geometría, la zapatería…), y Sócrates le pide una sola definición, como la del barro: tierra mezclada con agua (147c). Después se presenta como **partera**: él no da a luz ideas, ayuda a otros a parirlas y examina si son verdaderas o «huevos huecos».",
                 "ex": [
-                    ["Mi arte de partero tiene todo lo del de las parteras, pero se distingue en que asiste a varones y no a mujeres, y examina almas y no cuerpos.", "*Teeteto* 150b, resumido; la madre de Sócrates, Fenáreta, era partera (149a)"],
+                    ["Mi arte de partero tiene todo lo del de las parteras, pero se distingue en que asiste a varones y no a mujeres, y examina almas y no cuerpos.", "*Teeteto* 150b, resumido; la madre de Sócrates, Fenárete, era partera (149a)"],
                     ["«Es muy propio del filósofo esto que sentís, el asombro.»", "*Teeteto* 155d (lo viste en la semana 1)"],
                 ],
                 "warn": "Dar ejemplos no es definir: «la geometría es conocimiento» no dice **qué es** el conocimiento. Es el mismo error de Eutifrón con lo pío (semana 8).",
@@ -133,7 +133,7 @@ WEEK = {
                 "table": {"head": ["Paso", "En el argumento"], "rows": [
                     ["1. uno sobre muchos", "las cosas grandes son grandes por una Idea: lo Grande"],
                     ["2. autopredicación", "lo Grande mismo es grande"],
-                    ["3. no identidad", "lo que hace grande a algo no es eso mismo grande"],
+                    ["3. no identidad", "lo que hace grandes a unas cosas es distinto de ellas"],
                     ["conclusión", "hace falta una segunda Grandeza, y una tercera… al infinito"],
                 ]},
                 "ex": [
@@ -153,7 +153,7 @@ WEEK = {
                 "ex": [
                     ["Si alguien no admite que hay Ideas de las cosas, no tendrá hacia dónde dirigir el pensamiento y destruirá por completo la capacidad de dialogar.", "*Parménides* 135b-c, resumido"],
                 ],
-                "warn": "El *Parménides* no termina rechazando las Ideas: termina pidiendo **más entrenamiento**. La segunda parte del diálogo (137c-166c) es ese ejercicio: ocho hipótesis sobre lo Uno, con un joven llamado Aristóteles (no el filósofo) como interlocutor.",
+                "warn": "El *Parménides* no termina rechazando las Ideas: termina pidiendo **más entrenamiento**. La segunda parte del diálogo (137c-166c) es ese ejercicio: ocho hipótesis sobre lo Uno (o nueve, según cómo se cuenten), con un joven llamado Aristóteles (no el filósofo) como interlocutor.",
                 "q": [
                     q("¿Qué concluye Parménides sobre las Ideas, a pesar de las objeciones?", "que sin ellas se destruye la posibilidad de dialogar", ["que sin ellas se destruye la posibilidad de dialogar", "que hay que abandonarlas", "que son solo pensamientos"]),
                     q("Según la «mayor dificultad», un dios con la Ciencia en sí…", "no conocería nuestras cosas", ["no conocería nuestras cosas", "conocería todo", "sería una Idea"]),
@@ -221,7 +221,7 @@ WEEK = {
                     ["El tiempo es una imagen móvil de la eternidad.", "*Timeo* 37d, resumido"],
                 ],
                 "warn": "La **Atlántida no es historia**: es un relato de Platón (*Timeo* 20d-25d, y el *Critias*, que quedó inconcluso). Aunque Critias jura que es «verdadero», no hay ninguna fuente anterior a Platón que la mencione.",
-                "more": ["Durante buena parte de la Edad Media, el *Timeo* fue el único diálogo de Platón que se leía en latín (en la traducción parcial de Calcidio, siglo IV). Por eso, en *La escuela de Atenas* de Rafael, Platón lleva en la mano el *Timeo*."],
+                "more": ["Durante buena parte de la Edad Media, el *Timeo* fue el único diálogo de Platón que se leía en latín (en la traducción parcial de Calcidio, siglo IV). En *La escuela de Atenas* de Rafael, de 1511, Platón todavía lleva el *Timeo* en la mano."],
                 "q": [
                     q("¿Qué hace el demiurgo del *Timeo*?", "ordena un material desordenado mirando un modelo eterno", ["ordena un material desordenado mirando un modelo eterno", "crea el mundo de la nada", "destruye la Atlántida"]),
                     q("¿Cómo llama Timeo a su propio relato?", "un relato verosímil (*eikòs mŷthos*)", ["un relato verosímil (*eikòs mŷthos*)", "una demostración geométrica", "una historia verdadera de los egipcios"]),
@@ -421,7 +421,7 @@ WEEK = {
          "Reconstrucción: presentás con fidelidad el argumento de los jueces (o la definición con logos).",
          "Conceptos: usás bien al menos dos (percepción, creencia verdadera, logos, aporía, hombre medida).",
          "Objeción: considerás una objeción (por ejemplo, el testimonio) y le respondés."],
-        "No alcanza con tener razón. Pensemos en una aplicación que acierta el diagnóstico de una mancha en la piel, pero no puede decir por qué. El paciente que le cree tiene, en el mejor caso, una creencia verdadera: está en la situación de los jueces del *Teeteto*, persuadidos de algo que no vieron ni entienden. Si mañana la aplicación se equivoca, nada en su creencia le permitiría notarlo; por eso Platón dice que la creencia verdadera no es conocimiento. Le falta el *logos*: no solo decir la respuesta, ni enumerar los síntomas, sino dar la marca que distingue esta enfermedad de las parecidas. Se puede objetar que casi todo lo que sabemos lo sabemos así, confiando en otros, y que entonces casi nadie sabría nada. Creo que hay que distinguir: confiar con buenas razones en una fuente que sí sabe es una forma derivada de saber; pero si nadie en la cadena puede dar razón, ni el médico ni la máquina, lo que circula es solo una creencia que, por ahora, resultó verdadera.",
+        "No alcanza con tener razón para saber. Pensemos en una aplicación que acierta el diagnóstico de una mancha en la piel, pero no puede decir por qué. El paciente que le cree tiene, en el mejor caso, una creencia verdadera: está en la situación de los jueces del *Teeteto*, persuadidos de algo que no vieron ni entienden. Si mañana la aplicación se equivoca, nada en su creencia le permitiría notarlo; por eso Platón dice que la creencia verdadera no es conocimiento. Le falta el *logos*: no solo decir la respuesta, ni enumerar los síntomas, sino dar la marca que distingue esta enfermedad de las parecidas. Se puede objetar que casi todo lo que sabemos lo sabemos así, confiando en otros, y que entonces casi nadie sabría nada. Creo que hay que distinguir: confiar con buenas razones en una fuente que sí sabe es una forma derivada de saber; pero si nadie en la cadena puede dar razón, ni el médico ni la máquina, lo que circula es solo una creencia que, por ahora, resultó verdadera.",
         ["¿Hay algo que sepas sin haberlo percibido nunca? ¿Cómo lo sabés?",
          "Si el viento es frío para uno y no para otro, ¿hay algún hecho sobre el viento? ¿Qué perderíamos si no lo hubiera?",
          "¿En qué se diferencia el juez persuadido del testigo? ¿Es solo que uno vio?",
@@ -432,13 +432,13 @@ WEEK = {
         dilema(
             "Una inteligencia artificial diagnostica cánceres de piel mejor que cualquier dermatólogo, pero nadie, ni sus programadores, puede explicar por qué decide lo que decide. Un hospital tiene que elegir si la usa para decidir tratamientos.",
             "¿Hay que confiar en un sistema que acierta pero no puede dar razones?",
-            [opcion("No: sin logos no hay conocimiento, y no se decide sobre vidas con creencias verdaderas sueltas.", "Platón (*Teeteto* 201a-c; *Menón* 97e-98a, las estatuas de Dédalo)",
+            [opcion("No hay que usarla: sin logos no hay conocimiento, y no se decide sobre vidas con creencias verdaderas sueltas.", "Platón (*Teeteto* 201a-c; *Menón* 97e-98a, las estatuas de Dédalo)",
                     "Lo que no está atado por una razón se escapa: no sabemos cuándo va a fallar, y no podemos corregirlo.",
                     "Si acierta más que los médicos, negarse a usarla cuesta vidas. ¿El saber vale más que los resultados?"),
-             opcion("Sí: para actuar, la creencia verdadera guía tan bien como el saber.", "el Sócrates del *Menón* 97b-c (el que conoce el camino a Larisa y el que solo acierta, semana 9)",
+             opcion("Hay que usarla: para actuar, la creencia verdadera guía tan bien como el saber.", "el Sócrates del *Menón* 97b-c (el que conoce el camino a Larisa y el que solo acierta, semana 9)",
                     "Para llegar a Larisa da lo mismo saber el camino o creer bien cuál es: importa llegar.",
                     "El mismo Sócrates agrega que la opinión verdadera, sin atar, se escapa; y no sabemos cuándo dejó de ser verdadera."),
-             opcion("Sí, pero solo como un testigo más, bajo control de quien sí puede dar razones.", "un pragmatista o un epistemólogo del testimonio (semanas 82 y 96)",
+             opcion("Hay que usarla, pero solo como un testigo más, bajo control de quien sí puede dar razones.", "un pragmatista o un epistemólogo del testimonio (semanas 82 y 96)",
                     "Confiar en una fuente confiable es una forma legítima de saber, si alguien responde por ella.",
                     "Si nadie entiende a la máquina, ¿quién controla a quién? El médico termina firmando lo que no entiende."),
             ],
@@ -446,13 +446,13 @@ WEEK = {
         dilema(
             "Un docente inventa una historia muy convincente (con fechas, nombres y un manuscrito «encontrado») para que sus alumnos entiendan qué pasa cuando una sociedad se vuelve soberbia. Los alumnos aprenden la lección, pero algunos creen que la historia es real.",
             "¿Es legítimo inventar una historia para enseñar una verdad?",
-            [opcion("Sí: un relato verosímil puede decir lo que un argumento no alcanza.", "Platón (la Atlántida en *Timeo* 20d-25d; el *eikòs mŷthos*, 29d)",
+            [opcion("Está bien inventarla: un relato verosímil puede decir lo que un argumento no alcanza.", "Platón (la Atlántida en *Timeo* 20d-25d; el *eikòs mŷthos*, 29d)",
                     "Mostrar la ciudad en acción enseña más que describirla; y el relato apunta a algo verdadero.",
                     "Hoy hay gente que gasta fortunas buscando la Atlántida: la ficción presentada como historia engaña."),
-             opcion("No: la verdad de los hechos no se negocia, ni siquiera para enseñar.", "un historiador como Tucídides (y el Sócrates de la *Apología*, que no miente para salvarse)",
+             opcion("Está mal: la verdad de los hechos no se negocia, ni siquiera para enseñar.", "un historiador como Tucídides (y el Sócrates de la *Apología*, que no miente para salvarse)",
                     "Si se mezclan ficción e historia, se pierde el criterio para distinguirlas.",
-                    "Entonces, ¿los mitos de Platón (la caverna, Er) también estarían prohibidos?"),
-             opcion("Sí, pero diciendo que es ficción: la poesía puede ser más filosófica que la historia.", "Aristóteles (*Poética* 9, semana 19)",
+                    "Entonces, ¿los mitos de Platón (el de Er, el del carro alado) también estarían prohibidos?"),
+             opcion("Está bien, pero diciendo que es ficción: la poesía puede ser más filosófica que la historia.", "Aristóteles (*Poética* 9, semana 19)",
                     "La ficción muestra lo que podría pasar, lo universal; no necesita hacerse pasar por historia.",
                     "Platón hace que Critias jure que la historia es verdadera: ¿la fuerza del relato no depende, a veces, de que parezca real?"),
             ],

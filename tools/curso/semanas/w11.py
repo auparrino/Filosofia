@@ -143,12 +143,12 @@ WEEK = {
             },
             {
                 "h": "La caverna",
-                "r": "Unos prisioneros, encadenados desde chicos, miran la pared del fondo de una cueva; detrás, un fuego, y entre el fuego y ellos, un muro por el que pasan figuras llevadas por otros. Ellos creen que las **sombras** son la realidad. Si uno se libera, lo encandila el fuego; si lo arrastran afuera, lo enceguece el sol, y tiene que acostumbrarse: primero sombras y reflejos, después las cosas, el cielo de noche y, al final, **el sol mismo**. Platón dice cómo se lee: la cueva es lo visible, el fuego es el sol y el sol de afuera es el **Bien** (517a-c).",
+                "r": "Unos prisioneros, encadenados desde chicos, miran la pared del fondo de una cueva; detrás, un fuego, y entre el fuego y ellos, un muro por el que pasan figuras llevadas por otros. Ellos creen que las **sombras** son la realidad. Si uno se libera, lo encandila el fuego; si lo arrastran afuera, lo enceguece el sol, y tiene que acostumbrarse: primero sombras y reflejos, después las cosas, el cielo de noche y, al final, **el sol mismo**. Platón mismo dice cómo se lee, aunque no segmento por segmento (la tabla sigue la lectura más común): la cueva es lo visible, el fuego es el sol y el sol de afuera es el **Bien** (517a-c).",
                 "table": {"head": ["En la alegoría", "En la línea", "Qué significa"], "rows": [
                     ["las sombras en la pared", "*eikasía*", "las imágenes, lo que se repite sin examinar"],
                     ["las figuras y el fuego", "*pístis*", "las cosas visibles y el sol"],
-                    ["los reflejos y las cosas de afuera", "*diánoia*", "lo inteligible visto a través de imágenes"],
-                    ["el sol de afuera", "*nóesis*", "la idea del Bien"],
+                    ["las sombras y los reflejos de afuera", "*diánoia*", "lo inteligible visto a través de imágenes, como en la matemática"],
+                    ["las cosas de afuera y, al final, el sol", "*nóesis*", "las Ideas y, al final, la idea del Bien"],
                 ]},
                 "ex": [
                     ["«—Extraña imagen la que describís, y extraños prisioneros. —Parecidos a nosotros.»", "*República* VII 515a (traducción nuestra)"],
@@ -455,10 +455,10 @@ WEEK = {
         dilema(
             "Se propone que la política económica y sanitaria de un país la decida un consejo de expertos elegido por concursos y sin elecciones. Los estudios dicen que tomaría mejores decisiones que el Congreso, pero nadie podría votarlo ni sacarlo.",
             "¿Aceptás que gobiernen los que saben?",
-            [opcion("Sí: gobernar es un saber, como navegar; que decida el que sabe.", "Platón (*República* VI 488a-489a, la nave del Estado)",
+            [opcion("Lo acepto: gobernar es un saber, como navegar; que decida el que sabe.", "Platón (*República* VI 488a-489a, la nave del Estado)",
                     "No dejamos que una asamblea decida cómo operar un corazón; ¿por qué sí cómo manejar una economía?",
                     "¿Quién elige a los expertos y quién los controla? Los fines de una ciudad (qué riesgos aceptar, qué igualdad buscar) no son técnicos."),
-             opcion("No: todos tienen que poder participar en lo que los afecta.", "los demócratas atenienses (el mito de Protágoras, semana 7)",
+             opcion("No lo acepto: todos tienen que poder participar en lo que los afecta.", "los demócratas atenienses (el mito de Protágoras, semana 7)",
                     "La virtud política la tienen todos en alguna medida; y un pueblo que no decide deja de ser libre.",
                     "Si la mayoría se equivoca y eso cuesta vidas, ¿la libertad de decidir vale ese precio?"),
              opcion("Que asesoren los expertos y decida el pueblo, con frenos para los dos.", "Aristóteles (la constitución mixta, semana 19)",
@@ -473,7 +473,7 @@ WEEK = {
                     "Si no te quiero por nada de lo que sos, ¿qué es exactamente lo que quiero? Un amor sin razones parece arbitrario."),
              opcion("Quiero en vos el bien y la belleza que tenés, y eso me lleva más alto.", "Diotima (*Banquete* 210a-212a, la escalera)",
                     "Amar es desear el bien; la persona es el primer escalón hacia lo Bello en sí.",
-                    "Es la objeción de Vlastos: la persona queda como un medio, reemplazable por otra que tenga más belleza."),
+                    "Es la objeción de Gregory Vlastos, un estudioso de Platón del siglo XX: la persona queda como un medio, reemplazable por otra que tenga más belleza."),
              opcion("Te quiero por lo que sos, pero también por lo que vivimos juntos, que nadie más tiene.", "Aristóteles (la amistad por el bien y la convivencia, semana 18)",
                     "El amor se hace con el tiempo compartido: la historia común no se puede copiar.",
                     "Entonces, ¿una pareja nueva nunca podría valer tanto como una vieja? ¿El tiempo es una razón para amar?")],

@@ -76,7 +76,7 @@ WEEK = {
             },
             {
                 "h": "El parecido de familia",
-                "r": "El interlocutor le reclama: hablás de juegos de lenguaje, pero nunca decís qué es lo esencial del lenguaje (§ 65). Wittgenstein contesta con los **juegos**: de tablero, de cartas, de pelota, las olimpíadas. ¿Qué tienen en común? «No digas: tiene que haber algo común, si no no se llamarían juegos; **mirá** si hay algo común a todos» (§ 66). Lo que se ve es una red de semejanzas que se superponen y se cruzan, como los **parecidos de familia**: la contextura, los rasgos, el color de los ojos, el andar (§ 67).",
+                "r": "Las *Investigaciones* están escritas como una discusión con una voz que objeta, el **interlocutor**. Acá le reclama: hablás de juegos de lenguaje, pero nunca decís qué es lo esencial del lenguaje (§ 65). Wittgenstein contesta con los **juegos**: de tablero, de cartas, de pelota, las olimpíadas. ¿Qué tienen en común? «No digas: tiene que haber algo común, si no no se llamarían juegos; **mirá** si hay algo común a todos» (§ 66). Lo que se ve es una red de semejanzas que se superponen y se cruzan, como los **parecidos de familia**: la contextura, los rasgos, el color de los ojos, el andar (§ 67).",
                 "ex": [
                     ["«¡No pienses, mirá!»", "*IF* § 66 (traducción nuestra)"],
                     ["La fuerza del hilo no está en que una fibra lo recorra entero, sino en que muchas fibras se superponen.", "*IF* § 67, en resumen"],
@@ -172,7 +172,7 @@ WEEK = {
             },
             {
                 "h": "Tres actos en uno",
-                "r": "Al hablar hacemos, a la vez, tres cosas. El acto **locucionario** es decir algo con cierto sentido y referencia («me dijo: “no salgas”»). El **ilocucionario** es lo que se hace **al** decirlo, su **fuerza**: ordenar, advertir, prometer, preguntar («me ordenó que no saliera»). El **perlocucionario** es lo que se consigue **por medio de** decirlo, sus efectos en el otro: convencer, asustar, tranquilizar («me convenció de quedarme»). La fuerza ilocucionaria es convencional; los efectos perlocucionarios, no siempre.",
+                "r": "Al hablar hacemos, a la vez, tres cosas. El acto **locucionario** es decir algo con cierto sentido y referencia («me dijo: “no salgas”»). El **ilocucionario** es lo que se hace **al** decirlo, su **fuerza**: ordenar, advertir, prometer, preguntar («me ordenó que no saliera»). El **perlocucionario** es lo que se consigue **por medio de** decirlo, sus efectos en el otro: convencer, asustar, tranquilizar («me convenció de quedarme»). Para Austin, la fuerza ilocucionaria depende de una convención (hay una manera reconocida de ordenar o de prometer); el efecto perlocucionario, no: ninguna convención garantiza que te convenza.",
                 "table": {"head": ["Acto", "Prueba", "Ejemplo con «¡no salgas!»"], "rows": [
                     ["locucionario", "dijo que…", "dijo «no salgas», refiriéndose a mí"],
                     ["ilocucionario", "**al** decir eso, hizo…", "al decirlo, me lo ordenó (o me lo rogó)"],
@@ -439,7 +439,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "En un asado, entre risas, Martín le dice a Lucía: «Te prometo que si Racing sale campeón te pago las vacaciones». Racing sale campeón. Lucía, medio en serio, le reclama la promesa; Martín dice que era obvio que estaban jodiendo.",
+            "En un asado, entre risas, Martín le dice a Lucía: «Te prometo que si Racing sale campeón te pago las vacaciones». Racing sale campeón. Lucía, medio en serio, le reclama la promesa; Martín dice que era obvio que estaban jodiendo. ¿Hubo promesa?",
             "¿Hubo promesa?",
             [opcion("Sí: dijo «te prometo», y nuestra palabra es nuestro compromiso.", "Austin, *Cómo hacer cosas con palabras*, conferencia I",
                     "El performativo se cumple con el procedimiento convencional; la falta de intención lo vuelve insincero, no nulo.",
@@ -452,7 +452,7 @@ WEEK = {
                     "¿Y quién decide qué juego estaban jugando, si Lucía y Martín lo cuentan distinto?")],
             despues="Supongamos que Lucía, confiando en la promesa, ya sacó los pasajes. ¿Cambia tu respuesta? ¿Por qué el daño del otro tendría que cambiar lo que se dijo?"),
         dilema(
-            "Una paciente llega a la guardia y dice que tiene un dolor de 9 sobre 10. No tiene fiebre, los estudios salen bien y no muestra ninguna señal visible de dolor. El médico tiene que decidir si le da un calmante fuerte.",
+            "Una paciente llega a la guardia y dice que tiene un dolor de 9 sobre 10. No tiene fiebre, los estudios salen bien y no muestra ninguna señal visible de dolor. El médico tiene que decidir si le da un calmante fuerte. ¿A quién hay que creerle: a lo que ella dice o a los criterios observables?",
             "¿A quién hay que creerle: a lo que ella dice o a los criterios observables?",
             [opcion("A ella: nadie tiene un acceso mejor a su dolor que ella misma.", "la autoridad de la primera persona, en la tradición de Descartes (semana 46)",
                     "El dolor es lo que se siente; los estudios miden otra cosa.",

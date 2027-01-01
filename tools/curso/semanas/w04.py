@@ -93,7 +93,7 @@ WEEK = {
             },
             {
                 "h": "La deducción",
-                "r": "En una **deducción**, si es válida, la conclusión se sigue **con necesidad**: no puede ser falsa si las premisas son verdaderas. El precio es que la conclusión no dice nada que no estuviera ya, de algún modo, en las premisas: la deducción **explicita**, no amplía. Por eso la matemática es deductiva y Parménides, que solo tiene una premisa, saca de ella todo.",
+                "r": "En una **deducción**, si es válida, la conclusión se sigue **con necesidad**: no puede ser falsa si las premisas son verdaderas. El precio es que la conclusión no dice nada que no estuviera ya, de algún modo, en las premisas: la deducción **explicita**, no amplía. Por eso la matemática es deductiva, y por eso Parménides, que parte de muy poco (lo que es, es; lo que no es, no es), cree poder sacar de ahí todo lo demás.",
                 "ex": [
                     ["Todo número par es divisible por 2; 846 es par; luego 846 es divisible por 2.", "una deducción: la conclusión ya estaba contenida"],
                     ["Si hay movimiento, Aquiles no alcanza a la tortuga; Aquiles la alcanza; luego…", "una deducción (un modus tollens) contra Zenón"],
@@ -213,7 +213,7 @@ WEEK = {
             },
             {
                 "h": "Reglas y premisas: la tortuga de Carroll",
-                "r": "En 1895, Lewis Carroll (el de *Alicia*, que enseñaba lógica en Oxford) publicó un diálogo en el que la tortuga acepta las premisas de un modus ponens pero no la conclusión. Aquiles agrega como premisa el condicional «si las premisas son verdaderas, la conclusión también»; la tortuga lo acepta y sigue sin aceptar la conclusión… y así al infinito. La lección: una **regla de inferencia** no es una premisa más. Es el seminario de esta semana.",
+                "r": "En 1895, Lewis Carroll (el de *Alicia*, que enseñaba lógica en Oxford) publicó un diálogo en el que la tortuga acepta las premisas de un modus ponens pero no la conclusión. Aquiles agrega como premisa el condicional «si las premisas son verdaderas, la conclusión también»; la tortuga lo acepta y sigue sin aceptar la conclusión… y así al infinito. La lección: una **regla de inferencia** no es una premisa más. Es el texto de esta semana.",
                 "ex": [
                     ["«Lo que la tortuga le dijo a Aquiles»", "Lewis Carroll, en la revista *Mind* (1895)"],
                 ],
@@ -449,10 +449,10 @@ WEEK = {
         dilema(
             "Sos jurado. No hay confesión ni video. Hay huellas del acusado en el lugar, un motivo (una deuda grande con la víctima) y una mentira suya sobre a qué hora salió de su casa. La mejor explicación de todos los datos es que fue él; pero ninguna prueba lo deduce con necesidad.",
             "¿Lo condenás?",
-            [opcion("Sí: la mejor explicación es lo más racional que tenemos.", "la abducción, defendida por Peirce (semana 82)",
+            [opcion("Lo condeno: la mejor explicación es lo más racional que tenemos.", "la abducción, defendida por Peirce (semana 82)",
                     "Sobre hechos nunca hay deducción; si exigiéramos certeza, no condenaríamos a nadie, ni siquiera con video.",
                     "Una explicación puede ser la mejor de las que pensamos y ser falsa: ¿cuántos inocentes condenó una buena historia?"),
-             opcion("No: sin certeza no se condena.", "el principio *in dubio pro reo* del derecho penal",
+             opcion("No lo condeno: sin certeza no se condena.", "el principio *in dubio pro reo* del derecho penal",
                     "El error de condenar a un inocente es mucho peor que el de absolver a un culpable.",
                     "Si el estándar es la certeza deductiva, el sistema no condena nunca, y eso también produce víctimas."),
              opcion("Depende de cuánto costaría equivocarse en cada sentido.", "una mirada de las consecuencias (el utilitarismo, semana 74)",

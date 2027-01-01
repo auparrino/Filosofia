@@ -135,7 +135,7 @@ WEEK = {
             },
             {
                 "h": "Aplicación y lenguaje",
-                "r": "La vieja hermenéutica distinguía tres habilidades: comprender, explicar y **aplicar**. Para Gadamer son una sola: **comprender es siempre también aplicar** el texto a la situación del intérprete. El modelo es el **derecho**: una jueza no entiende una ley y después la aplica, sino que la entiende **al** aplicarla a un caso que el legislador no imaginó; lo mismo el predicador con la Escritura. Por eso, frente a Schleiermacher, Gadamer dice que no se comprende mejor que el autor: «basta decir que se comprende **de otro modo**, si es que se comprende». Y todo esto pasa en el lenguaje: «el ser que puede ser comprendido es lenguaje».",
+                "r": "La vieja hermenéutica distinguía tres habilidades: comprender, interpretar y **aplicar**. Para Gadamer son una sola: **comprender es siempre también aplicar** el texto a la situación del intérprete. El modelo es el **derecho**: una jueza no entiende una ley y después la aplica, sino que la entiende **al** aplicarla a un caso que el legislador no imaginó; lo mismo el predicador con la Escritura. Por eso, frente a Schleiermacher, Gadamer dice que no se comprende mejor que el autor: «basta decir que se comprende **de otro modo**, si es que se comprende». Y todo esto pasa en el lenguaje: «el ser que puede ser comprendido es lenguaje».",
                 "ex": [
                     ["«El ser que puede ser comprendido es lenguaje.»", "Gadamer, *Verdad y método*, tercera parte (traducción nuestra)"],
                     ["Basta decir que se comprende de otro modo, si es que se comprende.", "*Verdad y método*, segunda parte, en resumen: contra el «mejor» de Schleiermacher"],
@@ -419,7 +419,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "Un juez tiene que decidir si el artículo 14 de la Constitución de 1853 («publicar sus ideas por la prensa sin censura previa») protege a un streamer al que una plataforma le dio de baja el canal por presión de un gobierno provincial.",
+            "Un juez tiene que decidir si el artículo 14 de la Constitución de 1853 («publicar sus ideas por la prensa sin censura previa») protege a un streamer al que una plataforma le dio de baja el canal por presión de un gobierno provincial. ¿Cómo tiene que leer el artículo?",
             "¿Cómo tiene que leer el artículo?",
             [opcion("Buscando lo que quisieron los constituyentes de 1853: «prensa» es la prensa escrita, y lo demás lo tiene que decidir el Congreso.", "el originalismo; en hermenéutica, Hirsch (y la interpretación psicológica de Schleiermacher)",
                     "Si el sentido no es la intención del autor, el juez legisla en lugar del pueblo.",
@@ -432,7 +432,7 @@ WEEK = {
                     "La sospecha dice qué intereses hay, pero no dice cómo hay que leer el artículo: sin escucha, no resuelve el caso.")],
             despues="¿Y si la misma lectura amplia sirviera para proteger una campaña masiva de desinformación? ¿Seguís sosteniendo tu posición?"),
         dilema(
-            "En una materia de filosofía hay que leer el libro I de la *Política*, donde Aristóteles defiende la esclavitud natural (semana 19). Un grupo de estudiantes propone sacarlo del programa; otro, leerlo como cualquier texto.",
+            "En una materia de filosofía hay que leer el libro I de la *Política*, donde Aristóteles defiende la esclavitud natural (semana 19). Un grupo de estudiantes propone sacarlo del programa; otro, leerlo como cualquier texto. ¿Cómo hay que leerlo?",
             "¿Cómo hay que leerlo?",
             [opcion("Reconstruirlo en su contexto: era la opinión de su época, y el trabajo del historiador es entenderla, no juzgarla.", "el historicismo de Dilthey: comprender la vivencia de otra época",
                     "Juzgar el pasado con la moral de hoy es un anacronismo.",

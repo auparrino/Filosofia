@@ -21,7 +21,7 @@ WEEK = {
         "La poesía es «más filosófica» que la historia: dice lo universal, lo que podría pasar (*Poética* 9, 1451b5-7).",
     ],
     "lesson": {
-        "intro": "La *Ética a Nicómaco* termina diciendo que para hacer buenos a los ciudadanos hacen falta buenas leyes (semana 18). Esta semana seguís a Aristóteles en tres obras que salen de ahí: la *Política* (la ciudad como lugar de la vida buena), la *Retórica* (cómo se persuade en la asamblea y el tribunal) y la *Poética* (qué hace la tragedia con nosotros). En las tres discute con su maestro: Platón había querido una ciudad sin propiedad privada, desconfiaba de la retórica y expulsaba a los poetas.",
+        "intro": "La *Ética a Nicómaco* termina diciendo que para hacer buenos a los ciudadanos hacen falta buenas leyes (semana 18). Esta semana seguís a Aristóteles en tres obras que salen de ahí: la *Política* (la ciudad como lugar de la vida buena), la *Retórica* (cómo se persuade en la asamblea y el tribunal) y la *Poética* (qué hace la tragedia con nosotros). En las tres discute con su maestro: Platón había querido guardianes sin familia ni propiedad privada, desconfiaba de la retórica y expulsaba a los poetas.",
         "parts": [
             {"h": "La ciudad: la Política", "blocks": [0, 1, 2, 3, 4, 5]},
             {"h": "La palabra que persuade: la Retórica", "blocks": [6, 7]},
@@ -161,7 +161,7 @@ WEEK = {
                     ["moral", "una purificación: aprendemos a sentir como se debe", "la tradición desde el Renacimiento"],
                     ["intelectual", "una clarificación: entendemos por qué pasa lo que pasa", "intérpretes del siglo XX (Leon Golden)"],
                 ]},
-                "warn": "La *Poética* menciona la catarsis una sola vez, en la definición, y no la explica; la *Política* (VIII 7, 1341b38-40) promete explicarla «en la poética», y ese pasaje no lo tenemos. Toda lectura de la catarsis es una interpretación: decilo así.",
+                "warn": "La *Poética* habla de la catarsis de las emociones una sola vez, en la definición, y no la explica (la palabra vuelve en 17, 1455b15, pero ahí es un rito que purifica a Orestes); la *Política* (VIII 7, 1341b38-40) promete explicarla «en la poética», y ese pasaje no lo tenemos. Toda lectura de la catarsis es una interpretación: decilo así.",
                 "tip": "Pensá en la última película que te hizo llorar: ¿saliste aliviado, mejor, o entendiendo algo? Las tres lecturas de la tabla son tres respuestas a esa pregunta.",
                 "q": [
                     q("¿Qué emociones mueve la tragedia, según *Poética* 6?", "compasión y temor", ["compasión y temor", "risa y desprecio", "ira y deseo"]),
@@ -172,7 +172,7 @@ WEEK = {
                 "h": "Peripecia, anagnórisis y hamartía: Edipo",
                 "r": "Las tramas mejores son **complejas**: tienen **peripecia**, un giro de la acción hacia lo contrario, y **anagnórisis** (reconocimiento), un paso de la ignorancia al conocimiento; la mejor anagnórisis es la que llega junto con la peripecia, como en *Edipo rey*, donde el mensajero que viene a alegrar a Edipo le revela quién es (*Poética* 11, 1452a22-33). El héroe no debe ser ni muy bueno (su caída daría repulsión, no compasión) ni malvado: debe ser alguien como nosotros que cae por un **error** (*hamartía*), no por maldad (13, 1452b34-1453a17).",
                 "ex": [
-                    ["El mensajero de Corinto llega a decirle a Edipo que no tiene por qué temer a sus padres… y le revela que es hijo de Layo.", "Sófocles, *Edipo rey*: la peripecia y la anagnórisis a la vez (*Poética* 11, 1452a24-26)"],
+                    ["El mensajero de Corinto llega a decirle a Edipo que no tiene por qué temer a sus padres… y le revela que Pólibo y Mérope no lo eran: a él se lo había dado, recién nacido, un pastor de Layo.", "Sófocles, *Edipo rey*: la peripecia y la anagnórisis a la vez (*Poética* 11, 1452a24-26)"],
                     ["Edipo no es un criminal: mata a un desconocido en un camino y se casa con una reina viuda, sin saber quiénes eran.", "la *hamartía* como error de ignorancia, no como pecado"],
                 ],
                 "warn": "*Hamartía* no es «defecto de carácter» (el «*tragic flaw*» de los manuales escolares) ni «pecado»: es un error, una falla, a menudo de ignorancia. Que Edipo sea impulsivo puede importar, pero no es lo que Aristóteles pide.",
@@ -442,7 +442,7 @@ WEEK = {
         ["páthos (prueba retórica)", "la persuasión que viene de disponer al oyente en una emoción", "No juzgamos igual tristes que alegres (*Retórica* I 2, 1356a14-16).", "No es manipulación por definición: para Aristóteles las emociones tienen razones."],
         ["entimema", "el silogismo retórico, de premisas probables y a menudo implícitas", "«Es político, así que miente» (calla la premisa general).", "No es un silogismo científico: sus premisas son opiniones aceptadas, no verdades necesarias."],
         ["mímesis", "imitación o representación: lo que hacen la poesía, la pintura, el teatro y la música", "El humano es el más imitativo de los animales (*Poética* 4).", "No es una copia degradada, como en *República* X: para Aristóteles es natural y enseña."],
-        ["catarsis", "el efecto de la tragedia sobre la compasión y el temor: purga, purificación o clarificación, según la lectura", "*Poética* 6, 1449b27-28, su única mención.", "No es un concepto que Aristóteles explique: toda definición precisa es una interpretación."],
+        ["catarsis", "el efecto de la tragedia sobre la compasión y el temor: purga, purificación o clarificación, según la lectura", "*Poética* 6, 1449b27-28: la única vez que Aristóteles la aplica a la tragedia en ese libro.", "No es un concepto que Aristóteles explique: toda definición precisa es una interpretación."],
         ["peripecia (peripéteia)", "el giro de la acción hacia lo contrario de lo esperado", "El mensajero que viene a tranquilizar a Edipo (*Poética* 11).", "No es la anagnórisis, que es un cambio en el saber, no en la suerte; aunque la mejor tragedia las une."],
         ["anagnórisis", "el reconocimiento: el paso de la ignorancia al conocimiento", "Edipo comprende quién es (*Poética* 11, 1452a29-33).", "No es la peripecia (el vuelco de la acción) ni la catarsis (el efecto en el público)."],
         ["hamartía", "el error por el que cae el héroe trágico, a menudo por ignorancia", "Edipo mata a su padre sin saber quién era (*Poética* 13).", "No es «defecto de carácter» (*tragic flaw*) ni pecado: el héroe no cae por maldad."],

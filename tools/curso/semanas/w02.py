@@ -47,7 +47,7 @@ WEEK = {
             },
             {
                 "h": "La pregunta por el arjé",
-                "r": "Debajo de todo lo que cambia (nacer, crecer, morir, el día y la noche), ¿hay algo que permanece? Los milesios lo llaman **arjé**: el principio u origen, aquello de lo que todo está hecho. Buscan la **phýsis**, la naturaleza de las cosas, y por eso Aristóteles los llama *physiólogoi*, los que hablan de la naturaleza.",
+                "r": "Debajo de todo lo que cambia (nacer, crecer, morir, el día y la noche), ¿hay algo que permanece? A eso lo llamamos **arjé** (la palabra la usa Aristóteles; no es seguro que ya la usaran ellos): el principio u origen, aquello de lo que todo está hecho. Buscan la **phýsis**, la naturaleza de las cosas, y por eso Aristóteles los llama *physiólogoi*, los que hablan de la naturaleza.",
                 "table": {"head": ["Pensador", "Arjé", "Por qué (según los testimonios)"], "rows": [
                     ["Tales", "el agua", "todo lo vivo es húmedo; las semillas y el alimento lo son"],
                     ["Anaximandro", "el *ápeiron* (lo indeterminado)", "ningún elemento concreto puede ser el origen de sus contrarios"],
@@ -68,7 +68,7 @@ WEEK = {
                     ["«los primeros solo pensaron en principios de tipo material»", "una interpretación desde su teoría de las causas"],
                 ]},
                 "ex": [
-                    ["«De los que primero filosofaron, la mayoría pensó que los únicos principios de todas las cosas eran de índole material.»", "Aristóteles, *Metafísica* I 3, 983b6-8 (el seminario de esta semana)"],
+                    ["«De los que primero filosofaron, la mayoría pensó que los únicos principios de todas las cosas eran de índole material.»", "Aristóteles, *Metafísica* I 3, 983b6-8 (el texto de esta semana)"],
                 ],
                 "warn": "No confundas el testimonio con la cita: cuando un manual dice «Tales escribió que todo es agua», está convirtiendo un resumen de Aristóteles en palabras de Tales. De Tales no conservamos ningún escrito, y ya los antiguos dudaban de que hubiera escrito algo (Diógenes Laercio I 23).",
                 "tip": "Al leer un testimonio, separá tres capas: lo que el pensador habría dicho, lo que el testigo conjetura y lo que el testigo opina.",
@@ -123,7 +123,7 @@ WEEK = {
                 "ex": [
                     ["«Así como nuestra alma, que es aire, nos mantiene unidos, así el aliento y el aire abrazan a todo el cosmos.»", "Anaxímenes, DK 13 B 2 (dudoso en su redacción)"],
                 ],
-                "tip": "Soplá con la boca cerrada: el aire sale frío. Con la boca abierta: tibio. Anaxímenes daba este ejemplo (DK 13 B 1) para mostrar que condensar enfría.",
+                "tip": "Soplate la mano con los labios apretados: el aire llega frío. Ahora con la boca bien abierta: tibio. Anaxímenes daba este ejemplo (DK 13 B 1) para mostrar que condensar enfría.",
                 "q": [
                     q("¿Qué agrega Anaxímenes a la respuesta de sus antecesores?", "un mecanismo: condensación y rarefacción", ["un mecanismo: condensación y rarefacción", "un dios creador", "la idea de átomo"]),
                     q("Según Anaxímenes, el aire rarificado se vuelve…", "fuego", ["fuego", "piedra", "agua"]),
@@ -170,7 +170,7 @@ WEEK = {
                     ["No oímos la música de los astros porque suena desde que nacemos y no la distinguimos del silencio.", "la explicación pitagórica, según Aristóteles, *Acerca del cielo* II 9, 290b"],
                     ["Pitágoras fue el primero en llamar *kósmos* (orden) al conjunto de todo.", "según Aecio II 1, 1: un testimonio tardío"],
                 ],
-                "warn": "Las reglas y las leyendas de la escuela (no comer habas, el muslo de oro, Hipaso ahogado por revelar los números irracionales) nos llegan por biógrafos de siete u ocho siglos después, como Jámblico: tomalas como leyenda.",
+                "warn": "Las reglas y las leyendas de la escuela (no comer habas, el muslo de oro, Hipaso ahogado por revelar los números irracionales) las conocemos sobre todo por biógrafos de siete u ocho siglos después, como Jámblico. No todo es invento tardío: varias reglas estaban ya en un libro de Aristóteles sobre los pitagóricos, hoy perdido. El muslo de oro y el ahogado, tomalos como leyenda.",
                 "tip": "Lo que queda de los pitagóricos en la ciencia es la idea de que una cualidad (lo agudo de un sonido) se puede medir como una cantidad (el largo de una cuerda).",
                 "q": [
                     q("¿Qué es la tetraktys?", "los números 1, 2, 3 y 4, que suman diez", ["los números 1, 2, 3 y 4, que suman diez", "los cuatro elementos", "las cuatro causas"]),
@@ -382,7 +382,7 @@ WEEK = {
     ],
     "seminario": seminario(
         "Aristóteles", "Metafísica, libro I", "I 3, 983b6-984a16", "dp",
-        "Aristóteles escribe hacia el 330 a. C., más de dos siglos después de Tales. En el libro I de la *Metafísica* repasa a sus antecesores para mostrar que todos buscaban alguna de las causas que él distingue; este pasaje es el testimonio más importante sobre los milesios. La traducción es nuestra y abreviada.",
+        "Aristóteles escribe en el siglo IV a. C., unos dos siglos después de Tales. En el libro I de la *Metafísica* repasa a sus antecesores para mostrar que todos buscaban alguna de las causas que él distingue; este pasaje es el testimonio más importante sobre los milesios. La traducción es nuestra y abreviada.",
         [
             tramo("De los que primero filosofaron, la mayoría pensó que los únicos principios de todas las cosas eran de índole material. Aquello de lo que están hechas todas las cosas que son, aquello de lo que primero se generan y en lo que al final se corrompen —mientras la sustancia permanece y cambian sus afecciones—, eso dicen que es el elemento y el principio de las cosas. Y por eso creen que nada se genera ni se destruye del todo, porque esa naturaleza se conserva siempre. Así como no decimos que Sócrates nace sin más cuando se vuelve bello o músico, ni que deja de existir cuando pierde esas cualidades, porque permanece el sujeto, Sócrates mismo, lo mismo pasa con lo demás: tiene que haber alguna naturaleza, una o más de una, de la que se generan las otras cosas mientras ella se conserva.",
                   ["¿Qué tiene que tener algo para ser «principio» en este sentido?",
@@ -422,7 +422,7 @@ WEEK = {
          "Conceptos: usás bien al menos dos conceptos de la semana.",
          "Fuentes: distinguís lo que sabemos de Tales de lo que conjetura Aristóteles.",
          "Objeción: considerás que quizás no haya tanta diferencia, y respondés."],
-        "Sí fue un avance, aunque el contenido se parezca. La diferencia no está en el agua sino en el tipo de afirmación. «Océano y Tetis son padres de todo» es parte de una genealogía divina: se acepta con el resto del relato y no se discute por partes. «El principio es el agua» es una tesis sobre la phýsis que se apoya en razones (el alimento y las semillas son húmedos) y que otro puede objetar, como hizo Anaximandro al preguntar cómo saldría el fuego de lo húmedo. Se puede objetar que las razones las pone Aristóteles («quizás»), y que no sabemos si Tales razonaba así. Es verdad: es un testimonio, no un fragmento. Pero incluso si las razones fueran de Aristóteles, la discusión que siguió en Mileto muestra que la tesis de Tales fue tratada como algo discutible, y eso es lo que separa al arjé del mito.",
+        "Homero ya había puesto el agua al comienzo de todo; Tales también. ¿Cambió algo? Creo que sí, y mucho, aunque el contenido se parezca. La diferencia no está en el agua sino en el tipo de afirmación. «Océano y Tetis son padres de todo» es parte de una genealogía divina: se acepta con el resto del relato y no se discute por partes. «El principio es el agua» es una tesis sobre la phýsis que se apoya en razones (el alimento y las semillas son húmedos) y que otro puede objetar, como hizo Anaximandro al preguntar cómo saldría el fuego de lo húmedo. Se puede objetar que las razones las pone Aristóteles («quizás»), y que no sabemos si Tales razonaba así. Es verdad: es un testimonio, no un fragmento. Pero incluso si las razones fueran de Aristóteles, la discusión que siguió en Mileto muestra que la tesis de Tales fue tratada como algo discutible, y eso es lo que separa al arjé del mito.",
         ["¿Qué tendría que pasar para que dijeras que Tales «tenía razón» o «se equivocaba»?",
          "Si las razones de Tales las conjetura Aristóteles, ¿de quién es el argumento que leíste?",
          "¿Es lo mismo que algo sea «lo primero» en el tiempo que sea «lo fundamental»?",
@@ -446,13 +446,13 @@ WEEK = {
         dilema(
             "Jenófanes muestra que cada pueblo imagina a los dioses a su imagen: los etíopes, negros; los tracios, de ojos celestes; los bueyes, si pudieran, con cuernos.",
             "¿Qué se sigue de eso?",
-            [opcion("Que hay que purificar la idea de lo divino, no abandonarla.", "Jenófanes (DK 21 B 23: un dios que no se parece a los mortales)",
+            [opcion("De eso se sigue que hay que purificar la idea de lo divino, no abandonarla.", "Jenófanes (DK 21 B 23: un dios que no se parece a los mortales)",
                     "Que nuestras imágenes sean malas muestra que hay que pensar mejor, no que no haya nada que pensar.",
                     "Si toda imagen de lo divino es humana, ¿qué garantiza que la idea «purificada» no sea otra proyección más sutil?"),
-             opcion("Que los dioses son una proyección de lo humano.", "Feuerbach (semana 72)",
+             opcion("De eso se sigue que los dioses son una proyección de lo humano.", "Feuerbach (semana 72)",
                     "Si la imagen de los dioses varía exactamente como varían los pueblos, la mejor explicación es que la fabrican ellos.",
                     "Explicar el origen de una creencia no prueba que sea falsa: que imaginemos mal algo no muestra que no exista."),
-             opcion("Que de Dios sabemos más lo que no es que lo que es.", "la teología negativa del Pseudo-Dionisio (semana 30)",
+             opcion("De eso se sigue que de Dios sabemos más lo que no es que lo que es.", "la teología negativa del Pseudo-Dionisio (semana 30)",
                     "La crítica de Jenófanes enseña a negar los rasgos humanos; lo que queda es un misterio.",
                     "Un dios del que no se puede decir nada positivo, ¿sirve para algo? ¿En qué se distingue de la nada?")],
             despues="Aplicá el mismo argumento a las teorías científicas: ¿también las imaginamos a nuestra medida? Si contestaste distinto, ¿por qué?"),
@@ -471,6 +471,6 @@ WEEK = {
         ["physiólogoi", "«los que hablan de la naturaleza»: el nombre que da Aristóteles a los primeros filósofos", "Tales, Anaximandro y Anaxímenes buscan la phýsis.", "No eran «fisiólogos» en el sentido de la medicina de hoy."],
         ["tetraktys", "el triángulo de los cuatro primeros números (1+2+3+4 = 10), sagrado para los pitagóricos", "En sus razones están la octava (2:1), la quinta (3:2) y la cuarta (4:3).", "No son los cuatro elementos de Empédocles (semana 3)."],
         ["dókos (conjetura)", "la opinión que puede acertar pero no tiene certeza", "«Sobre todo hay conjetura.» (Jenófanes, DK 21 B 34)", "No es decir que no hay verdad: se puede acertar sin saber que se acertó."],
-        ["acúsmata", "las reglas orales de la escuela pitagórica, que se aprendían de oído", "No comer habas; no atizar el fuego con un cuchillo.", "Nos llegan por biógrafos muy tardíos: más leyenda que doctrina."],
+        ["acúsmata", "las reglas orales de la escuela pitagórica, que se aprendían de oído", "No comer habas; no atizar el fuego con un cuchillo.", "Las cuentan biógrafos muy tardíos, pero varias ya las citaba Aristóteles: son de lo más antiguo que se sabe de la escuela. No son teoremas: son reglas de vida."],
     ],
 }

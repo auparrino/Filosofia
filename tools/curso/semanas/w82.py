@@ -21,7 +21,7 @@ WEEK = {
         "Dewey: el conocimiento es **investigación** que resuelve situaciones problemáticas, y la **democracia** es, antes que un gobierno, una forma de vida en común.",
     ],
     "lesson": {
-        "intro": "La semana pasada el Círculo de Viena quería eliminar la metafísica con un criterio de significado. Treinta años antes, en los Estados Unidos, unos filósofos habían propuesto algo parecido pero más amable: no tirar las preguntas viejas, sino preguntarles qué diferencia hacen. Es la única gran corriente filosófica nacida en América del Norte, y empezó en un club de amigos que se llamaba, en broma, «metafísico».",
+        "intro": "La semana pasada el Círculo de Viena quería eliminar la metafísica con un criterio de significado. Medio siglo antes, en los Estados Unidos, unos filósofos habían propuesto algo parecido pero más amable: no tirar las preguntas viejas, sino preguntarles qué diferencia hacen. Es la corriente filosófica más influyente que nació en los Estados Unidos, y empezó en un club de amigos que se llamaba, en broma, «metafísico».",
         "parts": [
             {"h": "Peirce: la duda, la creencia y la máxima", "blocks": [0, 1, 2, 3]},
             {"h": "James: la ardilla, la verdad y la voluntad de creer", "blocks": [4, 5, 6, 7]},
@@ -56,7 +56,7 @@ WEEK = {
                     ["ciencia", "dejar que la creencia la determine algo exterior, las cosas reales, cuyos caracteres no dependen de nuestras opiniones", "es el único que distingue un camino correcto de uno incorrecto y se corrige a sí mismo"],
                 ]},
                 "ex": [
-                    ["«La irritación de la duda causa una lucha por alcanzar un estado de creencia. Llamaré a esta lucha investigación.»", "Peirce, *La fijación de la creencia* (1877), sección III"],
+                    ["«La irritación de la duda causa una lucha por alcanzar un estado de creencia. Llamaré a esta lucha investigación.»", "Peirce, *La fijación de la creencia* (1877), sección IV"],
                 ],
                 "warn": "Para Peirce la duda tiene que ser **real**: una duda de papel, que uno se impone por método sin que nada la provoque, no pone en marcha ninguna investigación. Por eso no acepta empezar, como Descartes, dudando de todo.",
                 "tip": "Fijate cómo se sostiene una creencia en una discusión de sobremesa: ¿«siempre lo pensé» (tenacidad), «lo dijo el que sabe» (autoridad), «me cierra» (a priori) o «miremos los datos» (ciencia)?",
@@ -75,7 +75,7 @@ WEEK = {
                     ["la libertad de elegir", "qué cambiaría en lo que hago y espero si fuera o no fuera libre"],
                 ]},
                 "ex": [
-                    ["Un diamante que se cristalizó dentro de un almohadón de algodón y se quemó sin que nada lo tocara: ¿era duro?", "el ejemplo de Peirce, *Cómo aclarar nuestras ideas* II, en resumen: para él, la pregunta es sobre el uso de las palabras"],
+                    ["Un diamante que se cristalizó dentro de un almohadón de algodón y se quemó sin que nada lo tocara: ¿era duro?", "el ejemplo de Peirce, *Cómo aclarar nuestras ideas*, sección III, en resumen: para él, la pregunta es sobre el uso de las palabras"],
                     ["Consideremos qué efectos, que puedan tener concebiblemente alcance práctico, concebimos que tiene el objeto de nuestra concepción; nuestra concepción de esos efectos es el todo de nuestra concepción del objeto.", "Peirce, *Cómo aclarar nuestras ideas* (1878), sección II (traducción nuestra)"],
                 ],
                 "warn": "«Práctico» no quiere decir «útil» ni «rentable»: quiere decir **qué se podría observar o hacer** si el concepto se aplica. Peirce después insistió en los efectos **concebibles** (los condicionales: «si lo frotaras, no se rayaría»), no solo en los que de hecho ocurren.",
@@ -124,7 +124,7 @@ WEEK = {
                     ["«La verdad de una idea no es una propiedad estancada inherente a ella. La verdad le sucede a una idea.»", "James, *Pragmatismo* (1907), lección VI"],
                     ["«Lo verdadero, para decirlo brevemente, es solo lo conveniente en el modo de nuestro pensar, así como lo justo es solo lo conveniente en el modo de nuestro obrar.»", "James, *Pragmatismo*, lección VI"],
                 ],
-                "warn": "«La verdad es lo que funciona» es un **resumen**, no una frase de James. Él insiste en que lo que «funciona» tiene que ser coherente con el resto de las verdades y con los hechos que se nos imponen: no cualquier cosa que me haga sentir bien.",
+                "warn": "«La verdad es lo que funciona» es un **resumen**, no una frase de James. En la misma lección aclara que lo conveniente se entiende «a la larga y en el conjunto, por supuesto», y que lo que «funciona» tiene que ser coherente con el resto de las verdades y con los hechos que se nos imponen: no cualquier cosa que me haga sentir bien.",
                 "q": [
                     q("Para James, ¿qué son las ideas verdaderas?", "las que podemos asimilar, validar, corroborar y verificar", ["las que podemos asimilar, validar, corroborar y verificar", "las que copian una realidad independiente", "las que cree la mayoría"]),
                     q("¿Qué quiere decir James con que la verdad «le sucede» a una idea?", "que se hace verdadera en el proceso de verificarse", ["que se hace verdadera en el proceso de verificarse", "que es verdadera por casualidad", "que una vez verdadera nunca cambia"]),
@@ -135,7 +135,7 @@ WEEK = {
                 "r": "La teoría de la verdad de James recibió críticas duras. **Russell** (semana 80) objeta que confunde el **criterio** de la verdad (cómo la reconocemos) con su **significado**: «A existe» y «es útil creer que A existe» no dicen lo mismo, porque puedo saber que A existe sin saber nada de la utilidad de creerlo. Y si lo verdadero fuera lo que funciona, una creencia cómoda y falsa, como la de Papá Noel para un chico, sería verdadera. **Moore** le reprocha que una creencia puede ser útil un día y no otro, mientras que la verdad no cambia de un día para otro. James respondió (*El significado de la verdad*, 1909) que lo caricaturizaban: la utilidad que cuenta es la de largo plazo y en todo el sistema de la experiencia.",
                 "ex": [
                     ["La hipótesis de Papá Noel «funciona satisfactoriamente»; luego, «Papá Noel existe» sería verdadera, aunque Papá Noel no exista.", "Russell, *Historia de la filosofía occidental* (1945), capítulo sobre William James, en resumen"],
-                    ["Puede ser útil creer algo hoy y dañino mañana; si verdad fuera utilidad, la verdad cambiaría con el clima.", "la objeción de Moore (*El pragmatismo de William James*, 1907), en resumen"],
+                    ["Puede ser útil creer algo hoy y dañino mañana; si verdad fuera utilidad, la verdad cambiaría con el clima.", "la objeción de Moore (*El «Pragmatismo» del profesor James*, 1907-1908), en resumen"],
                 ],
                 "warn": "Que la objeción sea fuerte no quiere decir que sea justa con todo James: él nunca sostuvo que fuera verdadero lo que **me** conviene a mí ahora. Saber cuándo una crítica ataca la tesis y cuándo a un **hombre de paja** (semana 17) es el ejercicio de esta parte.",
                 "q": [
@@ -421,7 +421,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "A tu tía le diagnosticaron una enfermedad grave. Los médicos dicen que el tratamiento funciona en algunos casos y no en otros, y que no se puede saber de antemano. Ella está convencida, sin ninguna prueba especial, de que se va a curar, y esa confianza la ayuda a sostener un tratamiento duro.",
+            "A tu tía le diagnosticaron una enfermedad grave. Los médicos dicen que el tratamiento funciona en algunos casos y no en otros, y que no se puede saber de antemano. Ella está convencida, sin ninguna prueba especial, de que se va a curar, y esa confianza la ayuda a sostener un tratamiento duro. ¿Está bien que crea eso?",
             "¿Está bien que crea eso?",
             [opcion("No: creer algo sin pruebas suficientes está mal, aunque haga bien.", "W. K. Clifford, *La ética de la creencia* (1877)",
                     "La creencia sin pruebas es un mal hábito que se contagia y que, en otros casos, daña a otros.",
@@ -434,7 +434,7 @@ WEEK = {
                     "Eso parece decir que da lo mismo si la creencia es verdadera o falsa, con tal de que funcione: la objeción de Russell a James.")],
             despues="¿Y si esa misma confianza la llevara a dejar el tratamiento médico por un remedio sin pruebas, porque «se va a curar igual»? ¿Tu respuesta cambia? ¿Por qué?"),
         dilema(
-            "En 2006, la Unión Astronómica Internacional decidió que Plutón no es un planeta sino un «planeta enano». Mucha gente se enojó; los astrónomos dicen que nada cambió en Plutón.",
+            "En 2006, la Unión Astronómica Internacional decidió que Plutón no es un planeta sino un «planeta enano». Mucha gente se enojó; los astrónomos dicen que nada cambió en Plutón. ¿Fue una disputa sobre Plutón o sobre palabras?",
             "¿Fue una disputa sobre Plutón o sobre palabras?",
             [opcion("Sobre palabras: hecha la distinción, nadie discute ningún hecho sobre Plutón.", "William James y el método de la ardilla",
                     "Todos coinciden en su masa, su órbita y su tamaño: solo cambia qué se llama «planeta».",

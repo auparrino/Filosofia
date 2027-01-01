@@ -45,7 +45,7 @@ WEEK = {
             },
             {
                 "h": "La filosofía como medicina: el tetrafármaco",
-                "r": "Para Epicuro la filosofía vale lo que cura: si no saca un sufrimiento del alma, es palabrerío. Lo que más nos hace sufrir son cuatro miedos o ansiedades, y contra ellos hay un remedio en cuatro dosis, el **tetrafármaco**, que resume las primeras cuatro *Máximas capitales*. Y como es medicina, nunca es temprano ni tarde para tomarla.",
+                "r": "Para Epicuro la filosofía vale lo que cura: si no saca un sufrimiento del alma, es palabrerío. Lo que más nos hace sufrir son cuatro miedos o ansiedades, y contra ellos hay un remedio en cuatro dosis, el **tetrafármaco**, que resume las primeras cuatro *Máximas capitales*. La cuarta dosis es la que más cuesta creer. Epicuro la defiende así: el dolor muy fuerte dura poco, y el que dura mucho deja lugar para más placer que dolor (al que tiene una enfermedad larga y dolorosa, eso le puede sonar a burla). Y como es medicina, nunca es temprano ni tarde para tomarla.",
                 "table": {"head": ["Dosis", "Contra", "Máxima capital"], "rows": [
                     ["el dios no es de temer", "el miedo al castigo divino", "1"],
                     ["la muerte no es de temer", "el miedo a morir", "2"],
@@ -407,7 +407,7 @@ WEEK = {
                    "Pensá un deseo tuyo de esta semana: ¿en qué casillero de la clasificación entra?",
                    "¿Por qué la clasificación de los deseos es una herramienta y no solo una teoría?"],
                   glosas=[["serenidad del alma", "*ataraxía*, la ausencia de turbación"],
-                          ["elección y rechazo", "*hairesis* y *phygé*: lo que elegimos hacer o evitar"]],
+                          ["elección y rechazo", "*haíresis* y *phygé*: lo que elegimos hacer o evitar"]],
                   chequeo=[q("¿Cuál es el fin de la vida feliz en este tramo?", "la salud del cuerpo y la serenidad del alma", ["la salud del cuerpo y la serenidad del alma", "el placer más intenso", "la fama"])]),
             tramo("Por eso decimos que el placer es principio y fin de la vida feliz. Lo reconocimos como el bien primero y connatural; de él partimos en toda elección y todo rechazo, y a él volvemos, juzgando todo bien con la afección como regla. Y justamente porque es el bien primero y connatural, no elegimos cualquier placer: a veces dejamos pasar muchos placeres cuando de ellos se sigue una molestia mayor, y consideramos muchos dolores preferibles a los placeres cuando, después de soportarlos mucho tiempo, nos llega un placer mayor. Todo placer, por su naturaleza, es un bien, pero no todo placer es elegible; así como todo dolor es un mal, pero no todo dolor es para evitar. Hay que juzgar todo esto midiendo y comparando lo que conviene y lo que no. También la autosuficiencia la tenemos por un gran bien: no para usar siempre poco, sino para conformarnos con poco si no tenemos mucho, convencidos de que gozan más de la abundancia los que menos la necesitan, y de que todo lo natural es fácil de conseguir y lo vano, difícil.",
                   ["Si todo placer es un bien, ¿por qué no todo placer es elegible? ¿Hay una contradicción?",

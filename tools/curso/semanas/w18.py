@@ -80,7 +80,7 @@ WEEK = {
                 "h": "La fortuna y los bienes exteriores",
                 "r": "Aristóteles no es un asceta: la felicidad necesita también **bienes exteriores** (amigos, recursos, poder político, buena familia, una presencia que no sea repulsiva), porque es difícil hacer cosas nobles sin medios (*EN* I 8, 1099a31-b8). Por eso la fortuna importa: el que termina como **Príamo**, el rey de Troya que lo perdió todo, no puede ser llamado feliz (*EN* I 9, 1100a5-9). Pero lo decisivo son las actividades virtuosas: el hombre bueno lleva bien las desgracias, y nunca se vuelve miserable, aunque no sea dichoso si cae en los infortunios de Príamo (*EN* I 10, 1100b30-1101a8).",
                 "ex": [
-                    ["Príamo, que vio morir a Héctor y caer su ciudad.", "el ejemplo de *EN* I 9, 1100a8, sacado de la *Ilíada* (canto XXIV)"],
+                    ["Príamo, que perdió a sus hijos y vio caer su ciudad.", "el ejemplo de *EN* I 9, 1100a8, sacado de las historias de Troya (en la *Ilíada*, canto XXIV, va a pedirle a Aquiles el cuerpo de Héctor)"],
                     ["Una científica brillante a la que un ACV deja sin poder trabajar ni hablar.", "¿fue feliz?, ¿lo es ahora?: el problema de Príamo, hoy"],
                 ],
                 "warn": "No confundas a Aristóteles con los estoicos (semana 22): para ellos la virtud *sola* basta para la felicidad, y la fortuna no la toca. Para Aristóteles la virtud es lo principal, pero no alcanza sin un mínimo de bienes y de suerte.",
@@ -185,7 +185,7 @@ WEEK = {
             },
             {
                 "h": "La akrasia: saber lo mejor y hacer lo peor",
-                "r": "Sócrates sostenía que nadie obra contra lo mejor a sabiendas: lo que llamamos debilidad sería ignorancia (Platón, *Protágoras* 352b-358d). Aristóteles responde que eso choca con los hechos (*EN* VII 2, 1145b27-28): el **incontinente** (*akratés*) sabe que no debe y lo hace igual. Su solución: hay maneras de «saber». Se puede tener un saber y no usarlo, como el dormido, el borracho o el que recita versos de Empédocles sin entenderlos (*EN* VII 3, 1147a10-24); el deseo impide que la premisa particular («esto es dulce y dañino») se active en el momento.",
+                "r": "Sócrates sostenía que nadie obra contra lo mejor a sabiendas: lo que llamamos debilidad sería ignorancia (Platón, *Protágoras* 352b-358d). Aristóteles responde que eso choca con los hechos (*EN* VII 2, 1145b27-28): el **incontinente** (*akratés*) sabe que no debe y lo hace igual. Su solución: hay maneras de «saber». Se puede tener un saber y no usarlo, como el dormido, el borracho o el que recita versos de Empédocles sin entenderlos (*EN* VII 3, 1147a10-24); Aristóteles piensa la acción como un razonamiento con dos premisas, una general («lo muy dulce me hace mal») y una particular («esto es muy dulce»): el incontinente tiene la general, pero el deseo no deja que la particular pese en el momento.",
                 "table": {"head": ["Tipo", "Deseo malo", "Qué hace", "¿Se arrepiente?"], "rows": [
                     ["virtuoso (moderado)", "no lo tiene", "lo correcto, con gusto", "no hay de qué"],
                     ["continente (*enkratés*)", "lo tiene", "lo correcto, a disgusto", "no hay de qué"],

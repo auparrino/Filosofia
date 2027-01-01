@@ -30,7 +30,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Los perros y sus anécdotas",
-                "r": "A Diógenes lo llamaban **el perro** (*kýon*), y de ahí viene «cínico» (*kynikós*, perruno): vivía a la vista de todos, sin vergüenza, ladraba a los que le parecían falsos y movía la cola a los que valían la pena. Otra explicación antigua liga el nombre al gimnasio del Cinosarges, donde enseñaba Antístenes (DL VI 13). Casi todo lo que sabemos viene del libro VI de las *Vidas de los filósofos ilustres* de **Diógenes Laercio** (siglo III d. C.), escrito más de cinco siglos después, con dichos breves y punzantes, las *chreíai*.",
+                "r": "A Diógenes lo llamaban **el perro** (*kýon*), y de ahí viene «cínico» (*kynikós*, perruno): vivía a la vista de todos, sin vergüenza, y decía que les movía la cola a los que le daban algo, les ladraba a los que no le daban y mordía a los canallas (DL VI 60). Otra explicación antigua liga el nombre al gimnasio del Cinosarges, donde enseñaba Antístenes (DL VI 13). Casi todo lo que sabemos viene del libro VI de las *Vidas de los filósofos ilustres* de **Diógenes Laercio** (siglo III d. C.), escrito más de cinco siglos después, con dichos breves y punzantes, las *chreíai*.",
                 "ex": [
                     ["Sus obras, si las escribió, se perdieron; lo que quedó fueron las anécdotas.", "Diógenes Laercio VI 80 da una lista de obras atribuidas, y ya en la Antigüedad se discutía si eran suyas"],
                     ["Menipo, el cínico, se ríe en el Hades de reyes, ricos y filósofos.", "Luciano de Samósata, *Diálogos de los muertos* (siglo II d. C.): la sátira cínica"],
@@ -86,16 +86,16 @@ WEEK = {
             },
             {
                 "h": "La desvergüenza (anaídeia)",
-                "r": "Lo más escandaloso de Diógenes era hacer en público lo que se hace en privado: comer en el ágora, orinar, masturbarse. Pero detrás hay un **argumento**: si comer no es malo, tampoco es malo comer en el ágora; comer no es malo; luego, no es malo comer en el ágora (DL VI 69). La **desvergüenza** (*anaídeia*) cínica es un método: muestra que la vergüenza es una convención que no sigue al daño.",
+                "r": "Lo más escandaloso de Diógenes era hacer en público lo que se hace en privado: comer en el ágora, orinar, masturbarse. Pero detrás hay un **argumento**: si comer no es absurdo, tampoco es absurdo comer en el ágora; comer no es absurdo; luego, no es absurdo comer en el ágora (DL VI 69; «absurdo» traduce *átopon*, lo que está fuera de lugar). La **desvergüenza** (*anaídeia*) cínica es un método: muestra que la vergüenza es una convención que no sigue al daño.",
                 "table": {"head": ["Paso", "El argumento de DL VI 69"], "rows": [
-                    ["premisa 1", "Si comer no es malo, tampoco es malo comer en el ágora."],
-                    ["premisa 2", "Comer no es malo."],
-                    ["conclusión", "No es malo comer en el ágora."],
+                    ["premisa 1", "Si comer no es absurdo, tampoco es absurdo comer en el ágora."],
+                    ["premisa 2", "Comer no es absurdo."],
+                    ["conclusión", "No es absurdo comer en el ágora."],
                 ]},
                 "ex": [
                     ["Masturbándose en el ágora: «Ojalá frotándome el vientre se me fuera también el hambre».", "Diógenes Laercio VI 46 y 69: el deseo como una necesidad más, que se satisface sin drama"],
                 ],
-                "warn": "La forma del argumento es válida (*modus ponens*, semana 4). Lo discutible es la premisa 1: supone que lo único que puede hacer malo un acto es su contenido, y no el lugar ni el efecto sobre los demás. Ahí apuntan las objeciones.",
+                "warn": "La forma del argumento es válida (*modus ponens*, semana 4). Lo discutible es la premisa 1: supone que lo único que puede volver absurdo un acto es su contenido, y no el lugar ni el efecto sobre los demás. Ahí apuntan las objeciones.",
                 "q": [
                     q("¿Qué forma lógica tiene el argumento del ágora?", "*modus ponens*", ["*modus ponens*", "afirmación del consecuente", "*modus tollens*"]),
                     q("¿Qué premisa es la más discutible?", "que si algo no es malo, no es malo hacerlo en público", ["que si algo no es malo, no es malo hacerlo en público", "que comer no es malo", "ninguna: el argumento es indiscutible"]),
@@ -146,7 +146,7 @@ WEEK = {
                     ["A Teodoro, que le reprochó dejar el telar: «¿Te parece que hice mal en dedicar a mi educación el tiempo que iba a perder en el telar?».", "Hiparquia, según Diógenes Laercio VI 98 (traducción nuestra)"],
                     ["Pera es una ciudad en medio del humo color vino.", "el poema de Crates sobre la alforja (*péra*) del cínico, en DL VI 85: la ciudad ideal cabe en un bolso"],
                 ],
-                "warn": "Hiparquia es una de las pocas filósofas de la Antigüedad con biografía propia en Diógenes Laercio (VI 96-98). No la presentes solo como «la mujer de Crates»: su réplica a Teodoro es un argumento sobre la educación de las mujeres.",
+                "warn": "Hiparquia es la única mujer a la que Diógenes Laercio le dedica una vida propia (VI 96-98). No la presentes solo como «la mujer de Crates»: su réplica a Teodoro es un argumento sobre la educación de las mujeres.",
                 "tip": "Zenón de Citio, el fundador del estoicismo, fue alumno de Crates (DL VII 2-3): el cinismo es la puerta de la escuela de la semana 22.",
                 "q": [
                     q("¿Por qué llamaban «abrepuertas» a Crates?", "porque entraba en las casas a aconsejar a la gente", ["porque entraba en las casas a aconsejar a la gente", "porque robaba", "porque era cerrajero"]),
@@ -157,10 +157,10 @@ WEEK = {
                 "h": "Aristipo: tener sin ser tenido",
                 "r": "**Aristipo de Cirene** (c. 435-355 a. C.), otro discípulo de Sócrates, fue el primero de los socráticos en cobrar por enseñar (DL II 65). Sabía adaptarse a cualquier lugar, tiempo y persona: vivía en la corte del tirano Dionisio de Siracusa y disfrutaba del lujo, pero sin depender de él. De su relación con la cortesana Laide decía: «Tengo, pero no soy tenido» (DL II 75). El placer no es malo; lo malo es ser su esclavo.",
                 "ex": [
-                    ["Diógenes, que lavaba lentejas: «Si aprendieras a comer esto, no adularías a los tiranos». Aristipo: «Si supieras tratar con los hombres, no lavarías lentejas».", "Diógenes Laercio II 68 (traducción nuestra): las dos herencias de Sócrates, cara a cara"],
+                    ["Diógenes, que lavaba verduras: «Si aprendieras a comer esto, no adularías a los tiranos». Aristipo: «Si supieras tratar con los hombres, no lavarías verduras».", "Diógenes Laercio II 68 (traducción nuestra): las dos herencias de Sócrates, cara a cara"],
                     ["«A Aristipo le quedaba bien cualquier color, cualquier condición y cualquier situación.»", "Horacio, *Epístolas* I 17, 23 (traducción nuestra)"],
                 ],
-                "warn": "La anécdota de las lentejas también se cuenta al revés, con otros personajes (DL VI 58 la cuenta con Diógenes y Platón): es un **tipo** de anécdota que circulaba. No la uses como dato biográfico.",
+                "warn": "La anécdota también se cuenta con otros personajes (en DL VI 58, con Platón y Diógenes): es un **tipo** de anécdota que circulaba. Y hoy se la repite con «lentejas», pero el texto griego habla de verduras (*láchana*). No la uses como dato biográfico.",
                 "q": [
                     q("¿Qué quiere decir «tengo, pero no soy tenido»?", "que se puede disfrutar del placer sin depender de él", ["que se puede disfrutar del placer sin depender de él", "que hay que renunciar a todo placer", "que el placer es un mal"]),
                     q("¿Qué hizo Aristipo, según DL II 65, por primera vez entre los socráticos?", "cobrar por enseñar", ["cobrar por enseñar", "vivir en una tinaja", "escribir diálogos"]),
@@ -349,7 +349,7 @@ WEEK = {
               "Luciano (siglo II d. C.) hace de Menipo, el cínico satírico (DL VI 99-101), el que se ríe al final: el único que no perdió nada al morir es el que no tenía nada.")),
     ],
     "seminario": seminario(
-        "Diógenes Laercio", "Vidas de los filósofos ilustres, libro VI (Diógenes)", "VI 20-23, 26, 32, 37-38, 40-41, 53, 63, 69-72, 74", "dp",
+        "Diógenes Laercio", "Vidas de los filósofos ilustres, libro VI (Diógenes)", "VI 20-23, 26, 29, 32, 37-38, 40-41, 53, 63, 69-72, 74", "dp",
         "Diógenes Laercio escribió sus *Vidas* hacia el siglo III d. C., más de cinco siglos después de la muerte de Diógenes de Sinope (c. 323 a. C.), juntando anécdotas, dichos y doctrinas de fuentes muy diversas. No es una biografía en sentido moderno: es la memoria de una forma de vivir, que se transmitió así, en escenas. La traducción es nuestra, abreviada y con saltos entre parágrafos.",
         [
             tramo("Diógenes, hijo del banquero Hicesio, era de Sinope. Diocles cuenta que, como su padre tenía a su cargo la banca pública y alteró la moneda, Diógenes tuvo que exiliarse; otros dicen que fue él mismo quien la alteró. Algunos cuentan que fue a consultar al oráculo y que el dios le concedió alterar la moneda de la ciudad, y que él, sin entenderlo, falsificó la moneda. Llegado a Atenas, se acercó a Antístenes, que no quería admitir a nadie; pero Diógenes lo venció con su insistencia. Una vez Antístenes levantó el bastón contra él, y Diógenes, ofreciéndole la cabeza, le dijo: «Pegá, que no vas a encontrar un palo tan duro que me aleje, mientras me parezca que decís algo». Según cuenta Teofrasto, viendo a un ratón que corría de un lado a otro sin buscar dónde dormir, sin temer la oscuridad y sin desear nada de lo que se considera placentero, encontró el remedio a su situación. Doblaba el manto, porque lo usaba también para dormir; llevaba una alforja con su comida, y cualquier lugar le servía para todo: para comer, para dormir y para conversar. Como le habían encargado a alguien una casita y tardaba, tomó como casa la tinaja del Metroon. En verano se revolcaba en la arena ardiente y en invierno abrazaba las estatuas cubiertas de nieve, ejercitándose de todas las maneras.",
@@ -374,7 +374,7 @@ WEEK = {
                   glosas=[["el Craneo", "un gimnasio con un bosque de cipreses en las afueras de Corinto"],
                           ["«busco un hombre» (*ánthropon zetô*)", "en las fuentes no dice «honesto»: ese adjetivo es un agregado moderno"]],
                   chequeo=[q("¿Qué le pide Diógenes a Alejandro?", "que no le haga sombra", ["que no le haga sombra", "dinero", "que lo lleve a Persia"])]),
-            tramo("Preguntado de dónde era, dijo: «Soy ciudadano del mundo». […] Preguntado qué es lo más hermoso entre los hombres, dijo: «La franqueza». Acostumbraba hacer todo en público, también lo de Deméter y lo de Afrodita, y razonaba así: si comer no es absurdo, tampoco es absurdo hacerlo en el ágora; pero comer no es absurdo; luego, tampoco lo es hacerlo en el ágora. […] Decía que, en vez de los esfuerzos inútiles, hay que elegir los que son según la naturaleza, para vivir felices, y que los hombres son desdichados por su insensatez. Porque el mismo desprecio del placer, una vez que uno se ejercita en él, es placentérísimo. Y así vivía, alterando la moneda, sin dar tanto peso a lo que es por ley como a lo que es por naturaleza. […] Razonaba también así: todo es de los dioses; los sabios son amigos de los dioses; las cosas de los amigos son comunes; luego, todo es de los sabios. Decía que la única constitución recta es la del cosmos.",
+            tramo("Preguntado de dónde era, dijo: «Soy ciudadano del mundo». […] Preguntado qué es lo más hermoso entre los hombres, dijo: «La franqueza». Acostumbraba hacer todo en público, también lo de Deméter y lo de Afrodita, y razonaba así: si comer no es absurdo, tampoco es absurdo hacerlo en el ágora; pero comer no es absurdo; luego, tampoco lo es hacerlo en el ágora. […] Decía que, en vez de los esfuerzos inútiles, hay que elegir los que son según la naturaleza, para vivir felices, y que los hombres son desdichados por su insensatez. Porque el mismo desprecio del placer, una vez que uno se ejercita en él, es placenterísimo. Y así vivía, alterando la moneda, sin dar tanto peso a lo que es por ley como a lo que es por naturaleza. […] Razonaba también así: todo es de los dioses; los sabios son amigos de los dioses; las cosas de los amigos son comunes; luego, todo es de los sabios. Decía que la única constitución recta es la del cosmos.",
                   ["Reconstruí el argumento del ágora: ¿qué premisa atacarías, si quisieras atacarlo?",
                    "¿Cómo puede ser «placentérísimo» el desprecio del placer? ¿Es una contradicción o una observación aguda?",
                    "Si la única constitución recta es la del cosmos, ¿qué obligaciones le quedan a Diógenes con Atenas?"],
@@ -403,7 +403,7 @@ WEEK = {
          "Argumento: presentás un argumento explícito, con premisas y conclusión, no solo una opinión.",
          "Conceptos: usás bien al menos dos conceptos de la semana.",
          "Objeción: discutís la objeción de la dependencia de la sociedad y le respondés."],
-        "Examinemos el celular como lo haría Diógenes. Comunicarse es natural: somos animales que hablan y necesitamos a otros. Pero estar disponibles todo el tiempo no lo es: es una moneda que alguien acuñó y que todos aceptamos sin revisarla. Mi argumento: si una necesidad nos vuelve menos libres de lo que nos hace felices, es convencional; la disponibilidad permanente nos vuelve menos libres (no podemos estar en un lugar sin estar también en otro); por lo tanto, es convencional. El cínico tiraría el celular como tiró el vaso. Yo no llego tan lejos: lo que propongo es la autosuficiencia cirenaica de Aristipo, tener el celular sin ser tenido por él. Se puede objetar que Diógenes mismo dependía de Atenas, y que yo dependo del celular para trabajar. Es cierto: la autosuficiencia completa es de los dioses. Pero Diógenes no pedía vivir solo, sino necesitar poco; y la pregunta cínica sigue siendo útil para separar lo que necesito de lo que solo me hicieron creer que necesito.",
+        "Examinemos el celular como lo haría Diógenes. Comunicarse es natural: somos animales que hablan y necesitamos a otros. Pero estar disponibles todo el tiempo no lo es: es una moneda que alguien acuñó y que todos aceptamos sin revisarla. Mi argumento: si algo que llamamos necesidad nos quita más libertad de la que nos da, no es una necesidad natural sino una convención; la disponibilidad permanente nos vuelve menos libres (no podemos estar en un lugar sin estar también en otro); por lo tanto, es convencional. El cínico tiraría el celular como tiró el vaso. Yo no llego tan lejos: lo que propongo es la autosuficiencia cirenaica de Aristipo, tener el celular sin ser tenido por él. Se puede objetar que Diógenes mismo dependía de Atenas, y que yo dependo del celular para trabajar. Es cierto: la autosuficiencia completa es de los dioses. Pero Diógenes no pedía vivir solo, sino necesitar poco; y la pregunta cínica sigue siendo útil para separar lo que necesito de lo que solo me hicieron creer que necesito.",
         ["¿Qué tendría que pasar para que una convención te pareciera «moneda falsa»? ¿Cuál es tu criterio?",
          "¿Es lo natural siempre lo bueno? ¿Podés pensar algo natural que sea malo, o algo convencional que sea bueno?",
          "La desvergüenza de Diógenes, ¿libera a los demás o solo los ofende? ¿Hay una diferencia entre provocar y argumentar?",
@@ -414,7 +414,7 @@ WEEK = {
         dilema(
             "Te ofrecen un trabajo muy bien pago como asesor de un gobernador poderoso. Vas a vivir con lujo, pero vas a tener que estar disponible siempre, sonreír en actos que no te gustan y callarte algunas críticas. La alternativa es seguir con tu trabajo modesto, con poco dinero y total libertad para decir lo que pensás.",
             "¿Aceptás el trabajo?",
-            [opcion("No: prefiero la libertad de decir lo que pienso, aunque viva con poco.", "Diógenes y los cínicos (DL II 68: «si aprendieras a comer lentejas, no adularías a los tiranos»)",
+            [opcion("No: prefiero la libertad de decir lo que pienso, aunque viva con poco.", "Diógenes y los cínicos (DL II 68: «si aprendieras a comer esto, no adularías a los tiranos»)",
                     "La *parrhesía* y la autosuficiencia valen más que el lujo, que además se puede perder en cualquier momento.",
                     "Desde afuera no cambiás nada; desde adentro quizá podrías evitar algunas malas decisiones."),
              opcion("Sí: se puede disfrutar del lujo sin dejarse atrapar por él.", "Aristipo y los cirenaicos (DL II 68 y 75: «tengo, pero no soy tenido»)",
@@ -428,7 +428,7 @@ WEEK = {
         dilema(
             "Un artista hace una performance en una plaza: come, duerme y se baña en público durante una semana, para mostrar que la vergüenza es una convención. Algunos vecinos se quejan porque sus hijos ven todo; otros dicen que es arte y libertad de expresión.",
             "¿Debería la municipalidad permitirlo?",
-            [opcion("Sí: si nada de lo que hace daña a nadie, la incomodidad no es razón para prohibirlo.", "Diógenes (DL VI 69: si comer no es malo, no es malo comer en el ágora); y, más tarde, Mill (semana 74: el principio del daño)",
+            [opcion("Sí: si nada de lo que hace daña a nadie, la incomodidad no es razón para prohibirlo.", "Diógenes (DL VI 69: si comer no es absurdo, no es absurdo comer en el ágora); y, más tarde, Mill (semana 74: el principio del daño)",
                     "La vergüenza es convención; lo único que justifica prohibir es el daño, y acá no lo hay.",
                     "¿No es un daño exponer a chicos a algo que sus padres no eligieron? ¿Dónde termina la «incomodidad» y empieza el daño?"),
              opcion("No: la ciudad tiene derecho a sus costumbres, que son parte de la vida en común.", "Aristóteles (semana 19: la ciudad y sus leyes forman el carácter)",
@@ -443,7 +443,7 @@ WEEK = {
         ["cinismo (kynismós)", "la forma de vida de Diógenes y sus seguidores: vivir según la naturaleza, necesitando poco y desafiando las convenciones", "Diógenes, «el perro», en su tinaja.", "No es el «cinismo» de hoy (descreimiento, oportunismo): el cínico antiguo creía en la virtud."],
         ["pónos", "el esfuerzo o la fatiga, que para Antístenes es un bien", "Heracles y Ciro, modelos de Antístenes (DL VI 2).", "No cualquier esfuerzo: Diógenes separa los inútiles de los que son según la naturaleza (DL VI 71)."],
         ["alterar la moneda (paracharáttein tò nómisma)", "la consigna de Diógenes: desacreditar las convenciones en nombre de la naturaleza", "«Vivía alterando la moneda» (DL VI 71).", "No es un fraude económico (aunque así empieza la anécdota): *nómisma* es pariente de *nómos*, convención."],
-        ["socráticos menores", "las escuelas que salen de discípulos de Sócrates distintos de Platón: cínicos (Antístenes), cirenaicos (Aristipo) y megáricos (Euclides de Mégara)", "Diógenes y Aristipo discuten por las lentejas (DL II 68): dos herencias de Sócrates.", "«Menores» es un rótulo de los historiadores, no un juicio: los cínicos y los cirenaicos influyeron en estoicos y epicúreos tanto como Platón."],
+        ["socráticos menores", "las escuelas que salen de discípulos de Sócrates distintos de Platón: cínicos (Antístenes), cirenaicos (Aristipo) y megáricos (Euclides de Mégara)", "Diógenes y Aristipo discuten por las verduras (DL II 68): dos herencias de Sócrates.", "«Menores» es un rótulo de los historiadores, no un juicio: los cínicos y los cirenaicos influyeron en estoicos y epicúreos tanto como Platón."],
         ["áskesis", "el ejercicio o entrenamiento del cuerpo y del alma para volverse invulnerable", "Abrazar estatuas heladas en invierno (DL VI 23).", "No es el ascetismo religioso: no busca castigar el cuerpo ni un premio en otra vida."],
         ["anaídeia", "la desvergüenza cínica: hacer en público lo que se hace en privado, como argumento", "Comer en el ágora (DL VI 69).", "No es mala educación sin más: detrás hay un argumento (lo que no es malo no se vuelve malo en público)."],
         ["parrhesía", "la franqueza: decir la verdad sin miedo, aun al poderoso", "«No me hagas sombra», a Alejandro (DL VI 38).", "No es la desvergüenza (que es de los actos) ni la grosería: es hablar con verdad arriesgando algo."],

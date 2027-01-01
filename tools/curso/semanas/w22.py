@@ -12,7 +12,7 @@ WEEK = {
     "tema": "Zenón, Cleantes y Crisipo; la lógica proposicional y los indemostrables; el logos, el fuego y el destino; vivir según la naturaleza; virtud, indiferentes y pasiones",
     "keys": [
         "La **Estoa** (el Pórtico Pintado de Atenas, c. 300 a. C.): **Zenón de Citio** la funda, **Cleantes** la continúa y **Crisipo** la vuelve un sistema.",
-        "Tres partes de la filosofía: **lógica**, **física** y **ética**, como la cáscara, la clara y la yema de un huevo.",
+        "Tres partes de la filosofía: **lógica**, **física** y **ética**, como la cáscara, la yema y la clara de un huevo.",
         "La lógica estoica es **proposicional**: sus variables son proposiciones enteras («lo primero», «lo segundo»), no términos como en el silogismo de Aristóteles.",
         "Los **cinco indemostrables** de Crisipo: con el condicional (*modus ponens*, *modus tollens*), con la conjunción negada y con la disyunción exclusiva.",
         "El cosmos es un cuerpo vivo penetrado por el **logos**, que es dios, fuego artesano, naturaleza y **destino**.",
@@ -30,7 +30,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "El Pórtico: Zenón, Cleantes, Crisipo",
-                "r": "**Zenón de Citio** (c. 334-262 a. C.), un comerciante de Chipre, llegó a Atenas, fue discípulo del cínico Crates (semana 20) y hacia el 300 a. C. empezó a enseñar en la *Stoá Poikíle*, el **Pórtico Pintado** del ágora: de ahí «estoicos». Lo siguió **Cleantes** de Aso (c. 330-230), autor del *Himno a Zeus*, y después **Crisipo** de Solos (c. 280-206), que escribió más de setecientos libros y le dio a la escuela su forma de sistema. De ellos no nos queda ninguna obra entera: los conocemos por fragmentos y por Diógenes Laercio (libro VII), Cicerón, Sexto Empírico y Plutarco.",
+                "r": "**Zenón de Citio** (c. 334-262 a. C.), un comerciante de Chipre, llegó a Atenas, fue discípulo del cínico Crates (semana 20) y hacia el 300 a. C. empezó a enseñar en la *Stoá Poikíle*, el **Pórtico Pintado** del ágora: de ahí «estoicos». Lo siguió **Cleantes** de Aso (c. 330-230), autor del *Himno a Zeus*, y después **Crisipo** de Solos (c. 280-206), que escribió más de setecientos libros y le dio a la escuela su forma de sistema. Salvo ese himno, de ellos no nos queda ninguna obra entera: los conocemos por fragmentos y por Diógenes Laercio (libro VII), Cicerón, Sexto Empírico y Plutarco.",
                 "table": {"head": ["Época", "Quiénes", "Dónde se los ve"], "rows": [
                     ["Estoa antigua (s. III a. C.)", "Zenón, Cleantes, Crisipo", "esta semana"],
                     ["Estoa media (s. II-I a. C.)", "Panecio, Posidonio", "semana 23"],
@@ -40,7 +40,7 @@ WEEK = {
                     ["«Si no hubiera existido Crisipo, no existiría la Estoa.»", "dicho que recoge Diógenes Laercio VII 183"],
                     ["Zenón leía en una librería de Atenas los *Recuerdos de Sócrates* de Jenofonte y preguntó dónde encontrar hombres así; el librero le señaló a Crates, que pasaba.", "la anécdota, en Diógenes Laercio VII 2-3"],
                 ],
-                "warn": "No confundas a **Zenón de Citio**, el estoico, con **Zenón de Elea**, el de las paradojas de Aquiles y la tortuga (semana 3): los separan casi dos siglos.",
+                "warn": "No confundas a **Zenón de Citio**, el estoico, con **Zenón de Elea**, el de las paradojas de Aquiles y la tortuga (semana 3): los separa más de un siglo y medio.",
                 "q": [
                     q("¿De dónde viene el nombre «estoicos»?", "del Pórtico Pintado (*Stoá Poikíle*) donde enseñaba Zenón", ["del Pórtico Pintado (*Stoá Poikíle*) donde enseñaba Zenón", "de un jardín en las afueras de Atenas", "del nombre del fundador"]),
                     q("¿Quién le dio a la Estoa su forma de sistema?", "Crisipo", ["Crisipo", "Zenón de Elea", "Epicuro"]),
@@ -137,7 +137,7 @@ WEEK = {
             },
             {
                 "h": "La conflagración y el eterno retorno",
-                "r": "El cosmos nace del fuego y, después de un gran ciclo, vuelve al fuego en una **conflagración** (*ekpýrosis*). Como el logos es perfecto y racional, el mundo que renace es el mismo: según testimonios posteriores, volverán Sócrates, Jantipa y los mismos acusadores. Es la primera gran versión del **eterno retorno**.",
+                "r": "El cosmos nace del fuego y, después de un gran ciclo, vuelve al fuego en una **conflagración** (*ekpýrosis*). Como el logos es perfecto y racional, el mundo que renace es el mismo: según testimonios posteriores, volverán Sócrates, Jantipa y los mismos acusadores. Es la versión antigua más desarrollada del **eterno retorno**, una idea que ya se les atribuía a los pitagóricos.",
                 "ex": [
                     ["Volverá a haber un Sócrates, un Platón y cada uno de los hombres, con los mismos amigos y conciudadanos.", "la doctrina estoica según Nemesio de Émesa, *Sobre la naturaleza del hombre* 38 (resumida)"],
                 ],

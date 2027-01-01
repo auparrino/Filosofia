@@ -36,7 +36,7 @@ WEEK = {
                     ["los que rechazaron la etiqueta", "Heidegger, Camus", "—"],
                 ]},
                 "ex": [
-                    ["Heidegger rechaza el título: en la *Carta sobre el humanismo* (1946) dice que su pregunta es por el ser, no por el hombre.", "la respuesta de Heidegger a Sartre (semana 84), en resumen"],
+                    ["Heidegger rechaza el título: en la *Carta sobre el humanismo* (escrita en 1946, publicada en 1947) dice que su pregunta es por el ser, no por el hombre.", "la respuesta de Heidegger a Sartre (semana 84), en resumen"],
                     ["Camus, en una entrevista de 1945: no, no soy existencialista.", "la etiqueta que Camus rechazó siempre, en resumen"],
                 ],
                 "warn": "El existencialismo no es una escuela con un programa: es un nombre de época para pensadores muy distintos, varios de los cuales lo rechazaron. Y no es lo mismo que el pesimismo o la desesperación: Sartre insiste en que es una doctrina de la acción.",
@@ -101,7 +101,7 @@ WEEK = {
                 "r": "En *El ser y la nada* (1943), Sartre distingue el **ser en sí** (las cosas: son lo que son, macizas) del **ser para sí** (la conciencia: nunca coincide consigo, siempre está proyectándose más allá). La **mala fe** es mentirse a uno mismo sobre esa doble condición: tratarse como una cosa para escapar de la libertad, o negar lo que uno ya es. El ejemplo es el **mozo de café** que exagera sus gestos, demasiado rápido, demasiado atento: *juega* a ser mozo de café, como si eso fuera su esencia. Otro ejemplo: la mujer que en una primera cita deja su mano en la del hombre sin darse cuenta, haciendo de su mano una cosa para no decidir. Y la **mirada** del otro: el que espía por una cerradura y oye pasos siente **vergüenza**: el otro me convierte en objeto.",
                 "table": {"head": ["", "En sí", "Para sí"], "rows": [
                     ["qué es", "las cosas", "la conciencia, el hombre"],
-                    ["cómo es", "es lo que es, sin fisuras", "es lo que no es y no es lo que es: se proyecta"],
+                    ["cómo es", "es lo que es, sin fisuras", "«es lo que no es y no es lo que es»: es ya sus proyectos, que todavía no son, y no queda atada a lo que fue"],
                     ["la mala fe", "hacerme pasar por esto (soy *solo* un mozo)", "o negar lo que ya hice (yo no soy eso)"],
                 ]},
                 "ex": [
@@ -146,13 +146,13 @@ WEEK = {
             },
             {
                 "h": "El hombre rebelde y la ruptura con Sartre",
-                "r": "En *El hombre rebelde* (1951), Camus pasa del individuo a la historia. El rebelde es el que dice **no**, pero al decir no afirma también un límite, algo en él que no se puede pisotear y que vale para todos: por eso, frente al «pienso, luego existo», escribe «**me rebelo, luego somos**». La rebelión pide **medida**; la revolución que en nombre de la historia justifica el asesinato y los campos (Camus piensa en el estalinismo) traiciona la rebelión. El libro provocó en 1952 la ruptura con Sartre, que lo atacó desde su revista *Les Temps modernes*. Camus recibió el Nobel en 1957 y murió en un accidente de auto en 1960.",
+                "r": "En *El hombre rebelde* (1951), Camus pasa del individuo a la historia. El rebelde es el que dice **no**, pero al decir no afirma también un límite, algo en él que no se puede pisotear y que vale para todos: por eso, frente al «pienso, luego existo», escribe «**me rebelo, luego somos**». La rebelión pide **medida**; la revolución que en nombre de la historia justifica el asesinato y los campos (Camus piensa en el estalinismo) traiciona la rebelión. El libro provocó en 1952 la ruptura con Sartre: *Les Temps modernes*, su revista, publicó una reseña demoledora de Francis Jeanson, Camus le contestó a Sartre y Sartre respondió con una carta pública durísima. Camus recibió el Nobel en 1957 y murió en un accidente de auto en 1960.",
                 "ex": [
                     ["«¿Qué es un hombre rebelde? Un hombre que dice no. Pero si se niega, no renuncia: es también un hombre que dice sí.»", "Camus, *El hombre rebelde* (1951), comienzo"],
                     ["«Me rebelo, luego somos.»", "Camus, *El hombre rebelde*, cap. I: la rebelión funda una solidaridad"],
                 ],
                 "warn": "Rebelión no es revolución. El rebelde de Camus pone límites (no todo vale contra el opresor); el revolucionario que acepta cualquier medio por el fin es, para él, otro tirano en potencia.",
-                "tip": "*La peste* (1947) es la versión novelada de esta solidaridad: el doctor Rieux lucha contra una epidemia sin esperar que tenga sentido. La vas a leer en la semana 101.",
+                "tip": "*La peste* (1947) es la versión novelada de esta solidaridad: el doctor Rieux lucha contra una epidemia sin esperar que tenga sentido. Te la vas a cruzar otra vez en la semana 101.",
                 "q": [
                     q("¿Qué afirma el rebelde al decir no?", "un límite que vale para todos", ["un límite que vale para todos", "que nada tiene valor", "que hay que tomar el poder"]),
                     q("¿Qué rompió en 1952 la amistad entre Camus y Sartre?", "la polémica por *El hombre rebelde*", ["la polémica por *El hombre rebelde*", "el Nobel de Camus", "la muerte de Camus"]),
@@ -181,7 +181,7 @@ WEEK = {
                 "r": "Merleau-Ponty usa casos de la psicología y la neurología. El **miembro fantasma**: quien perdió un brazo sigue sintiéndolo y a veces intenta usarlo; no es un recuerdo ni un error de cálculo, es el cuerpo que sigue proyectándose hacia un mundo en el que tenía dos brazos. El **bastón del ciego** deja de ser un objeto y se vuelve parte del cuerpo: el ciego siente la vereda en la punta, no en la mano. Lo mismo la mujer con una pluma en el sombrero que pasa por una puerta sin medirla, o el organista que en una hora se adapta a un órgano nuevo. El **hábito** es eso: el cuerpo que incorpora instrumentos y amplía su «yo puedo».",
                 "ex": [
                     ["El ciego no siente el bastón en la mano: siente el cordón de la vereda en la punta del bastón.", "*Fenomenología de la percepción*, primera parte, cap. III, en resumen"],
-                    ["Un paciente, Schneider, podía agarrar algo que necesitaba, pero no señalar su propia nariz cuando se lo pedían.", "el caso de Gelb y Goldstein que Merleau-Ponty analiza: el movimiento concreto y el abstracto"],
+                    ["Un paciente, Schneider, podía sacar el pañuelo y sonarse la nariz, pero no señalarla cuando se lo pedían.", "el caso de Gelb y Goldstein que Merleau-Ponty analiza: el movimiento concreto y el abstracto"],
                 ],
                 "tip": "Pensá en el auto que manejás desde hace años: sabés si pasa por un lugar sin medir. O en el celular, que se volvió una extensión de la mano. Es el bastón del ciego.",
                 "warn": "El miembro fantasma no prueba que «todo está en la cabeza»: Merleau-Ponty lo usa contra la explicación puramente fisiológica y contra la puramente psicológica a la vez.",

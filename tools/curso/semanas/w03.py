@@ -152,7 +152,7 @@ WEEK = {
                     ["«La flecha que vuela está quieta.»", "Aristóteles, *Física* VI 9, 239b"],
                     ["Zenón escribió para devolverles la burla a los que se reían de Parménides: sus supuestos llevan a consecuencias más ridículas.", "según Platón, *Parménides* 128c-d"],
                 ],
-                "tip": "La matemática resolvió la de Aquiles con las series infinitas que suman un número finito (siglo XVII en adelante), pero la discusión filosófica sobre el infinito y el instante sigue. Borges la persigue en «La perpetua carrera de Aquiles y la tortuga» (*Discusión*, 1932).",
+                "tip": "La matemática moderna responde a la de Aquiles con las series: infinitos tramos pueden sumar una distancia finita, si cada uno es bastante más chico que el anterior (1/2 + 1/4 + 1/8… nunca pasa de 1). Aquiles recorre infinitos tramos, pero en un tiempo limitado. La discusión filosófica sobre el infinito y el instante, igual, sigue. Borges la persigue en «La perpetua carrera de Aquiles y la tortuga» (*Discusión*, 1932).",
                 "more": ["Cuentan que Diógenes el cínico, ante estas paradojas, se levantó y caminó: *solvitur ambulando* («se resuelve caminando»). No refuta el argumento: lo esquiva."],
                 "q": [
                     q("¿Qué quiere probar Zenón con sus paradojas?", "que el movimiento y la pluralidad llevan a absurdos", ["que el movimiento y la pluralidad llevan a absurdos", "que Aquiles era lento", "que todo fluye"]),
@@ -177,7 +177,7 @@ WEEK = {
             },
             {
                 "h": "Empédocles y Anaxágoras: mezcla y separación",
-                "r": "Los que vienen aceptan a Parménides en algo: **nada nace de la nada ni se aniquila**. Pero explican el cambio como **mezcla y separación** de cosas que sí permanecen. **Empédocles** (c. 495-435 a. C.): cuatro **raíces** (tierra, agua, aire, fuego) que une el **Amor** y separa el **Odio**. **Anaxágoras** (c. 500-428 a. C.): infinitas semillas, «en todo hay una porción de todo», puestas en movimiento y ordenadas por el **nous** (la inteligencia).",
+                "r": "Los que vienen después aceptan a Parménides en algo: **nada nace de la nada ni se aniquila**. Pero explican el cambio como **mezcla y separación** de cosas que sí permanecen. Se los llama **pluralistas**, porque ponen muchas cosas donde Parménides ponía una sola. **Empédocles** (c. 495-435 a. C.): cuatro **raíces** (tierra, agua, aire, fuego) que une el **Amor** y separa el **Odio**. **Anaxágoras** (c. 500-428 a. C.): infinitas semillas, «en todo hay una porción de todo», puestas en movimiento y ordenadas por el **nous** (la inteligencia).",
                 "table": {"head": ["Quién", "Lo que permanece", "Lo que explica el cambio"], "rows": [
                     ["Empédocles", "cuatro raíces: tierra, agua, aire, fuego", "Amor (une) y Odio (separa)"],
                     ["Anaxágoras", "infinitas semillas: en todo hay de todo", "el nous, la inteligencia"],
@@ -412,7 +412,7 @@ WEEK = {
          "El texto: reconstruís bien qué premisa usa Parménides y qué concluye.",
          "Conceptos: usás bien al menos dos (ser, no ser, dóxa, reducción al absurdo, paradoja, vacío).",
          "Objeción: considerás la mejor objeción a tu tesis (por ejemplo, el B 125 de Demócrito) y respondés."],
-        "Depende de qué estemos más seguros: si de las premisas o de lo que vemos. Parménides está más seguro de que «lo que no es no se puede pensar» que de que el hielo se derrite, y por eso declara apariencia el cambio. Yo creo que comete un error, pero no por seguir a la razón, sino por no revisar su premisa: «no ser hielo» no es «no ser». Cuando una estadística contradice mi intuición (la paradoja del cumpleaños, por ejemplo), sigo a la estadística, porque sé de dónde salen sus premisas y puedo revisarlas. Cuando un razonamiento contradice algo tan firme como el movimiento, lo razonable es buscar la premisa falsa, como hicieron los atomistas. Se puede objetar, con Demócrito, que la razón toma sus pruebas de los sentidos y no puede derribarlos del todo. Es cierto, y por eso no se trata de elegir uno de los dos, sino de corregir uno con el otro: la razón corrige ilusiones, y la experiencia avisa cuándo una premisa falla.",
+        "Cuando un razonamiento que parece correcto choca con lo que vemos, hay que preguntarse de qué estamos más seguros: de las premisas o de la experiencia. Parménides está más seguro de que «lo que no es no se puede pensar» que de que el hielo se derrite, y por eso declara apariencia el cambio. Yo creo que comete un error, pero no por seguir a la razón, sino por no revisar su premisa: «no ser hielo» no es «no ser». Cuando una estadística contradice mi intuición (la paradoja del cumpleaños, por ejemplo), sigo a la estadística, porque sé de dónde salen sus premisas y puedo revisarlas. Cuando un razonamiento contradice algo tan firme como el movimiento, lo razonable es buscar la premisa falsa, como hicieron los atomistas. Se puede objetar, con Demócrito, que la razón toma sus pruebas de los sentidos y no puede derribarlos del todo. Es cierto, y por eso no se trata de elegir uno de los dos, sino de corregir uno con el otro: la razón corrige ilusiones, y la experiencia avisa cuándo una premisa falla.",
         ["¿De qué estás más seguro: de que te movés o de que «lo que no es no se puede pensar»? ¿Por qué?",
          "¿Podés pensar en algo que no existe, como un unicornio? ¿Eso refuta a Parménides o no?",
          "Si el argumento es válido y la conclusión es falsa, ¿qué tiene que pasar con las premisas?",
@@ -439,13 +439,13 @@ WEEK = {
         dilema(
             "Un químico te explica que el sabor de tu fruta preferida es «en realidad» un conjunto de moléculas que activan receptores de tu lengua: en la fruta no hay ningún «dulce», hay compuestos con cierta forma.",
             "¿El sabor es real?",
-            [opcion("No del todo: es por convención; lo real son las moléculas.", "Demócrito (DK 68 B 9)",
+            [opcion("El sabor no es del todo real: es por convención; lo real son las moléculas.", "Demócrito (DK 68 B 9)",
                     "Lo que existe independientemente de nosotros son las partículas con forma y posición; el sabor depende del que prueba.",
                     "Demócrito mismo lo vio (B 125): sabés que hay moléculas porque alguien las observó. Si los sentidos no dicen nada real, tampoco la química."),
-             opcion("Sí: el sabor es real como relación entre la fruta y quien la come.", "una lectura relacional, cerca del «hombre medida» de Protágoras (semana 7)",
+             opcion("El sabor es real, pero como relación entre la fruta y quien la come.", "una lectura relacional, cerca del «hombre medida» de Protágoras (semana 7)",
                     "Que dependa de mí no lo hace falso: la fruta realmente produce ese sabor en un ser como yo.",
                     "Entonces, ¿la fruta es dulce y no dulce a la vez, según quién la pruebe? ¿Qué pasa con el principio de no contradicción?"),
-             opcion("Sí: la experiencia del sabor es parte del mundo tanto como las moléculas.", "la fenomenología (semana 83)",
+             opcion("El sabor es real sin más: la experiencia de probar es parte del mundo tanto como las moléculas.", "la fenomenología (semana 83)",
                     "La descripción científica deja afuera justamente lo que vivimos, y eso no lo hace menos real.",
                     "Si todo lo que se vive es real, ¿también lo son las ilusiones y los sueños?")],
             despues="¿Y el dolor? Si te duele una muela, ¿ese dolor es «por convención»? Si contestaste distinto que con el sabor, ¿qué los diferencia?"),

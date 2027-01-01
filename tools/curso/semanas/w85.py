@@ -381,7 +381,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "Un club de barrio tiene un reglamento viejo y lleno de rituales: la asamblea de marzo, el asado del aniversario, los cargos que rotan siempre igual. Un grupo de socios jóvenes propone tirarlo todo y decidir cada cosa, cada vez, en una asamblea abierta y por votación digital.",
+            "Un club de barrio tiene un reglamento viejo y lleno de rituales: la asamblea de marzo, el asado del aniversario, los cargos que rotan siempre igual. Un grupo de socios jóvenes propone tirarlo todo y decidir cada cosa, cada vez, en una asamblea abierta y por votación digital. ¿Conservás las instituciones del club o las disolvés?",
             "¿Conservás las instituciones del club o las disolvés?",
             [opcion("Las conservo: los rituales nos ahorran discutir todo y nos sostienen cuando faltan las ganas.", "Gehlen (las instituciones como descarga)",
                     "Un grupo que tiene que decidir todo cada vez se agota y se divide; la forma fija libera energía para lo importante.",
@@ -394,7 +394,7 @@ WEEK = {
                     "Puede ser una forma elegante de no decidir nunca: en algún momento hay que elegir entre conservar y cambiar.")],
             despues="Ahora el club es tu familia y el ritual es la comida de los domingos que a vos te pesa. ¿Aplicás el mismo criterio?"),
         dilema(
-            "Un laboratorio enseña a una chimpancé a usar trescientos signos. Ella combina palabras nuevas, miente para conseguir comida y parece reconocerse en un espejo. Un grupo pide que se le reconozcan algunos derechos de persona.",
+            "Un laboratorio enseña a una chimpancé a usar trescientos signos. Ella combina palabras nuevas, miente para conseguir comida y parece reconocerse en un espejo. Un grupo pide que se le reconozcan algunos derechos de persona. ¿Hay una diferencia de esencia entre ella y nosotros, o solo de grado?",
             "¿Hay una diferencia de esencia entre ella y nosotros, o solo de grado?",
             [opcion("De esencia: le falta el espíritu, la capacidad de objetivar todo y decir no a la vida.", "Scheler (*El puesto del hombre en el cosmos*)",
                     "Su inteligencia, por grande que sea, sigue atada a necesidades; no se pregunta qué es el mundo.",

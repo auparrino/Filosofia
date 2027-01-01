@@ -17,7 +17,7 @@ WEEK = {
         "La **lógica proposicional**: las **conectivas** (¬, ∧, ∨, →, ↔) se definen por **tablas de verdad**; una **tautología** es verdadera en todas las filas.",
         "*Sobre sentido y referencia* (1892): «el lucero de la mañana» y «el lucero de la tarde» tienen la misma **referencia** (Venus) y distinto **sentido** (modo de presentación).",
         "El sentido de una oración es un **pensamiento**; su referencia, un **valor de verdad** (lo verdadero o lo falso). La **representación** es subjetiva y no es el sentido.",
-        "El **logicismo**: la aritmética es lógica más definiciones; el número es una propiedad de conceptos. La carta de Russell (1902) lo va a hacer tambalear (semana 80).",
+        "El **logicismo**: la aritmética es lógica más definiciones; decir cuántos hay es decir algo de un **concepto**, y los números son objetos. La carta de Russell (1902) lo va a hacer tambalear (semana 80).",
     ],
     "lesson": {
         "intro": "Durante más de dos mil años la lógica fue la de Aristóteles: Kant creía que no había avanzado ni retrocedido un paso (*Crítica de la razón pura*, B VIII). En 1879, un matemático alemán casi desconocido publicó un librito de menos de cien páginas con un simbolismo raro, y la lógica cambió más en ese libro que en los veinte siglos anteriores. Esta semana vas a aprender a usar esa lógica (sí, con tablas de verdad) y a ver la pregunta filosófica que Frege encontró en el camino: ¿qué es, exactamente, el significado de una palabra?",
@@ -34,7 +34,7 @@ WEEK = {
                     ["La relación de mi Conceptografía con el lenguaje de la vida se aclara si la comparo con la del microscopio con el ojo.", "Frege, *Conceptografía* (1879), prólogo, en resumen: el ojo sirve para todo; el microscopio, para ver lo que el ojo no ve"],
                     ["«Si una tarea de la filosofía es quebrar el dominio de la palabra sobre el espíritu humano…»", "Frege, *Conceptografía*, prólogo: la lógica como crítica del lenguaje"],
                 ],
-                "warn": "La notación de Frege era bidimensional (líneas, ganchos y concavidades) y nadie la adoptó: los símbolos que usamos hoy (∀, ∃, →) vienen de Peano y de Russell. Lo que sobrevivió fueron sus ideas, no sus dibujos.",
+                "warn": "La notación de Frege era bidimensional (líneas, ganchos y concavidades) y nadie la adoptó: los símbolos que usamos hoy vienen de otros (la ∃, de Peano; la ∀, de Gentzen, recién en 1935). Lo que sobrevivió fueron sus ideas, no sus dibujos.",
                 "tip": "Pensá en la Conceptografía como un lenguaje de programación: no sirve para escribir poemas, sirve para que ninguna instrucción quede ambigua.",
                 "q": [
                     q("¿Para qué inventó Frege la Conceptografía?", "para probar las verdades de la aritmética sin pasos ocultos", ["para probar las verdades de la aritmética sin pasos ocultos", "para reemplazar el alemán en la vida cotidiana", "para escribir poesía con precisión"]),
@@ -62,11 +62,11 @@ WEEK = {
             {
                 "h": "Los cuantificadores",
                 "r": "La gran novedad de 1879 son los **cuantificadores**. El **universal** (∀x, «para todo x») y el **existencial** (∃x, «hay al menos un x tal que») ligan una variable. «Todos los caballos son mamíferos» se escribe ∀x (Caballo(x) → Mamífero(x)): para todo objeto, si es caballo, es mamífero. «Algún caballo es blanco» se escribe ∃x (Caballo(x) ∧ Blanco(x)): hay algo que es caballo **y** es blanco. Con esto la lógica deja de suponer que los términos no son vacíos (la importación existencial, semana 17): «todos los unicornios tienen un cuerno» es verdadera aunque no haya unicornios.",
-                "table": {"head": ["Castellano", "Lógica de cuantificadores", "Error frecuente"], "rows": [
-                    ["Todos los A son B.", "∀x (A(x) → B(x))", "∀x (A(x) ∧ B(x)): diría que todo es A"],
-                    ["Algún A es B.", "∃x (A(x) ∧ B(x))", "∃x (A(x) → B(x)): sería verdadera si algo no es A"],
-                    ["Ningún A es B.", "∀x (A(x) → ¬B(x))", "o bien ¬∃x (A(x) ∧ B(x)): son equivalentes"],
-                    ["Algún A no es B.", "∃x (A(x) ∧ ¬B(x))", "¬∀x (A(x) → B(x)): equivalente"],
+                "table": {"head": ["Castellano", "Lógica de cuantificadores", "Para no equivocarse"], "rows": [
+                    ["Todos los A son B.", "∀x (A(x) → B(x))", "no es ∀x (A(x) ∧ B(x)): eso diría que todo es A"],
+                    ["Algún A es B.", "∃x (A(x) ∧ B(x))", "no es ∃x (A(x) → B(x)): bastaría con que algo no fuera A para que fuera verdadera"],
+                    ["Ningún A es B.", "∀x (A(x) → ¬B(x))", "también se escribe ¬∃x (A(x) ∧ B(x)): dicen lo mismo"],
+                    ["Algún A no es B.", "∃x (A(x) ∧ ¬B(x))", "también se escribe ¬∀x (A(x) → B(x)): dicen lo mismo"],
                 ]},
                 "warn": "Frege no fue el único: Charles S. Peirce (semana 82) y sus alumnos llegaron a los cuantificadores por su cuenta, hacia 1883-1885. Pero el sistema de Frege era el más completo y el primero.",
                 "tip": "Regla de bolsillo: el universal va con **→**, el existencial va con **∧**. Si los cambiás, la fórmula dice otra cosa.",
@@ -157,7 +157,7 @@ WEEK = {
                 "h": "El problema de la identidad: ¿cómo puede «a = b» enseñar algo?",
                 "r": "*Sobre sentido y referencia* (1892) empieza con un enigma. «a = a» es trivial y se sabe a priori; «a = b» puede ser un descubrimiento: que el sol de cada mañana es **el mismo** fue uno de los hallazgos más fecundos de la astronomía. Pero si a = b es verdadero, a y b son el mismo objeto: ¿cómo pueden diferir en **valor cognoscitivo**? Tampoco sirve decir que «a = b» habla de los **signos** (que «a» y «b» nombran lo mismo), porque los signos son arbitrarios y entonces no diríamos nada sobre el mundo. La salida: además de lo que el signo designa, hay un **modo de presentación**.",
                 "ex": [
-                    ["Las rectas que unen los vértices de un triángulo con los puntos medios de los lados opuestos: el punto donde se cortan a y b es el mismo donde se cortan b y c.", "Frege, *Sobre sentido y referencia*, el ejemplo geométrico: un punto, dos modos de presentarlo"],
+                    ["Sean a, b y c las rectas que unen los vértices de un triángulo con los puntos medios de los lados opuestos: el punto donde se cortan a y b es el mismo donde se cortan b y c.", "Frege, *Sobre sentido y referencia*, el ejemplo geométrico: un punto, dos modos de presentarlo"],
                     ["El lucero de la mañana es el lucero de la tarde.", "un descubrimiento empírico (ambos son Venus), no una trivialidad"],
                 ],
                 "warn": "En la *Conceptografía* (1879) Frege sí pensaba que la identidad era una relación entre signos. En 1892 se corrige a sí mismo: es una relación entre objetos, y la diferencia está en el sentido.",
@@ -184,7 +184,7 @@ WEEK = {
             },
             {
                 "h": "Oraciones: pensamientos y valores de verdad",
-                "r": "Frege aplica la distinción a las **oraciones**. Si en «el lucero de la mañana es un cuerpo iluminado por el Sol» cambio «lucero de la mañana» por «lucero de la tarde», algo cambia (alguien podría creer una y no la otra) y algo no. Lo que cambia es el **pensamiento** (*Gedanke*): el sentido de la oración. Lo que no cambia es su referencia: el **valor de verdad**. Por eso, para Frege, todas las oraciones verdaderas refieren a lo mismo, **lo Verdadero**, y las falsas a **lo Falso**. Dos excepciones importan: en el **discurso indirecto** («Ana cree que…») las palabras refieren a su sentido habitual, y por eso ahí no se pueden intercambiar correferenciales.",
+                "r": "Frege aplica la distinción a las **oraciones**. Si en «el lucero de la mañana es un cuerpo iluminado por el Sol» cambio «lucero de la mañana» por «lucero de la tarde», algo cambia (alguien podría creer una y no la otra) y algo no. Lo que cambia es el **pensamiento** (*Gedanke*): el sentido de la oración. Lo que no cambia es su referencia: el **valor de verdad**. Por eso, para Frege, todas las oraciones verdaderas refieren a lo mismo, **lo Verdadero**, y las falsas a **lo Falso**. Hay dos excepciones. En la **cita textual** («Ana dijo: “llueve”») las palabras refieren a las palabras mismas. Y en el **discurso indirecto** («Ana cree que…») refieren a su sentido habitual: por eso ahí no se puede cambiar un nombre por otro de la misma referencia.",
                 "ex": [
                     ["«Ulises fue dejado en Ítaca profundamente dormido.»", "*Sobre sentido y referencia*: tiene sentido, pero si «Ulises» no refiere, la oración no tiene valor de verdad; en la poesía nos basta el sentido"],
                     ["Ana cree que el lucero de la mañana es Marte.", "discurso indirecto: no se sigue que crea que el lucero de la tarde es Marte"],
@@ -203,7 +203,7 @@ WEEK = {
                     ["La existencia es análoga al número: afirmar la existencia no es otra cosa que negar el número cero.", "*Los fundamentos de la aritmética* § 53, en resumen: por eso, dice Frege, cae la prueba ontológica (semanas 31 y 63)"],
                 ],
                 "warn": "Frege es logicista solo para la **aritmética**: la geometría, con Kant, la sigue considerando sintética a priori. Y su sistema de 1893 (*Leyes fundamentales*) tenía una ley, la V, que en 1902 Russell mostró contradictoria (semana 80).",
-                "more": ["Un dato incómodo: el diario de Frege de 1924, publicado en los años noventa, contiene opiniones antisemitas y de extrema derecha. No cambia su lógica, pero sí completa el retrato."],
+                "more": ["¿Y qué es, entonces, el cuatro? Para Frege, un **objeto**: «la cantidad de lunas de Júpiter es cuatro» dice que dos nombres designan lo mismo. Lo define como una colección de conceptos, la de todos los que tienen tantos casos como «luna de Júpiter» (§§ 57 y 68). La definición supone que a cada concepto le corresponde una colección, y por ahí va a entrar la paradoja de Russell (semana 80).", "Un dato incómodo: el diario de Frege de 1924, publicado en los años noventa, contiene opiniones antisemitas y de extrema derecha. No cambia su lógica, pero sí completa el retrato."],
                 "q": [
                     q("¿De qué habla, según Frege, «Júpiter tiene cuatro lunas»?", "de un concepto: «luna de Júpiter»", ["de un concepto: «luna de Júpiter»", "de un objeto: Júpiter", "de una representación mental"]),
                     q("Contra Kant, Frege sostiene que la aritmética es…", "analítica: lógica más definiciones", ["analítica: lógica más definiciones", "sintética a priori", "empírica, como para Mill"]),
@@ -406,7 +406,7 @@ WEEK = {
               "Si la identidad fuera solo una relación entre objetos, «a = b» verdadero diría lo mismo que «a = a».",
               "Si fuera una relación entre signos, sería arbitraria y no diría nada del mundo.",
               "Luego, la diferencia tiene que estar en el modo en que cada signo presenta el objeto: su sentido.",
-              "En las oraciones, al cambiar correferenciales cambia el pensamiento y se conserva el valor de verdad: el pensamiento es el sentido; el valor de verdad, la referencia."],
+              "En las oraciones, al cambiar un nombre por otro de la misma referencia cambia el pensamiento y se conserva el valor de verdad: el pensamiento es el sentido; el valor de verdad, la referencia."],
              "¿Qué es, exactamente, un sentido? Si no es una imagen mental ni un objeto físico, parece una entidad misteriosa; y para nombres como «Aristóteles» cada hablante parece asociar un sentido distinto.",
              "Frege lo admite (en una nota: uno puede pensar «el discípulo de Platón y maestro de Alejandro», otro «el maestro de Alejandro nacido en Estagira») y dice que en una lengua perfecta no debería pasar. Responde que el sentido es objetivo como un teorema: no está en la cabeza de nadie, aunque se capte con la mente. Kripke (semana 94) va a atacar la idea de que los nombres tengan sentido.",
              implicita="Si dos enunciados difieren en valor cognoscitivo, tiene que haber algo en ellos que difiera (no puede ser solo el objeto ni solo la forma del signo)."),
@@ -424,7 +424,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "Una ley castiga a quien difame «al gobernador de la provincia». Un vecino publica que «el dueño del campo de la ruta 5» es un estafador, sin saber que ese dueño es el gobernador. El gobernador lo denuncia.",
+            "Una ley castiga a quien difame «al gobernador de la provincia». Un vecino publica que «el dueño del campo de la ruta 5» es un estafador, sin saber que ese dueño es el gobernador. El gobernador lo denuncia. ¿El vecino difamó al gobernador?",
             "¿El vecino difamó al gobernador?",
             [opcion("Sí: habló de la misma persona; el nombre que usó no importa.", "una teoría solo referencial del significado (lo que importa es el objeto designado)",
                     "La difamación daña a una persona, y la persona dañada es el gobernador, la llamen como la llamen.",
@@ -437,7 +437,7 @@ WEEK = {
                     "Puede parecer que esquiva la pregunta: alguna de las dos lecturas tiene que ser la de la ley.")],
             despues="¿Y si el vecino hubiera escrito «el gobernador es un estafador» creyendo, por error, que el gobernador era otra persona? ¿Tu respuesta se mantiene?"),
         dilema(
-            "Un contrato de alquiler dice: «Si el inquilino paga antes del día 5, no hay recargo». Un mes, el inquilino paga el día 10. El dueño le cobra recargo; el inquilino dice que el contrato no dice nada de qué pasa si paga después del 5.",
+            "Un contrato de alquiler dice: «Si el inquilino paga antes del día 5, no hay recargo». Un mes, el inquilino paga el día 10. El dueño le cobra recargo; el inquilino dice que el contrato no dice nada de qué pasa si paga después del 5. ¿Corresponde el recargo según lo que dice el contrato?",
             "¿Corresponde el recargo según lo que dice el contrato?",
             [opcion("No según la letra: el contrato solo dice qué pasa si paga antes del 5.", "la lógica de Frege: p → ¬r no implica ¬p → r",
                     "Concluir el recargo desde ese condicional es la negación del antecedente (semana 4): una falacia.",
@@ -468,6 +468,6 @@ WEEK = {
         ["representación subjetiva (en Frege)", "la imagen interior, hecha de recuerdos y sentimientos, que cada uno asocia a un signo", "El pintor, el jinete y el zoólogo ante «Bucéfalo».", "No es el sentido: la tuya no es la mía."],
         ["principio de contexto", "solo en el contexto de una oración tiene significado una palabra", "Para saber qué es el cero, preguntá qué dice «el número de lunas de Venus es cero».", "No es la tesis de Wittgenstein de que el significado es el uso (semana 88)."],
         ["logicismo", "la tesis de que la aritmética (o toda la matemática) se deriva de la lógica más definiciones", "Frege, *Los fundamentos de la aritmética* (1884); Russell y Whitehead, *Principia Mathematica*.", "Frege lo limita a la aritmética; la geometría seguía siendo sintética a priori."],
-        ["antipsicologismo", "la tesis de que las leyes lógicas y los números no son hechos de la mente ni se explican por cómo pensamos", "Frege contra Mill: el 7 no es lo que yo siento al pensarlo.", "No niega que pensemos con la mente: niega que la verdad dependa de ella."],
+        ["antipsicologismo", "la tesis de que las leyes lógicas y los números no son hechos de la mente ni se explican por cómo pensamos", "Si el dos fuera una imagen mental, habría que hablar de mi dos y de tu dos (*Los fundamentos de la aritmética* § 27, en resumen).", "No niega que pensemos con la mente: niega que la verdad dependa de ella."],
     ],
 }

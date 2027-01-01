@@ -16,7 +16,7 @@ WEEK = {
         "La respuesta: **aprender es recordar** (*anámnesis*). Un esclavo sin estudios encuentra, solo con preguntas, que el cuadrado doble se construye sobre la diagonal.",
         "La **opinión verdadera** guía tan bien como el saber, pero se escapa; se vuelve **ciencia** cuando se la ata con el razonamiento de la causa (98a).",
         "Las **Ideas**: lo igual en sí, lo bello en sí, lo justo en sí; eternas, inmutables, invisibles. Las cosas son lo que son porque **participan** de ellas.",
-        "En el *Fedón*, el día de su muerte, Sócrates argumenta que el alma es inmortal: por los **contrarios**, por la **reminiscencia** y por la **afinidad** con las Ideas.",
+        "En el *Fedón*, el día de su muerte, Sócrates argumenta que el alma es inmortal: por los **contrarios**, por la **reminiscencia**, por la **afinidad** con las Ideas y porque lo que da la **vida** no admite la muerte.",
         "Filosofar es «ejercitarse en morir»: separar el alma del cuerpo, que es como una **cárcel**.",
     ],
     "lesson": {
@@ -144,7 +144,7 @@ WEEK = {
                 "ex": [
                     ["«Los que se dedican de verdad a la filosofía no se ocupan de otra cosa que de morir y estar muertos.»", "Platón, *Fedón* 64a"],
                     ["La filosofía se hace cargo del alma, que está atada al cuerpo y obligada a mirar las cosas a través de él, como a través de una prisión.", "Platón, *Fedón* 82e, resumido"],
-                    ["El cuerpo (*sôma*) es la tumba (*sêma*) del alma.", "Platón lo atribuye a otros, los seguidores de Orfeo (*Crátilo* 400c; también *Gorgias* 493a)"],
+                    ["El cuerpo (*sôma*) es la tumba (*sêma*) del alma.", "«algunos dicen», cuenta Platón (*Crátilo* 400c; también *Gorgias* 493a); a los seguidores de Orfeo les atribuye otra imagen, la del cuerpo como prisión que guarda al alma hasta que pague una culpa"],
                 ],
                 "warn": "El *Fedón* **no** autoriza el suicidio: según «lo que se dice en los misterios», estamos en una especie de custodia de la que no hay que escaparse, porque somos posesión de los dioses (62b-c).",
                 "tip": "El *Fedón* es una de las escenas más famosas de la literatura griega. Lo narra Fedón a un amigo, y dice que Platón no estaba: «creo que estaba enfermo» (59b).",
@@ -203,13 +203,13 @@ WEEK = {
             },
             {
                 "h": "Las objeciones: la lira y el tejedor",
-                "r": "Dos discípulos objetan. **Simmias**: el alma podría ser como la **armonía** de una lira, invisible y divina, pero que desaparece cuando se rompen las cuerdas. **Cebes**: el alma puede durar más que el cuerpo, como un **tejedor** gasta muchos mantos, y morir igual antes del último. Sócrates les advierte contra la **misología**, el odio a los argumentos; refuta a Simmias (el alma manda al cuerpo; una armonía no manda a sus cuerdas) y contesta a Cebes con su último argumento: el alma trae la vida y no admite su contrario, la muerte.",
+                "r": "Dos discípulos objetan. **Simmias**: el alma podría ser como la **armonía** de una lira, invisible y divina, pero que desaparece cuando se rompen las cuerdas. **Cebes**: el alma puede durar más que el cuerpo, como un **tejedor** gasta muchos mantos, y morir igual antes del último. Sócrates les advierte contra la **misología**, el odio a los argumentos; refuta a Simmias (el alma manda al cuerpo; una armonía no manda a sus cuerdas) y contesta a Cebes con su último argumento (102b-107b): hay cosas que no admiten el contrario de lo que llevan consigo. La nieve no se vuelve nieve caliente: cuando llega el calor, se va o se derrite. El alma lleva siempre la vida al cuerpo; por lo tanto, no admite la muerte.",
                 "ex": [
                     ["«No hay mal mayor que alguien pueda sufrir que odiar los argumentos.»", "Platón, *Fedón* 89d"],
                     ["Afirmar que todo es tal como lo conté no le conviene a un hombre sensato; pero vale la pena arriesgarse a creerlo, porque «el riesgo es hermoso».", "Platón, *Fedón* 114d, después del mito final"],
                 ],
                 "warn": "La tesis de que el alma es la armonía del cuerpo **no es de Platón**: es la objeción de Simmias, que Sócrates rechaza. Aristóteles dirá algo distinto: el alma es la forma del cuerpo (semana 16).",
-                "tip": "Al final, el propio Sócrates pide seguir examinando las hipótesis (107b). El *Fedón* no termina con una certeza sino con un «riesgo hermoso».",
+                "tip": "El punto débil del último argumento está en su propio ejemplo: la nieve no puede ser caliente, pero puede dejar de ser. Que no haya un alma muerta no prueba que el alma dure siempre. El propio Sócrates pide seguir examinando las hipótesis (107b): el *Fedón* termina con un «riesgo hermoso», no con una certeza.",
                 "q": [
                     q("¿Qué objeta Simmias?", "que el alma podría ser como la armonía de una lira", ["que el alma podría ser como la armonía de una lira", "que el alma dura más que muchos cuerpos", "que no hay Ideas"]),
                     q("¿Qué es la misología?", "el odio a los argumentos", ["el odio a los argumentos", "el odio a las personas", "el amor al mito"]),
@@ -367,7 +367,7 @@ WEEK = {
     ],
     "seminario": seminario(
         "Platón", "Menón", "80d-86c", "dp",
-        "El *Menón* es un diálogo de c. 385 a. C. (la fecha es aproximada), escrito pocos años después de la muerte de Sócrates. Menón, un joven tesalio rico, discípulo de Gorgias (semana 7), quiere saber si la virtud se enseña; Sócrates lo lleva a buscar qué es, y las definiciones de Menón fallan una tras otra. Fastidiado, Menón le devuelve una paradoja. La traducción es nuestra y abreviada.",
+        "El *Menón* es un diálogo de c. 385 a. C. (la fecha es aproximada), escrito unos quince años después de la muerte de Sócrates. Menón, un joven tesalio rico, discípulo de Gorgias (semana 7), quiere saber si la virtud se enseña; Sócrates lo lleva a buscar qué es, y las definiciones de Menón fallan una tras otra. Fastidiado, Menón le devuelve una paradoja. La traducción es nuestra y abreviada.",
         [
             tramo("MENÓN: ¿Y de qué modo vas a buscar, Sócrates, aquello que no sabés en absoluto qué es? ¿Cuál de las cosas que no conocés te vas a proponer buscar? Y si justo dieras con ella, ¿cómo vas a saber que es eso que no conocías?\nSÓCRATES: Entiendo lo que querés decir, Menón. ¿Ves qué argumento erístico traés? Que a un hombre no le es posible buscar ni lo que sabe ni lo que no sabe. Lo que sabe no lo buscaría, porque ya lo sabe y no le hace falta buscarlo; y lo que no sabe tampoco, porque no sabe qué es lo que tiene que buscar.\nMENÓN: ¿Y no te parece que es un buen argumento, Sócrates?\nSÓCRATES: A mí no.",
                   ["Reconstruí la paradoja como un dilema: ¿cuáles son sus dos cuernos?",
@@ -430,10 +430,10 @@ WEEK = {
         dilema(
             "Te ofrecen una vida después de la muerte, garantizada, pero sin ningún recuerdo de esta: ni tus nombres, ni tu gente, ni lo que hiciste. Tu alma seguiría, como dice Platón que pasó muchas veces.",
             "¿Eso es sobrevivir?",
-            [opcion("Sí: lo que soy es el alma, no mis recuerdos.", "Platón (*Fedón*; el alma que nació muchas veces, *Menón* 81b-c)",
+            [opcion("Eso es sobrevivir: lo que soy es el alma, no mis recuerdos.", "Platón (*Fedón*; el alma que nació muchas veces, *Menón* 81b-c)",
                     "El alma es lo que piensa y conoce; los recuerdos de una vida son accidentes de su paso por un cuerpo.",
                     "Si nada de lo que vos recordás sigue, ¿en qué sentido el que viene después sos vos y no otro?"),
-             opcion("No: sin memoria no sería yo.", "Locke, la identidad personal por la memoria (semana 53)",
+             opcion("Eso no es sobrevivir: sin memoria no sería yo.", "Locke, la identidad personal por la memoria (semana 53)",
                     "Ser la misma persona es poder recordar lo que uno hizo y vivió.",
                     "Tampoco recordás tus primeros años, y no por eso dejaste de ser vos."),
              opcion("La pregunta está mal planteada: no hay un yo que sobreviva o no.", "el budismo y el no-yo (*anātman*, semana 5)",
@@ -465,7 +465,7 @@ WEEK = {
         ["lo en sí (autò kath' hautó)", "la cosa misma, considerada por sí, sin mezcla con lo que la acompaña en los sensibles", "Lo igual en sí no parece nunca desigual (*Fedón* 74c).", "No es «en sí» en el sentido de Kant (la cosa en sí, semana 62)."],
         ["dualismo platónico", "la distinción entre el alma, invisible y afín a las Ideas, y el cuerpo, visible y cambiante; y entre dos clases de seres", "*Fedón* 79a-80b.", "No es el dualismo de sustancias de Descartes (semana 47), que opone pensamiento y extensión."],
         ["ejercicio de morir (meléte thanátou)", "la definición de la filosofía en el *Fedón*: separar el alma del cuerpo mientras se vive, pensando por sí misma", "*Fedón* 64a y 81a.", "No es desear el suicidio, que el *Fedón* prohíbe (62b-c)."],
-        ["cuerpo-tumba (sôma-sêma)", "el juego de palabras órfico según el cual el cuerpo (*sôma*) es la tumba (*sêma*) o prisión del alma", "Platón lo atribuye a los órficos (*Crátilo* 400c).", "Platón lo usa, pero no lo presenta como propio; en el *Fedón* habla de custodia y de prisión."],
+        ["cuerpo-tumba (sôma-sêma)", "el juego de palabras según el cual el cuerpo (*sôma*) es la tumba (*sêma*) del alma", "«Algunos dicen que es la tumba del alma» (*Crátilo* 400c, en resumen).", "Platón no lo presenta como propio. Tampoco es la imagen del cuerpo como prisión, que en el mismo pasaje atribuye a los órficos y que usa en el *Fedón*."],
         ["argumento de los contrarios", "el argumento del *Fedón* según el cual lo vivo viene de lo muerto como lo despierto de lo dormido", "*Fedón* 70c-72e (Endimión).", "También se lo llama argumento cíclico; no hay que confundirlo con la unidad de los contrarios de Heráclito (semana 3)."],
         ["argumento de la afinidad", "el argumento del *Fedón* según el cual el alma, parecida a lo invisible y siempre igual, es indisoluble como ello", "*Fedón* 78b-80b.", "Es un argumento por semejanza: parecerse a lo inmortal no es ser inmortal."],
         ["alma-armonía", "la tesis (objeción de Simmias) de que el alma es como la armonía de una lira: depende del cuerpo y perece con él", "*Fedón* 85e-86d.", "No es de Platón, que la refuta; tampoco es la tesis de Aristóteles del alma como forma del cuerpo (semana 16)."],

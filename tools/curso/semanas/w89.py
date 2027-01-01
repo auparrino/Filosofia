@@ -21,7 +21,7 @@ WEEK = {
         "Habermas: la **esfera pública** y la **acción comunicativa**, orientada al entendimiento, frente a la **estratégica**, orientada al éxito; la fuerza sin coacción del mejor argumento.",
     ],
     "lesson": {
-        "intro": "En la semana 73 viste a Marx prever que el capitalismo produciría su propia superación. En los años treinta, en cambio, los obreros alemanes votaban o toleraban al nazismo, la revolución rusa terminaba en Stalin y los Estados Unidos inventaban Hollywood. Un grupo de marxistas heterodoxos de Frankfurt se preguntó qué había fallado, y la respuesta los llevó más atrás que el capitalismo: a la razón ilustrada misma. Esta semana es su historia, de Horkheimer y Adorno a Benjamin, y de Marcuse a Habermas.",
+        "intro": "En la semana 73 viste a Marx prever que el capitalismo produciría su propia superación. En los años treinta, en cambio, una parte de los obreros alemanes votaba al nazismo y el resto no pudo frenarlo, la revolución rusa terminaba en Stalin y los Estados Unidos inventaban Hollywood. Un grupo de marxistas heterodoxos de Frankfurt se preguntó qué había fallado, y la respuesta los llevó más atrás que el capitalismo: a la razón ilustrada misma. Esta semana es su historia, de Horkheimer y Adorno a Benjamin, y de Marcuse a Habermas.",
         "parts": [
             {"h": "La teoría crítica y la Dialéctica de la Ilustración", "blocks": [0, 1, 2, 3, 4, 5]},
             {"h": "Benjamin: el aura y el ángel de la historia", "blocks": [6, 7, 8, 9]},
@@ -90,7 +90,7 @@ WEEK = {
                     ["El cliente no es el rey, como la industria cultural quiere hacer creer; no es su sujeto, sino su objeto.", "Adorno, «Resumen sobre la industria cultural» (1963), en resumen"],
                     ["En *Fahrenheit 451* (Bradbury, 1953), el jefe de bomberos explica que los libros se abandonaron antes de quemarse: la gente prefería resúmenes, pantallas murales y entretenimiento.", "la tesis de la industria cultural en una novela: el control llega por la diversión antes que por la censura"],
                 ],
-                "warn": "No es solo desprecio por lo popular (aunque Adorno, con el jazz, fue injusto y lo es todavía discutido): la crítica apunta a la **forma industrial** de producir, que vale igual para la «alta cultura» empaquetada.",
+                "warn": "No es solo desprecio por lo popular (aunque lo que Adorno escribió sobre el jazz se le reprocha todavía, y con razones): la crítica apunta a la **forma industrial** de producir, que vale igual para la «alta cultura» empaquetada.",
                 "q": [
                     q("¿Qué es la pseudoindividualidad?", "la diferencia superficial dentro de un mismo molde", ["la diferencia superficial dentro de un mismo molde", "la originalidad auténtica del artista", "la soledad del individuo moderno"]),
                     q("Para Horkheimer y Adorno, la diversión de masas es…", "la prolongación del trabajo", ["la prolongación del trabajo", "lo opuesto al trabajo", "una forma de resistencia"]),
@@ -143,7 +143,7 @@ WEEK = {
             },
             {
                 "h": "El ángel de la historia",
-                "r": "La tesis IX parte de un cuadro de Paul Klee, *Angelus Novus* (1920), que Benjamin compró en 1921 y guardó toda su vida. El ángel tiene los ojos desorbitados, la boca abierta, las alas extendidas: mira al pasado. Donde nosotros vemos una **cadena de acontecimientos**, él ve **una sola catástrofe** que amontona ruinas sobre ruinas. Quisiera detenerse, despertar a los muertos y recomponer lo destrozado, pero una tormenta que sopla desde el paraíso se le enreda en las alas y lo empuja hacia el futuro, al que da la espalda. «Lo que llamamos progreso es esta tormenta.»",
+                "r": "La tesis IX parte de un cuadro de Paul Klee, *Angelus Novus* (1920), que Benjamin compró en 1921 y conservó casi veinte años, hasta que tuvo que huir de París. El ángel tiene los ojos desorbitados, la boca abierta, las alas extendidas: mira al pasado. Donde nosotros vemos una **cadena de acontecimientos**, él ve **una sola catástrofe** que amontona ruinas sobre ruinas. Quisiera detenerse, despertar a los muertos y recomponer lo destrozado, pero una tormenta que sopla desde el paraíso se le enreda en las alas y lo empuja hacia el futuro, al que da la espalda. «Lo que llamamos progreso es esta tormenta.»",
                 "ex": [
                     ["«Lo que llamamos progreso es esta tormenta.»", "Benjamin, *Sobre el concepto de historia*, tesis IX (traducción nuestra)"],
                     ["Mi ala está pronta para el vuelo, / con gusto volvería atrás.", "el epígrafe de la tesis IX: un poema de Gershom Scholem, «Saludo desde el Angelus»"],
@@ -214,7 +214,7 @@ WEEK = {
                     ["Solo pueden pretender validez las normas que encuentran (o podrían encontrar) el acuerdo de todos los afectados como participantes de un discurso práctico.", "Habermas, *Conciencia moral y acción comunicativa* (1983), el principio D, en resumen"],
                     ["La modernidad es un proyecto inacabado.", "título de la conferencia de Habermas al recibir el premio Adorno (1980), contra los que dan por terminada la Ilustración"],
                 ],
-                "warn": "Habermas se aparta del pesimismo de *Dialéctica de la Ilustración*: para él la razón no es solo instrumental, y la Ilustración no hay que abandonarla sino **completarla**. Una tercera generación (Axel Honneth, *La lucha por el reconocimiento*, 1992) sigue esa línea.",
+                "warn": "Habermas se aparta del pesimismo de *Dialéctica de la Ilustración* y le hace una objeción de fondo: si toda razón es dominio, ¿con qué razón la critican Horkheimer y Adorno? Para él la razón no es solo instrumental, y la Ilustración no hay que abandonarla sino **completarla**. Una tercera generación (Axel Honneth, *La lucha por el reconocimiento*, 1992) sigue esa línea.",
                 "q": [
                     q("¿Qué es la colonización del mundo de la vida?", "que el dinero y el poder invaden lo que funciona por entendimiento", ["que el dinero y el poder invaden lo que funciona por entendimiento", "que los Estados conquistan territorios", "que la cultura popular desplaza a la alta"]),
                     q("Según la ética del discurso, una norma vale si…", "podría contar con el acuerdo de todos los afectados en una discusión racional", ["podría contar con el acuerdo de todos los afectados en una discusión racional", "la vota la mayoría", "la impone una autoridad legítima"]),
@@ -453,7 +453,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "Una plataforma de música aprende tus gustos y te arma cada día una lista perfecta: nunca te aburre, nunca te sorprende del todo. Un amigo te dice que así nunca vas a escuchar algo que te cambie; vos le contestás que sos libre de elegir y que te gusta lo que te recomienda.",
+            "Una plataforma de música aprende tus gustos y te arma cada día una lista perfecta: nunca te aburre, nunca te sorprende del todo. Un amigo te dice que así nunca vas a escuchar algo que te cambie; vos le contestás que sos libre de elegir y que te gusta lo que te recomienda. ¿Es libertad o estandarización?",
             "¿Es libertad o estandarización?",
             [opcion("Estandarización: el algoritmo te da lo mismo con otro envase, y tu gusto es su producto.", "Horkheimer y Adorno: la industria cultural y la pseudoindividualidad",
                     "La personalización es la forma más eficaz de estandarizar: te hace sentir único dentro del molde.",
@@ -500,7 +500,7 @@ WEEK = {
         ["esfera pública (Öffentlichkeit)", "en Habermas, el espacio en que personas privadas discuten en público, con razones, los asuntos comunes", "Los cafés, salones y sociedades de lectura del siglo XVIII; su «refeudalización» por los medios masivos.", "No es el sector público del Estado: es la sociedad que discute y controla al poder."],
         ["acción comunicativa", "la acción orientada al entendimiento, en la que los hablantes plantean pretensiones de validez que el otro puede cuestionar", "Dos vecinos que deciden juntos, con razones, dónde poner la plaza.", "Lo opuesto es la acción estratégica, orientada al éxito sobre el otro."],
         ["pretensiones de validez", "lo que quien habla en serio afirma implícitamente y el otro puede cuestionar: verdad, rectitud normativa y veracidad", "«¿Es cierto?», «¿con qué derecho?», «¿lo decís en serio?»", "No son garantías: son exigencias que se pueden rechazar con razones."],
-        ["colonización del mundo de la vida", "en Habermas, la invasión de las esferas que funcionan por entendimiento (familia, escuela, discusión pública) por el dinero y el poder", "El hospital que paga por paciente atendido por hora.", "No dice que el mercado o el Estado sean malos: dice que no pueden reemplazar al entendimiento donde este es necesario."],
+        ["colonización del mundo de la vida", "en Habermas, la invasión de las esferas que funcionan por entendimiento (familia, escuela, discusión pública) por el dinero y el poder", "La escuela que empieza a tratar a las familias como clientes y a los alumnos como cifras.", "No dice que el mercado o el Estado sean malos: dice que no pueden reemplazar al entendimiento donde este es necesario."],
         ["ética del discurso", "la ética según la cual solo valen las normas que podrían contar con el acuerdo de todos los afectados como participantes de una discusión racional", "Habermas, *Conciencia moral y acción comunicativa* (1983); también Karl-Otto Apel.", "No es la regla de la mayoría: pide el acuerdo posible de todos los afectados."],
     ],
 }

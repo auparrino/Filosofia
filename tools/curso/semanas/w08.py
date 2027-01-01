@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Un ateniense que no escribió",
-                "r": "Sócrates nació en Atenas hacia 470-469 a. C. y murió en 399 a. C. Según la tradición, su padre, Sofronisco, era escultor o cantero; su madre, Fenárete, partera (lo dice el *Teeteto* 149a). Peleó como hoplita en Potidea, Delio y Anfípolis, y pasó la vida conversando en la plaza, sin cobrar. **No dejó ningún escrito**: todo lo que sabemos de él viene de otros.",
+                "r": "Sócrates nació en Atenas hacia 470-469 a. C. y murió en 399 a. C. Según la tradición, su padre, Sofronisco, era escultor o cantero; su madre, Fenárete, partera (lo dice el *Teeteto* 149a). Peleó como hoplita (soldado de infantería) en Potidea, Delio y Anfípolis, y pasó la vida conversando en la plaza, sin cobrar. **No dejó ningún escrito**: todo lo que sabemos de él viene de otros.",
                 "ex": [
                     ["«Sin embargo, soy hijo de una partera muy noble y robusta, Fenárete.»", "Platón, *Teeteto* 149a"],
                     ["Las campañas de Potidea, Anfípolis y Delio", "las nombra él mismo en Platón, *Apología* 28e"],
@@ -62,7 +62,7 @@ WEEK = {
             },
             {
                 "h": "El juicio y la muerte",
-                "r": "En 399 a. C., Meleto, Ánito y Licón lo acusan de **no reconocer a los dioses de la ciudad, introducir divinidades nuevas y corromper a los jóvenes**. Pesaba también el clima político: Atenas venía de perder la guerra y de la tiranía de los Treinta, y Critias, uno de ellos, había andado con Sócrates. Un jurado de unos quinientos ciudadanos lo condena por poco; como contrapropuesta de pena, Sócrates pide que lo mantengan gratis en el Pritaneo, como a un héroe olímpico. Lo condenan a muerte y bebe el veneno un mes después.",
+                "r": "En 399 a. C., Meleto, Ánito y Licón lo acusan de **no reconocer a los dioses de la ciudad, introducir divinidades nuevas y corromper a los jóvenes**. Pesaba también el clima político: Atenas venía de perder la guerra y de la tiranía de los Treinta, y Critias, uno de ellos, había andado con Sócrates. Un jurado de unos quinientos ciudadanos lo condena por poco; como contrapropuesta de pena, Sócrates pide que le den de comer gratis en el Pritaneo, el edificio donde la ciudad invitaba a sus huéspedes de honor, como a un campeón olímpico. Lo condenan a muerte y bebe el veneno un mes después.",
                 "ex": [
                     ["«Sócrates comete delito corrompiendo a los jóvenes y no creyendo en los dioses en que cree la ciudad, sino en otras divinidades nuevas.»", "la acusación, según Platón, *Apología* 24b-c"],
                     ["«Si solo treinta votos hubieran caído del otro lado, habría sido absuelto.»", "Platón, *Apología* 36a"],
@@ -120,7 +120,7 @@ WEEK = {
                     ["«El dios me obliga a asistir partos, pero me impidió engendrar.»", "Platón, *Teeteto* 150c"],
                     ["Alcibíades lo compara con los silenos de las tiendas: feos por fuera, con imágenes de dioses adentro.", "Platón, *Banquete* 215a-b"],
                 ],
-                "warn": "La palabra *mayéutica* (de *maîa*, partera) es del vocabulario posterior; Platón habla del «arte de partear» (*maieutikè téchne*, *Teeteto* 149a-150b). Y el pasaje es de un diálogo tardío: no es seguro que describa al Sócrates histórico.",
+                "warn": "La palabra viene de *maîa*, partera: Platón habla de su «arte de partear» (*maieutikè téchne*, *Teeteto* 184b y 210b). Pero la imagen solo aparece en el *Teeteto*, un diálogo tardío: no es seguro que describa al Sócrates histórico.",
                 "q": [
                     q("¿Qué es la ironía socrática?", "fingir que no sabe para que el otro exponga lo que cree saber", ["fingir que no sabe para que el otro exponga lo que cree saber", "burlarse del otro en público", "decir lo contrario de lo que se piensa para hacer reír"]),
                     q("¿Por qué Sócrates se compara con una partera?", "porque ayuda a otros a dar a luz sus ideas, sin engendrar las propias", ["porque ayuda a otros a dar a luz sus ideas, sin engendrar las propias", "porque cura enfermedades del alma con remedios", "porque su madre le enseñó a discutir"]),
@@ -416,10 +416,10 @@ WEEK = {
         dilema(
             "Te condenaron injustamente: el juicio fue legal, pero los jurados se equivocaron. Tus amigos arreglaron todo para que te escapes esta noche a otro país, sin que nadie salga perjudicado más que el sistema.",
             "¿Te escapás?",
-            [opcion("No: me quedo y acepto la pena.", "Sócrates en el *Critón* (49b-54d)",
+            [opcion("No me escapo: me quedo y acepto la pena.", "Sócrates en el *Critón* (49b-54d)",
                     "Escapar sería devolver injusticia con injusticia y destruir, en lo que de mí depende, las leyes que acepté.",
                     "Una ley que condena al inocente ya está rota: obedecerla no la salva, solo agrega una víctima."),
-             opcion("Sí: no le debo obediencia a una sentencia injusta.", "Critón (44b-46a), y más tarde quienes ponen la justicia por encima de la ley (Agustín: «una ley injusta no parece ser ley», semana 28; Tomás, semana 37)",
+             opcion("Me escapo: no le debo obediencia a una sentencia injusta.", "Critón (44b-46a), y más tarde quienes ponen la justicia por encima de la ley (Agustín: «una ley injusta no parece ser ley», semana 28; Tomás, semana 37)",
                     "La ley vale porque es justa; una sentencia injusta no obliga.",
                     "Si cada condenado decide qué sentencia es justa, ninguna sentencia vale: ¿quién juzga al juez propio?"),
              opcion("Me quedo, pero denuncio en público la injusticia y trato de cambiar la ley.", "la desobediencia civil (Thoreau, Luther King; Arendt, semana 108) y las Leyes del *Critón*: persuadir u obedecer",

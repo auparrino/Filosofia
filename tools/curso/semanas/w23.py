@@ -93,7 +93,7 @@ WEEK = {
             },
             {
                 "h": "Séneca: un estoico en el palacio",
-                "r": "**Séneca** (c. 4 a. C.-65 d. C.) nació en **Córdoba**, fue desterrado a Córcega por Claudio, preceptor y después consejero de **Nerón**, y uno de los hombres más ricos de Roma. Acusado de conspirar, Nerón le ordenó suicidarse en el 65; Tácito cuenta su muerte como la de un nuevo Sócrates. Escribió diálogos (*Sobre la ira*, *Sobre la brevedad de la vida*, *Sobre la vida feliz*), tragedias y las 124 *Cartas a Lucilio*, que terminan muchas veces con una frase de Epicuro.",
+                "r": "**Séneca** (c. 4 a. C.-65 d. C.) nació en **Córdoba**, fue desterrado a Córcega por Claudio, preceptor y después consejero de **Nerón**, y uno de los hombres más ricos de Roma. Acusado de conspirar, Nerón le ordenó suicidarse en el 65; Tácito cuenta su muerte como la de un nuevo Sócrates. Escribió diálogos (*Sobre la ira*, *Sobre la brevedad de la vida*, *Sobre la vida feliz*), tragedias y las 124 *Cartas a Lucilio*, de las que las primeras suelen terminar con una frase prestada, casi siempre de Epicuro.",
                 "ex": [
                     ["«Reivindicate para vos mismo.» (*Vindica te tibi*)", "Séneca, *Cartas a Lucilio* 1, 1"],
                     ["«Todo, Lucilio, es ajeno; solo el tiempo es nuestro.»", "Séneca, *Cartas a Lucilio* 1, 3"],

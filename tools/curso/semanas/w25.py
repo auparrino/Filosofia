@@ -51,7 +51,7 @@ WEEK = {
             },
             {
                 "h": "Lo Uno, más allá del ser",
-                "r": "En la cima está **lo Uno**, que Plotino también llama **el Bien**. Es absolutamente simple: no tiene partes, ni forma, ni siquiera pensamiento, porque pensar ya es dos (el que piensa y lo pensado). Por eso está **más allá del ser** (*epékeina tês ousías*, la fórmula con que Platón describía la idea del Bien en *República* 509b) y no se puede decir qué es: solo **qué no es**.",
+                "r": "Plotino llama **hipóstasis** a cada una de las tres realidades primeras de las que depende todo lo demás. En la cima está **lo Uno**, que también llama **el Bien**. Es absolutamente simple: no tiene partes, ni forma, ni siquiera pensamiento, porque pensar ya es dos (el que piensa y lo pensado). Por eso está **más allá del ser** (*epékeina tês ousías*, la fórmula con que Platón describía la idea del Bien en *República* 509b) y no se puede decir qué es: solo **qué no es**.",
                 "ex": [
                     ["Decimos lo que no es; lo que es, no lo decimos.", "Plotino, *Enéadas* V 3, 14 (resumen)"],
                     ["«Sacá todo» (*áphele pánta*).", "Plotino, *Enéadas* V 3, 17: la última palabra del tratado"],
@@ -149,7 +149,7 @@ WEEK = {
                     ["«Huida del solo al solo.»", "Plotino, *Enéadas* VI 9, 11: las últimas palabras de las *Enéadas*"],
                 ],
                 "warn": "«Esculpir tu propia estatua» no es un consejo de autoayuda para fabricarse una imagen: en Plotino es **sacar** lo que sobra para que aparezca lo que ya está (la forma, lo divino en el alma).",
-                "tip": "Sus últimas palabras, según Porfirio (*Vida* 2), habrían sido algo como «tratad de elevar lo divino que hay en vosotros a lo divino del todo»; el texto tiene variantes.",
+                "tip": "Sus últimas palabras, según Porfirio (*Vida* 2), habrían sido algo como «traten de elevar lo divino que hay en ustedes a lo divino del todo»; el texto tiene variantes.",
                 "q": [
                     q("¿Cómo se llama el movimiento de vuelta hacia lo Uno?", "retorno (*epistrophé*)", ["retorno (*epistrophé*)", "procesión (*próodos*)", "suspensión (*epoché*)"]),
                     q("¿Qué quiere decir «esculpir tu propia estatua»?", "sacar lo que sobra para que aparezca la forma", ["sacar lo que sobra para que aparezca la forma", "construirse una buena imagen pública", "hacer arte en lugar de filosofía"]),
@@ -157,7 +157,7 @@ WEEK = {
             },
             {
                 "h": "Porfirio, el árbol y Jámblico",
-                "r": "**Porfirio** de Tiro (c. 234-305) no solo editó a Plotino: escribió la ***Isagoge***, una introducción a las *Categorías* de Aristóteles que fue el primer libro de lógica de la Edad Media. De ella sale el **árbol de Porfirio**: dividir la sustancia por diferencias hasta llegar al individuo. Escribió también *Contra los cristianos*, que un edicto imperial mandó quemar en 448. Su sucesor sirio, **Jámblico** (c. 245-325), pone por encima de la filosofía la **teúrgia**: ritos para unirse a lo divino.",
+                "r": "**Porfirio** de Tiro (c. 234-305) no solo editó a Plotino: escribió la ***Isagoge***, una introducción a las *Categorías* de Aristóteles con la que se empezaba a estudiar lógica en la Edad Media. De ella sale el **árbol de Porfirio**: dividir la sustancia por diferencias hasta llegar al individuo. Escribió también *Contra los cristianos*, que un edicto imperial mandó quemar en 448. Su sucesor sirio, **Jámblico** (c. 245-325), pone por encima de la filosofía la **teúrgia**: ritos para unirse a lo divino.",
                 "table": {"head": ["Nivel", "Género", "Diferencia"], "rows": [
                     ["1", "sustancia", "corpórea / incorpórea"],
                     ["2", "cuerpo", "animado / inanimado"],
@@ -191,7 +191,7 @@ WEEK = {
             },
             {
                 "h": "Proclo y el fin de la Academia",
-                "r": "**Proclo** (412-485) dirigió la Academia de Atenas durante casi cincuenta años y sistematizó el neoplatonismo. En los ***Elementos de teología*** lo expone como un libro de geometría: 211 proposiciones demostradas, como Euclides. La más famosa es la **tríada**: todo lo causado **permanece** en su causa, **procede** de ella y **retorna** a ella. En 529, el emperador Justiniano prohibió enseñar a los paganos, y los últimos filósofos de la escuela, con **Damascio** y **Simplicio**, se fueron un tiempo a Persia.",
+                "r": "**Proclo** (412-485) dirigió la escuela platónica de Atenas durante casi cincuenta años y sistematizó el neoplatonismo. En los ***Elementos de teología*** lo expone como un libro de geometría: 211 proposiciones demostradas, como Euclides. La más famosa es la **tríada**: todo lo causado **permanece** en su causa, **procede** de ella y **retorna** a ella. En 529, el emperador Justiniano prohibió enseñar a los paganos, y los últimos filósofos de la escuela, con **Damascio** y **Simplicio**, se fueron un tiempo a Persia.",
                 "table": {"head": ["Momento", "En griego", "Qué es"], "rows": [
                     ["permanencia", "*moné*", "el efecto, de algún modo, sigue en su causa"],
                     ["procesión", "*próodos*", "sale de ella, como algo menor"],
@@ -201,7 +201,7 @@ WEEK = {
                     ["Todo múltiple participa de algún modo de lo uno.", "Proclo, *Elementos de teología*, proposición 1"],
                     ["Todo lo causado permanece en su causa, procede de ella y retorna a ella.", "Proclo, *Elementos de teología*, proposición 35 (resumen)"],
                 ],
-                "warn": "El «cierre de la Academia» en 529 es una simplificación: el edicto prohibía enseñar a los paganos y la escuela se fue apagando; no hay un documento que la clausure ese día.",
+                "warn": "El «cierre de la Academia» en 529 es una simplificación. La que fundó Platón se había interrumpido en el siglo I a. C., cuando Sila tomó Atenas (86 a. C.); la de Proclo era una escuela nueva que se sentía su heredera. Y el edicto prohibía enseñar a los paganos y la escuela se fue apagando; no hay un documento que la clausure ese día.",
                 "q": [
                     q("¿Qué forma tienen los *Elementos de teología*?", "proposiciones demostradas, como la geometría de Euclides", ["proposiciones demostradas, como la geometría de Euclides", "diálogos, como Platón", "cartas a sus alumnos"]),
                     q("¿Cuál es la tríada de Proclo?", "permanencia, procesión y retorno", ["permanencia, procesión y retorno", "tesis, antítesis y síntesis", "Uno, Intelecto y Alma"]),

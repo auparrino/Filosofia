@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "La rebelión contra el idealismo",
-                "r": "Bertrand **Russell** (1872-1970), nieto de un primer ministro y ahijado laico de John Stuart Mill (semana 74), y George Edward **Moore** (1873-1958) se formaron en Cambridge cuando dominaba el **idealismo británico** (Bradley, McTaggart), heredero de Hegel (semana 68): la realidad es un todo único y las relaciones entre cosas separadas son, en el fondo, apariencia. Moore abrió la ruptura con *La refutación del idealismo* (1903), que distingue el acto de percibir de lo percibido; Russell lo siguió. Es el comienzo de lo que después se llamó **filosofía analítica**: los problemas se aclaran analizando lo que decimos.",
+                "r": "Bertrand **Russell** (1872-1970), nieto de un primer ministro y ahijado laico de John Stuart Mill (semana 74), y George Edward **Moore** (1873-1958) se formaron en Cambridge cuando dominaba el **idealismo británico** (Bradley, McTaggart), heredero de Hegel (semana 68): la realidad es un todo único y las relaciones entre cosas separadas son, en el fondo, apariencia. Moore abrió la ruptura con *La naturaleza del juicio* (1899) y la hizo famosa con *La refutación del idealismo* (1903), que distingue el acto de percibir de lo percibido; Russell lo siguió. Es el comienzo de lo que después se llamó **filosofía analítica**: los problemas se aclaran analizando lo que decimos.",
                 "ex": [
                     ["Con la sensación de escapar de una prisión, nos permitimos pensar que el pasto es verde y que el sol y las estrellas existirían aunque nadie los percibiera.", "Russell, *La evolución de mi pensamiento filosófico* (1959), cap. 5, en resumen"],
                 ],
@@ -88,7 +88,7 @@ WEEK = {
                     ["«Los hegelianos, que aman una síntesis, probablemente concluirán que usa peluca.»", "Russell, *Sobre el denotar* (1905), sobre el segundo enigma (traducción nuestra)"],
                     ["Una teoría lógica se pone a prueba por su capacidad de resolver enigmas, que cumplen la función que los experimentos cumplen en física.", "*Sobre el denotar*, en resumen"],
                 ],
-                "warn": "El primer enigma es el de Frege (semana 79) con otra ropa: la sustitución de correferenciales en contextos de creencia. Russell lo quiere resolver **sin** sentidos.",
+                "warn": "El primer enigma es el de Frege (semana 79) con otra ropa: qué pasa cuando cambiás un nombre por otro de la misma referencia dentro de lo que alguien cree o quiere saber. Russell lo quiere resolver **sin** sentidos.",
                 "q": [
                     q("¿Qué muestra el enigma de Jorge IV?", "que no siempre se puede cambiar una expresión por otra con la misma denotación", ["que no siempre se puede cambiar una expresión por otra con la misma denotación", "que Scott no escribió *Waverley*", "que el rey era ignorante"]),
                     q("¿Qué ley pone en aprietos «el actual rey de Francia es pelado»?", "el tercero excluido", ["el tercero excluido", "el modus ponens", "la ley de De Morgan"]),
@@ -115,7 +115,7 @@ WEEK = {
             },
             {
                 "h": "El alcance de la negación y Meinong",
-                "r": "«El actual rey de Francia **no** es pelado» es **ambigua**. Con **alcance amplio** (ocurrencia primaria de la descripción): hay exactamente un rey de Francia y no es pelado; es **falsa**. Con **alcance estrecho** (ocurrencia secundaria): **no es el caso** que haya exactamente un rey de Francia pelado; es **verdadera**. Así se salva el tercero excluido sin reyes fantasmas. La teoría responde también a **Meinong**, que admitía objetos que no existen pero «son» (la montaña de oro, el cuadrado redondo), y al propio Russell de 1903, que había aceptado algo parecido. Russell quiere una lógica con un «robusto sentido de la realidad».",
+                "r": "«El actual rey de Francia **no** es pelado» es **ambigua**. Con **alcance amplio** (ocurrencia primaria de la descripción): hay exactamente un rey de Francia y no es pelado; es **falsa**. Con **alcance estrecho** (ocurrencia secundaria): **no es el caso** que haya exactamente un rey de Francia pelado; es **verdadera**. Así se salva el tercero excluido sin reyes fantasmas. La teoría responde también a **Meinong**, que admitía objetos que no existen y de los que igual se pueden decir verdades (la montaña de oro es de oro; el cuadrado redondo es redondo), y al propio Russell de 1903, que había aceptado algo parecido. Russell quiere una lógica con un «robusto sentido de la realidad».",
                 "table": {"head": ["Lectura", "Forma", "Valor"], "rows": [
                     ["alcance amplio", "∃x (Rey(x) ∧ ∀y (Rey(y) → y = x) ∧ ¬Pelado(x))", "falsa"],
                     ["alcance estrecho", "¬∃x (Rey(x) ∧ ∀y (Rey(y) → y = x) ∧ Pelado(x))", "verdadera"],
@@ -132,7 +132,7 @@ WEEK = {
             },
             {
                 "h": "Conocimiento directo y por descripción",
-                "r": "En *Los problemas de la filosofía* (1912, cap. 5) Russell distingue el **conocimiento directo** (*acquaintance*), presencia inmediata a la mente (los datos de los sentidos, los propios estados, los universales), del **conocimiento por descripción**: de Bismarck, nosotros sabemos solo que es «el primer canciller del Imperio alemán». Su principio: toda proposición que entendemos tiene que estar compuesta solo de elementos que conocemos directamente. Por eso los nombres comunes, como «Sócrates» o «Bismarck», son para nosotros **descripciones abreviadas**; los únicos **nombres lógicamente propios** serían «esto» y «eso», dichos de un dato presente.",
+                "r": "En *Los problemas de la filosofía* (1912, cap. 5) Russell distingue el **conocimiento directo** (*acquaintance*), presencia inmediata a la mente (los datos de los sentidos, los propios estados, los universales), del **conocimiento por descripción**: de Bismarck, nosotros sabemos solo que es «el primer canciller del Imperio alemán». Su principio: toda proposición que entendemos tiene que estar compuesta solo de elementos que conocemos directamente. Por eso los nombres propios de todos los días, como «Sócrates» o «Bismarck», son para nosotros **descripciones abreviadas**; los únicos **nombres lógicamente propios** serían «esto» y «eso», dichos de un dato presente.",
                 "ex": [
                     ["Bismarck podía usar su nombre para designarse directamente; nosotros, solo por medio de descripciones.", "Russell, *Los problemas de la filosofía*, cap. 5, en resumen"],
                 ],
@@ -169,7 +169,7 @@ WEEK = {
             },
             {
                 "h": "«Aquí hay una mano»",
-                "r": "En *Prueba de un mundo exterior* (1939), Moore parte del «escándalo de la filosofía» de Kant (semana 62): no tener una prueba de la existencia de las cosas fuera de nosotros. Y da una: levanta una mano y dice «aquí hay una mano», levanta la otra, «y aquí hay otra»; luego, existen al menos dos cosas externas. Para él la prueba es perfecta: las premisas son distintas de la conclusión, la conclusión se sigue, y él **sabe** que las premisas son verdaderas. Lo que hace es dar vuelta el argumento escéptico: donde el escéptico razona «si no sé que no sueño, no sé que tengo manos», Moore razona «sé que tengo manos; luego, sé que no estoy en ese caso».",
+                "r": "En *Prueba de un mundo exterior* (1939), Moore parte del «escándalo de la filosofía» de Kant (semana 62): no tener una prueba de la existencia de las cosas fuera de nosotros. Y da una: levanta una mano y dice «aquí hay una mano», levanta la otra, «y aquí hay otra»; luego, existen al menos dos cosas externas. Para él la prueba es perfectamente rigurosa: las premisas son distintas de la conclusión, la conclusión se sigue, y él **sabe** que las premisas son verdaderas. Los lectores suelen reconstruirlo así: Moore da vuelta el argumento del escéptico. Donde el escéptico razona «si no sé que no sueño, no sé que tengo manos», Moore razona «sé que tengo manos; luego, sé que no estoy en ese caso».",
                 "table": {"head": ["", "El escéptico", "Moore"], "rows": [
                     ["premisa 1", "si sé que tengo manos, sé que no sueño", "la misma"],
                     ["premisa 2", "no sé que no sueño", "sé que tengo manos"],
@@ -440,7 +440,7 @@ WEEK = {
                     "Parece que cambiás el tema: tu amigo no pregunta por las palabras, sino por cómo es el mundo.")],
             despues="Si tu amigo te mostrara que en una simulación las leyes de la física tendrían un pequeño error medible, y lo midieran, ¿cambiaría tu respuesta? ¿Qué hubiera dicho Moore?"),
         dilema(
-            "Una app de bienestar te propone: «Bueno para vos es lo que maximiza tu satisfacción medida (sueño, ánimo, pasos, encuestas diarias). Seguí nuestras recomendaciones y vas a vivir bien». Te sugiere dejar a un amigo que te pone triste.",
+            "Una app de bienestar te propone: «Bueno para vos es lo que maximiza tu satisfacción medida (sueño, ánimo, pasos, encuestas diarias). Seguí nuestras recomendaciones y vas a vivir bien». Te sugiere dejar a un amigo que te pone triste. ¿Aceptás la definición de «bueno para vos» de la app?",
             "¿Aceptás la definición de «bueno para vos» de la app?",
             [opcion("No: «esto maximiza mi satisfacción, pero ¿es bueno?» sigue siendo una pregunta abierta.", "Moore, *Principia Ethica* § 13",
                     "Ninguna medición agota lo que quiero decir con «bueno»: puede ser bueno quedarse con el amigo aunque baje la satisfacción.",
@@ -466,7 +466,7 @@ WEEK = {
         ["objetos inexistentes (Meinong)", "objetos que no existen pero son objetos de pensamiento y tienen propiedades, como la montaña de oro o el cuadrado redondo", "Meinong, *Sobre la teoría del objeto* (1904).", "Russell los rechaza: violarían el principio de no contradicción."],
         ["conocimiento directo (acquaintance)", "en Russell, la presencia inmediata de algo a la mente, sin inferencia: datos sensibles, estados propios, universales", "*Los problemas de la filosofía*, cap. 5.", "No es conocer a alguien en persona: a Bismarck no lo conocemos así ni aunque lo veamos."],
         ["conocimiento por descripción", "en Russell, el conocimiento de algo solo como «el tal y tal»", "Sabemos de Bismarck que fue el primer canciller del Imperio alemán.", "No es un conocimiento falso o débil: es indirecto."],
-        ["nombre lógicamente propio", "en Russell, el nombre que designa directamente un objeto de conocimiento directo; solo «esto» y «eso»", "*La filosofía del atomismo lógico*, conferencia II.", "Los nombres comunes («Sócrates») son, para Russell, descripciones abreviadas."],
+        ["nombre lógicamente propio", "en Russell, el nombre que designa directamente un objeto de conocimiento directo; solo «esto» y «eso»", "*La filosofía del atomismo lógico*, conferencia II.", "No son los nombres propios de todos los días («Sócrates»), que para Russell son descripciones abreviadas."],
         ["atomismo lógico", "la doctrina de Russell (1918) y del primer Wittgenstein: el análisis llega a hechos atómicos y a proposiciones atómicas que los figuran", "*La filosofía del atomismo lógico* (1918).", "Los átomos son lógicos, no físicos como los de Demócrito (semana 3)."],
         ["hecho atómico", "el hecho más simple, que no se compone de otros hechos", "Que esto es blanco.", "No es una cosa: es que una cosa tenga una propiedad o una relación."],
         ["construcción lógica", "en Russell, lo que se define a partir de entidades más seguras, en vez de suponerlo como entidad inferida", "Un objeto físico como una construcción hecha de datos sensibles.", "No es una ficción arbitraria: es una definición."],

@@ -58,7 +58,7 @@ WEEK = {
                     ["Lo chato (*simón*) es una nariz cóncava: no se lo puede definir sin la materia.", "*Física* II 2, 194a12-15: por eso el físico estudia las dos, materia y forma"],
                 ],
                 "warn": "La materia no es «la materia» de la física moderna (los átomos, la masa): es un concepto relativo. Los ladrillos son materia de la casa, pero ellos mismos son barro con una forma.",
-                "tip": "Preguntá de qué está hecho algo (materia) y qué es (forma). Si cambiás la materia y queda la forma, sigue siendo lo mismo: una canción tocada en otro piano.",
+                "tip": "Preguntá de qué está hecho algo (materia) y qué es (forma). Una mesa de pino y una de algarrobo tienen distinta materia y la misma forma: por eso las dos son mesas.",
                 "q": [
                     q("En una estatua de bronce, el bronce es…", "la materia", ["la materia", "la forma", "la causa final"]),
                     q("¿Cómo se llama la doctrina de que las cosas son materia y forma?", "hilemorfismo", ["hilemorfismo", "atomismo", "dualismo"]),
@@ -372,7 +372,7 @@ WEEK = {
     ],
     "seminario": seminario(
         "Aristóteles", "Física", "II 3, 194b16-195a14, y II 8, 198b16-199a8", "dp",
-        "Aristóteles (c. 384-322 a. C.) escribe la *Física* como un curso para el Liceo, probablemente en sus últimos años en Atenas. En el libro II define la naturaleza, distingue las cuatro causas y defiende contra Empédocles y los atomistas que la naturaleza actúa por un fin. La traducción es nuestra y abreviada.",
+        "Aristóteles (c. 384-322 a. C.) escribe la *Física* como un curso para sus alumnos; cuándo escribió cada libro se discute, y es probable que el II sea de los más tempranos. En el libro II define la naturaleza, distingue las cuatro causas y defiende contra Empédocles y los atomistas que la naturaleza actúa por un fin. La traducción es nuestra y abreviada.",
         [
             tramo("Ahora hay que examinar las causas: cuáles y cuántas son. Porque esta investigación es para conocer, y no creemos conocer algo antes de haber captado el porqué de cada cosa, es decir, su causa primera. Es claro, entonces, que tenemos que hacer esto también con la generación, la destrucción y todo cambio natural, para que, conociendo sus principios, intentemos remitir a ellos cada una de nuestras preguntas. En un sentido se llama causa aquello de lo cual, estando presente en ello, algo llega a ser: como el bronce de la estatua y la plata de la copa, y los géneros de estos. En otro, la forma y el modelo, es decir, el enunciado de lo que es ser tal cosa, y sus géneros: de la octava, la relación de dos a uno y, en general, el número.",
                   ["¿Por qué conocer algo sería conocer su porqué? ¿Se puede saber qué es algo sin saber por qué es así?",

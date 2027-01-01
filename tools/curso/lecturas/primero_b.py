@@ -92,7 +92,7 @@ LEER = {
     81: [
         leer("Ludwig Wittgenstein", "Tractatus logico-philosophicus (1921)", "El prólogo, las proposiciones 1 a 2.2 y desde 6.4 hasta el final. Con eso ves la figura del mundo y también lo que el libro calla."),
         leer("Ludwig Wittgenstein", "Conferencia sobre ética (1929)", "Quince páginas en las que explica, con ejemplos, por qué hablar de ética es chocar contra los límites del lenguaje, y por qué respeta ese choque."),
-        leer("A. J. Ayer", "Lenguaje, verdad y lógica (1936)", "Los capítulos 1 (contra la metafísica) y 6 (sobre la ética). Lo escribió a los veinticinco años, y tiene la seguridad de esa edad."),
+        leer("A. J. Ayer", "Lenguaje, verdad y lógica (1936)", "Los capítulos 1 (contra la metafísica) y 6 (sobre la ética). Lo publicó a los veinticinco años, y tiene la seguridad de esa edad."),
         leer("Ray Monk", "Ludwig Wittgenstein. El deber de un genio (Anagrama)", "La primera parte, hasta la publicación del *Tractatus*. Muestra que la lógica y la salvación personal eran para él un mismo problema."),
         leer("Allan Janik y Stephen Toulmin", "La Viena de Wittgenstein", "El mundo de Kraus, Loos y Schönberg como clave del *Tractatus*. Discutible y apasionante."),
     ],

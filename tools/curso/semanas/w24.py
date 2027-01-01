@@ -13,7 +13,7 @@ WEEK = {
     "keys": [
         "*Skeptikós* quiere decir «el que examina»: el escéptico no es el que niega todo, sino el que **sigue buscando** (Sexto, *Esbozos pirrónicos* I 3 y 7).",
         "**Pirrón de Elis** (c. 360-270 a. C.) no escribió nada: las cosas son indeterminadas, así que no hay que opinar, y de ahí viene la **ataraxia**.",
-        "La **Academia** de Platón se vuelve escéptica con **Arcesilao** (contra la impresión cataléptica de los estoicos) y con **Carnéades** (lo **probable**, *pithanón*).",
+        "La **Academia** de Platón se vuelve escéptica con **Arcesilao** (contra la representación cataléptica de los estoicos) y con **Carnéades** (lo **probable**, *pithanón*).",
         "**Sexto Empírico** (fines del s. II d. C.) define el escepticismo: oponer apariencias y razones de igual fuerza (*isosthéneia*), suspender el juicio (**epoché**) y hallar la **ataraxia**.",
         "Los **diez modos** (animales, personas, sentidos, circunstancias, posiciones, mezclas, cantidades, relación, frecuencia, costumbres) muestran que lo mismo aparece distinto.",
         "Los **cinco modos de Agripa** (desacuerdo, regreso al infinito, relatividad, hipótesis, círculo) acorralan cualquier intento de justificar.",
@@ -78,7 +78,7 @@ WEEK = {
             },
             {
                 "h": "Arcesilao: la Academia se vuelve escéptica",
-                "r": "Hacia el 268 a. C., **Arcesilao** (c. 316-241 a. C.) dirige la Academia de Platón y la lleva al escepticismo, en nombre de Sócrates: argumentar contra todo y no afirmar nada. Su blanco son los estoicos. Zenón decía que hay una **impresión cataléptica**, tan clara que garantiza su verdad. Arcesilao responde que para toda impresión verdadera puede haber una falsa **indistinguible** de ella (los gemelos, los sueños, la locura): no hay criterio, así que el sabio tiene que **suspender el juicio**.",
+                "r": "Hacia el 268 a. C., **Arcesilao** (c. 316-241 a. C.) dirige la Academia de Platón y la lleva al escepticismo, en nombre de Sócrates: argumentar contra todo y no afirmar nada. Su blanco son los estoicos. Zenón decía que hay una **representación cataléptica** (semana 22), una impresión tan clara que garantiza su verdad. Arcesilao responde que para toda impresión verdadera puede haber una falsa **indistinguible** de ella (los gemelos, los sueños, la locura): no hay criterio, así que el sabio tiene que **suspender el juicio**.",
                 "ex": [
                     ["Arcesilao negaba que se pudiera saber algo, ni siquiera aquello que Sócrates se había dejado: que no sabía nada.", "Cicerón, *Académicos* I 45 (resumen)"],
                     ["Dos huevos idénticos: si no puedo distinguir cuál es cuál, mi impresión de «este es el primero» no me garantiza nada.", "un ejemplo que discuten Cicerón y los estoicos (*Académicos* II, *Lúculo*)"],
@@ -134,7 +134,7 @@ WEEK = {
                     ["«El escepticismo es la capacidad de oponer de cualquier modo las cosas que aparecen y las que se piensan.»", "Sexto Empírico, *Esbozos pirrónicos* I 8 (traducción nuestra)"],
                     ["La suspensión del juicio es un reposo del pensamiento por el que ni negamos ni afirmamos nada.", "Sexto, *Esbozos pirrónicos* I 10 (resumen)"],
                 ],
-                "warn": "La ataraxia no es la meta que se busca con un método: Sexto dice que **sobrevino** sin buscarla, «como la sombra sigue al cuerpo» (*Esbozos* I 29), igual que la espuma del caballo del pintor Apeles, que salió cuando tiró la esponja.",
+                "warn": "La ataraxia es el fin del escéptico (*Esbozos* I 25), pero no se llega a ella aplicando un método. Según Sexto, la buscaban tratando de decidir qué era verdadero; no pudieron, suspendieron el juicio, y entonces **sobrevino**, como por casualidad, «como la sombra al cuerpo» (I 29). Así le salió la espuma del caballo al pintor Apeles: cuando, harto, tiró la esponja.",
                 "q": [
                     q("¿Qué es la *isosthéneia*?", "la igual fuerza de los argumentos opuestos", ["la igual fuerza de los argumentos opuestos", "la suspensión del juicio", "la tranquilidad del alma"]),
                     q("¿En qué orden van los pasos según Sexto?", "oposición, igual fuerza, epoché, ataraxia", ["oposición, igual fuerza, epoché, ataraxia", "ataraxia, epoché, oposición", "epoché, oposición, certeza"]),
@@ -435,7 +435,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "Hace diez años que estudiás una carrera (o militás en un partido, o seguís una dieta, o practicás una religión). Un amigo te pregunta, como Licino a Hermótimo, cómo sabés que elegiste bien si nunca examinaste en serio las alternativas.",
+            "Hace diez años que estudiás una carrera (o militás en un partido, o seguís una dieta, o practicás una religión). Un amigo te pregunta cómo sabés que elegiste bien si nunca examinaste en serio las alternativas.",
             "¿Qué hacés?",
             [opcion("Sigo: lo que elegí resistió el examen que pude hacer, y eso alcanza para vivir.", "Carnéades (lo probable, examinado)",
                     "No hace falta certeza para actuar: alcanza con lo persuasivo, no contradicho y examinado.",
@@ -469,7 +469,7 @@ WEEK = {
         ["zetético", "el que sigue buscando: el nombre que Sexto da al escéptico (de *zetéin*, buscar)", "«Los que siguen investigando son los escépticos.» (*Esbozos* I 3)", "No es el que ya decidió que no hay verdad."],
         ["dogmático", "en Sexto, el que afirma haber encontrado la verdad sobre algo no evidente", "Aristóteles, Epicuro y los estoicos, según Sexto.", "Hoy «dogmático» es insulto; en Sexto es una descripción, y no tiene que ver con los dogmas religiosos."],
         ["ou mâllon (no más)", "la fórmula escéptica: no más esto que aquello", "La miel no es más dulce que amarga, en cuanto a lo que podemos afirmar.", "No afirma que las dos opciones sean iguales en la realidad: informa que no tiene razones para preferir."],
-        ["acatalepsia", "la imposibilidad de aprehender con certeza, que sostenían los académicos contra la impresión cataléptica estoica", "Para toda impresión verdadera puede haber una falsa indistinguible (Arcesilao).", "No es la epoché pirrónica: afirma que no se puede saber; el pirrónico ni eso afirma."],
+        ["acatalepsia", "la imposibilidad de aprehender con certeza, que sostenían los académicos contra la representación cataléptica estoica", "Para toda impresión verdadera puede haber una falsa indistinguible (Arcesilao).", "No es la epoché pirrónica: afirma que no se puede saber; el pirrónico ni eso afirma."],
         ["lo razonable (eúlogon)", "en Arcesilao, el criterio para actuar sin saber: lo que tiene una justificación aceptable", "Elijo según lo razonable, sin asentir (Sexto, *Contra los matemáticos* VII 158).", "No es la certeza ni lo probable en grados de Carnéades."],
         ["lo probable (pithanón)", "en Carnéades, la impresión persuasiva, que puede además no estar contradicha y estar examinada", "La soga que en la oscuridad parece víbora (*Contra los matemáticos* VII 187-188).", "No es la probabilidad matemática, que nace en el siglo XVII (semana 48)."],
         ["objeción de la apraxia", "la crítica de que sin asentir a nada no se puede actuar ni vivir", "Los estoicos contra Arcesilao; Hume contra el pirronismo (semana 56).", "No dice que el escepticismo sea falso, sino invivible; la autorrefutación es otra objeción."],

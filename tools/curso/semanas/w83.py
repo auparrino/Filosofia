@@ -145,7 +145,7 @@ WEEK = {
                 "ex": [
                     ["El árbol puro y simple, la cosa en la naturaleza, puede quemarse; pero el sentido de esta percepción no puede quemarse.", "Husserl, *Ideas I*, § 89, en resumen"],
                 ],
-                "warn": "El noema no es una imagen interior del árbol ni una copia en la cabeza. Si lo fuera, veríamos imágenes y no árboles. Es el árbol mismo **en cuanto** mentado así: de este lado, florecido, lindo.",
+                "warn": "El noema no es una imagen interior del árbol ni una copia en la cabeza. Si lo fuera, veríamos imágenes y no árboles. Es el árbol **en cuanto** mentado así: de este lado, florecido, lindo. Cómo entenderlo se sigue discutiendo: para unos es el objeto mismo mirado en la reflexión; para otros, un sentido parecido al de Frege (semana 79), distinto del objeto.",
                 "q": [
                     q("¿Qué es el noema?", "lo mentado tal como es mentado", ["lo mentado tal como es mentado", "el acto de percibir", "la cosa física"]),
                     q("En el ejemplo de Husserl, ¿qué se puede quemar?", "el árbol real, no el sentido de la percepción", ["el árbol real, no el sentido de la percepción", "el noema", "la noesis"]),
@@ -203,7 +203,7 @@ WEEK = {
             },
             {
                 "h": "El legado y la persecución",
-                "r": "De Husserl sale casi toda la filosofía continental del siglo XX: **Heidegger**, su asistente y sucesor en Friburgo (semana 84); **Max Scheler** (semana 85); **Sartre** y **Merleau-Ponty** (semana 86); **Emmanuel Levinas**, que tradujo al francés las *Meditaciones cartesianas*; y, por otra vía, la hermenéutica (semana 90). Desde 1933, las leyes antisemitas lo apartan de la universidad. Muere en Friburgo en 1938. Ese mismo año, el franciscano belga **Herman Van Breda** saca de Alemania sus manuscritos, unas 40.000 páginas taquigrafiadas, y su biblioteca; con ellos se funda el **Archivo Husserl** de Lovaina, del que sale la edición de sus obras, la *Husserliana*.",
+                "r": "De Husserl sale una buena parte de la filosofía europea del siglo XX: **Heidegger**, su asistente y sucesor en Friburgo (semana 84); **Max Scheler** (semana 85); **Sartre** y **Merleau-Ponty** (semana 86); **Emmanuel Levinas**, que tradujo al francés, con Gabrielle Peiffer, las *Meditaciones cartesianas*; y, por otra vía, la hermenéutica (semana 90). Desde 1933, las leyes antisemitas lo apartan de la universidad. Muere en Friburgo en 1938. Ese mismo año, el franciscano belga **Herman Van Breda** saca de Alemania sus manuscritos, unas 40.000 páginas taquigrafiadas, y su biblioteca; con ellos se funda el **Archivo Husserl** de Lovaina, del que sale la edición de sus obras, la *Husserliana*.",
                 "ex": [
                     ["Heidegger dedicó *Ser y tiempo* (1927) a Husserl «con veneración y amistad»; en la edición de 1941 la dedicatoria desapareció.", "la dedicatoria de *Ser y tiempo*; Heidegger dijo después que la quitó a pedido del editor"],
                 ],
@@ -415,7 +415,7 @@ WEEK = {
          "Conceptos: usás con precisión al menos dos (intencionalidad, epoché, noesis, noema, retención, mundo de la vida).",
          "Tesis: tomás posición sobre si la epoché es posible y qué aporta.",
          "Objeción: considerás una crítica (el idealismo, la imposibilidad de suspender el mundo) y respondés."],
-        "Miro una foto de mi abuela en la playa, de 1975. La noesis es un ver de un tipo especial: veo un papel, pero a través de él miento a ella, como pasada. El noema no es el papel ni la abuela actual: es ella joven, sonriendo, «ahí, entonces». La foto se da por escorzos (el borde gastado, el reflejo de la lámpara) y con horizontes: me promete un antes y un después de la escena que no veo. Si pongo entre paréntesis la existencia de la playa y de 1975, la descripción no se empobrece: al contrario, aparece cuánto pongo yo (el cariño, la distancia) en lo que creía simplemente ver. Por eso creo que la epoché es posible como ejercicio, no como estado permanente. Se puede objetar que no hay manera de dejar de creer que mi abuela existió; pero la epoché no pide dejar de creerlo, sino no usarlo para describir. Lo que sí se resiste es el dolor: cuando duele una muela, poner entre paréntesis parece un lujo. Quizás eso muestra un límite: la conciencia no es solo espectadora, también padece.",
+        "Miro una foto de mi abuela en la playa, de 1975. La noesis es un ver de un tipo especial: veo un papel, pero a través de él la miento (de mentar: me dirijo) a ella, como pasada. El noema no es el papel ni la abuela actual: es ella joven, sonriendo, «ahí, entonces». La foto se da por escorzos (el borde gastado, el reflejo de la lámpara) y con horizontes: me promete un antes y un después de la escena que no veo. Si pongo entre paréntesis la existencia de la playa y de 1975, la descripción no se empobrece: al contrario, aparece cuánto pongo yo (el cariño, la distancia) en lo que creía simplemente ver. Por eso creo que la epoché es posible como ejercicio, no como estado permanente. Se puede objetar que no hay manera de dejar de creer que mi abuela existió; pero la epoché no pide dejar de creerlo, sino no usarlo para describir. Lo que sí se resiste es el dolor: cuando duele una muela, poner entre paréntesis parece un lujo. Quizás eso muestra un límite: la conciencia no es solo espectadora, también padece.",
         ["¿Qué diferencia hay entre no creer que algo existe y no usar esa creencia?",
          "Si toda conciencia es conciencia de algo, ¿de qué es conciencia la angustia sin motivo?",
          "¿Podés describir una vivencia sin usar conceptos que vienen de la ciencia o del lenguaje común? ¿Qué te dice eso de la epoché?",
@@ -424,7 +424,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "Un paciente dice que siente un dolor terrible en una pierna que le amputaron hace años. El neurólogo le explica que es un «dolor fantasma»: no hay nada en la pierna, porque no hay pierna; es una actividad de su cerebro.",
+            "Un paciente dice que siente un dolor terrible en una pierna que le amputaron hace años. El neurólogo le explica que es un «dolor fantasma»: no hay nada en la pierna, porque no hay pierna; es una actividad de su cerebro. ¿Qué hay que tomar como punto de partida: lo que describe el paciente o lo que explica el neurólogo?",
             "¿Qué hay que tomar como punto de partida: lo que describe el paciente o lo que explica el neurólogo?",
             [opcion("Lo que describe el paciente: el dolor se da como dolor en la pierna, y esa vivencia es el dato primero.", "la fenomenología de Husserl (y, después, Merleau-Ponty: semana 86)",
                     "Antes de explicar hay que describir lo que aparece; la explicación neurológica tiene sentido en referencia a esa vivencia.",
@@ -437,7 +437,7 @@ WEEK = {
                     "¿Y si la explicación contradice la descripción (no hay pierna)? Hay que decidir cuál corrige a cuál.")],
             despues="Con terapia de espejo, el paciente ve el reflejo de la pierna sana en el lugar de la amputada, y el dolor baja. ¿Qué cambió: la vivencia, el cerebro o las dos cosas? ¿Esto refuerza tu respuesta?"),
         dilema(
-            "Una amiga perdió a su madre. Vos tenés a la tuya viva y nunca perdiste a nadie cercano. Te dice: «Vos no podés entender lo que siento».",
+            "Una amiga perdió a su madre. Vos tenés a la tuya viva y nunca perdiste a nadie cercano. Te dice: «Vos no podés entender lo que siento». ¿Tiene razón?",
             "¿Tiene razón?",
             [opcion("No del todo: puedo captar que sufre y cómo, aunque no lo viva yo.", "Edith Stein, *Sobre el problema de la empatía* (1917)",
                     "La empatía es una experiencia propia de la vivencia ajena: se me da de verdad, aunque no originariamente.",
@@ -463,12 +463,12 @@ WEEK = {
         ["reducción trascendental", "el paso, que la epoché abre, de la mirada dirigida al mundo a la conciencia en que el mundo tiene sentido y validez", "*Meditaciones cartesianas*, §§ 8-11.", "No es reducir la mente al cerebro ni resumir: *re-ducere*, reconducir la mirada."],
         ["ego trascendental", "en Husserl, el yo para el cual hay mundo, polo de la vida intencional, distinto del yo psicológico que es parte del mundo", "Descartes lo encontró, dice Husserl, y no supo qué hacer con él.", "No es el alma de Descartes ni la apercepción trascendental de Kant (semana 63), que es solo una función lógica."],
         ["variación eidética", "el método de variar libremente un objeto en la imaginación para encontrar lo invariante, su esencia (*eîdos*)", "¿Qué no le podés sacar a un triángulo sin que deje de serlo?", "No es una generalización inductiva: no cuenta casos, busca lo necesario."],
-        ["noesis", "en Husserl, el acto de la vivencia intencional, con su cualidad (percibir, recordar, imaginar, desear)", "El acto de ver el árbol en flor.", "No es el nóesis de Platón (semana 11), la intelección de las Ideas."],
+        ["noesis", "en Husserl, el acto de la vivencia intencional, con su cualidad (percibir, recordar, imaginar, desear)", "El acto de ver el árbol en flor.", "No es la *nóesis* de Platón (semana 11), la intelección de las Ideas."],
         ["noema", "en Husserl, lo mentado tal como es mentado: el objeto con el sentido con que se da en una vivencia", "El árbol percibido no se quema (*Ideas I* § 89).", "No es una imagen interior ni la cosa física."],
         ["retención", "en la conciencia del tiempo, el sostener lo recién pasado como pasado dentro del presente vivido", "La nota de recién, que da sentido a la que suena.", "No es la rememoración, que vuelve a traer algo que ya se había ido."],
         ["protención", "en la conciencia del tiempo, la anticipación de lo que viene, parte del presente vivido", "Esperar el estribillo antes de que llegue.", "No es una expectativa deliberada: funciona sin que la pensemos."],
         ["mundo de la vida (Lebenswelt)", "el mundo de la experiencia cotidiana, previo a toda ciencia, que es su suelo de sentido y de verificación", "*La crisis de las ciencias europeas* (1936).", "No es el objeto de la biología ni algo «subjetivo» que la ciencia corregiría."],
         ["ropaje de ideas", "en la *Crisis*, el revestimiento matemático que la física echa sobre el mundo de la vida y que después se toma por la realidad verdadera", "La naturaleza de Galileo, escrita en lenguaje matemático.", "Husserl no rechaza la matemática: critica olvidar que es un ropaje."],
-        ["empatía (Einfühlung)", "en Edith Stein, la experiencia de una vivencia ajena, que se me da de verdad pero no originariamente", "Un amigo me cuenta que perdió a su hermano y me doy cuenta de su dolor.", "No es simpatía (sentir lo mismo), ni fusión (Lipps), ni inferencia por analogía."],
+        ["empatía (Einfühlung)", "en Edith Stein, la experiencia de una vivencia ajena, que se me da de verdad pero no originariamente", "Un amigo me cuenta que perdió a su hermano y me doy cuenta de su dolor.", "No es simpatía (alegrarse o sufrir con el otro), ni fusión (Lipps), ni inferencia por analogía."],
     ],
 }

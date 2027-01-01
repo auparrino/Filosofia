@@ -113,6 +113,12 @@ def aire(s, tope=120, cada=85):
     return "\n".join(out)
 
 
+def sin_pregunta(d):
+    """The case without its question at the end: the app shows it apart."""
+    caso, q = d["caso"].rstrip(), (d.get("pregunta") or "").strip()
+    return caso[:-len(q)].rstrip() if q and caso.endswith(q) else caso
+
+
 def seminario_json(sm):
     """The seminar to read: the source, the sections with their glosses,
     the map of the argument and the model text («una lectura posible»)."""
@@ -155,7 +161,7 @@ def week_json(w, ed, missing):
         "lesson": {"intro": lesson["intro"],
                    "parts": [{"h": p["h"], "blocks": [blocks[i] for i in p["blocks"]]} for p in lesson["parts"]]},
         "seminario": seminario_json(g("seminario", None)),
-        "dilemas": g("dilemas", []),
+        "dilemas": [dict(d, caso=sin_pregunta(d)) for d in g("dilemas", [])],
         "vocab": [list(v) for v in g("vocab", [])],
         "literatura": [{"autor": o["autor"], "obra": pick(o["obra"], ed, tag + " literatura", missing),
                         "año": o["año"], "tipo": o["tipo"],

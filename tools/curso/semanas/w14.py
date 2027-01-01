@@ -30,7 +30,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "De la Academia al Liceo",
-                "r": "Aristóteles nace en **Estagira** (Macedonia) en el 384 a. C., hijo de un médico de la corte macedonia. A los 17 entra en la **Academia** de Platón y se queda veinte años, hasta la muerte del maestro (347). Viaja (Aso, Lesbos, donde estudia animales marinos), es maestro del joven **Alejandro** (hacia el 343) y en el 335/334 vuelve a Atenas y funda su escuela en el **Liceo**, un gimnasio consagrado a Apolo Licio. A la muerte de Alejandro (323), acusado de impiedad, se va a Calcis, donde muere en el 322.",
+                "r": "Aristóteles nace en **Estagira**, una ciudad griega cercana a Macedonia, en el 384 a. C., hijo de un médico de la corte macedonia. A los 17 entra en la **Academia** de Platón y se queda veinte años, hasta la muerte del maestro (347). Viaja (Aso, Lesbos, donde estudia animales marinos), es maestro del joven **Alejandro** (hacia el 343) y en el 335/334 vuelve a Atenas y funda su escuela en el **Liceo**, un gimnasio consagrado a Apolo Licio. A la muerte de Alejandro (323), acusado de impiedad, se va a Calcis, donde muere en el 322.",
                 "table": {"head": ["Fecha (aprox.)", "Qué pasa"], "rows": [
                     ["384 a. C.", "nace en Estagira"],
                     ["367-347", "veinte años en la Academia de Platón"],
@@ -183,7 +183,7 @@ WEEK = {
                 "ex": [
                     ["Decir que son modelos y que las demás cosas participan de ellas es hablar en vano y decir metáforas poéticas.", "*Metafísica* I 9, 991a20-22 (traducción nuestra)"],
                 ],
-                "warn": "Aristóteles **no** niega los universales: niega que existan **aparte** de los individuos. El universal «hombre» existe, pero en los hombres. Es la posición que en la Edad Media se llamará realismo moderado (semana 32).",
+                "warn": "Aristóteles **no** niega los universales: niega que existan **aparte** de los individuos. El universal «hombre» existe, pero en los hombres. Es la posición que después, en la discusión medieval sobre los universales, se conoce como realismo moderado (semana 32).",
                 "q": [
                     q("¿Qué es lo que, según Aristóteles, hicieron los platónicos y no Sócrates?", "separar los universales de las cosas", ["separar los universales de las cosas", "buscar definiciones", "estudiar la naturaleza"]),
                     q("¿Por qué dice Aristóteles que las Ideas «duplican» el mundo?", "porque para explicar las cosas ponen otras tantas", ["porque para explicar las cosas ponen otras tantas", "porque son dos mundos iguales", "porque cada Idea tiene dos partes"]),
@@ -415,7 +415,7 @@ WEEK = {
                   chequeo=[q("¿Qué tienen en común todas las sustancias?", "no estar en un sujeto", ["no estar en un sujeto", "decirse de un sujeto", "tener contrario"])]),
         ],
         mapa("Las sustancias primeras (los individuos) son sustancia en el sentido más propio, y todo lo demás depende de ellas para existir.",
-             ["Todo lo que hay o se dice de un sujeto o está en un sujeto, o ninguna de las dos cosas.",
+             ["De todo lo que hay se puede preguntar dos cosas: si se dice de un sujeto y si está en un sujeto.",
               "Lo que se dice de un sujeto se dice, en último término, de algún individuo: si «animal» no se dijera de ningún hombre individual, no se diría del hombre.",
               "Lo que está en un sujeto está, en último término, en algún individuo: si el color no estuviera en ningún cuerpo individual, no estaría en el cuerpo.",
               "Los individuos ni se dicen de un sujeto ni están en un sujeto: son el sujeto último.",

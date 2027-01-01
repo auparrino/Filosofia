@@ -58,7 +58,7 @@ LITERATURA = {
     # 6 · China antigua: Confucio, Laozi, Mozi y Zhuangzi
     6: [
         o('Ursula K. Le Guin', 'La rueda celeste', 1971, 'novela',
-          'Un hombre cuyos sueños cambian la realidad, y un psiquiatra que quiere usarlos para mejorar el mundo: el wu wei taoísta contra la voluntad de controlar (los epígrafes son de Zhuangzi).'),
+          'Un hombre cuyos sueños cambian la realidad, y un psiquiatra que quiere usarlos para mejorar el mundo: el wu wei taoísta contra la voluntad de controlar (varios epígrafes son de Zhuangzi, y el título sale de uno de ellos).'),
         o('Bertolt Brecht', '«Leyenda del origen del libro Tao Te King durante el camino de Laozi a la emigración»', 1938, 'poema',
           'Laozi se va del país y un aduanero le pide que deje escrita su sabiduría, que un chico le resume así: el agua blanda, en movimiento, con el tiempo vence a la piedra.'),
     ],
@@ -510,7 +510,7 @@ LITERATURA = {
         o('León Tolstói', 'La muerte de Iván Ilich', 1886, 'novela',
           'Heidegger la cita en *Ser y tiempo* (§51, nota): un hombre que vivió como «se» vive descubre que va a morir, y que su muerte es suya.', dp=True),
         o('Rainer Maria Rilke', 'Elegías de Duino', 1923, 'poema',
-          'El poeta que Heidegger más leyó: la finitud, la muerte y el «estar en el mundo».', dp=True),
+          'La finitud, la muerte y lo que nos toca hacer en la Tierra. Heidegger le dedicó a Rilke un ensayo entero, «¿Para qué poetas?» (1946).', dp=True),
     ],
     # 85 · Bergson y la antropología filosófica
     85: [

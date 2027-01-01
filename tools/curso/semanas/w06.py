@@ -11,7 +11,7 @@ WEEK = {
     "fare": "Distinguir lo que proponen confucianos, mohistas, taoístas y legistas ante un mismo problema, y reconstruir el argumento de Mencio del niño que cae al pozo.",
     "tema": "Ren, li y el junzi; la naturaleza humana (Mencio y Xunzi); el amor universal de Mozi; el Dao y el wu wei; la mariposa de Zhuangzi; el legismo",
     "keys": [
-        "Los nombres van en **pinyin** (Dao, Laozi, Zhuangzi); en libros viejos vas a ver la forma Wade-Giles (Tao, Lao-Tsé, Chuang-Tzu). Confucio y Mencio son latinizaciones de Kongzi y Mengzi.",
+        "Los nombres van en **pinyin** (Dao, Laozi, Zhuangzi); en libros viejos vas a ver otras grafías (Tao, Lao-Tsé, Chuang-Tzu). Confucio y Mencio son latinizaciones de Kongzi y Mengzi.",
         "**Confucio** (c. 551-479 a. C., *Analectas*): el **ren** (humanidad) se cultiva con el **li** (los ritos); el ideal es el **junzi**, la persona noble por su conducta, no por su cuna.",
         "La **rectificación de los nombres**: si los nombres no corresponden a las cosas, nada funciona (*Analectas* 13.3).",
         "¿Es buena la naturaleza humana? **Mencio**: sí, tiene cuatro **brotes** (el niño que cae al pozo, 2A6). **Xunzi**: no, la bondad es artificio y educación.",
@@ -93,7 +93,7 @@ WEEK = {
                     ["«El pueblo es lo más importante; los altares del país vienen después; el príncipe es lo menos importante.»", "*Mencio* 7B14"],
                 ],
                 "warn": "Mencio no dice que todos ya somos buenos, sino que todos **tenemos el germen**. Un brote no es un árbol: puede secarse, como la montaña del Buey.",
-                "tip": "Mencio se cita por libro (1 a 7), mitad (A o B) y pasaje: 2A6 es el libro 2, primera mitad, pasaje 6. Es el seminario de esta semana.",
+                "tip": "Mencio se cita por libro (1 a 7), mitad (A o B) y pasaje: 2A6 es el libro 2, primera mitad, pasaje 6. Es el texto de esta semana.",
                 "q": [
                     q("¿Qué quiere mostrar el ejemplo del niño que cae al pozo?", "que todos tenemos compasión espontánea", ["que todos tenemos compasión espontánea", "que hay que tapar los pozos", "que la compasión se aprende con castigos"]),
                     q("Para Mencio, la compasión es el brote de…", "el ren", ["el ren", "el li", "la sabiduría"]),
@@ -156,11 +156,11 @@ WEEK = {
                 "r": "Según la tradición (el historiador Sima Qian, siglo I a. C.), **Laozi** («viejo maestro») fue un archivero de la corte Zhou, mayor que Confucio, que al irse del país le dejó escrito su saber a un guardián de frontera. Es probable que sea legendario y que el **Dao De Jing** («libro del camino y de la virtud»), en 81 capítulos breves, se haya compilado hacia los siglos IV-III a. C. (los manuscritos más antiguos, en tablillas de bambú, son de c. 300 a. C., hallados en Guodian en 1993). El **Dao**, el «camino», es el origen sin nombre de todo, que no se puede decir.",
                 "ex": [
                     ["«El Dao que puede decirse no es el Dao constante; el nombre que puede nombrarse no es el nombre constante.»", "*Dao De Jing* 1"],
-                    ["«El Dao engendra el uno; el uno engendra el dos; el dos engendra el tres; el tres engendra los diez mil seres.»", "*Dao De Jing* 42"],
+                    ["«El Dao engendra el uno; el uno engendra el dos; el dos engendra el tres; el tres engendra los diez mil seres.»", "*Dao De Jing* 42; el capítulo sigue con el **yin** y el **yang**, la sombra y la luz, las dos fases que se alternan en todo proceso (semana 134)"],
                     ["«El que sabe no habla; el que habla no sabe.»", "*Dao De Jing* 56"],
                 ],
                 "warn": "«Cuando el alumno está listo, aparece el maestro» es **apócrifa**: se la atribuyen a Laozi o a Buda, pero no está en el *Dao De Jing* ni en ningún texto antiguo. En cambio, «un viaje de mil li empieza bajo tus pies» sí es del *Dao De Jing* (cap. 64), aunque muchos se la atribuyen a Confucio.",
-                "tip": "*Dao De Jing* es el pinyin; *Tao Te King* o *Tao Te Ching*, la forma antigua (Wade-Giles). Es el mismo libro: es el del poema de Brecht sobre Laozi y el aduanero (1938).",
+                "tip": "*Dao De Jing* es el pinyin; *Tao Te Ching* (en la transcripción Wade-Giles) y *Tao Te King* son las formas viejas. Es el mismo libro: el del poema de Brecht sobre Laozi y el aduanero (1938).",
                 "q": [
                     q("¿Qué quiere decir *Dao*?", "camino", ["camino", "ley", "rito"]),
                     q("Según el cap. 1, el Dao constante…", "no puede decirse", ["no puede decirse", "es el rito de los Zhou", "es la ley del príncipe"]),
@@ -417,13 +417,13 @@ WEEK = {
         dilema(
             "Te enterás de que tu papá, que es un buen padre, evade impuestos desde hace años con una cuenta no declarada. Nadie más lo sabe. Hay un canal oficial para denunciarlo de forma anónima.",
             "¿Lo denunciás?",
-            [opcion("No: el padre encubre al hijo y el hijo al padre; ahí está la rectitud.", "Confucio (*Analectas* 13.18, ante el duque de She, cuyo súbdito denunció a su padre por robar una oveja)",
+            [opcion("No lo denuncio: el padre encubre al hijo y el hijo al padre; ahí está la rectitud.", "Confucio (*Analectas* 13.18, ante el duque de She, cuyo súbdito denunció a su padre por robar una oveja)",
                     "Los deberes con la familia son la raíz de toda virtud (1.2); un orden que pide traicionar al padre destruye lo que lo sostiene.",
                     "Si todos encubren a los suyos, la ley se cumple solo para los que no tienen familia poderosa."),
-             opcion("Sí: la ley tiene que ser igual para todos, sin excepciones por parentesco.", "los legistas (Han Feizi): la ley pública por encima de los lazos privados",
+             opcion("Lo denuncio: la ley tiene que ser igual para todos, sin excepciones por parentesco.", "los legistas (Han Feizi): la ley pública por encima de los lazos privados",
                     "Si cada uno exceptúa a los suyos, no hay ley; el orden depende de que nadie esté fuera de ella.",
                     "Un Estado que pide denunciar a los padres puede volverse tiránico: Qin, el Estado legista, terminó odiado y cayó en quince años."),
-             opcion("Sí, porque lo que evade daña a muchos desconocidos que valen lo mismo que él.", "Mozi (el amor imparcial y el beneficio general)",
+             opcion("Lo denuncio, porque lo que evade daña a muchos desconocidos que valen lo mismo que él.", "Mozi (el amor imparcial y el beneficio general)",
                     "Tratar al otro como al propio: el hospital que no se construye con esos impuestos es tan importante como mi padre.",
                     "¿Se puede vivir sin preferir a los propios? Mencio diría que eso es «no reconocer padre» (3B9)."),
              opcion("Primero hablaría con él para que lo corrija por su cuenta.", "una lectura confuciana más fina (*Analectas* 4.18: con los padres se les reprocha con suavidad)",

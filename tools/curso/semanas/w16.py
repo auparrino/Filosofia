@@ -12,6 +12,7 @@ WEEK = {
     "tema": "El ser se dice de muchas maneras, la filosofía primera, el principio de no contradicción, el motor inmóvil, el alma como forma del cuerpo y el intelecto",
     "keys": [
         "«El ser se dice de muchas maneras», pero todas **en relación con una**, la sustancia, como «sano» se dice en relación con la salud (*Metafísica* IV 2, 1003a33-b10).",
+        "En *Metafísica* VII la sustancia es, antes que nada, la **forma** o **esencia**: lo que hace que esta carne y estos huesos sean un hombre (VII 17).",
         "Hay una ciencia del **ser en cuanto ser**: la **filosofía primera**, que Aristóteles también llama teología (*Metafísica* IV 1 y VI 1).",
         "El **principio de no contradicción**: es imposible que lo mismo se dé y no se dé a la vez en lo mismo y en el mismo sentido (*Metafísica* IV 3, 1005b19-20).",
         "No se demuestra (habría un regreso al infinito), pero se defiende **por refutación**: basta que el adversario diga algo con sentido (IV 4).",
@@ -22,9 +23,9 @@ WEEK = {
     "lesson": {
         "intro": "En la semana 14 viste que lo que más es, para Aristóteles, es la sustancia, este hombre o este caballo; en la 15, cómo cambia. Esta semana subís dos pisos: la *Metafísica* pregunta qué es el ser como tal y cuál es su causa primera, y *Acerca del alma* pregunta qué es estar vivo. Las dos respuestas usan las mismas herramientas: forma y materia, acto y potencia.",
         "parts": [
-            {"h": "El ser y la filosofía primera", "blocks": [0, 1, 2]},
-            {"h": "El principio de no contradicción", "blocks": [3, 4, 5, 6]},
-            {"h": "El motor inmóvil y el alma", "blocks": [7, 8, 9, 10, 11]},
+            {"h": "El ser y la filosofía primera", "blocks": [0, 1, 2, 3]},
+            {"h": "El principio de no contradicción", "blocks": [4, 5, 6, 7]},
+            {"h": "El motor inmóvil y el alma", "blocks": [8, 9, 10, 11, 12]},
         ],
         "blocks": [
             {
@@ -63,6 +64,19 @@ WEEK = {
                     q("¿Qué estudia la filosofía primera?", "el ser en cuanto ser", ["el ser en cuanto ser", "los números", "lo que se mueve"]),
                     q("Según *Metafísica* VI 1, ¿qué otro nombre tiene la filosofía primera?", "teología", ["teología", "dialéctica", "física"]),
                 ],
+            },
+            {
+                "h": "¿Qué es la sustancia? La forma",
+                "r": "En las *Categorías* (semana 14), la sustancia primera era el individuo: este hombre. Pero ese individuo es un compuesto de materia y forma (semana 15), y *Metafísica* VII pregunta qué hay en él que lo hace ser sustancia. No es la **materia**: si le sacás a algo todas sus características, lo que queda no es nada determinado, y una sustancia tiene que poder existir separada y ser «un esto» (VII 3, 1029a20-30). Tampoco es el **universal**, que es común a muchos, mientras que la sustancia de cada cosa es propia de ella (VII 13, 1038b8-12). Es la **forma**, o **esencia** (*tò tí ên eînai*, lo que contesta «¿qué es?»): por ella esta carne y estos huesos son un hombre y no un montón (VII 17, 1041b4-9).",
+                "table": {"head": ["Candidato a sustancia", "A favor", "Qué dice Aristóteles"], "rows": [
+                    ["la materia", "es lo que queda debajo de todo cambio", "sola no es nada determinado"],
+                    ["el universal (animal, hombre)", "es lo que se conoce y se define", "es común a muchos: no es la sustancia de ninguno"],
+                    ["la forma o esencia", "es la causa de que la cosa sea lo que es", "es la sustancia en primer lugar"],
+                ]},
+                "ex": [
+                    ["La sílaba *ba* no es solo la *b* más la *a*: si la deshacés, las letras siguen estando y la sílaba no. Lo que se perdió no es una letra más, es lo que las hacía una sílaba.", "*Metafísica* VII 17, 1041b11-19 (en resumen)"],
+                ],
+                "warn": "¿Se contradice con las *Categorías*? Se discute. Unos ven un cambio de opinión; otros, dos preguntas distintas: allá, qué cosas son sustancias; acá, qué las hace serlo. También se discute si la forma de Sócrates es solo suya: en VII 8 (1034a5-8), él y Calias tienen la misma forma y se distinguen por la materia.",
             },
             {
                 "h": "Primero el acto",
@@ -456,6 +470,7 @@ WEEK = {
         ["ser en cuanto ser", "el objeto de la filosofía primera: lo que es, considerado solo en cuanto es, no en cuanto número o en cuanto móvil", "«Hay una ciencia que estudia el ser en cuanto ser.» (*Metafísica* IV 1, 1003a21)", "No es una cosa más entre las cosas, ni el «Ser» único de Parménides."],
         ["homonimia focal (pròs hén)", "la relación de un término que se dice en muchos sentidos, todos referidos a uno principal", "«Sano» se dice del cuerpo, de la dieta y del color, en relación con la salud (IV 2).", "No es la homonimia por azar («banco») ni la sinonimia (un solo sentido)."],
         ["filosofía primera", "la ciencia del ser en cuanto ser y de la sustancia inmóvil; Aristóteles también la llama sabiduría y teología", "*Metafísica* VI 1, 1026a: es primera porque estudia lo inmóvil y separado.", "El nombre «metafísica» no es de Aristóteles, sino de la ubicación de los libros."],
+        ["esencia (tò tí ên eînai)", "lo que una cosa es por sí misma, lo que dice su definición; en *Metafísica* VII, la forma que hace que la materia sea esa cosa", "Lo que hace que estas letras sean la sílaba *ba* (*Metafísica* VII 17, 1041b11-19).", "No es la Idea platónica, que existe aparte de las cosas; ni un accidente, que la cosa puede perder y seguir siendo lo que es."],
         ["prioridad del acto", "la tesis de que el acto es anterior a la potencia por la definición, por la sustancia y, en la especie, en el tiempo", "Los animales tienen vista para ver (*Metafísica* IX 8, 1050a10-11).", "No dice que el mundo empezó con un acto: para Aristóteles es eterno."],
         ["principio de no contradicción", "es imposible que lo mismo se dé y no se dé a la vez en lo mismo y en el mismo sentido", "*Metafísica* IV 3, 1005b19-20: «el más firme de todos los principios».", "No es el tercero excluido (IV 7), que dice que entre dos contradictorios no hay término medio."],
         ["demostración refutativa", "la defensa de un principio que no se demuestra, mostrando que quien lo niega lo usa al hablar", "Basta que el adversario signifique algo (*Metafísica* IV 4, 1006a11-28).", "No es una demostración: no parte de premisas más conocidas que el principio."],

@@ -30,7 +30,7 @@ TEMARIO = [
     # ---------------------------------------------- 1 · Grecia: del mito a Platón (1-13)
     s(1, "¿Qué es la filosofía?", ["introducción", "lógica"],
       "El asombro (Platón, Aristóteles); del mito al logos; amor a la sabiduría; las ramas; preguntas empíricas y filosóficas; premisas, conclusión, indicadores; opinión y argumento; principio de caridad.",
-      "Platón, Apología 21a-23b (el oráculo y la sabiduría humana)"),
+      "Platón, Apología 21a-23d (el oráculo y la sabiduría humana)"),
     s(2, "Los milesios, Pitágoras y Jenófanes", ["metafísica"],
       "Fragmentos y doxografía (Diels-Kranz); el arjé y la phýsis; Tales, Anaximandro (ápeiron, DK 12 B 1), Anaxímenes (condensación); Pitágoras y el número; Jenófanes contra el antropomorfismo.",
       "Aristóteles, Metafísica I 3, 983b6-984a4 (los primeros que filosofaron)"),

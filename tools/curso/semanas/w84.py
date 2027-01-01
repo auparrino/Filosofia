@@ -9,7 +9,7 @@ WEEK = {
     "rama": ["metafísica", "antropología filosófica"],
     "focus": "Heidegger vuelve a la pregunta más vieja (¿qué quiere decir «ser»?) y la contesta desde el lugar más cercano: un existente que martilla, charla, se angustia y sabe que va a morir. De ahí salen el ser-en-el-mundo, lo a la mano, el «se», la autenticidad y, después, una crítica de la técnica. Y una pregunta incómoda: qué hacer con un gran filósofo que fue nazi.",
     "fare": "Distinguir en un caso lo a la mano de lo ante los ojos, el miedo de la angustia, el «se» de la existencia propia; reconstruir el argumento del martillo; y discutir con datos, sin caricatura, la relación entre la obra de Heidegger y su nazismo.",
-    "tema": "Ser y tiempo: la pregunta por el ser, el Dasein, el ser-en-el-mundo, lo a la mano y el martillo, el «se», la angustia, el cuidado, el ser-para-la-muerte y la autenticidad; La pregunta por la técnica; el rectorado de 1933 y los Cuadernos negros",
+    "tema": "Ser y tiempo: la pregunta por el ser, el Dasein, el ser-en-el-mundo, lo a la mano y el martillo, el «se», la angustia, el cuidado, el ser-para-la-muerte, la autenticidad y la temporalidad; La pregunta por la técnica; el rectorado de 1933 y los Cuadernos negros",
     "keys": [
         "*Ser y tiempo* (1927) reabre la **pregunta por el ser**, que según Heidegger la filosofía olvidó: el ser no es un ente (es la **diferencia ontológica**).",
         "El **Dasein** (el «ser-ahí», cada uno de nosotros) es el ente al que en su ser **le va** su propio ser: su esencia está en su **existencia**.",
@@ -25,7 +25,7 @@ WEEK = {
         "parts": [
             {"h": "La pregunta por el ser y el Dasein", "blocks": [0, 1, 2, 3]},
             {"h": "El martillo, el «se» y la angustia", "blocks": [4, 5, 6, 7]},
-            {"h": "La muerte, la técnica y el nazismo", "blocks": [8, 9, 10, 11, 12]},
+            {"h": "La muerte, la técnica y el nazismo", "blocks": [8, 9, 10, 11, 12, 13]},
         ],
         "blocks": [
             {
@@ -49,7 +49,7 @@ WEEK = {
             },
             {
                 "h": "La pregunta olvidada",
-                "r": "*Ser y tiempo* empieza con una cita del *Sofista* de Platón: ustedes saben desde hace mucho lo que quieren decir con «ser»; nosotros creíamos entenderlo y ahora estamos perplejos. Para Heidegger, la pregunta por el **sentido del ser** cayó en el **olvido**, tapada por tres prejuicios (§ 1): que «ser» es el concepto más **universal**, que es **indefinible** y que es **evidente** por sí mismo. Pero que todos usemos «es» sin pensar no prueba que lo entendamos. La clave es la **diferencia ontológica**: el ser de los entes no es él mismo un ente. Preguntar qué es el ser no es buscar la cosa más grande o la primera: es preguntar qué quiere decir que algo **sea**.",
+                "r": "*Ser y tiempo* empieza con una cita del *Sofista* de Platón: ustedes saben desde hace mucho lo que quieren decir con «ente» (lo que es); nosotros creíamos entenderlo y ahora estamos perplejos. Para Heidegger, la pregunta por el **sentido del ser** cayó en el **olvido**, tapada por tres prejuicios (§ 1): que «ser» es el concepto más **universal**, que es **indefinible** y que es **evidente** por sí mismo. Pero que todos usemos «es» sin pensar no prueba que lo entendamos. La clave es la **diferencia ontológica**: el ser de los entes no es él mismo un ente. Preguntar qué es el ser no es buscar la cosa más grande o la primera: es preguntar qué quiere decir que algo **sea**.",
                 "ex": [
                     ["«Porque evidentemente ustedes saben desde hace mucho lo que quieren decir cuando usan la expresión “ente”; nosotros, en cambio, creíamos entenderla, pero ahora nos ha dejado perplejos.»", "Platón, *Sofista* 244a, citado al comienzo de *Ser y tiempo* (traducción nuestra)"],
                     ["El cielo es azul; yo estoy contento: entendemos el «es» sin poder decir qué significa.", "los ejemplos de *Ser y tiempo* § 1, en resumen"],
@@ -84,7 +84,7 @@ WEEK = {
                 "ex": [
                     ["El «escándalo de la filosofía» no consiste en que esta prueba no se haya dado todavía, sino en que tales pruebas se esperen e intenten una y otra vez.", "*Ser y tiempo* § 43, en resumen; responde a Kant, que llamaba escándalo a la falta de esa prueba (*Crítica de la razón pura*, B XXXIX)"],
                 ],
-                "warn": "«Mundo» no es la suma de las cosas (el universo de la física) ni la naturaleza: es el **plexo de remisiones** en el que las cosas tienen sentido para alguien. Se puede hablar del mundo del fútbol o del mundo de un taller: eso se acerca más a lo que Heidegger quiere decir.",
+                "warn": "«Mundo» no es la suma de las cosas (el universo de la física) ni la naturaleza: es la red de «para qué» (Heidegger la llama **plexo de remisiones**: cada cosa remite a otras) en la que las cosas tienen sentido para alguien. Se puede hablar del mundo del fútbol o del mundo de un taller: eso se acerca más a lo que Heidegger quiere decir.",
                 "q": [
                     q("¿Qué significa «en» en «ser-en-el-mundo»?", "habitar, estar familiarizado, ocuparse", ["habitar, estar familiarizado, ocuparse", "estar adentro, como el agua en un vaso", "estar en un lugar del espacio físico"]),
                     q("Para Heidegger, ¿cuál es el «escándalo de la filosofía»?", "que se siga esperando una prueba del mundo exterior", ["que se siga esperando una prueba del mundo exterior", "que todavía no haya una prueba del mundo exterior", "que la filosofía no tenga resultados"]),
@@ -175,7 +175,7 @@ WEEK = {
                     ["Iván Ilich, en la novela de Tolstói, sabe desde siempre que «los hombres son mortales», pero descubre con horror que eso vale para él.", "Heidegger cita *La muerte de Iván Ilich* (1886) en una nota de *Ser y tiempo* § 51"],
                     ["Se muere, pero no yo, no ahora.", "la manera en que el «se» encubre la muerte, *Ser y tiempo* § 51-52, en resumen"],
                 ],
-                "warn": "«Ser-para-la-muerte» no es una invitación a la muerte ni una mística del sacrificio: es una tesis sobre la estructura de la existencia. Y no es Epicuro al revés (semana 21): Epicuro dice que la muerte no es nada para nosotros porque cuando está ella no estamos; Heidegger responde que la muerte está siempre, como posibilidad, en cómo vivimos.",
+                "warn": "«Ser-para-la-muerte» no es una invitación a la muerte ni una mística del sacrificio: es una tesis sobre la estructura de la existencia. Y no es Epicuro al revés (semana 21): Epicuro dice que la muerte no es nada para nosotros porque cuando está ella no estamos; Heidegger responde que la muerte está siempre, como posibilidad, en cómo vivimos. Sartre (semana 86) se lo va a discutir: la muerte no es una posibilidad mía, sino lo que me las quita todas, y llega desde afuera.",
                 "q": [
                     q("¿Cuáles son rasgos de la muerte como posibilidad, según Heidegger?", "más propia, irreferente, insuperable, cierta e indeterminada", ["más propia, irreferente, insuperable, cierta e indeterminada", "biológica, ajena, lejana y evitable", "un hecho que solo vemos en los otros"]),
                     q("¿Cómo encubre el «se» la muerte?", "«se muere», pero no yo, no ahora", ["«se muere», pero no yo, no ahora", "con la angustia", "pensando todo el tiempo en ella"]),
@@ -193,6 +193,14 @@ WEEK = {
                     q("¿Qué quiere decir *eigentlich*?", "propio, de *eigen*: lo que es mío", ["propio, de *eigen*: lo que es mío", "verdadero, como una copia fiel", "moralmente bueno"]),
                     q("¿La existencia impropia es moralmente mala, según Heidegger?", "no: es el modo cotidiano en que estamos casi siempre", ["no: es el modo cotidiano en que estamos casi siempre", "sí: es una falta moral", "sí: es un grado inferior del ser"]),
                 ],
+            },
+            {
+                "h": "Por qué el libro se llama *Ser y tiempo*",
+                "r": "Los tres momentos del cuidado son también tres maneras de estar en el tiempo (§ 65). Anticiparse a uno mismo es el **futuro**; estar ya arrojado, lo **sido**; estar junto a las cosas, el **presente**. No son tres tramos de una línea, uno que ya pasó y otro que todavía no llega: se dan juntos, y manda el futuro, porque desde lo que puedo ser retomo lo que fui y entiendo lo que tengo entre manos. Heidegger llama a eso **temporalidad**, y dice que es el sentido del cuidado. El tiempo del reloj, una fila de ahoras todos iguales, es para él una versión aplanada de ese tiempo (§ 81).",
+                "ex": [
+                    ["Estás por rendir la última materia: lo que vas a ser ordena los años de cursada que traés y lo que tenés que hacer esta tarde.", "el futuro, lo sido y el presente a la vez, en un ejemplo nuestro"],
+                ],
+                "warn": "No es la conciencia interna del tiempo de Husserl (semana 83), aunque se parecen en que el presente no es un punto: Heidegger habla de cómo está hecha una existencia, y no de cómo se le da una melodía a la conciencia. Falta además el último paso: que el tiempo fuera la clave para entender el **ser** en general, y no solo el nuestro, es lo que iba a mostrar la parte que no se publicó.",
             },
             {
                 "h": "La pregunta por la técnica",
@@ -430,7 +438,7 @@ WEEK = {
                     "Entonces habría que revisar también a Aristóteles (la esclavitud natural, semana 19), a Kant o a Frege, que escribió textos antisemitas: ¿dónde se pone el límite?")],
             despues="Supongamos que un autor menos conocido tuviera exactamente las mismas ideas sobre el útil y la angustia, sin ningún pasado político. ¿Lo enseñarías en lugar de Heidegger? Si tu respuesta cambia, ¿qué estás juzgando: las ideas o al autor?"),
         dilema(
-            "Te ofrecen un implante que borra de tu mente, para siempre, el saber de que vas a morir. Vas a seguir siendo mortal, pero nunca más lo vas a pensar ni te va a angustiar.",
+            "Te ofrecen un implante que borra de tu mente, para siempre, el saber de que vas a morir. Vas a seguir siendo mortal, pero nunca más lo vas a pensar ni te va a angustiar. ¿Te lo ponés?",
             "¿Te lo ponés?",
             [opcion("No: saberme finito es lo que le da peso a lo que elijo.", "Heidegger, *Ser y tiempo* §§ 46-53: el ser-para-la-muerte",
                     "Sin la muerte asumida vivo de las posibilidades del «se», que nunca son del todo mías; la finitud singulariza.",
@@ -458,6 +466,7 @@ WEEK = {
         ["condición de arrojado (Geworfenheit)", "el hecho de que el Dasein se encuentra en una existencia, un mundo y una época que no eligió", "Nacer en este cuerpo, en esta lengua, en este siglo.", "Va siempre con el proyecto: arrojado, el Dasein se comprende desde sus posibilidades."],
         ["angustia (Heidegger)", "el estado de ánimo en que el Dasein se encuentra ante el ser-en-el-mundo como tal, sin objeto, y lo familiar se vuelve inhóspito", "Aquello ante lo que me angustio es «nada y en ninguna parte» (*Ser y tiempo* § 40).", "No es el miedo, que tiene un objeto; ni la angustia de Kierkegaard (semana 71), vértigo de la libertad ante el pecado."],
         ["cuidado (Sorge)", "el ser del Dasein: anticiparse a sí, estando ya en un mundo, junto a las cosas de que se ocupa", "La fábula de Cura de Higino (*Ser y tiempo* § 42).", "No es preocupación ansiosa ni la ética del cuidado (semana 106)."],
+        ["temporalidad (Heidegger)", "el sentido del cuidado: futuro, sido y presente, que en la existencia se dan juntos y a partir del futuro", "El que está por recibirse y desde ahí entiende los años que lleva y lo que tiene que hacer hoy (*Ser y tiempo* § 65).", "No es el tiempo del reloj, que para Heidegger es una versión aplanada de este; tampoco la duración de Bergson (semana 85)."],
         ["ser-para-la-muerte", "el modo en que el Dasein existe hacia su fin: la muerte como su posibilidad más propia, irreferente, insuperable, cierta e indeterminada", "Iván Ilich descubre que el «todos los hombres son mortales» vale para él.", "No es desear la muerte ni pensar en ella todo el día: es existir sabiéndose finito."],
         ["existencia propia (Eigentlichkeit)", "en Heidegger, el modo de existir que se hace cargo de las propias posibilidades desde la muerte asumida, frente al vivir de las del «se»", "Elegir la misma carrera, pero sabiendo por qué.", "Se traduce también «autenticidad»; no es superioridad moral, y lo impropio no es un ser «menos»."],
         ["emplazamiento (Gestell)", "en *La pregunta por la técnica*, el modo de desocultar de la técnica moderna, que provoca a la naturaleza y la emplaza como reserva disponible", "La central del Rin, que hace del río un proveedor de presión.", "No es un aparato ni un conjunto de máquinas: es una manera de que todo aparezca."],

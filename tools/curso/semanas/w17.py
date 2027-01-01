@@ -84,7 +84,7 @@ WEEK = {
                     ["3.ª", "Darapti (AAI), Disamis (IAI), Datisi (AII), Felapton (EAO), Bocardo (OAO), Ferison (EIO)"],
                 ]},
                 "ex": [
-                    ["*Barbara, Celarent, Darii, Ferioque prioris…*", "el verso mnemotécnico latino, de los manuales del siglo XIII (Guillermo de Sherwood, Pedro Hispano)"],
+                    ["*Barbara, Celarent, Darii, Ferioque prioris…*", "el verso para memorizarlos, en una versión escolar posterior; los nombres ya están en los manuales del siglo XIII (Guillermo de Sherwood, Pedro Hispano)"],
                 ],
                 "warn": "Aristóteles nunca dijo «Barbara»: él escribe con letras y describe las combinaciones. Y «perfecto» no quiere decir «más válido»: todos los modos válidos son igual de válidos; los perfectos son los que no necesitan prueba.",
                 "tip": "Para nombrar un modo, escribí las tres letras en orden (mayor, menor, conclusión) y fijate la figura: AAA en la primera es Barbara; EAE en la segunda es Cesare.",
@@ -131,7 +131,7 @@ WEEK = {
             },
             {
                 "h": "Las reglas de la validez",
-                "r": "Un término está **distribuido** si la proposición habla de todos sus miembros: la A distribuye el sujeto; la E, los dos; la I, ninguno; la O, el predicado. Con eso, la tradición resumió la validez en reglas: (1) el medio tiene que estar distribuido al menos una vez; (2) ningún término puede estar distribuido en la conclusión si no lo está en las premisas; (3) de dos premisas negativas no se sigue nada; (4) si una premisa es negativa, la conclusión es negativa; (5) de dos particulares no se sigue nada.",
+                "r": "Un término está **distribuido** si la proposición habla de todos sus miembros: la A distribuye el sujeto; la E, los dos; la I, ninguno; la O, el predicado. Con eso, la tradición resumió la validez en reglas: (1) el medio tiene que estar distribuido al menos una vez; (2) ningún término puede estar distribuido en la conclusión si no lo está en las premisas; (3) de dos premisas negativas no se sigue nada; (4) la conclusión es negativa si una de las premisas lo es, y solo en ese caso; (5) de dos particulares no se sigue nada.",
                 "table": {"head": ["Si se rompe la regla…", "la falacia se llama"], "rows": [
                     ["el medio no está distribuido", "medio no distribuido"],
                     ["el mayor se distribuye en la conclusión sin estarlo antes", "ilícito mayor"],
@@ -142,7 +142,7 @@ WEEK = {
                     ["Las nenas comen huevos; las serpientes comen huevos; luego las nenas son una especie de serpiente.", "la Paloma, en *Alicia en el país de las maravillas*, cap. 5 (en resumen): medio no distribuido, el clásico de la segunda figura"],
                 ],
                 "warn": "Las reglas son de la tradición escolástica, no de Aristóteles, que probaba la validez reduciendo a la primera figura y la invalidez con contraejemplos.",
-                "tip": "Lo primero que conviene mirar es el medio: si está en dos premisas afirmativas como predicado («…comen huevos»), casi seguro no está distribuido.",
+                "tip": "Lo primero que conviene mirar es el medio: si está en dos premisas afirmativas como predicado («…comen huevos»), no está distribuido, y el silogismo no vale.",
                 "q": [
                     q("¿Qué términos distribuye la proposición E?", "el sujeto y el predicado", ["el sujeto y el predicado", "solo el sujeto", "ninguno"]),
                     q("De dos premisas negativas…", "no se sigue nada", ["no se sigue nada", "se sigue una negativa", "se sigue una afirmativa"]),
@@ -162,7 +162,7 @@ WEEK = {
             },
             {
                 "h": "Las Refutaciones sofísticas",
-                "r": "En *Refutaciones sofísticas* Aristóteles estudia los razonamientos que **parecen** refutaciones y no lo son, como el estaño parece oro (cap. 1). Las divide en dos grupos (cap. 4-5): seis dependen del **lenguaje** (homonimia, anfibología, composición, división, acento, forma de la expresión) y siete no (accidente, tomar en sentido absoluto lo dicho en un respecto, ignorancia de la refutación, consecuente, petición de principio, tomar por causa lo que no es causa, y hacer muchas preguntas como si fueran una).",
+                "r": "En *Refutaciones sofísticas* Aristóteles estudia los razonamientos que **parecen** refutaciones y no lo son, como el estaño parece plata (cap. 1). Las divide en dos grupos (cap. 4-5): seis dependen del **lenguaje** (homonimia, anfibología, composición, división, acento, forma de la expresión) y siete no (accidente, tomar en sentido absoluto lo dicho en un respecto, ignorancia de la refutación, consecuente, petición de principio, tomar por causa lo que no es causa, y hacer muchas preguntas como si fueran una).",
                 "table": {"head": ["Falacia", "Grupo", "Ejemplo"], "rows": [
                     ["homonimia (equívoco)", "del lenguaje", "el fin de algo es su perfección; la muerte es el fin de la vida; luego…"],
                     ["composición", "del lenguaje", "cada jugador es bueno, luego el equipo es bueno"],
@@ -209,11 +209,13 @@ WEEK = {
             },
             {
                 "h": "Pendiente resbaladiza, ad populum, post hoc",
-                "r": "La **pendiente resbaladiza** rechaza algo porque llevaría, por una cadena de pasos no probados, a un desastre. El **ad populum** toma como prueba que mucha gente lo cree o lo hace. El **post hoc** (*post hoc, ergo propter hoc*: «después de esto, luego por esto») confunde una sucesión con una causa. Este último tiene parentesco con «tomar por causa lo que no es causa» de Aristóteles.",
+                "r": "La **pendiente resbaladiza** rechaza algo porque llevaría, por una cadena de pasos no probados, a un desastre. El **ad populum** toma como prueba que mucha gente lo cree o lo hace. El **post hoc** (*post hoc, ergo propter hoc*: «después de esto, luego por esto») confunde una sucesión con una causa. Este último tiene parentesco con «tomar por causa lo que no es causa» de Aristóteles. Y dos más, de todos los días: la **generalización apresurada**, que saca una regla de unos pocos casos, y la **apelación indebida a la autoridad** (*ad verecundiam*), que da algo por cierto porque lo dijo alguien famoso o importante que no sabe del tema.",
                 "table": {"head": ["Falacia", "Ejemplo", "Lo que falta"], "rows": [
                     ["pendiente resbaladiza", "si dejamos el celular en el aula, después nadie va a leer, y tendremos una generación de ignorantes", "pruebas de que cada paso lleva al siguiente"],
                     ["ad populum", "millones de personas leen el horóscopo: algo de cierto tiene", "una razón que no sea la popularidad"],
                     ["post hoc", "desde que el club cambió la camiseta, gana: la camiseta trae suerte", "descartar otras causas y la coincidencia"],
+                    ["generalización apresurada", "me atendieron mal dos veces en ese hospital: ahí atienden mal siempre", "más casos, y elegidos sin trampa"],
+                    ["ad verecundiam", "este colchón cura el insomnio: lo dice un campeón del mundo", "que sepa del tema, y que los que saben estén de acuerdo"],
                 ]},
                 "ex": [
                     ["Propongo que los hijos de los pobres se vendan como alimento: así dejarán de ser una carga.", "Jonathan Swift, *Una modesta proposición* (1729), en resumen: una sátira que lleva al absurdo la lógica que trata a los pobres como mercancía"],
@@ -468,6 +470,7 @@ WEEK = {
         ["falso dilema", "presentar dos opciones como si fueran las únicas cuando hay otras", "«O estás con nosotros o estás contra nosotros.»", "No todo «o… o…» es falso: «o el número es par o es impar» agota las opciones."],
         ["pendiente resbaladiza", "rechazar algo porque llevaría, por una cadena de pasos no probados, a un resultado terrible", "«Si permitimos esto, después vendrá aquello, y al final el desastre.»", "Si hay evidencia de que cada paso lleva al siguiente, deja de ser falacia y es un argumento empírico."],
         ["ad populum", "tomar como prueba que mucha gente lo cree o lo hace", "«Millones de personas no pueden estar equivocadas.»", "No es lo mismo que apelar a un consenso de expertos con razones, que puede ser buena evidencia."],
+        ["generalización apresurada", "sacar una regla general de muy pocos casos o de casos mal elegidos", "«Conozco a dos que dejaron la facultad y les fue bien: estudiar no sirve.»", "No es toda generalización: con muchos casos y bien elegidos puede ser un buen argumento, aunque nunca sea válido en el sentido de la semana 4."],
         ["post hoc", "concluir que algo es causa de otra cosa porque pasó antes (*post hoc, ergo propter hoc*)", "«Desde que cambió la camiseta, el club gana.»", "No toda sucesión es casual: la causa siempre va antes, pero no todo lo que va antes es causa."],
     ],
 }
