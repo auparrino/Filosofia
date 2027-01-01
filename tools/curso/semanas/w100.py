@@ -169,7 +169,7 @@ WEEK = {
             },
             {
                 "h": "David Lewis: el realismo modal",
-                "r": "La respuesta más audaz es la de David **Lewis** (*Contrafácticos*, 1973; *Sobre la pluralidad de los mundos*, 1986): los mundos posibles **existen**, son tan concretos como el nuestro (con montañas, personas, burros parlantes), aislados espacial y causalmente. «Actual» es una palabra **indexical**, como «acá» o «ahora»: cada mundo es actual para sus habitantes. Es el **realismo modal**. Su motivo: paga con un exceso de entidades una teoría muy simple y poderosa de la posibilidad, los contrafácticos y las propiedades. Vos no estás en otros mundos: tenés **contrapartidas**, personas muy parecidas a vos. «Podrías haber sido abogado» significa que una contrapartida tuya es abogada.",
+                "r": "La respuesta más audaz es la de David **Lewis** (*Contrafácticos*, 1973; *Sobre la pluralidad de mundos*, 1986): los mundos posibles **existen**, son tan concretos como el nuestro (con montañas, personas, burros parlantes), aislados espacial y causalmente. «Actual» es una palabra **indexical**, como «acá» o «ahora»: cada mundo es actual para sus habitantes. Es el **realismo modal**. Su motivo: paga con un exceso de entidades una teoría muy simple y poderosa de la posibilidad, los contrafácticos y las propiedades. Vos no estás en otros mundos: tenés **contrapartidas**, personas muy parecidas a vos. «Podrías haber sido abogado» significa que una contrapartida tuya es abogada.",
                 "table": {"head": ["Teoría", "Qué es un mundo posible", "Problema"], "rows": [
                     ["realismo modal (Lewis)", "un universo concreto, como el nuestro", "la mirada incrédula: ¿de verdad existen los burros parlantes?"],
                     ["actualismo (Plantinga, Stalnaker)", "una manera en que el mundo podría ser: algo abstracto, que existe acá", "¿qué hace verdadera una posibilidad, si no hay nada concreto?"],
@@ -319,7 +319,7 @@ WEEK = {
            ["Leibniz", "Descartes", "Hume"], "Dios eligió el mejor de los mundos posibles (*Teodicea*, 1710; semana 51). Lewis los vuelve concretos y sin Dios."),
         ch(2, "Elegí.", "Para David Lewis, los mundos posibles son…", "universos concretos, tan reales como el nuestro, aislados de él",
            ["universos concretos, tan reales como el nuestro, aislados de él", "ideas en la mente de Dios", "ficciones útiles"],
-           "Es el realismo modal (*Sobre la pluralidad de los mundos*, 1986). Los actualistas, en cambio, los piensan como algo abstracto que existe en este mundo."),
+           "Es el realismo modal (*Sobre la pluralidad de mundos*, 1986). Los actualistas, en cambio, los piensan como algo abstracto que existe en este mundo."),
         cz(2, "Completá.", "Para Lewis, «actual» es una palabra ___, como «acá» o «ahora»: cada mundo es actual para quienes viven en él.", "indexical",
            ["deíctica", "indicial"], "Por eso no hay nada metafísicamente especial en nuestro mundo, salvo que es el nuestro."),
         ap(ch(2, "¿Qué objeción es?", "«A Humphrey no le importa que un hombre muy parecido a él gane una elección en otro universo: le importa que *él* podría haber ganado.»", "la objeción de Kripke a la teoría de las contrapartidas",
@@ -445,7 +445,7 @@ WEEK = {
         ["volición de segundo orden", "querer que cierto deseo sea el que efectivamente te mueva", "El adicto renuente quiere no querer la droga.", "No es un deseo de segundo orden cualquiera (querer *tener* un deseo), sino querer que *mueva*."],
         ["actitudes reactivas", "las reacciones (resentimiento, gratitud, indignación, culpa) ante la buena o mala voluntad que se muestra hacia uno o hacia otros", "P. F. Strawson, *Libertad y resentimiento* (1962).", "No son reflejos: suponen ver al otro como alguien que puede responder."],
         ["actitud objetiva", "ver a alguien como algo que hay que manejar, tratar o curar, y no como sujeto de actitudes reactivas", "Ante un nene o alguien con un trastorno grave (Strawson, 1962).", "No es la objetividad científica: es una postura práctica hacia una persona."],
-        ["realismo modal", "la tesis de que los mundos posibles existen y son tan concretos como el nuestro", "David Lewis, *Sobre la pluralidad de los mundos* (1986).", "No son los «muchos mundos» de la física cuántica (Everett)."],
+        ["realismo modal", "la tesis de que los mundos posibles existen y son tan concretos como el nuestro", "David Lewis, *Sobre la pluralidad de mundos* (1986).", "No son los «muchos mundos» de la física cuántica (Everett)."],
         ["teoría de las contrapartidas", "la tesis de que un individuo existe en un solo mundo y tiene en otros mundos contrapartidas muy parecidas a él", "«Podrías haber sido abogado»: una contrapartida tuya lo es (Lewis, 1968).", "No dice que vos estés en otros mundos."],
         ["serie A y serie B", "dos maneras de ordenar los sucesos en el tiempo: pasado, presente y futuro (A), que cambian; anterior y posterior (B), que no", "McTaggart, *La irrealidad del tiempo* (1908).", "No son dos tiempos distintos, sino dos descripciones del mismo orden."],
         ["presentismo", "la tesis de que solo existe lo presente", "Los dinosaurios existieron; no existen (Prior).", "No es el eternalismo, para el que todos los tiempos existen por igual."],

@@ -38,7 +38,7 @@ WEEK = {
                     ["revolución", "un paradigma nuevo reemplaza al viejo"],
                 ]},
                 "ex": [
-                    ["El libro salió en la *Enciclopedia Internacional de la Ciencia Unificada*, la colección fundada por Neurath y Carnap.", "una ironía: el libro que más hizo por desarmar la imagen positivista de la ciencia salió en la casa del Círculo de Viena (semana 81)"],
+                    ["El libro salió en la *Enciclopedia Internacional de la Ciencia Unificada*, la colección que dirigían Otto Neurath, Carnap y Charles Morris.", "una ironía: el libro que más hizo por desarmar la imagen positivista de la ciencia salió en la casa del Círculo de Viena (semana 81)"],
                     ["Ludwik Fleck, *Génesis y desarrollo de un hecho científico* (1935)", "un precursor que Kuhn reconoce en el prefacio: los «estilos de pensamiento» de los colectivos científicos"],
                 ],
                 "warn": "Kuhn no dice que la historia reemplace a la filosofía de la ciencia: dice que una filosofía de la ciencia que no se parece a la ciencia real describe otra cosa.",
@@ -67,7 +67,7 @@ WEEK = {
                 "ex": [
                     ["Kuhn llama a esa tarea un trabajo de limpieza (*mopping-up*): es lo que ocupa a la mayoría de los científicos durante toda su carrera.", "Kuhn, *La estructura de las revoluciones científicas*, cap. III, en resumen"],
                 ],
-                "warn": "Para Kuhn, la ciencia normal no es mediocre: su dogmatismo la hace eficaz, porque permite investigar en detalle sin rediscutir todo cada mañana. Popper, en cambio, la vio como un peligro (bloque 6).",
+                "warn": "Para Kuhn, la ciencia normal no es mediocre: su dogmatismo la hace eficaz, porque permite investigar en detalle sin rediscutir todo cada mañana. Popper, en cambio, la vio como un peligro: es la discusión de Londres, que viene enseguida.",
                 "q": [
                     q("En la ciencia normal, si un enigma no sale, ¿a quién se culpa?", "al científico", ["al científico", "al paradigma", "a la naturaleza"]),
                     q("¿Qué hace la ciencia normal?", "articula el paradigma y resuelve enigmas dentro de él", ["articula el paradigma y resuelve enigmas dentro de él", "intenta refutar el paradigma", "busca un paradigma nuevo"]),

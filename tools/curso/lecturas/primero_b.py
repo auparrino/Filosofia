@@ -158,7 +158,7 @@ LEER = {
     92: [
         leer("Karl Popper", "«La ciencia: conjeturas y refutaciones»", "Es el capítulo 1 de *Conjeturas y refutaciones* (1963) y fue una conferencia: cuenta en primera persona cómo llegó a la falsabilidad."),
         leer("Karl Popper", "La sociedad abierta y sus enemigos (1945)", "El capítulo 7, con su nota sobre la paradoja de la tolerancia, y el 10. Leelo como un libro escrito contra Hitler y Stalin, y discutile su Platón."),
-        leer("Karl Popper", "Búsqueda sin término (1974)", "Su autobiografía intelectual. Los primeros capítulos cuentan la Viena de 1919 y al ebanista que lo tuvo de aprendiz."),
+        leer("Karl Popper", "Búsqueda sin término (1976)", "Su autobiografía intelectual. Los primeros capítulos cuentan la Viena de 1919 y al ebanista que lo tuvo de aprendiz."),
         leer("Gregorio Klimovsky", "Las desventuras del conocimiento científico (A-Z Editora)", "Los capítulos sobre el método hipotético-deductivo y la refutación. Con este libro aprendieron epistemología miles de estudiantes argentinos."),
     ],
     93: [

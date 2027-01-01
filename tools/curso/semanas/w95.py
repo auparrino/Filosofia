@@ -66,7 +66,7 @@ WEEK = {
             },
             {
                 "h": "El Ford, Barcelona y el reloj parado",
-                "r": "El segundo caso de Gettier: Smith tiene razones fuertes para creer que **Jones tiene un Ford** (siempre tuvo uno y acaba de llevarlo en uno). No sabe dónde está su amigo Brown, y arma tres disyunciones al azar: «Jones tiene un Ford o Brown está en Boston», «… o en Barcelona», «… o en Brest-Litovsk». Las tres están justificadas, porque se siguen de la primera. Pero Jones manejaba un auto alquilado, y por pura casualidad Brown está en **Barcelona**: la segunda disyunción es verdadera y justificada, y Smith no sabe que es verdadera. Casos parecidos hay antes: el reloj parado de Russell y un ejemplo budista del siglo VIII.",
+                "r": "El segundo caso de Gettier: Smith tiene razones fuertes para creer que **Jones tiene un Ford** (siempre tuvo uno y acaba de ofrecerle llevarlo en uno). No sabe dónde está su amigo Brown, y arma tres disyunciones al azar: «Jones tiene un Ford o Brown está en Boston», «… o en Barcelona», «… o en Brest-Litovsk». Las tres están justificadas, porque se siguen de la primera. Pero Jones manejaba un auto alquilado, y por pura casualidad Brown está en **Barcelona**: la segunda disyunción es verdadera y justificada, y Smith no sabe que es verdadera. Casos parecidos hay antes: el reloj parado de Russell y un ejemplo budista del siglo VIII.",
                 "ex": [
                     ["Alguien mira un reloj que cree en marcha, pero está parado, y lo mira justo a la hora que marca: su creencia sobre la hora es verdadera y no es conocimiento.", "Bertrand Russell, *El conocimiento humano* (1948), en resumen: un caso Gettier quince años antes de Gettier"],
                     ["Un viajero en el desierto ve agua; es un espejismo, pero en ese lugar, bajo una piedra, hay agua.", "un ejemplo que los historiadores atribuyen al budista indio Dharmottara (siglo VIII), en resumen"],
@@ -114,7 +114,7 @@ WEEK = {
                 "ex": [
                     ["Veo a Tom Grabit robar un libro de la biblioteca; su madre, que miente para cubrirlo, dice que fue su gemelo John, que en realidad está lejos.", "el caso Grabit (Lehrer y Paxson, 1969), en resumen: el testimonio de la madre es un derrotador engañoso, y parece que igual sé que fue Tom"],
                 ],
-                "warn": "La teoría causal no es la «teoría causal de la referencia» de Kripke (semana 94): una habla de cómo se justifica una creencia; la otra, de cómo un nombre se engancha con su portador.",
+                "warn": "La teoría causal no es la «teoría causal de la referencia» de Kripke (semana 94): una habla de cuándo una creencia es saber; la otra, de cómo un nombre se engancha con su portador.",
                 "q": [
                     q("Para la teoría causal, ¿por qué Smith no sabe?", "el hecho que hace verdadera su creencia no la causó", ["el hecho que hace verdadera su creencia no la causó", "no cree lo que dice", "su creencia es falsa"]),
                     q("¿Qué es un derrotador?", "una verdad que, si se supiera, quitaría la justificación", ["una verdad que, si se supiera, quitaría la justificación", "una premisa falsa", "una objeción del escéptico"]),
@@ -138,7 +138,7 @@ WEEK = {
                 "h": "Internismo y externismo",
                 "r": "El confiabilismo abre la gran división de la epistemología contemporánea. Para el **internismo**, lo que justifica una creencia tiene que ser **accesible** al sujeto por reflexión: sus experiencias, sus razones. Para el **externismo**, puede depender de hechos que el sujeto no ve, como la confiabilidad de su vista. Cada lado tiene su caso en contra: el clarividente de BonJour (contra el externismo) y la víctima del genio maligno (contra el confiabilismo).",
                 "table": {"head": ["Caso", "Qué pasa", "A quién complica"], "rows": [
-                    ["Norman, el clarividente (BonJour, 1980)", "tiene un poder confiable de adivinar dónde está el presidente, sin ninguna razón para confiar en él", "al externismo: ¿no es irracional que le crea?"],
+                    ["Norman, el clarividente (BonJour, 1980)", "es clarividente y no lo sabe: un día cree, sin ninguna prueba, que el presidente está en Nueva York, y acierta porque su poder es confiable", "al externismo: ¿no es irracional que le crea?"],
                     ["la víctima del genio maligno (Lehrer y Cohen, 1983)", "tiene las mismas experiencias y razones que vos, pero todo es un engaño", "al confiabilismo: parece tan justificada como vos"],
                     ["el sexador de pollitos", "separa machos y hembras con gran acierto sin saber decir cómo", "al internismo: ¿no sabe?"],
                 ]},
@@ -380,7 +380,7 @@ WEEK = {
                    "¿Qué cambiarías del caso para que Smith sí supiera (e)?"],
                   glosas=[["conjunción", "una oración con «y»: es verdadera solo si lo son las dos partes"]],
                   chequeo=[q("¿Por qué Smith no sabe (e)?", "la verdad de (e) depende de hechos que no tienen que ver con sus razones", ["la verdad de (e) depende de hechos que no tienen que ver con sus razones", "(e) es falsa", "Smith no cree (e)"])]),
-            tramo("El segundo caso. Smith tiene razones fuertes para creer (f): Jones tiene un Ford. Hasta donde recuerda, Jones siempre tuvo auto, siempre un Ford, y hace un rato lo pasó a buscar manejando uno. Smith tiene otro amigo, Brown, y no tiene la menor idea de dónde está. Elige al azar tres lugares y arma tres disyunciones: (g) o Jones tiene un Ford, o Brown está en Boston; (h) o Jones tiene un Ford, o Brown está en Barcelona; (i) o Jones tiene un Ford, o Brown está en Brest-Litovsk. Cada una se sigue de (f), y Smith las acepta por eso: está justificado en las tres. Ahora, dos hechos que Smith ignora: Jones no tiene un Ford (el de hoy era alquilado) y, por pura coincidencia, Brown está en Barcelona. Entonces (h) es verdadera, creída y justificada, y Smith no sabe que es verdadera.",
+            tramo("El segundo caso. Smith tiene razones fuertes para creer (f): Jones tiene un Ford. Hasta donde recuerda, Jones siempre tuvo auto, siempre un Ford, y hace un rato, al volante de uno, le ofreció llevarlo. Smith tiene otro amigo, Brown, y no tiene la menor idea de dónde está. Elige al azar tres lugares y arma tres disyunciones: (g) o Jones tiene un Ford, o Brown está en Boston; (h) o Jones tiene un Ford, o Brown está en Barcelona; (i) o Jones tiene un Ford, o Brown está en Brest-Litovsk. Cada una se sigue de (f), y Smith las acepta por eso: está justificado en las tres. Ahora, dos hechos que Smith ignora: Jones no tiene un Ford (el de hoy era alquilado) y, por pura coincidencia, Brown está en Barcelona. Entonces (h) es verdadera, creída y justificada, y Smith no sabe que es verdadera.",
                   ["¿Qué tiene que ver el lugar donde está Brown con las razones de Smith?",
                    "Inventá un caso de hoy con la misma estructura (una creencia falsa justificada, una disyunción y una casualidad)."],
                   glosas=[["disyunción", "una oración con «o»: basta que una de las partes sea verdadera para que lo sea"]]),
@@ -423,7 +423,7 @@ WEEK = {
                     "Entonces el que mira el reloj parado justo a la hora correcta también sabe qué hora es."),
              opcion("Depende de su método: si su forma de diagnosticar es confiable en general, sabe; si no, no.", "el confiabilismo (Goldman, 1979)",
                     "Lo que cuenta es el proceso, no el caso aislado.",
-                    "El proceso fue confiable y aun así acertó por un camino equivocado: es el problema de la generalidad.")],
+                    "Su método puede ser confiable y aun así haber acertado por casualidad esta vez: es otro caso Gettier, y la confiabilidad sola no lo excluye.")],
             despues="¿Y si después de operar la médica encuentra la piedra y dice: «igual tenía razón»? ¿Le cambia algo a tu respuesta lo que ella sepa después?"),
         dilema(
             "Te ponen en el celular una app de traducción que, según una auditoría seria, acierta el 99 % de las veces en el castellano rioplatense. No tenés idea de cómo funciona ni de qué datos usa. Un turista te dice algo en coreano; la app traduce «la estación está a dos cuadras» y es cierto.",

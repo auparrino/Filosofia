@@ -147,7 +147,7 @@ EXTRA = {
         o("Benjamín Labatut", "Un verdor terrible", 2020, "novela",
           "Relatos sobre Schwarzschild, Grothendieck, Heisenberg y Schrödinger: la revolución cuántica vivida como crisis, cuando el paradigma anterior ya no alcanza.", arg=True),
         o("Jorge Volpi", "En busca de Klingsor", 1999, "novela",
-          "Un físico norteamericano busca al científico que dirigió el programa atómico nazi entre Heisenberg, Bohr y Gödel: la ciencia como comunidad, con lealtades y paradigmas.", arg=True),
+          "Un físico norteamericano sigue, entre Gödel, Heisenberg y Bohr, la pista de «Klingsor», el supuesto asesor científico secreto de Hitler: la ciencia como comunidad, con lealtades y paradigmas.", arg=True),
         o("Margaret Cavendish", "El mundo resplandeciente", 1666, "novela",
           "La emperatriz de un mundo utópico, harta de que sus sabios con telescopios no se pongan de acuerdo sobre el cielo, les dice que sus lentes son falsos informantes: la observación cargada de teoría, escrita por una mujer en plena revolución científica.", dp=True),
         o("Arthur Conan Doyle", "El mundo perdido", 1912, "novela",
@@ -175,7 +175,7 @@ EXTRA = {
         o("Jane Austen", "Emma", 1815, "novela",
           "Emma deduce con seguridad quién está enamorado de quién y casi siempre se equivoca: la diferencia entre estar justificada y saber.", dp=True),
         o("Agatha Christie", "El asesinato de Roger Ackroyd", 1926, "novela",
-          "El lector arma sus creencias con el testimonio del narrador, que resulta ser el asesino: todo lo justificado se derrumba con un dato. Una lección sobre justificación y verdad."),
+          "El lector arma sus creencias con el testimonio del narrador, que no miente y aun así lo engaña: al final, un dato que faltaba da vuelta todo lo que creía con buenas razones."),
     ],
     # 96 · Epistemología contemporánea II: escepticismo, testimonio e injusticia
     96: [

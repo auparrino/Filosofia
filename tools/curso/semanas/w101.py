@@ -238,7 +238,7 @@ WEEK = {
                     ["En el sermón del padre Paneloux, después de la muerte del hijo del juez Othon, la fe ya no se presenta como una explicación del mal sino como una decisión: creerlo todo o negarlo todo.", "Camus, *La peste* (1947), parte IV: el mal sin teodicea, en novela"],
                 ],
                 "warn": "Para Wittgenstein la creencia religiosa no es **irracional**, pero tampoco **razonable** en el sentido de la ciencia: no compite con ella. Decir que «para Wittgenstein la religión es falsa» o «es verdadera» es salirse de su planteo.",
-                "tip": "Pensá en el *Martín Fierro* o en una promesa: nadie las juzga como si fueran predicciones. Esa es la intuición de Wittgenstein sobre la religión.",
+                "tip": "Pensá en una promesa de casamiento o en un brindis: nadie los juzga como si fueran pronósticos. Esa es la intuición de Wittgenstein sobre la religión.",
                 "q": [
                     q("Para Wittgenstein, el creyente y el no creyente en el Juicio Final…", "no se contradicen: están en planos distintos", ["no se contradicen: están en planos distintos", "discuten una hipótesis empírica", "están de acuerdo en el fondo"]),
                     q("¿Qué critica Kai Nielsen con «fideísmo wittgensteiniano»?", "que la religión quede blindada contra toda crítica externa", ["que la religión quede blindada contra toda crítica externa", "que la religión use argumentos", "que la ciencia sea un juego de lenguaje"]),
