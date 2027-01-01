@@ -33,7 +33,7 @@ HILO = {
         {
             "h": "Fanon: la violencia ya estaba",
             "r": "En *Los condenados de la tierra*, Fanon empieza por describir la colonia: un mundo cortado en dos, con la ciudad del colono iluminada y la del colonizado hambrienta, y en la frontera, el gendarme. Pedir diálogo ahí es pedirle al colonizado que deje las cosas como están. La violencia de la liberación responde a otra anterior, y al colonizado le devuelve la confianza en sí mismo.\nPero el libro termina en el hospital de Blida, con historias clínicas: torturados que no duermen, un policía que tortura de día y golpea a sus hijos de noche. Fanon sabía lo que la violencia hace en quien la usa. El prólogo de Sartre, más exaltado que el texto, ayudó a que se lo leyera como un elogio.\nHannah Arendt le contesta a Sartre y a los estudiantes que citaban a Fanon: la violencia puede destruir un poder y es incapaz de crearlo. Puede ser justificable; legítima, nunca.",
-            "semanas": [163],
+            "semanas": [108, 163],
         },
         {
             "h": "Camilo Torres y Romero: el pecado de las estructuras",

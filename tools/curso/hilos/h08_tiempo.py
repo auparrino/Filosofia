@@ -30,7 +30,7 @@ HILO = {
         {
             "h": "Ruedas y flechas: el Popol Vuh, los profetas, Nietzsche",
             "r": "Para muchas tradiciones de la India el universo nace y se deshace en ciclos inmensos; el nuestro es uno más. El **Popol Vuh** cuenta intentos sucesivos de hacer seres humanos, de barro, de madera, y recién después de maíz. Entre los nahuas, este sol es el quinto. En cambio, los **profetas** de Israel hablan de algo que no ocurrió nunca y va a ocurrir, y el cristianismo ubica el centro de la historia en un hecho que pasa **una sola vez**.\nSe exagera cuando se reparte el mundo en culturas circulares y lineales: Israel también repite sus fiestas, y los mayas llevaban una cuenta larga de días que no vuelve atrás. La diferencia interesante es qué se espera. **Nietzsche** usa el círculo como prueba: si te dijeran que vas a vivir esta misma vida infinitas veces, cada dolor y cada tarde, ¿lo tomarías como una condena o como lo mejor que te dijeron?",
-            "semanas": [77, 119, 170, 172, 184],
+            "semanas": [29, 77, 170, 172, 184],
         },
         {
             "h": "Newton, Leibniz, Kant: ¿un río, un orden o unos lentes?",

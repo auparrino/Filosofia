@@ -15,7 +15,7 @@ HILO = {
         {
             "h": "Charvaka y Fan Zhen: la bebida y el filo",
             "r": "Los materialistas también son antiguos. Los **Charvaka** dicen que la conciencia aparece cuando los elementos se combinan en un cuerpo, como la fuerza de emborrachar aparece en granos fermentados, que por separado no emborrachan. Muerto el cuerpo, no queda nada que renazca.\nEn China, a comienzos del siglo VI, **Fan Zhen** sostuvo contra los budistas de la corte que el espíritu es al cuerpo lo que el **filo** al cuchillo. No es una pieza guardada adentro, es lo que el cuchillo puede hacer; nadie oyó hablar de un filo que siga después de que el cuchillo se deshizo. El emperador, devoto budista, encargó refutaciones a decenas de cortesanos. En la India, **Dharmakirti** armó la respuesta más sólida: un momento de conciencia nace siempre de otro momento de conciencia, porque de lo que no siente no sale el sentir. Es el problema difícil de hoy.",
-            "semanas": [124, 126, 135],
+            "semanas": [124, 126],
         },
         {
             "h": "Platón, Aristóteles, Tomás: piloto o forma",

@@ -52,7 +52,7 @@ WEEK = {
                 "h": "Kenko: que no dure",
                 "r": "Un funcionario del palacio que se hizo monje, **Yoshida Kenko** (c. 1283-c. 1352), llenó unos papeles con 243 notas sin orden: sobre el vino, los amigos, la arquitectura, las mujeres, la muerte. Son las *Ocurrencias de un ocioso* (*Tsurezuregusa*). Contra la costumbre de admirar la flor abierta y la luna llena, prefiere **el comienzo y el final**: las ramas que están por florecer, el jardín con los pétalos en el piso, el amor que no se dio. Su razón es que ahí entra la imaginación, que lo completo expulsa. Y detrás hay una tesis sobre el tiempo: el valor de las cosas viene de que se terminan. Si fuéramos eternos, no nos importaría nada.",
                 "ex": [
-                    ["«En todas las cosas, lo completo y parejo es malo. Lo que se dejó sin terminar, así como está, tiene gracia y da ganas de vivir.»", "Kenko, *Tsurezuregusa* 82, traducción nuestra"],
+                    ["«En todas las cosas, lo completo y parejo es malo. Lo que se dejó sin terminar, así como está, tiene gracia y alarga la vida.»", "Kenko, *Tsurezuregusa* 82, traducción nuestra"],
                 ],
                 "warn": "Kenko no es un romántico de la ruina. También da consejos muy prácticos, se burla de los que fingen refinamiento y tiene páginas crueles sobre los viejos, los pobres y las mujeres. El que escribe que conviene morirse antes de los cuarenta pasó largamente los sesenta.",
                 "tip": "El griego que más se le acerca es Heráclito (semana 3), y el que más se le opone, Platón (semana 11): en el *Banquete* lo bello de verdad es lo que no nace ni muere. Kenko diría que a eso ni lo miraríamos.",
@@ -88,7 +88,7 @@ WEEK = {
             },
             {
                 "h": "Ogyu Sorai: el Camino es un invento",
-                "r": "**Ogyu Sorai** (1666-1728) fue más lejos. Los confucianos decían que el Camino está en la naturaleza del Cielo o del ser humano. Para él **el Camino lo hicieron** los antiguos reyes sabios, personas con nombre, a lo largo de siglos. Consiste en ritos, música, castigos y gobierno: es un conjunto de instituciones para que la gente viva en paz. De ahí sale una consecuencia que en China escandalizó a sus pocos lectores: que un gobernante sea un buen hombre en su casa importa poco; lo que cuenta es que sus instituciones funcionen. Y para saber qué decían los antiguos hace falta filología, porque las palabras cambian y nosotros leemos las de ellos con el sentido de las nuestras.",
+                "r": "**Ogyu Sorai** (1666-1728) fue más lejos. Los confucianos decían que el Camino está en la naturaleza del Cielo o del ser humano. Para él **el Camino lo hicieron** los antiguos reyes sabios, personas con nombre, a lo largo de siglos. Consiste en ritos, música, castigos y gobierno: es un conjunto de instituciones para que la gente viva en paz. De ahí sale una consecuencia que escandalizó a otros confucianos: que un gobernante sea un buen hombre en su casa importa poco; lo que cuenta es que sus instituciones funcionen. Y para saber qué decían los antiguos hace falta filología, porque las palabras cambian y nosotros leemos las de ellos con el sentido de las nuestras.",
                 "table": {"head": ["", "Zhu Xi (semana 137)", "Sorai"], "rows": [
                     ["qué es el Camino", "el orden del cosmos", "una obra humana: ritos, música, leyes"],
                     ["cómo se llega a él", "buscando el principio en las cosas y en uno", "estudiando los textos y practicando las formas"],
@@ -98,7 +98,7 @@ WEEK = {
                 "ex": [
                     ["El Camino de los antiguos reyes es lo que ellos hicieron; no es el Camino natural del Cielo y de la Tierra.", "Sorai, *Distinción del Camino* (*Bendo*, 1717), § 4, en resumen"],
                 ],
-                "warn": "En 1946 y en los años que siguieron, Maruyama Masao (semana 142) leyó acá el nacimiento de la política moderna en el Japón, algo así como su Maquiavelo (semana 41). Es una lectura brillante y discutida: Sorai no pensaba que nosotros pudiéramos inventar instituciones nuevas. Los sabios se habían terminado; quedaba conservar su obra.",
+                "warn": "Entre 1940 y 1944, en plena guerra, el joven Maruyama Masao (semana 142) leyó acá el nacimiento de la política moderna en el Japón, algo así como su Maquiavelo (semana 41). Es una lectura brillante y discutida: Sorai no pensaba que nosotros pudiéramos inventar instituciones nuevas. Los sabios se habían terminado; quedaba conservar su obra.",
             },
             {
                 "h": "Ando Shoeki: el que no siembra, roba",
@@ -112,7 +112,7 @@ WEEK = {
             },
             {
                 "h": "Miura Baien y Kaibara Ekiken: pensar la naturaleza",
-                "r": "**Kaibara Ekiken** (1630-1714), médico y botánico, siguió a Zhu Xi investigando cosas de verdad: catalogó miles de plantas y minerales, escribió un manual de salud que todavía se lee y, ya viejo, sus *Grandes dudas* sobre el maestro. **Miura Baien** (1723-1789), que vivió y curó en una aldea de Kyushu, tenía una manía: le asombraba lo que a nadie le asombra. ¿Por qué cae una piedra? Reescribió durante veintitrés años sus *Palabras profundas* (*Gengo*), con círculos y diagramas. Su concepto es el **jori**, la trama con que la naturaleza se articula: todo se da en pares opuestos que se completan. Para conocer algo hay que **mirarlo desde su contrario y unir los dos**.",
+                "r": "**Kaibara Ekiken** (1630-1714), médico y botánico, siguió a Zhu Xi investigando cosas de verdad: catalogó más de mil trescientas plantas, animales y minerales, escribió un manual de salud que todavía se lee y, ya viejo, sus *Grandes dudas* sobre el maestro. **Miura Baien** (1723-1789), que vivió y curó en una aldea de Kyushu, tenía una manía: le asombraba lo que a nadie le asombra. ¿Por qué cae una piedra? Reescribió durante veintitrés años sus *Palabras profundas* (*Gengo*), con círculos y diagramas. Su concepto es el **jori**, la trama con que la naturaleza se articula: todo se da en pares opuestos que se completan. Para conocer algo hay que **mirarlo desde su contrario y unir los dos**.",
                 "ex": [
                     ["En vez de asombrarte si a un árbol seco le sale una flor, asombrate de que le salga a un árbol vivo.", "una frase que se le atribuye a Baien, en resumen"],
                     ["Mirá al revés y juntá en uno; soltá las costumbres de la mente; fijate en lo que hay.", "las tres reglas del método de Baien, en su carta a Taga Bokkei (1777), en resumen"],
@@ -146,7 +146,7 @@ WEEK = {
                     ["Dos paralelas que no se tocan nunca: la forma visible del *iki* son las rayas.", "Kuki, *La estructura del iki* (1930), en resumen"],
                 ],
                 "warn": "Kuki sostiene que *iki* es intraducible y propio de la «etnia» japonesa, y ahí la fenomenología se desliza hacia el nacionalismo. También se olvida de lo que tiene adelante: la elegancia del desapego la practicaban mujeres vendidas de chicas a esas casas. Heidegger lo recuerda con cariño en un diálogo sobre el lenguaje y le discute otra cosa, si conviene pensar el Japón con conceptos europeos.",
-                "tip": "En 1935 Kuki publicó una obra mayor, *El problema de la contingencia*: el azar de haber nacido acá y no allá, de haberte cruzado con alguien. Lo que pudo no ser y es. Él era hijo de una geisha y de un diplomático; sabía de qué hablaba.",
+                "tip": "En 1935 Kuki publicó una obra mayor, *El problema de la contingencia*: el azar de haber nacido acá y no allá, de haberte cruzado con alguien. Lo que pudo no ser y es. Él era hijo de un diplomático y de una mujer que, según la mayoría de sus biógrafos, había sido geisha.",
             },
             {
                 "h": "Tanizaki: el elogio de la sombra",
@@ -224,7 +224,7 @@ WEEK = {
                           "Señores que se humillan, vasallos que matan, leyes hechas para señores. Nadie en esta historia cultivó un grano de arroz, y todos comieron.",
                           "Es cierto y no ayuda: mañana el gobierno tiene que hacer algo con cuarenta y siete personas."),
                ],
-               "El gobierno eligió la segunda opción, y los cuarenta y siete se volvieron el tema de obras de teatro y de películas durante tres siglos. ¿Te parece que eso le da la razón a la ley, o a ellos?"),
+               "El gobierno eligió la segunda opción (se mataron cuarenta y seis; el que faltaba no estaba con ellos), y los cuarenta y siete se volvieron el tema de obras de teatro y de películas durante tres siglos. ¿Te parece que eso le da la razón a la ley, o a ellos?"),
     ],
     "vocab": [
         ["camino (michi, do)", "en el Japón, un arte o un oficio practicado como formación de toda la persona", "El té, el teatro *no*, la poesía, la esgrima.", "No es un hobby ni una técnica: se mide por en qué te convertís al hacerlo."],
@@ -254,7 +254,7 @@ WEEK = {
         obra("Ueda Akinari", "Cuentos de lluvia y de luna", 1776, "cuento",
              "Relatos de fantasmas del que se burló de Norinaga: un hombre vuelve a su casa y duerme con su mujer, que hace años que está muerta. La emoción de las cosas, sin sermón y sin patria.", dp=True),
         obra("Kawabata Yasunari", "Mil grullas", 1952, "novela",
-             "La ceremonia del té como veneno: las tazas de Rikyu pasan de mano en mano entre las amantes de un muerto. El mejor antídoto contra el wabi de revista."),
+             "La ceremonia del té como veneno: unas tazas antiguas pasan de mano en mano entre las amantes de un muerto. El mejor antídoto contra el wabi de revista."),
         obra("Kobayashi Masaki", "Harakiri", 1962, "cine",
              "Un samurái sin trabajo pide un patio para matarse con honor, y cuenta una historia. El código del guerrero desarmado pieza por pieza, por un director que se negó a ascender en el ejército."),
     ],

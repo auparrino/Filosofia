@@ -144,7 +144,7 @@ WEEK = {
             },
             {
                 "h": "El Círculo de Viena",
-                "r": "Desde 1924, alrededor de Moritz **Schlick** (que tenía en Viena la cátedra que había sido de Mach), se reúnen los jueves científicos y filósofos: Rudolf **Carnap**, Otto **Neurath**, Hans Hahn, Herbert Feigl, Friedrich Waismann, Philipp Frank, Olga Hahn-Neurath, Rose Rand, y el joven Kurt Gödel. En 1929 publican el manifiesto *La concepción científica del mundo. El Círculo de Viena*: la ciencia unificada, la lógica de Frege y Russell como herramienta, la metafísica como enemiga, y la **Ilustración** como modelo político (muchos eran socialistas). Leen el *Tractatus* frase por frase y se reúnen con Wittgenstein, que a veces, cuenta Carnap, les daba la espalda y les leía poemas de Tagore.",
+                "r": "Desde 1924, alrededor de Moritz **Schlick** (que tenía en Viena la cátedra que había sido de Mach), se reúnen los jueves científicos y filósofos: Rudolf **Carnap**, Otto **Neurath**, Hans Hahn, Herbert Feigl, Friedrich Waismann, Philipp Frank, Olga Hahn-Neurath, Rose Rand, y el joven Kurt Gödel. En 1929 publican el manifiesto *La concepción científica del mundo. El Círculo de Viena*: la ciencia unificada, la lógica de Frege y Russell como herramienta, la metafísica como enemiga, y la **Ilustración** como modelo político (muchos eran socialistas). Leen el *Tractatus* frase por frase y se reúnen con Wittgenstein, que a veces, cuenta su biógrafo Ray Monk, les daba la espalda y les leía poemas de Tagore.",
                 "ex": [
                     ["La concepción científica del mundo no conoce enigmas insolubles.", "el manifiesto de 1929 (Hahn, Neurath, Carnap), en resumen"],
                     ["Schlick fue asesinado en 1936, en la escalera de la Universidad de Viena, por un ex alumno.", "el clima de la Austria de los años treinta: con el ascenso del fascismo y la anexión nazi (1938), el Círculo se dispersa en el exilio"],
@@ -152,7 +152,7 @@ WEEK = {
                 "warn": "«Positivismo lógico» y «empirismo lógico» se usan casi como sinónimos; el primero lo popularizaron Blumberg y Feigl en 1931. No confundir con el positivismo de Comte (semana 75), aunque comparten el rechazo de la metafísica.",
                 "q": [
                     q("¿Alrededor de quién se formó el Círculo de Viena?", "Moritz Schlick", ["Moritz Schlick", "Ludwig Wittgenstein", "Bertrand Russell"]),
-                    q("¿Qué hizo Wittgenstein en algunas reuniones con el Círculo, según Carnap?", "les leyó poemas de Tagore dándoles la espalda", ["les leyó poemas de Tagore dándoles la espalda", "presidió las sesiones", "firmó el manifiesto"]),
+                    q("¿Qué hizo Wittgenstein en algunas reuniones con el Círculo, según su biógrafo Ray Monk?", "les leyó poemas de Tagore dándoles la espalda", ["les leyó poemas de Tagore dándoles la espalda", "presidió las sesiones", "firmó el manifiesto"]),
                 ],
             },
             {
@@ -201,7 +201,7 @@ WEEK = {
                 "r": "Las oraciones verificables, ¿se verifican contra qué? Schlick y el primer Carnap buscaban un fundamento: **enunciados protocolares** que registran experiencias inmediatas. Otto **Neurath**, sociólogo y economista, responde que los protocolos también son oraciones del lenguaje físico (**fisicalismo**), revisables como cualquier otra: no hay fundamento último. Su imagen es el **barco**: somos marinos que tienen que reconstruir su barco en alta mar, sin poder llevarlo nunca a un dique seco y armarlo desde cero. Mientras tanto, el criterio de verificación se mostró demasiado estrecho (deja afuera las leyes universales) o demasiado amplio, y además no se verifica a sí mismo. Popper (semana 92) va a proponer otro criterio, no de sentido sino de ciencia.",
                 "ex": [
                     ["«Somos como marinos que tienen que reconstruir su barco en alta mar, sin poder nunca desarmarlo en un dique y reconstruirlo con las mejores piezas.»", "Neurath, *Enunciados protocolares* (1932-1933), en traducción nuestra; Quine la pone de epígrafe de *Palabra y objeto* (1960, semana 94)"],
-                    ["Si de lo que no se puede hablar hay que callar, hay que callar del todo, y no callar «sobre algo».", "la objeción de Neurath a la parte mística del *Tractatus*, en resumen"],
+                    ["Si de lo que no se puede hablar hay que callar, hay que callar del todo, y no callar «sobre algo».", "Neurath, «Sociología y fisicalismo» (1931), en resumen: su objeción a la parte mística del *Tractatus*"],
                 ],
                 "warn": "Neurath no es un escéptico: cree en la ciencia, pero como una red de oraciones que se corrigen unas a otras (es un **coherentismo**, semana 95), no como un edificio sobre cimientos (el **fundacionalismo** de Descartes, semana 46).",
                 "q": [

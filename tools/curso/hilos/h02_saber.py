@@ -9,8 +9,8 @@ HILO = {
     "pasos": [
         {
             "h": "Zhuangzi y Sexto: no hay juez que no sea parte",
-            "r": "**Zhuangzi** sueña que es una mariposa y al despertar no sabe si es Zhuangzi que soñó o una mariposa que ahora sueña. En el mismo capítulo está su mejor argumento: si vos y yo discutimos, ¿quién decide? Si llamamos a uno que piensa como vos, ya eligió; si piensa como yo, también; y si no coincide con ninguno, tampoco arbitra nada.\nEn Grecia, **Sexto Empírico** ordena lo mismo en los modos de Agripa: toda prueba pide otra prueba, o da vueltas en círculo, o se apoya en algo que se supone sin más. Ninguno de los dos concluye que nada se puede saber, que ya sería una tesis. Sexto suspende el juicio y vive según las apariencias, tranquilo; Zhuangzi propone no aferrarse a un solo punto de vista. La objeción más vieja es práctica: el que suspende el juicio, ¿por qué se corre cuando viene el carro?",
-            "semanas": [6, 24],
+            "r": "**Zhuangzi** sueña que es una mariposa y al despertar no sabe si es Zhuangzi que soñó o una mariposa que ahora sueña. En el mismo capítulo está su mejor argumento: si vos y yo discutimos, ¿quién decide? Si llamamos a uno que piensa como vos, ya eligió; si piensa como yo, también; y si no coincide con ninguno, tampoco arbitra nada.\nEn Grecia, **Sexto Empírico** recoge el mismo problema en los modos de Agripa, un escéptico anterior: toda prueba pide otra prueba, o da vueltas en círculo, o se apoya en algo que se supone sin más. Ninguno de los dos concluye que nada se puede saber, que ya sería una tesis. Sexto suspende el juicio y vive según las apariencias, tranquilo; Zhuangzi propone no aferrarse a un solo punto de vista. La objeción más vieja es práctica: el que suspende el juicio, ¿por qué se corre cuando viene el carro?",
+            "semanas": [6, 24, 133],
         },
         {
             "h": "Nyaya contra Nagarjuna: dudar también necesita motivos",
@@ -24,7 +24,7 @@ HILO = {
         },
         {
             "h": "Al-Ghazali: una luz en el pecho",
-            "r": "En Bagdad, a fines del siglo XI, uno de los profesores más famosos de su tiempo se quedó sin certezas. **Al-Ghazali** cuenta en *El liberador del error* que primero desconfió de los sentidos: la sombra parece quieta y se mueve, la estrella parece una moneda y es más grande que la Tierra. Los corregía la razón. Pero entonces, ¿qué impide que haya algo por encima de la razón que la corrija a ella, como el despertar corrige al sueño? No se podía refutar con una prueba, porque toda prueba usa la razón que estaba en duda.\nEstuvo así, dice, unos dos meses, y se curó sin ningún argumento: por una luz que Dios le puso en el pecho. Se puede ver ahí una rendición. También una observación exacta: a la confianza básica en la razón no se llega razonando.",
+            "r": "En Bagdad, a fines del siglo XI, uno de los profesores más famosos de su tiempo se quedó sin certezas. **Al-Ghazali** cuenta en *El que libra del error* que primero desconfió de los sentidos: la sombra parece quieta y se mueve, la estrella parece una moneda y es más grande que la Tierra. Los corregía la razón. Pero entonces, ¿qué impide que haya algo por encima de la razón que la corrija a ella, como el despertar corrige al sueño? No se podía refutar con una prueba, porque toda prueba usa la razón que estaba en duda.\nEstuvo así, dice, unos dos meses, y se curó sin ningún argumento: por una luz que Dios le puso en el pecho. Se puede ver ahí una rendición. También una observación exacta: a la confianza básica en la razón no se llega razonando.",
             "semanas": [34, 146],
         },
         {

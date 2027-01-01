@@ -42,6 +42,27 @@ traducciones nuestras.
 - **50:** en Singer confirmé el pedido de perdón a Spinoza, no las palabras exactas. En la semana va sin comillas.
 - **51:** el «calculemus» sería del escrito *De arte characteristica* (Gerhardt VII 200), dato que solo encontré en Wikiquote. En la semana sigue sin el escrito exacto.
 
+### Semanas 79-116
+
+- **79-80:** *Fundamentos* § 70; los números de conferencia III y VII de Russell; «nunca moriría por mis creencias» (sigue como dudosa).
+- **82:** «El mayor descubrimiento de mi generación…» y la paráfrasis de *Mi credo pedagógico*.
+- **83-84:** cuánto pesó la reseña de Frege (discutido); los nombres castellanos de las tres fallas.
+- **85 y 87:** la visita de Ortega de 1916; el escrito de Freud.
+- **88-90:** §§ 241, 244, 246 y 309; «falta de libertad cómoda» de Marcuse; el principio D; el parentesco entre Gadamer y Wittgenstein.
+- **93:** en qué capítulo está la torre de Galileo; «psicología de masas» de Lakatos; *Solaris*.
+- **95-97:** Reid VI § 24; los capítulos de Fricker; el reloj de Russell; Huxley, Block y el chatbot de 2014.
+- **98-100:** los capítulos de Reid y de Parfit; «no entiende una palabra» de Searle; los casos clínicos.
+- **101-103:** Calvino; el boxeador de Hilbert; Leibniz; la *Fuente*.
+- **106-107:** Thomson (2008); Kant en Rawls § 24; el concepto «ética de las virtudes», repetido en la 106 y la 115.
+- **108 y 110:** la carta a Scholem; Anton Schmid; el artículo de Lear (1968); las cifras del CONICET.
+- **111-113:**
+  - que la nordomanía esté en la parte V de *Ariel*;
+  - Astrada, Kusch y Bunge;
+  - Senghor (la letra exacta) y el capítulo de Mbiti.
+- **114-115:** Wang Yangming y la numeración de Nagarjuna; la mudanza de Sandra a Florida (2019).
+- **116:** la última frase de Nagel y los puentes de Moses.
+- **Literatura:** la edición de 1968 de «Todtnauberg» (en libro, 1970, sí se confirma); el título castellano de Markson.
+
 ## Segundo ciclo
 
 ### Semanas 118-123
@@ -99,6 +120,20 @@ traducciones nuestras.
 - **136:** que *Qué es el budismo* tenga un capítulo sobre el zen, sin confirmar.
 - **136:** Suzuki y la guerra sigue contado como discutido.
 - **136 y 142:** la 136 no depende de la 142, pero la 131 sí. Anuncia que He-Yin Zhen llama traidora a Ban Zhao en la semana 142, que todavía no existe; hay que respetarlo al escribirla.
+
+### Semanas 137-142
+
+Con cautela en el texto:
+- **139:** las palabras de Padmasambhava sobre el cuerpo de mujer (van «en resumen»; no cotejadas con una traducción).
+- **140:** Karl Barth sobre la Tierra Pura. Confirmé que trata el paralelo en *Dogmática* I/2, p. 342; no que lo único que separa a las dos sea el nombre de Jesucristo. Va en paráfrasis.
+- **141:** la madre de Kuki como ex geisha («según la mayoría de sus biógrafos»; otra versión dice que era criada de la casa).
+- **142:** la crítica de Yu Yingshi, puesta «en resumen» de memoria.
+
+Sin cautela en el texto, porque me parecen correctas pero no abrí la fuente:
+- **137:** «La mente infantil es la mente verdadera», de Li Zhi, sigue entre comillas. «Matan con el principio», de la *Carta a alguien* de Dai Zhen, va en resumen.
+- **139:** la conversión de Paul Williams y los versos de Shantideva (cotejados solo de memoria con el sánscrito).
+- **140:** las citas de Kukai, los capítulos 2, 3, 6 y 13 del *Tannisho*, y el *Genjokoan*.
+- **141:** *Hagakure*, Norinaga y Akinari, Miura Baien, y las traducciones de Zeami y Kenko.
 
 ### Semanas 144-149
 

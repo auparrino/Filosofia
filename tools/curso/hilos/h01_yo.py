@@ -9,7 +9,7 @@ HILO = {
     "pasos": [
         {
             "h": "Las Upanishads: el que ve y no puede ser visto",
-            "r": "La primera respuesta larga es de la India. En la *Brihadaranyaka Upanishad*, Yajnavalkya busca el *ātman*, el sí mismo, descartando: todo lo que puedas señalar (el cuerpo, la respiración, un pensamiento) es algo **visto**, y vos sos el que ve. El que ve no se deja ver, como el ojo no se ve a sí mismo. Por eso de él solo se puede decir *neti, neti*, «ni esto, ni aquello».\nLa *Chandogya* da un paso más: ese fondo es el mismo en todos y es el fondo de la realidad, *brahman*. Uddalaka se lo dice a su hijo Shvetaketu: *tat tvam asi*, «eso sos vos». La razón es que, si al yo le quitás todo lo que cambia, no queda nada que distinga el tuyo del mío. La pregunta para esta tesis viene sola: si no se lo puede encontrar de ninguna manera, ¿por qué decir que está?",
+            "r": "La primera respuesta larga es de la India. En la *Brihadaranyaka Upanishad*, Yajnavalkya busca el *ātman*, el sí mismo, descartando: todo lo que puedas señalar (el cuerpo, la respiración, un pensamiento) es algo **visto**, y vos sos el que ve. El que ve no se deja ver, como el ojo no se ve a sí mismo. Por eso de él solo se puede decir *neti, neti*, «no es así, no es así».\nLa *Chandogya* da un paso más: ese fondo es el mismo en todos y es el fondo de la realidad, *brahman*. Uddalaka se lo dice a su hijo Shvetaketu: *tat tvam asi*, «eso sos vos». La razón es que, si al yo le quitás todo lo que cambia, no queda nada que distinga el tuyo del mío. Queda una pregunta: si no se lo puede encontrar de ninguna manera, ¿por qué decir que está?",
             "semanas": [5, 119],
         },
         {
@@ -29,13 +29,13 @@ HILO = {
         },
         {
             "h": "Locke, Hume y Reid: memoria, manojo, oficial",
-            "r": "**Locke** separa la persona de la sustancia: aunque me cambien el alma, soy el mismo hasta donde llegue mi conciencia de lo que hice. Si el alma de un príncipe, con sus recuerdos, pasa al cuerpo de un zapatero, la persona es el príncipe, y a él se le piden cuentas. **Reid** le contesta con un general que recuerda haber sido un oficial valiente, pero no el chico al que azotaron en la escuela, aunque el oficial sí lo recordaba. Según Locke, el general es y no es aquel chico.\n**Hume** va más lejos: cuando se mira por dentro encuentra calor, frío, amor, odio, y nunca a un dueño. El yo es un haz de percepciones, dice, casi con las palabras de Nagasena. Pero al final del *Tratado* admite que no sabe explicar qué ata el haz. Es la misma pregunta que le hizo el Nyaya al budismo.",
+            "r": "**Locke** separa la persona de la sustancia: aunque me cambien el alma, soy el mismo hasta donde llegue mi conciencia de lo que hice. Si el alma de un príncipe, con sus recuerdos, pasa al cuerpo de un zapatero, la persona es el príncipe, y a él se le piden cuentas. **Reid** le contesta con un general que recuerda haber sido un oficial valiente, pero no el chico al que azotaron en la escuela, aunque el oficial sí lo recordaba. Según Locke, el general es y no es aquel chico.\n**Hume** va más lejos: cuando se mira por dentro encuentra calor, frío, amor, odio, y nunca a un dueño. El yo es un haz de percepciones, dice, y se parece mucho a lo que Nagasena le explicó al rey. Pero al final del *Tratado* admite que no sabe explicar qué ata el haz. Es la misma pregunta que le hizo el Nyaya al budismo.",
             "semanas": [53, 57, 99],
         },
         {
             "h": "La teología: una persona es una relación",
             "r": "Mientras tanto, la palabra «persona» se había formado en otra parte. Los teólogos del siglo IV tenían que decir que Dios es uno y es tres, sin que fueran tres dioses. Los capadocios propusieron una sola *ousía* (lo que es) y tres *hipóstasis* que se distinguen solo por su **relación**: el Padre es padre del Hijo, y no hay nada más que los diferencie. Ser alguien, ahí, es estar vuelto hacia otro. Boecio fijó después la definición que heredó Occidente, sustancia individual de naturaleza racional, y la relación quedó en segundo plano.\n**Buber** la recupera en el siglo XX desde el judaísmo: no hay un yo suelto, hay el yo del par *Yo-Tú* y el del par *Yo-Ello*, y son distintos. Si tiene razón, Descartes y Hume buscaron en una pieza vacía: miraron adentro, sin nadie enfrente. Le objetan que para encontrarse con otro ya hay que ser alguno.",
-            "semanas": [30, 186, 152],
+            "semanas": [30, 152, 186],
         },
         {
             "h": "Ubuntu: a ser persona se llega",

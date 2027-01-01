@@ -104,8 +104,8 @@ WEEK = {
                 "h": "Wang Yangming: corregir la intención",
                 "r": "A **Wang Yangming** (1472-1529) lo azotaron en público en 1506 por defender a unos funcionarios presos y lo mandaron a un puesto perdido en Guizhou. Allá, enfermo y sin libros, una noche de 1508 entendió que el camino del sabio estaba completo en su propia naturaleza y que buscarlo en las cosas había sido un error. Desde ahí relee el *Gran saber*: **investigar las cosas** (*gewu*) quiere decir **rectificarlas**, y las «cosas» son los asuntos en que está puesta mi intención. Si mi intención está en cuidar a mi madre, cuidarla es la cosa. La moral no se investiga afuera, como el bambú, porque lo que hay que corregir está adentro.",
                 "ex": [
-                    ["¿El principio de la piedad filial está en el cuerpo de los padres? ¿Se acaba cuando se mueren?", "el argumento de Wang en *Instrucciones para la vida práctica* (*Chuanxi lu*) I, en resumen"],
-                    ["Un actor puede hacer a la perfección todos los gestos del buen hijo: eso no es el bien supremo.", "*Chuanxi lu* I, diálogo con Xu Ai, en resumen"],
+                    ["¿El principio de la piedad filial está en el cuerpo de los padres? ¿Se acaba cuando se mueren?", "el argumento de Wang en *Instrucciones para la vida práctica* (*Chuanxi lu*) II, carta a Gu Dongqiao, en resumen"],
+                    ["Un actor puede hacer a la perfección todos los gestos del buen hijo: eso no es el bien supremo.", "*Chuanxi lu* I, diálogo con Zheng Chaoshuo, en resumen"],
                 ],
                 "warn": "Wang no despreciaba los hechos: fue gobernador, organizó milicias y mandó ejércitos, y en 1519 derrotó en pocas semanas la rebelión de un príncipe. Su tesis es sobre el saber moral. Para saber cómo se abriga a un padre anciano hay que averiguar cosas; Wang diría que el que quiere abrigarlo las averigua.",
                 "tip": "Compará con Kant (semana 64): los dos ponen la moral en la voluntad y no en el resultado. La diferencia es fuerte: para Kant la inclinación no tiene valor moral, y para Wang el saber del bien se siente, como el gusto por un color hermoso.",
@@ -164,7 +164,7 @@ WEEK = {
                     ["en las instituciones que limitan al poder", "Huang Zongxi (para la política)", "que las maneje el poder mismo"],
                     ["en los deseos de la gente, bien ordenados", "Dai Zhen", "que nadie sepa quién decide qué es «bien ordenado»"],
                 ]},
-                "warn": "No busques en esta tradición una línea que va del dogma a la libertad. Zhu Xi fue perseguido, Wang Yangming aplastó rebeliones campesinas y de pueblos no chinos, y Dai Zhen vivía de los encargos del emperador. Los conceptos sirven más si los separás de los santos.",
+                "warn": "No busques en esta tradición una línea que va del dogma a la libertad. Zhu Xi fue perseguido, Wang Yangming aplastó rebeliones campesinas y de pueblos no chinos, y Dai Zhen terminó sus días trabajando en la biblioteca del emperador. Los conceptos sirven más si los separás de los santos.",
             },
         ],
     },
@@ -251,7 +251,7 @@ WEEK = {
         leer("Wang Yangming", "Instrucciones para la vida práctica (Chuanxi lu)", "La primera parte, los diálogos con Xu Ai. Son conversaciones cortas y se leen salteadas. En inglés está la versión clásica de Wing-tsit Chan (1963)."),
         leer("Zhu Xi y Lü Zuqian", "Reflexiones sobre las cosas cercanas (Jinsi lu, 1175)", "La antología con que Zhu Xi presentó a Zhou, a Zhang y a los Cheng. Empezá por los capítulos sobre el estudio y sobre cómo leer, y dejá la metafísica del capítulo 1 para el final, como él mismo aconsejaba."),
         leer("Huang Zongxi", "Esperando el alba (Mingyi daifang lu, 1663)", "Los primeros capítulos, «Sobre el príncipe», «Sobre el ministro», «Sobre la ley» y «Las escuelas»: menos de treinta páginas de crítica del poder. Hay traducción inglesa de Wm. Theodore de Bary, *Waiting for the Dawn*."),
-        leer("Dai Zhen", "Explicación de los términos del Mencio (Mengzi ziyi shuzheng, 1777)", "La primera parte, sobre la palabra *li*, en especial los parágrafos 5 y 10: la reciprocidad de los deseos y el principio que mata."),
+        leer("Dai Zhen", "Explicación de los términos del Mencio (Mengzi ziyi shuzheng, 1777)", "La primera parte, sobre la palabra *li*, en especial los parágrafos 2, 5 y 10: la reciprocidad de los deseos y el principio que mata."),
     ],
     "pensadores": [
         pensador("Zhou Dunyi", 1017, 1073, "China (Song)", "China", "El orden del cosmos y el de la moral salen de una misma fuente, el taiji."),

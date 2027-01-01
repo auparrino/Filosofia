@@ -12,7 +12,7 @@ WEEK = {
     "keys": [
         "**Kukai** (774-835): se llega a ser buda **en este mismo cuerpo**; el universo entero es un cuerpo que predica, y el lenguaje humano es parte de esa voz.",
         "**Honen** (1133-1212): en una época degradada alcanza con decir el nombre de Amida; la práctica se abre a cualquiera.",
-        "**Shinran** (1173-1263): «hasta el bueno se salva; con más razón el malvado». La fe es un don de la **fuerza del otro** y no un mérito.",
+        "**Shinran** (1173-1263): si hasta el bueno se salva, con más razón el malvado. La fe es un don de la **fuerza del otro** y no un mérito.",
         "La comparación con **Lutero** es justa en la gracia y falla en el resto: Amida no crea el mundo, no juzga y no pide reparación.",
         "**Dogen** (1200-1253): la práctica **es** la iluminación; sentarse no es un medio para despertar.",
         "«Estudiar el camino del Buda es estudiarse a uno mismo; estudiarse a uno mismo es olvidarse de uno mismo; olvidarse de uno mismo es ser confirmado por todas las cosas.»",
@@ -49,7 +49,7 @@ WEEK = {
             },
             {
                 "h": "El universo como un texto",
-                "r": "Kukai fue también un filósofo del lenguaje. En *Voz, letra, realidad* propone que **el cuerpo del dharma predica** (*hosshin seppo*): el viento, un color, el ruido del agua son palabras de una sola lengua, y la realidad misma es lo que esa lengua dice. Para los filósofos indios que viste en la semana 126, el lenguaje recorta y falsea. Para Kukai, falsea el que lo toma por una etiqueta pegada a una cosa muda. Un *mantra* no significa algo que está en otro lado: hace vibrar en mi boca lo mismo que vibra afuera. También fue el mejor calígrafo de su tiempo, y fundó una escuela gratuita para pobres. La leyenda le atribuye el silabario japonés.",
+                "r": "Kukai fue también un filósofo del lenguaje. En *Voz, letra, realidad* propone que **el cuerpo del dharma predica** (*hosshin seppo*): el viento, un color, el ruido del agua son palabras de una sola lengua, y la realidad misma es lo que esa lengua dice. Para los filósofos indios que viste en la semana 126, el lenguaje recorta y falsea. Para Kukai, falsea el que lo toma por una etiqueta pegada a una cosa muda. Un *mantra* no significa algo que está en otro lado: hace vibrar en mi boca lo mismo que vibra afuera. También fue uno de los grandes calígrafos de su tiempo, y fundó una escuela gratuita para pobres. La leyenda le atribuye el silabario japonés.",
                 "ex": [
                     ["«Los cinco grandes elementos tienen resonancia; los diez mundos tienen lenguaje; los seis objetos de los sentidos son todos letras; el cuerpo del dharma es la realidad.»", "Kukai, *Voz, letra, realidad* (*Shoji jisso gi*), traducción nuestra"],
                 ],

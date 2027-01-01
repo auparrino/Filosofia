@@ -24,8 +24,8 @@ HILO = {
         },
         {
             "h": "Averroes y el Talmud: un texto, muchas lecturas",
-            "r": "Cuando hay un texto revelado, la pregunta es qué hacer si choca con la razón. **Averroes**, juez en Córdoba, responde que la verdad no contradice a la verdad: si la demostración es firme y la letra dice otra cosa, la letra se **interpreta**. Sus lectores latinos fueron acusados de sostener dos verdades opuestas; él defendía una sola, con varios caminos según quién escucha.\nEl **Talmud** tolera más. Cuenta que las escuelas de Hillel y Shamai discutieron años, y que una voz del cielo dijo que estas y aquellas son palabras del Dios vivo, aunque la ley siga a Hillel. En la historia del horno de Akhnai, la voz le da la razón a un rabino contra todos, y los demás la rechazan: la Torá ya no está en el cielo, se decide discutiendo. Dios, dice el relato, se rió. Puede haber una decisión para actuar y más de una lectura legítima.",
-            "semanas": [34, 151],
+            "r": "Cuando hay un texto revelado, la pregunta es qué hacer si choca con la razón. **Averroes**, juez en Córdoba, responde que la verdad no contradice a la verdad: si la demostración es firme y la letra dice otra cosa, la letra se **interpreta**. Sus lectores latinos fueron acusados de sostener dos verdades opuestas; él defendía una sola, con varios caminos según quién escucha.\nEl **Talmud** tolera más. Cuenta que las escuelas de Hillel y Shammai discutieron tres años, y que una voz del cielo dijo que estas y aquellas son palabras del Dios vivo, aunque la ley siga a Hillel. En la historia del horno de Akhnai, la voz le da la razón a un rabino contra todos, y los demás la rechazan: la Torá ya no está en el cielo, se decide discutiendo. Dios, dice el relato, se rió. Puede haber una decisión para actuar y más de una lectura legítima.",
+            "semanas": [34, 151, 232],
         },
         {
             "h": "Lessing, Barth, Hick: ¿una religión verdadera?",

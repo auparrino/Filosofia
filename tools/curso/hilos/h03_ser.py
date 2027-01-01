@@ -45,7 +45,7 @@ HILO = {
         {
             "h": "Heidegger, Carnap y Nishida: qué se hace con la nada",
             "r": "**Heidegger** cree que la pregunta fue respondida demasiado rápido con un ente supremo, que es otro ente. Lo que hay que atender es el hecho de **ser**, y eso se nos muestra en la angustia, cuando todo pierde importancia y queda, desnudo, que hay algo. **Carnap** tomó una de sus frases sobre la nada que «nadea» y la puso de ejemplo de sinsentido: trata a «nada» como nombre de una cosa, cuando solo sirve para negar que haya alguna.\n**Nishida**, en Kioto, conocía a Heidegger y el zen, y usa la palabra de otra manera. Todo lo que es está **en** algo: el rojo en el color, el color en la conciencia. El lugar último, donde están todos los seres, no puede ser un ser más; lo llama **nada absoluta**. Carnap le haría la misma objeción. La respuesta sería que un lugar no es una cosa.",
-            "semanas": [81, 84, 114],
+            "semanas": [81, 84, 114, 142],
         },
         {
             "h": "Kagame, Maffie y Kusch: ¿y si no se dice «ser»?",
@@ -54,7 +54,7 @@ HILO = {
         },
         {
             "h": "La física: el vacío todavía es algo",
-            "r": "A veces se oye que la ciencia ya contestó: del vacío cuántico pueden surgir partículas, así que el universo salió de la nada. El físico Lawrence Krauss lo defendió en un libro de 2012, y el filósofo **David Albert** le contestó en una reseña: ese vacío tiene campos, leyes y estados posibles. Es la cocina oscura del comienzo. Que de cierto estado físico se pase a otro es un descubrimiento enorme, y deja en pie la pregunta de por qué hay campos y leyes.\nDe ahí salen dos caminos. **Meillassoux** se anima a decir que no hay ninguna razón, y que esa es una verdad sobre el mundo: todo, hasta las leyes, podría ser de otro modo; lo único necesario es que haya algo así, sin necesidad. Un teólogo dirá que entonces abandonó el pedido de explicaciones justo donde le molestaba. Meillassoux puede contestar que el teólogo también se detiene, solo que un paso más adelante, en Dios.",
+            "r": "A veces se oye que la ciencia ya contestó: del vacío cuántico pueden surgir partículas, así que el universo salió de la nada. El físico Lawrence Krauss lo defendió en un libro de 2012, y el filósofo **David Albert** le contestó en una reseña: ese vacío tiene campos, leyes y estados posibles. Es la cocina oscura del comienzo. Que de cierto estado físico se pase a otro es un descubrimiento enorme, y deja en pie la pregunta de por qué hay campos y leyes.\nDe ahí salen dos caminos. **Meillassoux** se anima a decir que no hay ninguna razón, y que esa es una verdad sobre el mundo: todo, hasta las leyes, podría ser de otro modo. Lo único que no podría cambiar es eso mismo: que nada sea necesario. Un teólogo dirá que entonces abandonó el pedido de explicaciones justo donde le molestaba. Meillassoux puede contestar que el teólogo también se detiene, solo que un paso más adelante, en Dios.",
             "semanas": [217, 220],
         },
     ],
