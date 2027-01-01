@@ -290,7 +290,7 @@ WEEK = {
         leer("Zhuangzi", "Los capítulos interiores (siglo IV a. C.)", "Los siete primeros. Si Séneca te dejó un poco tieso, este es el remedio."),
         leer("Eva Feder Kittay", "El trabajo del amor (1999, en inglés: Love's Labor)", "La introducción y los capítulos sobre su hija Sesha: una filósofa que arma una posición con su propia vida adentro, sin pedir permiso ni lástima."),
         leer("Simone Weil", "A la espera de Dios (1950)", "El ensayo sobre los estudios escolares y el que trata del amor al prójimo: la atención como el corazón de todo. Se lee igual si uno no cree (semana 212)."),
-        leer("Tu cuaderno", "Las páginas de este recorrido", "Si anotaste algo en 233 semanas, releelo entero de una sentada. Subrayá la pregunta que aparece más de tres veces, aunque esté dicha de maneras distintas."),
+        leer("Tu cuaderno", "Las páginas de este recorrido", "Si anotaste algo en todo el camino, releelo entero de una sentada. Subrayá la pregunta que aparece más de tres veces, aunque esté dicha de maneras distintas."),
     ],
     "pensadores": [
         pensador("Séneca", -4, 65, "Córdoba y Roma", "Grecia y Roma", "Cada noche, defender la propia causa ante uno mismo, y dormir mejor (el nacimiento es aproximado)."),

@@ -64,8 +64,13 @@
       .replace(/\*\*((?:[^*]|\*[^*]+\*)+?)\*\*/g, "<strong>$1</strong>")
       .replace(/\*([^*\n]+?)\*/g, "<em>$1</em>");
   }
+  /* Three or more « / » after a punctuation mark or so: a poem, in lines; « // » parts the stanzas. */
+  function verso(p) {
+    return p.split(" // ").map(function (e) { return '<p class="verso">' + md(e).split(" / ").join("<br>") + "</p>"; }).join("");
+  }
   function parrafos(s, cls) {
     return String(s || "").split(/\n+/).filter(function (p) { return p.trim(); }).map(function (p) {
+      if ((p.match(/[,;:.!?»\wáéíóúñ] \/ [\wáéíóúñÁÉÍÓÚÑ¡¿«]/g) || []).length >= 3 && p.indexOf("** / ") < 0 && !/a priori/.test(p)) return verso(p);
       return "<p" + (cls ? ' class="' + cls + '"' : "") + ">" + md(p) + "</p>";
     }).join("");
   }

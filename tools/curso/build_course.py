@@ -25,6 +25,7 @@ Run: python3 tools/curso/build_course.py
 """
 import json
 import os
+import re
 import sys
 import unicodedata
 
@@ -85,6 +86,33 @@ def pick(x, ed, where, missing):
     return x
 
 
+FIN = re.compile(r"(?<=[a-záéíóúñü)»\]…][.?!])(?=[» ])»? (?=[A-ZÁÉÍÓÚÑ«¿¡—*\[]|\d+\.\d+ )")
+
+
+def aire(s, tope=120, cada=85):
+    """A paragraph over `tope` words, parted between sentences about every
+    `cada` words: on a phone, 250 words in a row are a wall.  Verse stays."""
+    def partir(p, hondo):
+        out, last = [], 0
+        for m in FIN.finditer(p):
+            here = p[last:m.end()]
+            d = p[:m.end()].count("«") - p[:m.end()].count("»")
+            # never inside a parenthesis or italics; inside a quotation, only if it is all one long quotation
+            entero = d <= hondo and here.count("(") == here.count(")") and here.count("*") % 2 == 0
+            if len(here.split()) >= cada * 0.7 and len(p[m.end():].split()) >= 30 and entero:
+                out.append(here.rstrip())
+                last = m.end()
+        return out + [p[last:]]
+    out = []
+    for p in s.split("\n"):
+        if len(p.split()) <= tope or p.count(" / ") >= 3:
+            out.append(p)
+            continue
+        for q in partir(p, 0):
+            out += partir(q, 1) if len(q.split()) > 150 else [q]
+    return "\n".join(out)
+
+
 def seminario_json(sm):
     """The seminar to read: the source, the sections with their glosses,
     the map of the argument and the model text («una lectura posible»)."""
@@ -93,9 +121,9 @@ def seminario_json(sm):
     return {
         "autor": sm["autor"], "obra": sm["obra"], "pasaje": sm["pasaje"],
         "derechos": sm["derechos"], "traduccion": sm.get("traduccion", "propia"), "contexto": sm["contexto"],
-        "tramos": [{"texto": t["texto"], "glosas": t.get("glosas") or []} for t in sm["tramos"]],
+        "tramos": [{"texto": aire(t["texto"]), "glosas": t.get("glosas") or []} for t in sm["tramos"]],
         "mapa": sm["mapa"],
-        "modelo": (sm.get("escribir") or {}).get("modelo", ""),
+        "modelo": aire((sm.get("escribir") or {}).get("modelo", "")),
     }
 
 
