@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "El alfabeto, en una tarde",
-                "r": "Son veinticuatro letras, y más de la mitad ya las reconocés. Mirá la tabla de arriba abajo leyendo la última columna en voz alta. Cuatro aclaraciones alcanzan. La **γ** suena siempre como en *gato*, y delante de otra γ, de κ, χ o ξ suena *n*: ἄγγελος, *ángelos*, mensajero. La **σ** se escribe **ς** al final de palabra. Sobre una vocal inicial hay siempre una comita: si abre para la derecha (ὕλη), se aspira como la *h* inglesa; si no (ἀρχή), no suena. Y hay una iota que a veces se escribe chiquita debajo de la vocal (ζῷον). Los acentos marcan la sílaba fuerte, igual que en castellano. Nadie sabe exactamente cómo hablaba Platón; la pronunciación de las escuelas es una reconstrucción, y sirve para entenderse.",
+                "r": "Son veinticuatro letras, y más de la mitad ya las reconocés. Mirá la tabla de arriba abajo leyendo la última columna en voz alta. Cuatro aclaraciones alcanzan. La **γ** suena siempre como en *gato*, y delante de otra γ, de κ, χ o ξ suena *n*: ἄγγελος, *ángelos*, mensajero. La **σ** se escribe **ς** al final de palabra. Sobre una vocal inicial hay siempre una comita: si abre para la derecha (ὕλη), se aspira como la *h* inglesa; si no (ἀρχή), no suena. La ρ inicial lleva siempre la primera (ῥυθμός). Y hay una iota que a veces se escribe chiquita debajo de la vocal (ζῷον). Los acentos te dicen cuál es la sílaba fuerte; para un griego antiguo marcaban un cambio de tono, pero nosotros los leemos como en castellano. Nadie sabe exactamente cómo hablaba Platón; la pronunciación de las escuelas es una reconstrucción, y sirve para entenderse.",
                 "table": {"head": ["Letra", "Nombre", "Suena", "Una palabra para practicar"], "rows": [
                     ["Α α", "alfa", "a", "ἀρχή, *archḗ*: principio"],
                     ["Β β", "beta", "b", "βίος, *bíos*: vida, modo de vivir"],
@@ -65,7 +65,7 @@ WEEK = {
                 "table": {"head": ["Griego", "Suena", "Qué es", "Literalmente"], "rows": [
                     ["πάντες", "*pántes*", "nominativo plural", "todos"],
                     ["ἄνθρωποι", "*ánthrōpoi*", "nominativo plural", "(los) seres humanos"],
-                    ["τοῦ", "*toû*", "artículo en genitivo", "de el"],
+                    ["τοῦ", "*toû*", "artículo neutro en genitivo", "de lo, del"],
                     ["εἰδέναι", "*eidénai*", "infinitivo", "saber, haber visto"],
                     ["ὀρέγονται", "*orégontai*", "verbo, tercera persona plural", "se estiran hacia, desean"],
                     ["φύσει", "*phýsei*", "dativo singular de φύσις", "por naturaleza"],
@@ -80,7 +80,7 @@ WEEK = {
                 "h": "El artículo que fabricó a las Ideas",
                 "r": "El latín no tenía artículo; el griego, sí, y con él hacía algo que los filósofos aprovecharon hasta el fondo. Poniéndole **τό**, *tó*, el neutro, a un adjetivo, sale un tema. καλός es *bello*; τὸ καλόν, *tò kalón*, es **lo bello**: aquello que tienen en común un caballo, una ley y una chica. También funciona con un infinitivo: τὸ εἰδέναι, *tò eidénai*, **el saber**. Y hasta con una pregunta entera. Cuando Aristóteles quiere nombrar la esencia escribe τὸ τί ἦν εἶναι, *tò tí ên eînai*, algo como «el qué era ser»: lo que era, para esta cosa, ser lo que es. Sócrates preguntaba en la calle qué es lo justo, y la gente contestaba con ejemplos. Le contestaban bien. Él quería que miraran lo que nombraba el artículo.",
                 "ex": [
-                    ["Hay una ciencia que estudia «lo que es en tanto que es»: τὸ ὂν ᾗ ὄν, *tò òn hêi ón*. Son dos letras de participio con un artículo adelante, y de ahí salió la ontología.", "Aristóteles, *Metafísica* IV 1, 1003a21 (en el texto, seguido de otra palabra, el último acento cambia de dirección)"],
+                    ["Hay una ciencia que estudia «lo que es en tanto que es»: τὸ ὂν ᾗ ὄν, *tò òn hêi ón*. ὄν es un participio de dos letras, «lo que está siendo»; de su genitivo, ὄντος, *óntos*, salió muchos siglos después la palabra *ontología*.", "Aristóteles, *Metafísica* IV 1, 1003a21 (en el texto, seguido de otra palabra, el último acento cambia de dirección)"],
                     ["Séneca se queja de que hay una sola sílaba griega que no puede pasar al latín. Era τὸ ὄν. Como no había artículo ni ese participio, tuvo que poner *quod est*, «lo que es», un verbo donde había un nombre.", "Séneca, *Cartas a Lucilio* 58, 7"],
                 ],
                 "warn": "¿Entonces las Ideas de Platón son un efecto de la gramática? El artículo ayuda a hacerse la pregunta. Que lo bello exista por su cuenta, separado de las cosas bellas, hace falta argumentarlo, y Aristóteles, que hablaba la misma lengua, lo negó.",
@@ -122,7 +122,7 @@ WEEK = {
                     ["ἐπιστήμη", "*epistḗmē*", "ciencia, conocimiento", "que no supone laboratorio ni experimentos"],
                     ["δόξα", "*dóxa*", "opinión", "que también es fama, y en la Biblia griega, gloria"],
                     ["τέχνη", "*téchnē*", "arte, técnica", "que un zapatero y un médico la tienen igual"],
-                    ["πρᾶξις", "*prâxis*", "acción", "que es lo contrario de producir"],
+                    ["πρᾶξις", "*prâxis*", "acción", "que Aristóteles la separa de producir: vale por hacerse"],
                     ["ποίησις", "*poíēsis*", "producción, poesía", "que el poeta era un fabricante"],
                     ["θεωρία", "*theōría*", "teoría, contemplación", "mirar un espectáculo: la misma raíz que *teatro*"],
                     ["φρόνησις", "*phrónēsis*", "prudencia", "que no tiene nada de cauteloso"],
@@ -156,24 +156,24 @@ WEEK = {
                 "table": {"head": ["Latín", "De dónde sale", "Qué traduce o nombra", "Qué nos dejó"], "rows": [
                     ["*qualitas*", "*qualis*, de qué clase", "ποιότης", "cualidad, calidad"],
                     ["*essentia*", "*esse*, ser", "οὐσία", "esencia"],
-                    ["*substantia*", "*sub* y *stare*, estar debajo", "οὐσία, otra vez", "sustancia"],
+                    ["*substantia*", "*sub* y *stare*, estar debajo", "está calcada de ὑπόστασις, *hypóstasis*; terminó traduciendo οὐσία", "sustancia"],
                     ["*ens*", "participio fabricado para *esse*", "ὄν", "ente"],
                     ["*res*", "asunto, cosa, lo que está en juego", "varias palabras", "real, república (*res publica*)"],
                     ["*ratio*", "cuenta, cálculo", "λόγος, una parte", "razón, ración"],
                     ["*conscientia*", "*cum* y *scire*, saber junto con", "un saber compartido, o con uno mismo", "conciencia, la moral y la otra"],
                 ]},
-                "warn": "Una sola palabra griega, οὐσία, terminó en dos latinas, *essentia* y *substantia*. En el siglo IV eso casi rompe a la Iglesia: los griegos decían una *ousía* y tres *hypostáseis*, y los latinos oían «una esencia y tres sustancias» (semana 186).",
+                "warn": "Una sola palabra griega, οὐσία, terminó en dos latinas, *essentia* y *substantia*. En el siglo IV eso casi rompe a la Iglesia: los griegos decían una *ousía* y tres *hypostáseis*, que pieza por pieza es «sustancias», y los latinos oían que había tres dioses (semana 186).",
             },
             {
                 "h": "Dos frases latinas, desarmadas",
-                "r": "***Cogito, ergo sum.*** El latín no necesita el pronombre: la *-o* de *cogito* ya dice «yo». En tres palabras no aparece ningún *ego*, y los críticos de Descartes vieron ahí la trampa: lo que se ve es que hay pensar; el «yo» lo puso la terminación. Lichtenberg decía que habría que decir *se piensa*, como se dice *relampaguea*. Dato que casi nadie recuerda: en las *Meditaciones* la frase no está. Ahí escribe *ego sum, ego existo*, yo soy, yo existo, y es verdad cada vez que lo digo. La fórmula es del *Discurso*, en francés (1637), y de los *Principios*, en latín (1644). ***Amor Dei intellectualis*** es de Spinoza (*Ética* V, 32 y 36). *Dei* es genitivo: «de Dios». ¿Amor que Dios tiene o que se le tiene? La gramática permite las dos cosas, y Spinoza construye sobre esa ambigüedad: el amor con que la mente ama a Dios es parte del amor con que Dios se ama a sí mismo.",
+                "r": "***Cogito, ergo sum.*** El latín no necesita el pronombre: la *-o* de *cogito* ya dice «yo». Algunos críticos de Descartes vieron ahí la trampa: lo que se comprueba es que hay pensar, y el «yo» lo puso la terminación. Lichtenberg decía que habría que decir *se piensa*, como se dice *relampaguea*. Dato que casi nadie recuerda: en las *Meditaciones* la frase no está. Ahí escribe *ego sum, ego existo*, yo soy, yo existo, y es verdad cada vez que lo digo. La fórmula es del *Discurso*, en francés (1637), y de los *Principios*, en latín (1644), donde además agrega el pronombre, que la gramática no le pedía: *ego cogito, ergo sum* (I, 7). ***Amor Dei intellectualis*** es de Spinoza (*Ética* V, 32 y 36). *Dei* es genitivo: «de Dios». ¿Amor que Dios tiene o que se le tiene? La gramática permite las dos cosas, y Spinoza construye sobre esa ambigüedad: el amor con que la mente ama a Dios es parte del amor con que Dios se ama a sí mismo.",
                 "table": {"head": ["Palabra", "Forma", "Quiere decir"], "rows": [
                     ["*cogito*", "primera persona del presente de *cogitare*", "pienso"],
                     ["*ergo*", "conector", "luego, por lo tanto"],
                     ["*sum*", "primera persona del presente de *esse*", "soy, existo, estoy"],
                     ["*amor*", "nominativo", "el amor"],
                     ["*Dei*", "genitivo de *Deus*", "de Dios (el que da o el que recibe)"],
-                    ["*intellectualis*", "nominativo: concuerda con *amor*", "intelectual: es el amor el que entiende, no Dios"],
+                    ["*intellectualis*", "nominativo: concuerda con *amor*", "intelectual: se dice del amor, no de Dios"],
                 ]},
                 "ex": [
                     ["En castellano pasa igual con «el miedo de los perros»: ¿el que tienen o el que dan?", "el genitivo subjetivo y el objetivo"],
@@ -185,18 +185,18 @@ WEEK = {
                 "r": "El mismo ejercicio vale para las otras tradiciones del curso, con escrituras y gramáticas distintas. En árabe casi todo sale de **raíces de tres consonantes** que se visten con vocales: *w-j-d* es encontrar, y de ahí viene la palabra para existencia, así que existir es *ser hallado*. En sánscrito las raíces son verbales: *dhṛ* es sostener, y *dharma*, lo que sostiene. En chino clásico no hay casos, ni conjugación, ni una línea clara entre verbo y nombre: 道, *dào*, es camino y también decir, y el primer verso del *Daodejing* juega con eso. Las traducciones corrientes (*alma*, *deber*, *benevolencia*) ponen a estas palabras a vivir en una casa ajena.",
                 "table": {"head": ["Palabra", "Lengua", "La imagen de adentro", "Semana"], "rows": [
                     ["وجود, *wujūd*, existencia", "árabe", "ser encontrado", "33"],
-                    ["نفس, *nafs*, alma, uno mismo", "árabe", "aliento; también sirve para decir «sí mismo»", "146"],
+                    ["نفس, *nafs*, alma, uno mismo", "árabe", "la misma raíz que *nafas*, aliento; también sirve para decir «sí mismo»", "33"],
                     ["عقل, *ʿaql*, intelecto", "árabe", "la misma raíz que la soga con que se ata al camello", "33"],
                     ["धर्म, *dharma*, deber, ley, enseñanza", "sánscrito", "lo que sostiene", "120"],
                     ["आत्मन्, *ātman*, sí mismo", "sánscrito", "es también el pronombre reflexivo", "119"],
                     ["प्रमाण, *pramāṇa*, medio de conocimiento", "sánscrito", "medir", "121"],
                     ["道, *dào*, camino", "chino", "andar; también, decir", "133"],
                     ["仁, *rén*, humanidad", "chino", "una persona y el número dos", "131"],
-                    ["理, *lǐ*, principio, patrón", "chino", "las vetas del jade", "137"],
+                    ["理, *lǐ*, principio, patrón", "chino", "tallar el jade; después, las vetas que hay que seguir para tallarlo", "137"],
                     ["心, *xīn*, corazón-mente", "chino", "el dibujo de un corazón: piensa y siente", "131"],
                 ]},
-                "warn": "Leer un carácter chino como una adivinanza («persona más dos, entonces amor al prójimo») es tentador y arriesgado: la mayoría de los caracteres combina una parte que da idea del sentido con otra que da el sonido, y sus usuarios no los descomponen al leer.",
-                "tip": "Cinco de las diez nombran algo que no es ni cuerpo ni alma a la manera de Descartes. Es una buena medida de lo local que es nuestro mapa.",
+                "warn": "Leer un carácter chino como una adivinanza («persona más dos, entonces amor al prójimo») es tentador y arriesgado: la mayoría de los caracteres combina una parte que da idea del sentido con otra que da el sonido (en 理, la izquierda es el jade y la derecha, 里, *lǐ*, está por cómo suena), y sus usuarios no los descomponen al leer.",
+                "tip": "*Nafs*, *ātman* y *xīn* nombran a la persona sin repartirla en cuerpo y alma a la manera de Descartes. Es una buena medida de lo local que es nuestro mapa.",
             },
             {
                 "h": "¿Piensa distinto quien habla otra lengua?",
@@ -213,7 +213,7 @@ WEEK = {
             },
             {
                 "h": "Etimologías: cuándo ayudan y cuándo engañan",
-                "r": "**Heidegger** (semana 84) hizo de la etimología un método. ἀλήθεια, *alḗtheia*, verdad, tiene una *a-* que niega y una raíz, la de λήθη, *lḗthē*, olvido, y λανθάνω, *lanthánō*, pasar inadvertido. La verdad sería entonces **desocultamiento**: antes de ser la frase correcta, es que algo se muestre. Como idea es magnífica. Como historia de la palabra, los filólogos pusieron reparos: Paul **Friedländer** señaló que en Homero ya quería decir hablar con verdad, sin disimulo, y Heidegger reconoció en 1964 que no se podía probar que los griegos la hubieran pensado como él. Platón se había reído antes de este juego. En el *Crátilo*, Sócrates propone que *alḗtheia* viene de θεία ἄλη, *theía álē*, «andar divino». La regla sale sola: una etimología sirve para **proponer** una idea, y después hay que defenderla con razones, como a cualquiera.",
+                "r": "**Heidegger** (semana 84) hizo de la etimología un método. ἀλήθεια, *alḗtheia*, verdad, tiene una *a-* que niega y una raíz, la de λήθη, *lḗthē*, olvido, y λανθάνω, *lanthánō*, pasar inadvertido. La verdad sería entonces **desocultamiento**: antes de ser la frase correcta, es que algo se muestre. Como idea es magnífica. Como historia de la palabra, los filólogos pusieron reparos: Paul **Friedländer** señaló que en Homero ya quería decir hablar con verdad, sin disimulo, y Heidegger terminó reconociendo, en una conferencia de 1964, que su historia no se sostenía: no hubo un tiempo en que los griegos entendieran por verdad el desocultamiento y otro en que pasaran a la corrección. Platón se había reído antes de este juego. En el *Crátilo*, Sócrates propone que *alḗtheia* viene de θεία ἄλη, *theía álē*, «andar divino». La regla sale sola: una etimología sirve para **proponer** una idea, y después hay que defenderla con razones, como a cualquiera.",
                 "table": {"head": ["Lo que se dice", "Qué hay de cierto"], "rows": [
                     ["«sincero» viene de *sine cera*, sin cera", "falso: es una leyenda de escultores"],
                     ["«persona» viene de *per-sonare*, sonar a través de la máscara", "lo repetía Boecio; la cantidad de la vocal no coincide y hoy se duda"],
@@ -221,13 +221,13 @@ WEEK = {
                     ["«trabajo» viene de *tripalium*, un instrumento de tres palos", "es la hipótesis más aceptada. No prueba que trabajar sea una tortura"],
                 ]},
                 "ex": [
-                    ["«La tal *alḗtheia* […] parece llamar así al movimiento divino del ser, porque es un andar divino.»", "Platón, *Crátilo* 421b, abreviado; Sócrates lo dice medio en broma, medio en serio"],
+                    ["«El movimiento divino de lo que es parece haber recibido ese nombre, *alḗtheia*, como si fuera un andar divino.»", "Platón, *Crátilo* 421b, en traducción nuestra; Sócrates lo dice medio en broma, medio en serio"],
                 ],
                 "warn": "**Falacia etimológica**: creer que el sentido verdadero de una palabra es el más antiguo. *Salario* tiene que ver con la sal, y el sindicato no está pidiendo sal.",
             },
             {
                 "h": "Cuatro traducciones y una caja de herramientas",
-                "r": "Volvé a la primera oración de la *Metafísica* con cuatro versiones a la vista. Ninguna está mal. **Moerbeke**, en el siglo XIII, traduce palabra por palabra para que Tomás pueda trabajar. **Azcárate**, en 1875, prefiere que suene bien y convierte el verbo en un sustantivo: ya no deseamos, *tenemos* un deseo. Calvo Martínez, hoy la más usada, conserva el verbo y cambia el final de lugar. La nuestra exagera para mostrar lo que las otras alisan: que ὀρέγω, *orégō*, es estirar la mano, y que εἰδέναι es pariente de *ver*. Para hacer esto en casa no necesitás saber griego. Necesitás una edición **bilingüe**, un diccionario y paciencia: buscás la palabra que te importa, mirás qué otras cosas significa y volvés a leer el párrafo.",
+                "r": "Volvé a la primera oración de la *Metafísica* con cuatro versiones a la vista. Ninguna está mal. **Moerbeke**, en el siglo XIII, traduce palabra por palabra, y Tomás trabaja sobre versiones así. **Azcárate**, en 1875, prefiere que suene bien y convierte el verbo en un sustantivo: ya no deseamos, *tenemos* un deseo. Calvo Martínez, una de las más usadas hoy, conserva el verbo y adelanta el *por naturaleza*, que en griego cerraba. La nuestra exagera para mostrar lo que las otras alisan: que ὀρέγω, *orégō*, es estirar la mano, y que εἰδέναι es pariente de *ver*. Para hacer esto en casa no necesitás saber griego. Necesitás una edición **bilingüe**, un diccionario y paciencia: buscás la palabra que te importa, mirás qué otras cosas significa y volvés a leer el párrafo.",
                 "table": {"head": ["Versión", "*Metafísica* I 1, 980a21", "Qué decidió"], "rows": [
                     ["Guillermo de Moerbeke (s. XIII)", "*Omnes homines natura scire desiderant*", "calcar"],
                     ["Patricio de Azcárate (1875)", "Todos los hombres tienen naturalmente el deseo de saber", "que fluya"],
@@ -251,7 +251,7 @@ WEEK = {
         "Aristóteles (384-322 a. C.) abre con estas líneas la obra que sus editores llamaron *Metafísica*. Dan por supuesto a un oyente, no a un lector: son apuntes de clase. Cicerón (106-43 a. C.) escribe los *Académicos* en 45 a. C., en su casa de campo, apartado de la política y de luto por su hija Tulia; hace hablar a Varrón, el hombre más erudito de Roma, y a Ático, su amigo y editor. La traducción es nuestra, del griego de Ross y del latín. En los tres primeros tramos leé primero la línea griega en voz alta, aunque no entiendas nada. Después seguí.",
         [
             tramo_l("πάντες ἄνθρωποι τοῦ εἰδέναι ὀρέγονται φύσει. σημεῖον δ’ ἡ τῶν αἰσθήσεων ἀγάπησις. Suena: *pántes ánthrōpoi toû eidénai orégontai phýsei. Sēmeîon d’ hē tôn aisthḗseōn agápēsis.* Pegado a la letra: todos (los) seres humanos del saber se estiran por naturaleza; señal, y, el de las sensaciones cariño. En castellano: **Todos los seres humanos desean por naturaleza saber. Una señal de eso es el cariño que les tenemos a los sentidos.** En la segunda oración no hay verbo: el griego deja que *es* se sobreentienda. Y mirá cómo está armada. Entre el artículo ἡ, *hē*, y su sustantivo ἀγάπησις, *agápēsis*, metió en genitivo «de las sensaciones», como quien pone algo entre paréntesis. Un griego veía de un golpe qué iba con qué.",
-                    [["σημεῖον, *sēmeîon*", "señal, síntoma: Aristóteles, hijo de médico, no dice que sea una prueba; de ahí viene *semántica*"], ["αἰσθήσεων, *aisthḗseōn*", "genitivo plural de αἴσθησις, sensación, percepción; de ahí, *estética*"], ["ἀγάπησις, *agápēsis*", "cariño, apego; es pariente de la palabra que los cristianos usaron para el amor"], ["δ’, *d’*", "es δέ, *dé*: «y», «por su parte»; el griego une casi todas las oraciones con palabritas así"]]),
+                    [["σημεῖον, *sēmeîon*", "señal, síntoma: Aristóteles, hijo de médico, no dice que sea una prueba; de ahí viene *semiótica*, y de la misma familia, *semántica*"], ["αἰσθήσεων, *aisthḗseōn*", "genitivo plural de αἴσθησις, sensación, percepción; de ahí, *estética*"], ["ἀγάπησις, *agápēsis*", "cariño, apego; es pariente de la palabra que los cristianos usaron para el amor"], ["δ’, *d’*", "es δέ, *dé*: «y», «por su parte»; el griego une casi todas las oraciones con palabritas así"]]),
             tramo_l("καὶ γὰρ χωρὶς τῆς χρείας ἀγαπῶνται δι’ αὑτάς, καὶ μάλιστα τῶν ἄλλων ἡ διὰ τῶν ὀμμάτων. Suena: *kaì gàr chōrìs tês chreías agapôntai di’ hautás, kaì málista tôn állōn hē dià tôn ommátōn.* En castellano: **Porque, aun sin que nos sirvan, los queremos por ellos mismos, y más que a los otros al que nos llega por los ojos.** Las dos primeras palabras, καὶ γάρ, son el motor del párrafo: «porque además». Ahí empieza el argumento. «Sin que nos sirvan» es χωρὶς τῆς χρείας, aparte de la utilidad; «por ellos mismos» es δι’ αὑτάς, y la comita abierta sobre la υ es lo que distingue *a sí mismas* de *a ellas*. Una marca de un milímetro sostiene la idea de que hay cosas que valen por lo que son, que el resto del capítulo va a aplicar a la filosofía.",
                     [["γάρ, *gár*", "«porque»: nunca va primera; se pone detrás de otra palabra"], ["χρείας, *chreías*", "genitivo de χρεία, uso, necesidad"], ["μάλιστα, *málista*", "sobre todo, más que nada"], ["ὀμμάτων, *ommátōn*", "genitivo plural de ὄμμα, ojo"]]),
             tramo_l("οὐ γὰρ μόνον ἵνα πράττωμεν ἀλλὰ καὶ μηθὲν μέλλοντες πράττειν τὸ ὁρᾶν αἱρούμεθα ἀντὶ πάντων ὡς εἰπεῖν τῶν ἄλλων. αἴτιον δ’ ὅτι μάλιστα ποιεῖ γνωρίζειν ἡμᾶς αὕτη τῶν αἰσθήσεων καὶ πολλὰς δηλοῖ διαφοράς. Suena: *ou gàr mónon hína práttōmen allà kaì mēthèn méllontes práttein tò horân hairoúmetha antì pántōn hōs eipeîn tôn állōn. Aítion d’ hóti málista poieî gnōrízein hēmâs haútē tôn aisthḗseōn kaì pollàs dēloî diaphorás.* En castellano: **Porque no solo para actuar, sino también cuando no vamos a hacer nada, preferimos el ver, por así decirlo, a todo lo demás. La causa es que, de los sentidos, este es el que más nos hace conocer, y pone a la vista muchas diferencias.** «El ver» es τὸ ὁρᾶν: el artículo con un infinitivo, como τὸ εἰδέναι. Y la última palabra es la que se lleva la explicación: διαφοράς, diferencias. Para Aristóteles conocer es distinguir.",
@@ -275,7 +275,7 @@ WEEK = {
         "Hice la prueba de leer la línea griega en voz alta delante de mi hija, que tiene ocho años, y me preguntó qué decía. Le contesté que todos queremos saber. «¿Saber qué?», dijo. No tengo una respuesta mejor que la suya. El griego, me fijé después, tampoco la tiene: τοῦ εἰδέναι es «del saber», así, sin objeto, como cuando uno dice que tiene ganas de caminar. Las traducciones no mienten cuando ponen *desean saber*, pero no dejan ver dos cosas. Una es el gesto, esa mano estirada que hay en ὀρέγονται. La otra es que el verbo de *saber* es un pasado de *ver*: sabe el que vio y todavía lo tiene. Me gusta más así, aunque sé que una etimología no demuestra nada. También me gusta la disculpa de Cicerón. Cree que la palabra que está inventando es una rareza que le van a perdonar los amigos, y dos mil años después hay un departamento de control de *calidad* en cada fábrica. Nadie sabe cuáles de las palabras torpes que está fabricando hoy, para decir algo que no le sale, van a terminar siendo las de todos.",
     ),
     "dilemas": [
-        dilema("Traducís la *Política* para una colección que van a leer chicos de secundaria. En el griego, Aristóteles escribe ἄνθρωπος cuando dice que el ser humano es un animal político, y dos capítulos más adelante sostiene que hay esclavos por naturaleza y que la mujer tiene que obedecer. La editora te pide que pongas siempre «el ser humano» y «las personas», para que nadie se sienta afuera.",
+        dilema("Traducís la *Política* para una colección que van a leer chicos de secundaria. En el griego, Aristóteles escribe ἄνθρωπος cuando dice que el ser humano es un animal político, y tres capítulos más adelante (I 5) sostiene que hay esclavos por naturaleza y que el varón manda y la mujer es mandada. La editora te pide que pongas siempre «el ser humano» y «las personas», para que nadie se sienta afuera.",
                "¿Qué hacés?",
                [
                    opcion("«Ser humano» donde el griego dice ἄνθρωπος, y «varón» donde dice ἀνήρ.",
@@ -283,7 +283,7 @@ WEEK = {
                           "El griego distingue y el castellano puede distinguir. «Hombre» para las dos cosas es un error viejo, no una tradición a respetar.",
                           "Traducido así, Aristóteles queda más igualitario de lo que era en la primera página, y el lector se sorprende en la tercera."),
                    opcion("«Hombre» en todos lados, con una nota.",
-                          "los que temen maquillar a los muertos (semana 230)",
+                          "los que temen maquillar a los muertos (lo discute la semana 230)",
                           "Él pensaba en varones libres aunque la palabra dijera otra cosa. Dejar la incomodidad a la vista es parte de leerlo.",
                           "Le atribuís al idioma lo que está en la doctrina. La palabra era más justa que el autor, y conviene que eso se note."),
                    opcion("Hacer lo que pide la editora y explicarlo en el prólogo.",
@@ -319,7 +319,7 @@ WEEK = {
         ["ser veritativo", "el uso del verbo ser para decir que algo es así, que es verdad", "ἔστι ταῦτα, «así es».", "No es el existencial («hay») ni el copulativo («es tal cosa»)."],
         ["to ti en einai", "la fórmula de Aristóteles para la esencia, literalmente «el qué era ser»", "τὸ τί ἦν εἶναι: lo que era, para algo, ser lo que es.", "El *era* no habla del pasado: es lo que una cosa ya era cuando preguntamos."],
         ["calco", "la palabra que se fabrica copiando pieza por pieza la formación de una palabra de otra lengua", "*Qualitas*, hecha sobre ποιότης; *rascacielos*.", "No es un préstamo, que toma la palabra misma, como *filosofía*."],
-        ["neologismo", "una palabra nueva, o una vieja con sentido nuevo, hecha para decir algo que faltaba", "*Moralis*, en Cicerón; *desaparecido* (semana 228).", "No todo neologismo es jerga: la prueba es si deja decir algo que antes no se podía."],
+        ["neologismo", "una palabra nueva, o una vieja con sentido nuevo, hecha para decir algo que faltaba", "*Moralis*, en Cicerón; *desaparecido*, en la Argentina.", "No todo neologismo es jerga: la prueba es si deja decir algo que antes no se podía."],
         ["raíz triconsonántica", "en árabe y en hebreo, el grupo de tres consonantes del que sale una familia de palabras", "*w-j-d*, encontrar: *wujūd*, existencia.", "Que compartan raíz no prueba que un hablante piense en una cuando dice la otra."],
         ["relativismo lingüístico", "la idea de que la lengua que uno habla influye en cómo piensa", "Benveniste y el ewé; la versión fuerte y la débil.", "No es el relativismo de la verdad: una cosa es qué se nos ocurre y otra, si es cierto."],
         ["falacia etimológica", "creer que el verdadero sentido de una palabra es el de su origen", "*Salario* y la sal.", "No toda etimología es una falacia: lo es usarla como prueba."],
@@ -333,7 +333,7 @@ WEEK = {
         obra("Jorge Luis Borges", "«Al iniciar el estudio de la gramática anglosajona» (El hacedor)", 1960, "poema",
              "Casi ciego, a los sesenta años, empieza un idioma que nadie habla y siente que vuelve a algo. Para el que cree que ya es tarde.", arg=True),
         obra("Virginia Woolf", "«No saber griego» (El lector común)", 1925, "ensayo literario",
-             "No sabemos cómo sonaba ni dónde se reían, y volvemos igual. Una lectora sin universidad explica qué se busca en una lengua que no se va a dominar.", dp=True),
+             "No sabemos cómo sonaba ni dónde se reían, y volvemos igual. Una lectora que aprendió griego con profesoras particulares, mientras los hermanos iban a Cambridge, explica qué se busca en una lengua que no se va a dominar.", dp=True),
         obra("Yoko Tawada", "Memorias de una osa polar", 2014, "novela",
              "Una escritora japonesa que escribe en alemán, con tres generaciones de osos que aprenden idiomas. Qué se vuelve raro cuando uno lo dice en otra lengua."),
         obra("Brian Friel", "Traducciones", 1980, "teatro",
@@ -344,7 +344,7 @@ WEEK = {
         leer("Platón", "Crátilo", "¿Los nombres son de las cosas o los inventamos? El largo desfile de etimologías del medio es un juego; el final, desde 437, es la parte seria."),
         leer("Émile Benveniste", "«Categorías de pensamiento y categorías de lengua» (en Problemas de lingüística general, I)", "Doce páginas que se entienden sin saber lingüística. Después buscá en la semana 161 qué hizo Kagame con la misma idea."),
         leer("Barbara Cassin (dir.)", "Vocabulario de las filosofías occidentales. Diccionario de los intraducibles", "No se lee de corrido. Elegí una palabra (*mind*, *saudade*, *logos*) y seguí los hilos; la edición en castellano, hecha en México, agrega entradas propias."),
-        leer("Cicerón", "Cuestiones académicas, libro I", "Son unas cuarenta páginas. Mirá a tres amigos grandes, ricos y derrotados en política, que una tarde deciden que su idioma también puede pensar."),
+        leer("Cicerón", "Cuestiones académicas, libro I", "Es corto, y nos llegó cortado. Mirá a tres amigos grandes, con Roma en manos de César, que deciden que su idioma también puede pensar."),
     ],
     "pensadores": [
         pensador("Aristóteles", -384, -322, "Estagira y Atenas", "Grecia y Roma", "Empezó la Metafísica por el cariño que les tenemos a los ojos."),
@@ -355,6 +355,6 @@ WEEK = {
         pensador("Émile Benveniste", 1902, 1976, "Alepo y París", "Europa", "Las categorías del ser se parecían demasiado a las del griego."),
         pensador("Alexis Kagame", 1912, 1981, "Ruanda", "África", "Buscó las categorías del ser en los nombres del kinyarwanda."),
         pensador("Martin Heidegger", 1889, 1976, "Friburgo", "Europa", "Escuchó en la palabra griega para verdad un salir de lo oculto; los filólogos le pidieron pruebas."),
-        pensador("Barbara Cassin", 1947, None, "París", "Europa", "Intraducible es lo que no se deja de traducir."),
+        pensador("Barbara Cassin", 1947, None, "París", "Europa", "Un intraducible es lo que nunca se termina de traducir."),
     ],
 }
