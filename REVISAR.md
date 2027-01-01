@@ -597,7 +597,9 @@ Sigue afirmado en el texto; no lo encontré o no abrí la fuente:
 
 ## Textos cotejados con una traducción, o sin cotejar del todo
 
-El resto se cotejó con el texto en su lengua.
+También se cotejaron con una traducción, y no con el texto en su lengua, la 3,
+60, 64, 66, 69, 70, 76, 77, 124, 127, 157, 158, 172, 183 y 191, entre otras. Las
+demás, con el original. El contexto de cada semana suele decir de dónde se tradujo.
 
 - 2: fiel (griego e inglés de Perseus).
 - 9: corregida: cortes sin marcar; los dos resúmenes del narrador ahora dicen «Resumimos» (inglés de Perseus).
