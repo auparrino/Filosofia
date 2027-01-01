@@ -29,13 +29,13 @@ HILO = {
         },
         {
             "h": "Maimónides, Dionisio y Tomás: hablar tachando",
-            "r": "Supongamos que hay Dios. ¿Qué decimos cuando decimos que es bueno? **Maimónides** responde que nada positivo. Si le atribuís cualidades, lo hacés compuesto y parecido a nosotros. Solo es seguro negar: que no es cuerpo, que no ignora, que no es muchos. Cada negación bien probada acerca más. El **Pseudo-Dionisio** ya había llevado el camino hasta el final: hay que negar también las negaciones y callar.\nEl problema es que uno le reza a alguien, y a una lista de tachaduras cuesta rezarle. **Tomás** busca un medio: nuestras palabras se aplican a Dios por **analogía**, ni en el mismo sentido ni en otro totalmente distinto, como «sano» se dice de una persona y de una comida. **Escoto** le hace una objeción difícil: si no hay al menos un sentido común, no sabemos qué estamos afirmando.",
-            "semanas": [30, 35, 36, 38],
+            "r": "Supongamos que hay Dios. ¿Qué decimos cuando decimos que es bueno? **Maimónides** responde que nada positivo. Si le atribuís cualidades, lo hacés compuesto y parecido a nosotros. Solo es seguro negar: que no es cuerpo, que no ignora, que no es muchos. Cada negación bien probada acerca más. El **Pseudo-Dionisio** ya había llevado el camino hasta el final: hay que negar también las negaciones y callar.\nEl problema es que uno le reza a alguien, y a una lista de tachaduras cuesta rezarle. **Tomás** busca un medio: nuestras palabras se aplican a Dios por **analogía**, ni en el mismo sentido ni en otro totalmente distinto, como «sano» se dice de una persona y de una comida. **Escoto** le hace una objeción difícil: si no hay al menos un sentido común, no sabemos qué estamos afirmando. En Bizancio, **Barlaam** concluyó que sobre Dios no hay demostración, porque nada es anterior a él; **Palamas** le contestó que algo se demuestra a partir de lo que Dios hace.",
+            "semanas": [30, 35, 36, 38, 248],
         },
         {
             "h": "Shankara, Ramanuja, Ibn Arabi y Spinoza: ¿alguien o todo?",
             "r": "Para **Shankara**, lo real es *brahman* sin atributos; el Dios personal al que se adora pertenece al nivel de quien todavía ve distinciones. **Ramanuja**, que escribe para devotos, lo ataca: si ese brahman no tiene cualidades, no se lo puede conocer ni amar, y si la ignorancia nos engaña, ¿dónde está esa ignorancia, si solo hay brahman? Propone que el mundo y las almas son el **cuerpo** de Dios: reales, distintos y suyos.\nEl islam y Europa tienen su propia versión. **Ibn Arabi** ve en cada cosa un lugar donde se muestra un nombre divino, y juristas como Ibn Taymiyya lo acusaron de borrar la diferencia con el Creador. **Spinoza** dice «Dios, o la naturaleza», sin voluntad ni fines; de joven ya lo habían expulsado de su comunidad en Ámsterdam. La doctrina cristiana de la **Trinidad** prueba otra salida: que el fondo de todo sea ya, en sí mismo, relación entre personas.",
-            "semanas": [49, 127, 128, 147, 186],
+            "semanas": [49, 127, 128, 147, 186, 257],
         },
         {
             "h": "Feuerbach, Marx, Nietzsche, Freud: a quién le conviene",
@@ -49,8 +49,8 @@ HILO = {
         },
         {
             "h": "Mbiti, p'Bitek, Cone, Gutiérrez: ¿el Dios de quién?",
-            "r": "El teólogo keniano **John Mbiti** sostuvo que los pueblos africanos conocían a Dios antes de los misioneros, y reunió sus nombres y sus oraciones. El ugandés **Okot p'Bitek** le reprochó vestir a las divinidades africanas con ropa griega: eterno, omnipotente y omnisciente son respuestas a preguntas que su pueblo no se hacía. **Wiredu** agrega que el ser supremo de los akan ordena el mundo desde adentro y no lo saca de la nada.\nEn los Estados Unidos, **James Cone** escribió que Dios es negro: si está con los oprimidos, ahí hay que buscar su color. En el Perú, **Gustavo Gutiérrez** cambió la pregunta europea; su problema no era cómo hablarle de Dios al que no cree, sino cómo decirle a un pobre que Dios lo ama. Les preguntan si no están haciendo otra vez un Dios a su imagen. Cone responde que el Dios «sin color» ya tenía uno.",
-            "semanas": [202, 204],
+            "r": "El teólogo keniano **John Mbiti** sostuvo que los pueblos africanos conocían a Dios antes de los misioneros, y reunió sus nombres y sus oraciones. El ugandés **Okot p'Bitek** le reprochó vestir a las divinidades africanas con ropa griega: eterno, omnipotente y omnisciente son respuestas a preguntas que su pueblo no se hacía. **Wiredu** agrega que el ser supremo de los akan ordena el mundo desde adentro y no lo saca de la nada.\nEn el Potosí del siglo XVIII, un pintor anónimo le puso a la Virgen el cerro por vestido, y la mirada andina ve ahí a la Pachamama. En los Estados Unidos, **James Cone** escribió que Dios es negro: si está con los oprimidos, ahí hay que buscar su color. En el Perú, **Gustavo Gutiérrez** cambió la pregunta europea; su problema no era cómo hablarle de Dios al que no cree, sino cómo decirle a un pobre que Dios lo ama. Les preguntan si no están haciendo otra vez un Dios a su imagen. Cone responde que el Dios «sin color» ya tenía uno.",
+            "semanas": [202, 204, 256],
         },
         {
             "h": "La discusión de hoy: el Dios oculto y el que se conoce sin pruebas",

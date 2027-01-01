@@ -13,7 +13,7 @@ HILO = {
         {
             "h": "La promesa: de los profetas a Agustín y Joaquín",
             "r": "Un pueblo que salió de Egipto y espera un cumplimiento vive en un tiempo con flecha. Los profetas leen las derrotas como parte de un sentido que todavía no se ve. El cristianismo pone en el medio un hecho que no se repite: Cristo murió una vez. Agustín lo usa contra los ciclos.\nPero en el año 410 cae Roma y muchos cristianos creen que se acabó el plan. Agustín escribe *La ciudad de Dios* para desarmar la confusión: las dos ciudades están mezcladas hasta el final, y ningún imperio es el Reino. La historia va a alguna parte, y nosotros no podemos señalar en qué punto está.\nEn el siglo XII, Joaquín de Fiore no se aguantó y dibujó el mapa: edad del Padre, edad del Hijo, y una tercera, del Espíritu, a punto de empezar. Ahí nace una tentación enorme. Karl Löwith sostuvo que las filosofías del progreso son esa tercera edad con otra ropa.",
-            "semanas": [29, 184, 189],
+            "semanas": [29, 184, 189, 244],
         },
         {
             "h": "Ibn Jaldún: causas en lugar de plan",
@@ -26,19 +26,29 @@ HILO = {
             "semanas": [58, 66, 69],
         },
         {
+            "h": "Vico y Herder: cada pueblo tiene su centro",
+            "r": "En Nápoles, Giambattista Vico había contado antes otra historia. Cada nación pasa por una edad de dioses, una de héroes y una de hombres, y no se queda arriba: en una sociedad muy refinada cada uno termina pensando solo en lo suyo, y viene la *barbarie de la reflexión*, peor que la primera. Después se empieza de nuevo.\nEn 1774, Johann Gottfried Herder se ríe de los que cuentan la historia como una escalera que termina en ellos. «Cada nación tiene su centro de felicidad en sí misma, como cada esfera su centro de gravedad». La vida del pastor no es un borrador de la del ciudadano, y nadie tiene derecho a aplastarla en nombre del progreso.\nKant, que había sido su profesor, pone el valor en la especie, que se va haciendo libre a lo largo de las generaciones. ¿Entonces todos vivieron para que disfrute la última?, pregunta Herder. Kant le devuelve otra: en una isla feliz que nunca avanza, ¿para qué haría falta que hubiera personas y no ovejas? La idea de *pueblo* de Herder sirvió después a los que resistían un imperio, y también a los que tenían ejército.",
+            "semanas": [251],
+        },
+        {
             "h": "Marx y Popper: ¿se puede prever?",
             "r": "Marx baja a Hegel a la fábrica. Lo que mueve la historia es la manera de producir y las clases que chocan por ella; cada orden cría a sus enterradores, y el capitalismo está criando al suyo. No siempre creyó en una línea única: en 1881 le escribió a la rusa Vera Zasúlich que su esquema valía para Europa occidental y que la comuna campesina podía ser un punto de partida. Mariátegui, sin conocer esa carta, pensó algo parecido del *ayllu*.\nKarl Popper cree que todo intento de este tipo falla por una razón lógica. El curso de la historia depende de lo que lleguemos a saber, y no podemos saber hoy lo que vamos a saber mañana. Además es peligroso: si conozco el final, el que se opone es un obstáculo, y el sufrimiento de hoy, una cuota.\nUn marxista contesta que explicar tendencias no es ser profeta. A muchos de los que se sacrificaron les hablaron de leyes.",
             "semanas": [73, 92, 176],
         },
         {
             "h": "Sarmiento, Martí, Césaire: la sala de espera",
-            "r": "En 1845, Sarmiento pone la línea del progreso sobre el mapa argentino: la ciudad es la civilización; la pampa, la barbarie. El que está atrás tiene que alcanzar o apartarse, y a muchos los apartaron a tiros. Martí contesta en 1891 que la batalla no es entre civilización y barbarie, «sino entre la falsa erudición y la naturaleza», y que gobernar un país pide conocerlo.\nAimé Césaire invierte la flecha. En el *Discurso sobre el colonialismo* escribe, en resumen, que nadie coloniza inocentemente y que una civilización que justifica la conquista ya está enferma; el nazismo hizo en Europa lo que Europa hacía afuera.\nTrouillot agrega cómo se escribe la línea: la Revolución haitiana, en la que los esclavos vencieron a las tropas de Napoleón, fue *impensable* mientras ocurría, y después se la silenció. Dipesh Chakrabarty le puso nombre al lugar que les tocó a los demás: la sala de espera de la historia.",
-            "semanas": [75, 111, 129, 162, 167],
+            "r": "En 1845, Sarmiento pone la línea del progreso sobre el mapa argentino: la ciudad es la civilización; la pampa, la barbarie. El que está atrás tiene que alcanzar o apartarse, y a muchos los apartaron a tiros. Martí contesta en 1891 que la batalla no es entre civilización y barbarie, «sino entre la falsa erudición y la naturaleza», y que gobernar un país pide conocerlo. En el siglo XX, Arturo Jauretche llamó a «civilización y barbarie» la madre de todas las zonceras, porque con ella se le dijo civilizar a desnacionalizar.\nAimé Césaire invierte la flecha. En el *Discurso sobre el colonialismo* escribe, en resumen, que nadie coloniza inocentemente y que una civilización que justifica la conquista ya está enferma; el nazismo hizo en Europa lo que Europa hacía afuera.\nTrouillot agrega cómo se escribe la línea: la Revolución haitiana, en la que los esclavos vencieron a las tropas de Napoleón, fue *impensable* mientras ocurría, y después se la silenció. Dipesh Chakrabarty le puso nombre al lugar que les tocó a los demás: la sala de espera de la historia.",
+            "semanas": [75, 111, 129, 162, 167, 244, 254],
         },
         {
             "h": "Benjamin y Metz: los que quedaron tirados",
             "r": "En 1940, poco antes de morir huyendo de los nazis, Walter Benjamin escribe sus tesis. Mira un dibujo de Klee y ve al ángel de la historia, que tiene la cara vuelta hacia el pasado. Donde nosotros vemos una cadena de hechos, él ve una sola catástrofe que amontona ruinas. Querría detenerse y despertar a los muertos, y un huracán lo empuja de espaldas hacia el futuro. Ese huracán es lo que llamamos progreso.\nLa tarea cambia. Cada generación tiene una *débil* fuerza mesiánica, y los vencidos esperan algo de ella. El historiador cepilla la historia a contrapelo.\nEl teólogo Johann Baptist Metz lo toma después de Auschwitz como *memoria peligrosa*: recordar a las víctimas interrumpe el cuento de los que ganaron. En la Argentina, las fotos en la ronda de los jueves hicieron eso. Un ilustrado le preguntaría a Benjamin si las vacunas y el voto también son ruinas. La madre de nuestra mesa se lo preguntaría.",
             "semanas": [89, 199],
+        },
+        {
+            "h": "Danto, White y Koselleck: ¿quién dibuja la línea?",
+            "r": "Quizás la dirección esté en el relato. Arthur Danto imagina un testigo perfecto, que anota todo en el instante en que pasa. Le faltaría algo: el 10 de noviembre de 1834 la partera vio un bebé, y nadie pudo escribir que había nacido el autor del *Martín Fierro*. Hayden White va más lejos. Que lo de 1789 sea una gesta, una tragedia o una farsa depende de la trama que elige quien lo cuenta.\nReinhart Koselleck le pone fecha a la línea misma. Hasta hacia 1750 se esperaba más o menos lo que habían visto los abuelos; ahí lo vivido y lo esperado se separan, y aparecen *progreso*, *revolución* y la historia en singular. Wilhelm Windelband recordaba algo que la línea hace olvidar: lo que valoramos de verdad lo valoramos por único.\nA White le hicieron la objeción que importa. Si todo es trama, el que niega un genocidio tiene la suya. Él contestaría que los sucesos se pueden comprobar uno por uno, y ahí no vale cualquier cosa. Lo que ningún archivo dice es si la curva sube.",
+            "semanas": [244, 252],
         },
         {
             "h": "Mbiti, los Andes: el pasado adelante",

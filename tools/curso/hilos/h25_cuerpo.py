@@ -22,8 +22,8 @@ HILO = {
         },
         {
             "h": "Merleau-Ponty y Fanon: yo soy mi cuerpo",
-            "r": "Merleau-Ponty rompe el esquema. El cuerpo es algo que tengo, como un paraguas, solo cuando me falla; en general soy él. La mano del pianista sabe sola dónde está la tecla; el ciego siente en la punta del bastón. Pensar empieza ahí, en un cuerpo que ya entiende el mundo antes de hablar.\nFanon lo lee y nota que le falta algo. Él también movía la mano hacia los cigarrillos sin pensarlo, hasta que un chico lo señaló en un tren. Desde entonces su cuerpo le vuelve de afuera, cubierto de una historia ajena. Al esquema corporal se le superpone un esquema *epidérmico*. El cuerpo de Merleau-Ponty, que se olvida de sí mismo para ir hacia las cosas, es el de alguien a quien nadie mira mal.\nIris Marion Young va a decir algo parecido de las chicas a las que se les enseñó a tirar la pelota sin usar todo el brazo.",
-            "semanas": [86, 163, 229],
+            "r": "Merleau-Ponty rompe el esquema. El cuerpo es algo que tengo, como un paraguas, solo cuando me falla; en general soy él. La mano del pianista sabe sola dónde está la tecla; el ciego siente en la punta del bastón. Pensar empieza ahí, en un cuerpo que ya entiende el mundo antes de hablar.\nFanon lo lee y nota que le falta algo. Él también movía la mano hacia los cigarrillos sin pensarlo, hasta que un chico lo señaló en un tren. Desde entonces su cuerpo le vuelve de afuera, cubierto de una historia ajena. Al esquema corporal se le superpone un esquema *epidérmico*. El cuerpo de Merleau-Ponty, que se olvida de sí mismo para ir hacia las cosas, es el de alguien a quien nadie mira mal.\nIris Marion Young va a decir algo parecido de las chicas a las que se les enseñó a tirar la pelota sin usar todo el brazo. Y S. Kay Toombs, filósofa con esclerosis múltiple, cuenta qué pasa cuando el cuerpo deja de ser obvio: desde la silla de ruedas, un baño queda *lejos*.",
+            "semanas": [86, 163, 229, 253],
         },
         {
             "h": "Beauvoir: se llega a serlo",
@@ -34,6 +34,11 @@ HILO = {
             "h": "Butler: ¿y el sexo?",
             "r": "Judith Butler aprieta más. Si el género se hace, no hay detrás una mujer verdadera que después se viste. Se lo hace repitiendo gestos, ropas, tonos, bajo la amenaza de un castigo, como un acto de habla que produce lo que nombra. Llama a eso *performatividad*. Y hasta la división en dos sexos, tan natural, la leemos con categorías: a los bebés intersex se los operaba para que entraran.\nLe reprocharon que hiciera del cuerpo un texto. Ella contestó, en resumen, que la materia pesa y duele, y que nunca se nos da sin interpretación.\nHoy la discusión se partió. Algunas feministas sostienen que «mujer» nombra un sexo, y que perder esa palabra desarma la lucha contra una opresión que cae sobre ese cuerpo. Otras, y muchas personas trans, responden que el feminismo ya había dicho que la anatomía no manda, y que quedar afuera del nombre también mata. Las dos citan a Beauvoir.",
             "semanas": [110, 219],
+        },
+        {
+            "h": "Oliver, Shakespeare y Barnes: el escalón",
+            "r": "Alguien en silla de ruedas no llega al aula porque hay una escalera. ¿El problema está en sus piernas o en la escalera? En 1976 un grupo de activistas británicos separó la *deficiencia*, lo que a un cuerpo le falta, de la *discapacidad*, lo que le impide una sociedad que se organizó sin pensar en él. Mike Oliver lo llamó modelo social.\nTom Shakespeare, sociólogo con acondroplasia, le hace un reparo que recuerda al que le hicieron a Butler. Un dolor crónico no se va con una rampa; a la gente la discapacitan la sociedad *y* su cuerpo. Elizabeth Barnes toma otro camino. Tener una discapacidad física es una *mera diferencia*, como ser zurdo pero con costos mucho más altos, y a los que dicen estar bien con su cuerpo nadie les cree.\nLe objetan que entonces no estaría mal causársela a alguien. Contesta que cambiarle la vida a otro sin permiso está mal aunque la vida nueva sea igual de buena. Queda una pregunta para todo el hilo: quién decidió cuál era el cuerpo normal.",
+            "semanas": [242],
         },
         {
             "h": "Oyěwùmí: ¿siempre hubo mujeres?",
@@ -47,8 +52,8 @@ HILO = {
         },
         {
             "h": "Wadud, Mahmood, Althaus-Reid: cuerpos que creen",
-            "r": "Amina Wadud relee el *Corán* y encuentra que la creación habla de un alma y su pareja, sin que una derive de la otra; el dominio del varón entró con los intérpretes. En 2005 dirigió en Nueva York la oración de un grupo mixto.\nSaba Mahmood escuchó en El Cairo a mujeres que elegían el velo y aprendían, con el cuerpo, a ser modestas. Le preguntó al feminismo occidental si toda acción libre tiene que ser una rebeldía. Le respondieron que entonces cuesta distinguir la virtud de la sumisión.\nMarcella Althaus-Reid, rosarina, abre *La teología indecente* con las vendedoras de limones de Buenos Aires, sentadas en la calle sin ropa interior. La teología de la liberación hablaba de los pobres, dice, como si no tuvieran sexo. Para ella toda teología es sexual, y casi todas lo callan. El dilema del comienzo reaparece: también la teología habló muchas veces como si nadie tuviera uno.",
-            "semanas": [155, 205],
+            "r": "Amina Wadud relee el *Corán* y encuentra que la creación habla de un alma y su pareja, sin que una derive de la otra; el dominio del varón entró con los intérpretes. En 2005 dirigió en Nueva York la oración de un grupo mixto.\nSaba Mahmood escuchó en El Cairo a mujeres que elegían el velo y aprendían, con el cuerpo, a ser modestas. Le preguntó al feminismo occidental si toda acción libre tiene que ser una rebeldía. Le respondieron que entonces cuesta distinguir la virtud de la sumisión.\nMarcella Althaus-Reid, rosarina, abre *La teología indecente* con las vendedoras de limones de Buenos Aires, sentadas en la calle sin ropa interior. La teología de la liberación hablaba de los pobres, dice, como si no tuvieran sexo. De las Vírgenes se preguntó por qué ninguna camina ni tiene cuerpo. Para ella toda teología es sexual, y casi todas lo callan. El dilema del comienzo reaparece: también la teología habló muchas veces como si nadie tuviera uno.",
+            "semanas": [155, 205, 256],
         },
     ],
     "tabla": {

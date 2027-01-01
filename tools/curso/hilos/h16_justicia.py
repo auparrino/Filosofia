@@ -27,8 +27,8 @@ HILO = {
         },
         {
             "h": "Rawls y Nozick: elegir sin saber quién sos",
-            "r": "John Rawls propone una manera de sacar los intereses de la mesa. Imaginá que hay que elegir las reglas de la sociedad detrás de un *velo de ignorancia*: no sabés si vas a nacer rico o pobre, sano o enfermo, qué vas a creer. Elegirías libertades iguales para todos y aceptarías las desigualdades solo si mejoran la situación de los que están peor. Nadie merece haber nacido con talento.\nRobert Nozick contesta con un basquetbolista. Todos parten de un reparto justo, y un millón de personas le pagan contentas a Wilt Chamberlain por verlo jugar. Ahora él es rico. ¿Qué hubo de injusto? Mantener el reparto original obligaría a prohibir actos libres todo el tiempo. Para Nozick importa cómo se llegó, y Carla se queda con la flauta.\nLa réplica apunta al comienzo de la historia: casi ninguna propiedad real viene de un reparto justo. En América, por ejemplo, la tierra se consiguió de otra manera.",
-            "semanas": [107],
+            "r": "John Rawls propone una manera de sacar los intereses de la mesa. Imaginá que hay que elegir las reglas de la sociedad detrás de un *velo de ignorancia*: no sabés si vas a nacer rico o pobre, sano o enfermo, qué vas a creer. Elegirías libertades iguales para todos y aceptarías las desigualdades solo si mejoran la situación de los que están peor. Nadie merece haber nacido con talento. Michael Sandel agrega qué pasa cuando se lo olvida: aun en una carrera limpia, los que ganan creerían debérselo todo a sí mismos y mirarían desde arriba.\nRobert Nozick contesta con un basquetbolista. Todos parten de un reparto justo, y un millón de personas le pagan contentas a Wilt Chamberlain por verlo jugar. Ahora él es rico. ¿Qué hubo de injusto? Mantener el reparto original obligaría a prohibir actos libres todo el tiempo. Para Nozick importa cómo se llegó, y Carla se queda con la flauta.\nLa réplica apunta al comienzo de la historia: casi ninguna propiedad real viene de un reparto justo. En América, por ejemplo, la tierra se consiguió de otra manera.",
+            "semanas": [107, 246],
         },
         {
             "h": "Ambedkar y Mariátegui: la injusticia tiene forma",
@@ -43,7 +43,12 @@ HILO = {
         {
             "h": "Después del horror: la Argentina y Sudáfrica",
             "r": "En 1985 un tribunal civil argentino juzgó y condenó a comandantes de la dictadura. En 1996, en Sudáfrica, una Comisión presidida por Desmond Tutu ofreció amnistía a quien confesara toda la verdad sobre crímenes políticos. Tutu lo defendió con el *ubuntu*: el crimen rompió relaciones, y la justicia tiene que **restaurarlas**; el que torturó también se deshumanizó.\nHubo víctimas que se sintieron obligadas a perdonar en público, y se preguntaron por qué la reconciliación les tocaba a ellas. En la Argentina, Carlos Nino defendió los juicios sin apelar a la venganza ni al puro merecimiento: sirven para afirmar en público que nadie está por encima de la ley.\nLos dos países buscaban que no volviera a pasar. Discuten qué se le debe a una víctima: verdad, castigo, reparación o un lugar en el que la escuchen, como al campesino egipcio.",
-            "semanas": [160, 181, 216],
+            "semanas": [160, 181, 216, 244, 255],
+        },
+        {
+            "h": "Pogge, Carens y Kittay: los que no estaban en la mesa",
+            "r": "El contrato de Rawls lo firman adultos sanos del mismo país. Thomas Pogge empieza por la frontera. Se suele discutir si hay que ayudar al que se ahoga lejos; él contesta que parte de esa gente está en el agua por reglas que negociaron los gobiernos ricos, y que entonces el deber es otro y más viejo, no dañar. Joseph Carens compara la ciudadanía de un país rico con un privilegio feudal: se hereda, y nadie hizo nada para merecerla. Michael Walzer le responde que la pertenencia es lo primero que reparte una comunidad, y que le toca a ella decidir.\nEva Kittay llega desde su casa. Su hija Sesha no habla ni va a poder mantenerse, y las teorías de la justicia la dejaban para un apéndice. Kittay parte de la dependencia, que todos vivimos al nacer y casi todos al final. Somos iguales porque a cada uno alguien lo cuidó.\nLa sospecha común es que, si las reglas las redactan los mismos a los que se aplican, los de afuera quedan para después, como tema de caridad.",
+            "semanas": [242],
         },
         {
             "h": "Sen: comparar en vez de esperar la perfección",

@@ -32,8 +32,8 @@ HILO = {
         },
         {
             "h": "Shantideva y el budismo: querer sin agarrar",
-            "r": "Para el budismo, lo que solemos llamar amor viene mezclado con sed: quiero que estés, que no cambies, que me hagas feliz. Eso produce sufrimiento en los dos. Se puede cultivar otra cosa, *metta*, desear que los demás estén bien, y *karuna*, compasión. La práctica empieza por uno mismo, sigue con un amigo, después con alguien indiferente y al final con alguien difícil. Shantideva propone cambiar de lugar con el otro: mirarse desde sus ojos.\nEs una manera de unir a Mozi y a Mencio: se arranca por los cercanos y se llega a todos.\nLa objeción sale sola. Una pareja que me quiere como quiere a todos los seres, ¿me quiere? El budista contesta que el apego se confunde con intensidad, y que se puede cuidar mejor a alguien si uno no lo necesita para tapar un agujero. Pero la muerte de un amigo duele, y nadie quisiera que no doliera.",
-            "semanas": [125, 139],
+            "r": "Para el budismo, lo que solemos llamar amor viene mezclado con sed: quiero que estés, que no cambies, que me hagas feliz. Eso produce sufrimiento en los dos. Se puede cultivar otra cosa, *metta*, desear que los demás estén bien, y *karuna*, compasión. La práctica empieza por uno mismo, sigue con un amigo, después con alguien indiferente y al final con alguien difícil. Shantideva propone cambiar de lugar con el otro: mirarse desde sus ojos.\nEs una manera de unir a Mozi y a Mencio: se arranca por los cercanos y se llega a todos.\nLa objeción sale sola. Una pareja que me quiere como quiere a todos los seres, ¿me quiere? El budista contesta que el apego se confunde con intensidad, y que se puede cuidar mejor a alguien si uno no lo necesita para tapar un agujero. Pero la muerte de un amigo duele, y nadie quisiera que no doliera. Martha Nussbaum diría que ese dolor acierta, porque se perdió a alguien irreemplazable.",
+            "semanas": [125, 139, 239],
         },
         {
             "h": "Ibn Hazm, Schopenhauer, Freud: la trampa",
@@ -42,8 +42,8 @@ HILO = {
         },
         {
             "h": "Beauvoir, Goldman, hooks: ¿quién paga el amor?",
-            "r": "Simone de Beauvoir observa que la palabra no significa lo mismo para los dos sexos. A él se le enseñó que el amor es una parte de la vida; a ella, que es la vida entera, y por eso se pierde en él. El amor auténtico tendría que ser el reconocimiento de dos libertades. Antes, la anarquista Emma Goldman había escrito que el matrimonio es un arreglo económico, una póliza de seguro que la mujer paga con su nombre y su independencia.\nbell hooks viene de otro lugar. Las comunidades negras y los movimientos necesitan amor, dice, y no se lo entiende porque se lo toma por un sentimiento. Es una **práctica**: cuidado, compromiso, confianza, respeto, conocimiento. Donde hay maltrato no hay amor, por mucho que se lo jure.\nCon esa definición, varias historias de amor famosas dejan de serlo. ¿Demasiado estricta? Quizás. Pero ordena la pregunta: mirá qué hace, no qué siente.",
-            "semanas": [87, 110, 211],
+            "r": "Simone de Beauvoir observa que la palabra no significa lo mismo para los dos sexos. A él se le enseñó que el amor es una parte de la vida; a ella, que es la vida entera, y por eso se pierde en él. El amor auténtico tendría que ser el reconocimiento de dos libertades. Antes, la anarquista Emma Goldman había escrito que el matrimonio es un arreglo económico, una póliza de seguro que la mujer paga con su nombre y su independencia.\nbell hooks viene de otro lugar. Las comunidades negras y los movimientos necesitan amor, dice, y no se lo entiende porque se lo toma por un sentimiento. Es una **práctica**: cuidado, compromiso, confianza, respeto, conocimiento. Donde hay maltrato no hay amor, por mucho que se lo jure. Eva Kittay, madre de una hija que no va a poder valerse sola, agrega que ese cuidado es un *trabajo*, y que a quien lo hace le deja las manos ocupadas.\nCon la definición de hooks, varias historias de amor famosas dejan de serlo. ¿Demasiado estricta? Quizás. Pero ordena la pregunta: mirá qué hace, no qué siente.",
+            "semanas": [87, 110, 211, 242],
         },
         {
             "h": "Murdoch, Lugones y Buber: mirar bien",

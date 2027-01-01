@@ -47,8 +47,8 @@ HILO = {
         },
         {
             "h": "Arendt y Han: ¿y si no hubiera que trabajar?",
-            "r": "Hannah Arendt distingue tres cosas que decimos con una sola palabra. La **labor** repite lo que la vida pide, cocinar, limpiar, y no deja nada; el **trabajo** fabrica cosas que duran; la **acción** es hablar y empezar algo con otros. Reprocha a Marx haber puesto en el centro a la primera. Una sociedad que se libere del trabajo sin saber qué otra cosa hacer le parece un desastre.\nSilvia Federici le contesta que esa labor tiene dueño y género: las mujeres la hacen gratis, y sin ella no habría obreros ni filósofos.\nByung-Chul Han mira el presente. El que trabaja por su cuenta desde el teléfono no tiene un patrón que lo explote, y se explota solo, convencido de que se realiza; el resultado es el cansancio. Quizás la costurera de Flores le diría que ella sí tiene patrón. Las dos formas conviven en la misma cuadra.",
-            "semanas": [108, 219],
+            "r": "Hannah Arendt distingue tres cosas que decimos con una sola palabra. La **labor** repite lo que la vida pide, cocinar, limpiar, y no deja nada; el **trabajo** fabrica cosas que duran; la **acción** es hablar y empezar algo con otros. Reprocha a Marx haber puesto en el centro a la primera. Una sociedad que se libere del trabajo sin saber qué otra cosa hacer le parece un desastre. El shabat, tal como lo cuenta Abraham Heschel, es una respuesta vieja a eso: un día en que al mundo se lo deja estar, y que no sirve para rendir más el lunes.\nSilvia Federici le contesta que esa labor tiene dueño y género: las mujeres la hacen gratis, y sin ella no habría obreros ni filósofos. Eva Kittay agrega que quien cuida a alguien tiene las manos ocupadas, y nunca compite en igualdad con los que no.\nByung-Chul Han mira el presente. El que trabaja por su cuenta desde el teléfono no tiene un patrón que lo explote, y se explota solo, convencido de que se realiza; el resultado es el cansancio. Quizás la costurera de Flores le diría que ella sí tiene patrón. Las dos formas conviven en la misma cuadra.",
+            "semanas": [108, 219, 242, 257],
         },
     ],
     "tabla": {

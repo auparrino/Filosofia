@@ -44,8 +44,13 @@ HILO = {
         },
         {
             "h": "Frankfurt, Strawson y el laboratorio: qué hace falta para culpar",
-            "r": "**Harry Frankfurt** discute que haga falta poder hacer otra cosa. Alguien decide matar por su cuenta; sin que él lo sepa, un neurocirujano estaba listo para obligarlo si dudaba. No dudó. No tenía alternativa, y es culpable igual. Lo que cuenta es que la voluntad con la que actuás sea la que querés tener; por eso el adicto que odia su adicción no es libre.\n**Strawson** mueve la pregunta de lugar. Resentirse, agradecer y perdonar son parte de tratarnos como personas, y ninguna tesis sobre átomos nos haría abandonarlo. Lo suspendemos, sí, con un chico o con alguien que no está en sus cabales. Los experimentos que detectan actividad cerebral antes de la decisión consciente reabrieron el asunto, y se discute qué miden. El incompatibilista insiste: ¿y si esa práctica fuera injusta, por más humana que sea?",
-            "semanas": [100],
+            "r": "**Harry Frankfurt** discute que haga falta poder hacer otra cosa. Alguien decide matar por su cuenta; sin que él lo sepa, un neurocirujano estaba listo para obligarlo si dudaba. No dudó. No tenía alternativa, y es culpable igual. Lo que cuenta es que la voluntad con la que actuás sea la que querés tener; por eso el adicto que odia su adicción no es libre.\n**Strawson** mueve la pregunta de lugar. Resentirse, agradecer y perdonar son parte de tratarnos como personas, y ninguna tesis sobre átomos nos haría abandonarlo. Lo suspendemos, sí, con un chico o con alguien que no está en sus cabales. Los experimentos que detectan actividad cerebral antes de la decisión consciente reabrieron el asunto, y se discute qué miden: **Schurger** mostró en 2012 que esa preparación puede ser el vaivén que el cerebro tiene todo el tiempo. El incompatibilista insiste: ¿y si esa práctica fuera injusta, por más humana que sea?",
+            "semanas": [100, 240],
+        },
+        {
+            "h": "Sócrates, Agustín y Holton: saber lo mejor y hacer lo otro",
+            "r": "Falta una cadena que no puso nadie de afuera. Sabés que conviene dejar la copa, querés dejarla y te servís otra. **Sócrates** negaba que eso pasara: quien sabe de verdad qué es lo bueno, lo hace. **Aristóteles** contesta que pasa todos los días, y que el saber del que cede está como dormido. **Agustín** lo vivió peor, porque lo sabía perfectamente. Tenía dos voluntades, y la vieja no lo soltaba.\nEn 1999 **Richard Holton** corre el blanco. La debilidad consiste en aflojar con demasiada facilidad una **resolución**, y cuando llega la tentación lo primero que se ablanda es el juicio: a las once de la noche, la copa parece de verdad una buena idea. Por eso Ulises pidió que lo ataran antes de oír a las sirenas. ¿Era libre, amarrado al mástil? Para Frankfurt sí, si esa era la voluntad que quería tener. Pero el Ulises de antes le está mandando al de ahora, y eso se parece bastante a tener un amo, aunque sea uno mismo.",
+            "semanas": [8, 18, 28, 240],
         },
         {
             "h": "Sartre, Fanon y Freire: la libertad con otros adentro",

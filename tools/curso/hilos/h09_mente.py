@@ -39,8 +39,8 @@ HILO = {
         },
         {
             "h": "Ryle, la identidad y Turing: el fantasma se va",
-            "r": "En el siglo XX varios intentan cerrar el caso. **Ryle** dice que Descartes cometió un error de categoría, como el turista que recorre las aulas y la biblioteca y pregunta dónde está la universidad. «Mente» nombra maneras de actuar y de poder actuar. La **teoría de la identidad** contesta que hay algo adentro, y que es el cerebro: el dolor es cierta actividad nerviosa, como el rayo es una descarga eléctrica.\nPero un pulpo, con otro cerebro, parece sentir dolor. El **funcionalismo** saca la conclusión: lo mental es un **papel**, y lo que lo cumple puede estar hecho de cualquier cosa. **Turing** ya había propuesto cambiar «¿pueden pensar las máquinas?» por un juego en el que hay que distinguirlas conversando. **Searle** responde con un hombre encerrado que contesta en chino siguiendo un manual, sin entender una palabra. Manipular signos, dice, no es entenderlos.",
-            "semanas": [97, 98],
+            "r": "En el siglo XX varios intentan cerrar el caso. **Ryle** dice que Descartes cometió un error de categoría, como el turista que recorre las aulas y la biblioteca y pregunta dónde está la universidad. «Mente» nombra maneras de actuar y de poder actuar. La **teoría de la identidad** contesta que hay algo adentro, y que es el cerebro: el dolor es cierta actividad nerviosa, como el rayo es una descarga eléctrica.\nPero un pulpo, con otro cerebro, parece sentir dolor. El **funcionalismo** saca la conclusión: lo mental es un **papel**, y lo que lo cumple puede estar hecho de cualquier cosa. **Fodor** le agrega un idioma interior, anterior a todos los idiomas, en el que se combinan los pensamientos. **Turing** ya había propuesto cambiar «¿pueden pensar las máquinas?» por un juego en el que hay que distinguirlas conversando. **Searle** responde con un hombre encerrado que contesta en chino siguiendo un manual, sin entender una palabra. Manipular signos, dice, no es entenderlos.",
+            "semanas": [97, 98, 237],
         },
         {
             "h": "Nagel, Jackson y Chalmers: lo que falta en la lista",
@@ -48,9 +48,14 @@ HILO = {
             "semanas": [98],
         },
         {
+            "h": "James, Nussbaum y de Sousa: ¿dónde está el miedo?",
+            "r": "Las emociones complican el reparto, porque parecen estar de los dos lados. Ves un oso, te asustás y corrés. **William James** dice que el orden es otro: ves el oso, el cuerpo arranca solo, y sentir ese arranque **es** el miedo. Si restás el corazón a los golpes, la respiración corta y las piernas flojas, queda una opinión fría. Le objetaron que el corazón se acelera igual con la furia y con la fiebre, y que el miedo es miedo **de** algo, cosa que un latido no dice.\n**Nussbaum** lo busca entonces en el pensamiento. Lo que sintió cuando murió su madre era el reconocimiento de haber perdido a alguien irreemplazable. Pero en un balcón de vidrio las piernas tiemblan aunque sepas que aguanta. **De Sousa** propone que una emoción se parece a percibir, y muestra lo peligroso como el ojo muestra lo rojo. Cada teoría explica algo que las otras no: por qué se siente, por qué se puede discutir, por qué no se puede apagar. Quizás la línea entre mente y cuerpo no pasa por donde la buscamos.",
+            "semanas": [239],
+        },
+        {
             "h": "Merleau-Ponty, Fanon y Varela: el cuerpo que ya sabía",
-            "r": "Tal vez empezamos mal, por el dolor de codo de alguien que mira su codo. **Merleau-Ponty** parte de otra escena: escribís a máquina y no sabés decir dónde está cada letra; tus manos sí. Antes que un objeto que manejás, el cuerpo es tu manera de tener un mundo. **Fanon** muestra que esa soltura no está repartida por igual: al que miran como negro el cuerpo se le vuelve una cosa que hay que vigilar.\nEl chileno **Francisco Varela**, biólogo y budista, junta las puntas. Un ser vivo no recibe un mundo ya hecho y lo copia adentro; al moverse y mantenerse vivo, hace aparecer un mundo que le importa. La mente se parece más a una actividad que a una cosa, y está también en el cuerpo y en el lugar. Chalmers le pediría que explique por qué esa actividad, encima, se siente.",
-            "semanas": [86, 163, 181],
+            "r": "Tal vez empezamos mal, por el dolor de codo de alguien que mira su codo. **Merleau-Ponty** parte de otra escena: escribís a máquina y no sabés decir dónde está cada letra; tus manos sí. Antes que un objeto que manejás, el cuerpo es tu manera de tener un mundo. **Fanon** muestra que esa soltura no está repartida por igual: al que miran como negro el cuerpo se le vuelve una cosa que hay que vigilar.\nEl chileno **Francisco Varela**, biólogo y budista, junta las puntas. Un ser vivo no recibe un mundo ya hecho y lo copia adentro; al moverse y mantenerse vivo, hace aparecer un mundo que le importa. **Alva Noë** lo dice de la vista: ver la parte de atrás de una taza es saber cómo moverse para verla. La mente se parece más a una actividad que a una cosa, y está también en el cuerpo y en el lugar. Chalmers le pediría que explique por qué esa actividad, encima, se siente.",
+            "semanas": [86, 163, 181, 238],
         },
     ],
     "tabla": {

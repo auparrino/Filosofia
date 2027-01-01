@@ -24,8 +24,8 @@ HILO = {
         },
         {
             "h": "Al-Ghazali, Averroes y Tomás: ¿tuvo comienzo?",
-            "r": "Si Dios creó el mundo, ¿qué hacía antes? La respuesta de Agustín es que no hubo antes: el tiempo se creó con el mundo. Los filósofos del islam, siguiendo a Aristóteles, no lo aceptaban. Una voluntad eterna no puede empezar a querer en un momento; ¿por qué ese y no otro? El mundo es eterno y depende eternamente de Dios.\n**Al-Ghazali** contraataca: si el pasado fuera infinito, para llegar a hoy habrían tenido que pasar infinitos días, y lo infinito no se termina de recorrer. **Averroes** responde que ahí se confunde una serie que tuvo primer miembro con una que no lo tuvo. **Tomás** declara un empate: la razón no puede probar ni que empezó ni que no, y el comienzo se cree. **Kant** va a convertir ese empate en regla, con dos demostraciones enfrentadas, una por cada lado.",
-            "semanas": [34, 36, 63, 101],
+            "r": "Si Dios creó el mundo, ¿qué hacía antes? La respuesta de Agustín es que no hubo antes: el tiempo se creó con el mundo. Los filósofos del islam, siguiendo a Aristóteles, no lo aceptaban. Una voluntad eterna no puede empezar a querer en un momento; ¿por qué ese y no otro? El mundo es eterno y depende eternamente de Dios.\n**Al-Ghazali** contraataca con un argumento que **Juan Filópono**, un cristiano de Alejandría, había armado cinco siglos antes contra los paganos: si el pasado fuera infinito, para llegar a hoy habrían tenido que pasar infinitos días, y lo infinito no se termina de recorrer. **Averroes** responde que ahí se confunde una serie que tuvo primer miembro con una que no lo tuvo. **Tomás** declara un empate: la razón no puede probar ni que empezó ni que no, y el comienzo se cree. **Kant** va a convertir ese empate en regla, con dos demostraciones enfrentadas, una por cada lado.",
+            "semanas": [34, 36, 63, 101, 248],
         },
         {
             "h": "Ruedas y flechas: el Popol Vuh, los profetas, Nietzsche",
@@ -34,13 +34,18 @@ HILO = {
         },
         {
             "h": "Newton, Leibniz, Kant: ¿un río, un orden o unos lentes?",
-            "r": "**Newton** necesita para su física un tiempo absoluto, que fluye parejo aunque no pase nada. **Leibniz** se lo discute a Clarke, un amigo de Newton, en 1715. Si el tiempo fuera un recipiente, Dios podría haber creado el mundo un año antes, con todo igual. Pero ¿qué diferencia habría? Ninguna que nadie, ni siquiera Dios, pudiera señalar. Entonces no son dos posibilidades. El tiempo es el **orden** de las cosas que se suceden; sin cosas, no hay tiempo.\n**Kant** cree que los dos se equivocan de lugar. No podés imaginarte ninguna experiencia sin un antes y un después, y sí podés imaginar un tiempo vacío. Así que el tiempo no lo aprendemos de las cosas: es la **forma** en que las recibimos. Vuelve Agustín, con una diferencia: ya no es cosa de cada alma, es igual para todos los que conocen como nosotros.",
-            "semanas": [44, 51, 62],
+            "r": "Hacia 1300 aparecieron en las torres los relojes mecánicos, y la hora dejó de estirarse en verano y achicarse en invierno: pasó a valer siempre igual. **Newton** necesita para su física un tiempo absoluto, que fluye parejo aunque no pase nada. **Leibniz** se lo discute a Clarke, un amigo de Newton, en 1715. Si el tiempo fuera un recipiente, Dios podría haber creado el mundo un año antes, con todo igual. Pero ¿qué diferencia habría? Ninguna que nadie, ni siquiera Dios, pudiera señalar. Entonces no son dos posibilidades. El tiempo es el **orden** de las cosas que se suceden; sin cosas, no hay tiempo.\n**Kant** cree que los dos se equivocan de lugar. No podés imaginarte ninguna experiencia sin un antes y un después, y sí podés imaginar un tiempo vacío. Así que el tiempo no lo aprendemos de las cosas: es la **forma** en que las recibimos. Vuelve Agustín, con una diferencia: ya no es cosa de cada alma, es igual para todos los que conocen como nosotros.",
+            "semanas": [44, 51, 62, 249],
         },
         {
             "h": "Bergson, Husserl y Dogen: el tiempo desde adentro",
             "r": "**Bergson** protesta en nombre del que espera el resultado. El reloj divide el tiempo en partes iguales, una al lado de la otra; eso es espacio. Lo que vivimos es **duración**: el pasado entra en el presente y lo tiñe, como en una melodía cada nota suena con las anteriores. **Husserl** lo analiza paso a paso: en la nota que oigo retengo la que acaba de sonar y anticipo la que viene; un ahora sin espesor no se oye.\nMás de seis siglos antes, en Japón, **Dogen** había escrito que el ser **es** tiempo (*uji*). No hay un tiempo por el que pasen el pino y el bambú; el pino es tiempo, el bambú es tiempo, y vos también. Se parece a Heidegger, que lo busca en la existencia de cada uno. Pero Dogen no habla solo de la vida humana, y su meta es una práctica: estar entero en lo que hacés ahora.",
             "semanas": [83, 85, 140],
+        },
+        {
+            "h": "Heschel, Pieper y Gadamer: el tiempo de la fiesta",
+            "r": "El reloj mide igual un martes que un domingo. El rabino **Abraham Joshua Heschel** observa que lo primero que la Biblia llama santo es un día, y que los judíos se hicieron con horas un templo que nadie pudo quemar. Seis días se transforma el mundo; en el *shabat* se lo deja estar, y no es un recreo para rendir más el lunes. El católico **Josef Pieper** pregunta qué hay que creer para poder festejar, y contesta: que es bueno que haya mundo. **Gadamer** lo describe desde el tiempo. El de todos los días se llena o se mata; el de la fiesta llega, y mientras dura nadie mira el reloj.\nCon Dogen comparten que hay maneras de estar en el tiempo, además de maneras de medirlo. Se separan en algo: a él le alcanza con cualquier momento, y la fiesta necesita que los demás días sean distintos. **Byung-Chul Han** teme que estemos perdiendo los ritos, que hacen habitable el tiempo como una casa hace habitable el espacio. Un físico diría que nada de esto cambia la hora.",
+            "semanas": [257],
         },
         {
             "h": "Mbiti y Gyekye: ¿para dónde queda el futuro?",
@@ -54,8 +59,8 @@ HILO = {
         },
         {
             "h": "Benjamin y Rivera Cusicanqui: el pasado adelante",
-            "r": "¿Está cerrado el pasado? Para el historiador que ordena fechas, sí. **Walter Benjamin**, judío y marxista, escribe en 1940 que cada generación recibe una débil fuerza mesiánica: los vencidos de ayer esperan algo de nosotros. El ángel de la historia tiene la cara vuelta hacia atrás, y donde nosotros vemos una cadena de datos él ve ruinas que se amontonan; al viento que lo empuja lo llamamos progreso.\nEn aymara, el pasado queda adelante, a la vista, y el futuro a la espalda, porque nadie lo ve. **Silvia Rivera Cusicanqui** toma un dicho, *qhipnayra uñtasis sarnaqapxañani*, y lo traduce como una invitación a caminar mirando el pasado. No propone volver. En los Andes, dice, conviven varios tiempos, y el que quiere avanzar olvidando se tropieza con lo que dejó sin resolver. Es una respuesta política a una pregunta que parecía de física.",
-            "semanas": [89, 171, 179],
+            "r": "¿Está cerrado el pasado? Para el historiador que ordena fechas, sí. **Danto** le nota un problema: en 1834 nadie pudo anotar que había nacido el autor del *Martín Fierro*. **Walter Benjamin**, judío y marxista, escribe en 1940 que cada generación recibe una débil fuerza mesiánica: los vencidos de ayer esperan algo de nosotros. El ángel de la historia tiene la cara vuelta hacia atrás, y donde nosotros vemos una cadena de datos él ve ruinas que se amontonan; al viento que lo empuja lo llamamos progreso.\nEn aymara, el pasado queda adelante, a la vista, y el futuro a la espalda, porque nadie lo ve. **Silvia Rivera Cusicanqui** toma un dicho, *qhipnayra uñtasis sarnaqapxañani*, y lo traduce como una invitación a caminar mirando el pasado. No propone volver. En los Andes, dice, conviven varios tiempos, y el que quiere avanzar olvidando se tropieza con lo que dejó sin resolver. Es una respuesta política a una pregunta que parecía de física.",
+            "semanas": [89, 171, 179, 244],
         },
     ],
     "tabla": {

@@ -22,8 +22,8 @@ HILO = {
         },
         {
             "h": "Montaigne y sus caníbales",
-            "r": "Montaigne habla con hombres traídos del Brasil y escribe que cada uno llama barbarie a lo que no es su costumbre. Se comen a sus enemigos muertos; nosotros, en las guerras de religión, quemamos vivos a nuestros vecinos. ¿Quién es el bárbaro? Cuenta además qué les llamó la atención en Francia: que hombres grandes obedecieran a un rey niño, y que hubiera mendigos en la puerta de los ricos sin que les prendieran fuego a las casas.\nEs un uso nuevo del otro: un espejo para verse uno. Sirve contra la soberbia. También tiene un límite, que otros van a reprocharle a toda una tradición de «buenos salvajes»: el caníbal de Montaigne está ahí para hablar de Francia.\nSiglos después, Oswald de Andrade le da vuelta el chiste en San Pablo: seamos antropófagos, comámonos a Europa y digerámosla.",
-            "semanas": [43, 177],
+            "r": "Montaigne habla con hombres traídos del Brasil y escribe que cada uno llama barbarie a lo que no es su costumbre. Se comen a sus enemigos muertos; nosotros, en las guerras de religión, quemamos vivos a nuestros vecinos. ¿Quién es el bárbaro? Cuenta además qué les llamó la atención en Francia: que hombres grandes obedecieran a un rey niño, y que hubiera mendigos en la puerta de los ricos sin que les prendieran fuego a las casas.\nEs un uso nuevo del otro: un espejo para verse uno. Sirve contra la soberbia. También tiene un límite, que otros van a reprocharle a toda una tradición de «buenos salvajes»: el caníbal de Montaigne está ahí para hablar de Francia.\nSiglos después, Oswald de Andrade le da vuelta el chiste en San Pablo: seamos antropófagos, comámonos a Europa y digerámosla.\nHerder había propuesto en 1774 otra cosa que un espejo: entrar en el otro *sintiendo*, aprender su lengua, su clima y sus oficios hasta que una acción absurda deje de parecerlo.",
+            "semanas": [43, 177, 251],
         },
         {
             "h": "Hegel: necesito que me reconozcas",
@@ -41,14 +41,19 @@ HILO = {
             "semanas": [153, 178],
         },
         {
+            "h": "Stein y Schutz: el dolor ajeno y el forastero",
+            "r": "Levinas dice que conocer al otro es agarrarlo. Edith Stein había descrito, en 1917, un modo de conocer que no agarra. Entra un amigo y me cuenta que perdió a su hermano. Su dolor aparece en la cara y en la voz; después dejo de mirarlo y miro con él hacia lo que perdió; al final lo vuelvo a tener delante, ahora entendido. Nunca pasa a ser mío. A eso lo llama *empatía*. Stein, nacida judía y monja carmelita, fue asesinada en Auschwitz en 1942.\nAlfred Schutz, un vienés que escapó del nazismo a Nueva York, describe al que llega. El forastero trae un mapa hecho desde afuera, y tiene que pensar lo que los demás hacen sin pensar. Por eso ve cosas que los de adentro no ven, y por eso les parece de lealtad dudosa.\nFanon les pondría un límite a los dos: hay miradas que llegan al cuerpo del otro con el cuento ya hecho, y ahí no aparece ningún dolor que entender.",
+            "semanas": [83, 253],
+        },
+        {
             "h": "Said, Spivak, Glissant: el derecho a no ser transparente",
             "r": "Edward Said mostró cómo una biblioteca entera de novelas, informes y tratados fabricó un «Oriente» quieto, sensual e incapaz de gobernarse, muy útil para gobernarlo. Gayatri Spivak pregunta entonces si el subalterno puede hablar. Su respuesta es incómoda incluso para los solidarios: cuando la mujer india más pobre dice algo, hablan por ella el funcionario inglés, el patriarca hindú y el intelectual de París.\nÉdouard Glissant, desde Martinica, saca una consecuencia ética. Comprender, en francés, contiene «prender», agarrar. Él reclama el derecho a la *opacidad*: puedo vivir y trabajar con vos sin haberte entendido del todo.\nAnte Levinas, Glissant agrega que la relación es mutua, que cambia a los dos y que se mezcla. Ante el relativista, que no se trata de aislarse. ¿Y si el otro opaco lastima a alguien? Ahí hay que volver a hablar.",
             "semanas": [129, 155, 168],
         },
         {
             "h": "Arendt, Kant y el que golpea la puerta",
-            "r": "Kant, en 1795, funda un *derecho cosmopolita*: como la Tierra es redonda y nadie tiene más derecho que otro a estar en un lugar, al extranjero que llega no se lo puede tratar como enemigo ni echarlo si eso lo mata. Es un derecho de visita, nada más; y Kant aclara que los europeos lo violaron al ir a otras tierras a quedarse con ellas.\nHannah Arendt, apátrida durante dieciocho años, descubrió dónde fallaba. Cuando alguien perdía su país, ningún «derecho del hombre» lo amparaba: solo quedaba ser humano, y a nadie le importó. Hay que tener antes un *derecho a tener derechos*, un lugar en alguna comunidad.\nLos defensores de cerrar las fronteras contestan que una comunidad que no elige quién entra deja de serlo. Francisco, en *Fratelli tutti*, lee ahí al samaritano que se hizo prójimo de un herido que no era de los suyos. Sus críticos responden que un samaritano no es un ministerio.",
-            "semanas": [66, 108, 203],
+            "r": "Kant, en 1795, funda un *derecho cosmopolita*: como la Tierra es redonda y nadie tiene más derecho que otro a estar en un lugar, al extranjero que llega no se lo puede tratar como enemigo ni echarlo si eso lo mata. Es un derecho de visita, nada más; y Kant aclara que los europeos lo violaron al ir a otras tierras a quedarse con ellas.\nHannah Arendt, apátrida durante dieciocho años, descubrió dónde fallaba. Cuando alguien perdía su país, ningún «derecho del hombre» lo amparaba: solo quedaba ser humano, y a nadie le importó. Hay que tener antes un *derecho a tener derechos*, un lugar en alguna comunidad.\nJoseph Carens dice que nacer de un lado de la frontera es un privilegio feudal, heredado y sin mérito. Los defensores de cerrar las fronteras contestan que una comunidad que no elige quién entra deja de serlo. Francisco, en *Fratelli tutti*, lee ahí al samaritano que se hizo prójimo de un herido que no era de los suyos. Sus críticos responden que un samaritano no es un ministerio.",
+            "semanas": [66, 108, 203, 242],
         },
     ],
     "tabla": {

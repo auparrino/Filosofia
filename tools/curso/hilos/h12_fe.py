@@ -9,8 +9,8 @@ HILO = {
     "pasos": [
         {
             "h": "Justino y Tertuliano: qué tiene que ver Atenas",
-            "r": "Los primeros cristianos cultos reaccionan de dos maneras. **Justino**, que siguió usando la capa de los filósofos después de convertirse, sostiene que en todos hay semillas de la razón divina, el *Logos*, y que quien vivió según ella, como Sócrates, fue cristiano sin saberlo. Lo verdadero, lo haya dicho quien lo haya dicho, es nuestro.\n**Tertuliano** pregunta qué tiene que ver Atenas con Jerusalén. Los filósofos alimentan las herejías; después de Cristo no hace falta seguir investigando. Su razón es que quien busca siempre, no encontró. La frase que se le atribuye, «creo porque es absurdo», no la escribió; dijo algo más raro, que la muerte del Hijo de Dios es creíble justamente porque es un despropósito. Y para atacar a la filosofía usa muy bien la retórica y a los estoicos. Es una dificultad que no lo va a abandonar a él ni a sus herederos.",
-            "semanas": [27],
+            "r": "Los primeros cristianos cultos reaccionan de dos maneras. **Justino**, que siguió usando la capa de los filósofos después de convertirse, sostiene que en todos hay semillas de la razón divina, el *Logos*, y que quien vivió según ella, como Sócrates, fue cristiano sin saberlo. Lo verdadero, lo haya dicho quien lo haya dicho, es nuestro.\n**Tertuliano** pregunta qué tiene que ver Atenas con Jerusalén. Los filósofos alimentan las herejías; después de Cristo no hace falta seguir investigando. Su razón es que quien busca siempre, no encontró. La frase que se le atribuye, «creo porque es absurdo», no la escribió; dijo algo más raro, que la muerte del Hijo de Dios es creíble justamente porque es un despropósito. Y para atacar a la filosofía usa muy bien la retórica y a los estoicos. Es una dificultad que no lo va a abandonar a él ni a sus herederos. Bizancio le puso límite por escrito: en 1082 se condenó a quien estudiara a los griegos siguiendo sus opiniones como verdaderas, y no solo para educarse.",
+            "semanas": [27, 248],
         },
         {
             "h": "El Buda y Kumarila: a quién hacerle caso",
@@ -46,6 +46,11 @@ HILO = {
             "h": "Barth, Bultmann y Plantinga: sin pedir permiso",
             "r": "**Karl Barth** ve en Alemania a cristianos que encuentran a Dios en la raza y en la historia, y concluye que por ese camino, el de buscarlo con nuestras luces, se llega a cualquier ídolo. La fe empieza cuando Dios habla. **Bultmann**, contemporáneo suyo, cree que nadie puede usar luz eléctrica y radio y creer además en un mundo de tres pisos, con cielo, infierno y demonios; hay que traducir el mito para oír lo que le pregunta a mi vida. A Barth lo acusan de poner la revelación a salvo de toda pregunta, y a Bultmann, de quedarse solo con la pregunta.\nEn los Estados Unidos, **Plantinga** usa herramientas analíticas. Creemos en el pasado y en otras mentes sin demostrarlos, y nadie nos llama irracionales; si hay un Dios que nos hizo capaces de conocerlo, creer en él sería igual de legítimo. Le objetan que, con ese molde, cualquier creyente en cualquier cosa se declara en regla.",
             "semanas": [101, 197, 198],
+        },
+        {
+            "h": "Basilio, María y Guardini: primero se reza",
+            "r": "Hay un modo de creer que no empieza por una idea. En el siglo IV, **Basilio** defiende que el Espíritu no está por debajo del Padre y del Hijo, y una de sus razones es que la Iglesia bautiza desde siempre en nombre de los tres: lo que se hacía ya contenía la respuesta. La tradición lo resumió en *lex orandi, lex credendi*, la ley de la oración es la ley de lo que se cree. Con María pasó algo parecido. La gente la llamaba *Theotókos*, la que dio a luz a Dios, y el concilio vino después; su concepción se festejaba en Inglaterra antes de que **Escoto** encontrara cómo explicarla.\n**Guardini** agrega, en 1918, que la liturgia no tiene una finalidad, como no la tiene un juego, y que está llena de sentido. La objeción es seria. Una costumbre puede estar equivocada: durante siglos se rezó por «los pérfidos judíos». Un protestante pide que lo obligatorio se pueda leer en la Escritura. Si la oración y la doctrina se vigilan una a la otra, falta saber qué se hace cuando no coinciden.",
+            "semanas": [256, 257],
         },
         {
             "h": "Iqbal, Soroush y Habermas: una conversación pública",

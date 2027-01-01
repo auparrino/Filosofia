@@ -28,6 +28,11 @@ HILO = {
             "semanas": [131, 132, 133],
         },
         {
+            "h": "Los estoicos, Marušić y Vico: ¿por qué deja de doler?",
+            "r": "Que duela al principio lo entiende cualquiera. Lo raro es que se pase. Si el dolor era la respuesta correcta a haber perdido a alguien así, y esa persona sigue muerta y la seguís queriendo, ¿por qué a los tres años te reís en un asado? El filósofo **Berislav Marušić** se lo preguntó después de la muerte de su madre, y no encontró una salida cómoda. Los **estoicos** tienen una rápida: nunca correspondió, porque la pena toma por un gran mal algo que no lo es. **Nussbaum** acepta que la pena es un pensamiento y niega que sea falso. Dice que se perdió a alguien irreemplazable, y es cierto.\nOtros ven en el duelo un trabajo, el de rehacer una vida armada de a dos, y los trabajos terminan. **Vico** notó que todos los pueblos, aunque no supieran unos de otros, entierran a sus muertos, y puso ahí uno de los comienzos de lo humano. Un velorio no le contesta a Marušić, aunque ahí nadie tiene que pensarlo solo.",
+            "semanas": [22, 239, 251, 257],
+        },
+        {
             "h": "El Buda: renacer sin nadie que renazca",
             "r": "Una mujer, **Kisa Gotami**, lleva en brazos a su hijo muerto y pide un remedio. El Buda le dice que le traiga un grano de mostaza de una casa donde no haya muerto nadie. Golpea todas las puertas y vuelve sin el grano, y puede enterrarlo. No le explicó nada, la hizo salir de la soledad de su dolor. La historia viene de los comentarios antiguos.\nLa doctrina es más extraña: hay renacimiento y no hay un yo que renazca. Una vela enciende otra; lo que pasa es una **continuidad**, sin ninguna cosa que viaje. Los críticos hindúes objetan que entonces el que recibe las consecuencias es otro. **Dogen**, en el Japón del siglo XIII, prefiere mirar de cerca: la leña no se convierte en ceniza; la leña tiene su momento, entero, y la ceniza el suyo. La vida no va hacia la muerte, y cada una está completa en su lugar.",
             "semanas": [5, 125, 140],
@@ -55,7 +60,7 @@ HILO = {
         {
             "h": "Mbembe y los desaparecidos: quién puede morir",
             "r": "Hasta acá todos suponen una muerte que se puede llorar. El camerunés **Achille Mbembe** pregunta quién decide qué vidas se gastan. Llama **necropolítica** al poder que organiza la muerte de poblaciones enteras: la plantación, la colonia, la ciudad sitiada, donde se vive como si ya se estuviera muerto. **Judith Butler** agrega que hay vidas que no cuentan como perdidas, porque nunca contaron como vidas.\nLa Argentina conoce un caso extremo. La dictadura hizo **desaparecer** gente: sin cuerpo, sin fecha, sin tumba, y a las familias se les dijo que no había nada que explicar. Las Madres rechazaron que se los diera por muertos sin decir quién los había matado. Es Antígona otra vez, y muestra algo que Epicuro no veía: aunque el muerto no sienta nada, hay cosas que se le pueden hacer, y que se le deben.",
-            "semanas": [165, 219],
+            "semanas": [165, 219, 255],
         },
     ],
     "tabla": {

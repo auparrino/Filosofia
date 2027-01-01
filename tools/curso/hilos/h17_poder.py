@@ -21,6 +21,11 @@ HILO = {
             "semanas": [29, 150, 185, 204],
         },
         {
+            "h": "La Boétie y Bodino: uno solo contra un millón",
+            "r": "Étienne de La Boétie, el amigo de Montaigne, hizo de muy joven una cuenta. Un tirano tiene dos ojos y dos manos; los sometidos son un millón. Cobardía no puede ser, así que *le dan* lo que tiene. ¿Por qué? Por costumbre, porque los entretienen y sobre todo por una cadena: seis sacan provecho del tirano, seiscientos de esos seis, seis mil de los seiscientos, y cada uno aguanta la bota de arriba a cambio de poner la suya abajo.\nEn 1572, después de la matanza de San Bartolomé, los autores llamados *monarcómacos* buscan un derecho a resistir. El pueblo pactó con el rey, y si el rey rompe las condiciones, queda suelto. Jean Bodino ve los mismos muertos y concluye al revés. Si dos autoridades pueden juzgarse una a la otra, el desacuerdo se resuelve a tiros. Alguien tiene que tener la última palabra, y a eso lo llama *soberanía*.\nA Bodino hay que preguntarle qué pasa cuando esa palabra es una orden de matar; a La Boétie, cómo se pone de acuerdo un millón para dejar de dar.",
+            "semanas": [250],
+        },
+        {
             "h": "Maquiavelo y Hobbes: sacar a Dios de la cuenta",
             "r": "Maquiavelo mira cómo se conserva el poder de hecho, y encuentra que un príncipe que quiera ser bueno en todo se hunde entre tantos que no lo son. No escribe un tratado sobre la obediencia, pero la deja desnuda: es algo que se consigue.\nHobbes la vuelve a vestir con un argumento. Sin un poder común, nadie puede confiar en nadie, y la vida es «solitaria, pobre, sucia, brutal y corta» (*Leviatán* XIII). Cualquier persona razonable aceptaría ceder su derecho a cambio de seguridad. El soberano no firma el pacto, así que no puede violarlo; la obligación dura mientras pueda protegernos.\nEs una respuesta fuerte porque no pide creer en nada, solo tener miedo a morir. Su punto débil lo marcó Locke con una imagen: es como cuidarse de los zorros y los hurones y creer que uno está seguro en las garras de un león.",
             "semanas": [41, 45],
@@ -49,6 +54,11 @@ HILO = {
             "h": "Después de la colonia: Wiredu y Mbembe",
             "r": "Muchos Estados africanos heredaron fronteras, policía y ministerios hechos para mandar sobre súbditos. Achille Mbembe describe la *poscolonia* como un teatro en el que el poder exige aplausos y la gente aplaude, se burla y convive con él, todo a la vez. El esquema de dominadores y resistentes le queda chico.\nKwasi Wiredu busca otra fuente de autoridad. En los consejos akan, dice, se deliberaba hasta que nadie quedara derrotado; la democracia de partidos deja siempre a una minoría sin poder. Propone una *democracia por consenso*. Emmanuel Eze le contesta que esa imagen esconde los conflictos y la autoridad sagrada de los jefes: a veces el consenso es el silencio de los que perdieron.\nVuelve así, en otra lengua, la pregunta de Rousseau: cómo puede una ley ser también mía cuando voté en contra.",
             "semanas": [160, 165],
+        },
+        {
+            "h": "Condorcet, Arrow y Christiano: contar votos",
+            "r": "Si nadie manda por naturaleza, queda votar. Condorcet le encontró un argumento de matemático. Si cada uno acierta seis veces de cada diez, apenas mejor que una moneda, una mayoría de ciento uno acierta casi siempre; y si cada uno acierta menos de la mitad, se equivocan casi siempre juntos. Vio también que a veces decide el que elige en qué orden se vota. Kenneth Arrow probó en 1951 que, con tres opciones o más, ningún método cumple todo lo que le pediríamos.\nSi la democracia vale porque acierta, Jason Brennan tiene derecho a proponer que pese más el voto del que sabe. Thomas Christiano contesta que vale por otra cosa: cuando no hay acuerdo sobre cómo vivir juntos, una parte igual en la decisión es la manera de tratarnos como iguales a la vista de todos. Con eso se entiende qué le debo a una ley que voté en contra.\nQueda por saber cuánto aguanta cuando un partido puede prometerle a cada votante, en su pantalla, una cosa distinta.",
+            "semanas": [215, 243],
         },
     ],
     "tabla": {

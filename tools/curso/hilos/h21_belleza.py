@@ -27,8 +27,8 @@ HILO = {
         },
         {
             "h": "Hume y Kant: discutir de gustos",
-            "r": "Si digo que el vino me gusta, nadie me lo discute. Si digo que un poema es hermoso, espero que estés de acuerdo. ¿Con qué derecho? Hume contesta que hay jueces mejores que otros: con práctica, delicadeza, comparación y sin prejuicios; el gusto se educa, y las obras que pasan la prueba de los siglos les dan la razón.\nKant quiere algo más firme. El placer de lo bello es **desinteresado**: no quiero comerlo, ni comprarlo, ni que sea útil. Como no depende de mis deseos, puedo pedirles a los demás que lo sientan, aunque no lo pueda demostrar con una regla. Lo bello parece hecho a propósito, y no tiene un propósito.\nDe ahí viene la idea moderna del museo y del silencio. A un artesano africano o a un pintor de íconos les habría parecido extraña: hacer un objeto para no usarlo. Y Pierre Bourdieu mostró con encuestas que el gusto desinteresado se aprende en ciertas casas.",
-            "semanas": [66, 103, 218],
+            "r": "Si digo que el vino me gusta, nadie me lo discute. Si digo que un poema es hermoso, espero que estés de acuerdo. ¿Con qué derecho? Hume contesta que hay jueces mejores que otros: con práctica, delicadeza, comparación y sin prejuicios; el gusto se educa, y las obras que pasan la prueba de los siglos les dan la razón.\nKant quiere algo más firme. El placer de lo bello es **desinteresado**: no quiero comerlo, ni comprarlo, ni que sea útil. Como no depende de mis deseos, puedo pedirles a los demás que lo sientan, aunque no lo pueda demostrar con una regla. Lo bello parece hecho a propósito, y no tiene un propósito. El teólogo Romano Guardini dirá algo cercano de la misa: como un juego, no tiene finalidad y está llena de sentido.\nDe Kant viene la idea moderna del museo y del silencio. A un artesano africano o a un pintor de íconos les habría parecido extraña: hacer un objeto para no usarlo. Y Pierre Bourdieu mostró con encuestas que el gusto desinteresado se aprende en ciertas casas.",
+            "semanas": [66, 103, 218, 257],
         },
         {
             "h": "La belleza del carácter: yoruba y negritud",
@@ -41,9 +41,14 @@ HILO = {
             "semanas": [69, 70, 76],
         },
         {
+            "h": "Ji Kang, Hanslick y Langer: ¿de quién es la tristeza de una canción?",
+            "r": "Schopenhauer creía que la música dice la voluntad. ¿Cómo puede *decir* algo una sucesión de sonidos? El *Registro de la música* confuciano respondía que los sonidos nacen del corazón, y que por eso se oye en ellos si un pueblo está bien gobernado. En el siglo III, el poeta y citarista Ji Kang lo negó: el vino pone contento a uno y furioso a otro, y nadie dice que el vino tenga alegría adentro.\nEn la Viena de 1854, Eduard Hanslick llegó a algo parecido con un aria de Gluck. La melodía con que Orfeo llora a Eurídice iría igual de bien si cantara que la encontró; la pena la ponía el texto. Queda sin explicar por qué casi todos oímos tristeza en los mismos lugares. Susanne Langer propone que la música tiene la *forma* de lo que sentimos: se tensa, se demora, cae. Peter Kivy piensa en la cara de un San Bernardo, que es triste aunque el perro esté de lo más contento.\nAbhinavagupta preguntaría para qué buscarle un dueño a esa tristeza.",
+            "semanas": [241],
+        },
+        {
             "h": "Benjamin, Adorno y el mingitorio",
-            "r": "Walter Benjamin observa que la obra única tenía un *aura*, lejanía de cosa sagrada, y que la foto y el cine la gastan. Le parece una oportunidad: el arte puede pasar del culto a la política, y también el fascismo puede convertir la política en espectáculo. Adorno, su amigo, es menos optimista: la industria cultural fabrica entretenimiento en serie para que la gente vuelva a trabajar; solo una obra difícil, que no se deja consumir, guarda una promesa de otra cosa.\nEn 1917, Duchamp había mandado un mingitorio firmado a una exposición. Si eso es arte, dice después Arthur Danto, la diferencia no se ve: la hace una teoría, un *mundo del arte*. Dickie agrega que la institución decide.\nA John Dewey esta discusión le habría parecido una enfermedad de museo. El arte, para él, es la **experiencia** llevada a su plenitud, y la zamba en la vereda está más cerca de eso que el pedestal.",
-            "semanas": [89, 103, 213],
+            "r": "Walter Benjamin observa que la obra única tenía un *aura*, lejanía de cosa sagrada, y que la foto y el cine la gastan. Le parece una oportunidad: el arte puede pasar del culto a la política, y también el fascismo puede convertir la política en espectáculo. Adorno, su amigo, es menos optimista: la industria cultural fabrica entretenimiento en serie para que la gente vuelva a trabajar; solo una obra difícil, que no se deja consumir, guarda una promesa de otra cosa. Con el jazz fue injusto: oyó orquestas de baile, y cuando llegó el bebop siguió repitiendo lo mismo.\nEn 1917, Duchamp había mandado un mingitorio firmado a una exposición. Si eso es arte, dice después Arthur Danto, la diferencia no se ve: la hace una teoría, un *mundo del arte*. Dickie agrega que la institución decide.\nA John Dewey esta discusión le habría parecido una enfermedad de museo. El arte, para él, es la **experiencia** llevada a su plenitud, y la zamba en la vereda está más cerca de eso que el pedestal.",
+            "semanas": [89, 103, 213, 241],
         },
         {
             "h": "Murdoch: ver sin uno en el medio",

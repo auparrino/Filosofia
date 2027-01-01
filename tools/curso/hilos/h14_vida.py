@@ -46,6 +46,11 @@ HILO = {
             "semanas": [160, 171, 172],
         },
         {
+            "h": "Guardini, Pieper y una murga: lo que se celebra",
+            "r": "Casi todas estas respuestas hablan de lo que se hace o de lo que se consigue. Queda lo que no sirve para nada. Romano Guardini separa *finalidad* y *sentido*: una máquina tiene un fin fuera de ella; un chico que juega, no, y está lleno de sentido.\nJosef Pieper pone la condición más exigente. Para festejar del todo hay que creer que es bueno que haya mundo; el que piensa que existir es un error puede divertirse, y nada más. Victor Turner, que vivió entre los ndembu de Zambia, vio que en el medio de un rito todos quedan iguales, sin nombre ni rango, y pensaba que ninguna sociedad aguanta sin volver ahí cada tanto. En el corso, durante cuatro noches, el repositor es director de murga y se burla del intendente.\nEl Buda preguntaría qué pasa la quinta noche. Y hay quien no tiene con quién brindar. Si Pieper acierta, a esa persona le falta algo que ni la virtud ni las capacidades le van a dar.",
+            "semanas": [257],
+        },
+        {
             "h": "Capacidades y sentido: lo que se puede pedir hoy",
             "r": "Martha Nussbaum y Amartya Sen contestan desde Aristóteles, con una corrección liberal. A una sociedad no se le puede pedir que nos haga felices, y tampoco alcanza con que estemos conformes: hay gente muy maltratada que aprendió a no desear. Lo que se puede pedir son **capacidades**, posibilidades reales de tener salud, pensar, querer, jugar, participar. Qué hacer con ellas lo decide cada uno.\nSusan Wolf agrega una dimensión. Además de la felicidad y la moral está el *sentido*, que aparece cuando a uno lo apasiona algo que además vale la pena. Camus lo había puesto más difícil: el mundo no contesta, y hay que vivir con lucidez sin esa respuesta.\nLa lista de Nussbaum recibe la objeción de siempre: ¿quién la escribe? Un zapatista, una monja budista y un economista de Harvard no pondrían lo mismo. Ella dice que la lista está abierta a discusión, y esa discusión es la que hiciste en este hilo.",
             "semanas": [86, 107, 116],

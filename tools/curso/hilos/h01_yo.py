@@ -24,8 +24,8 @@ HILO = {
         },
         {
             "h": "Avicena y Descartes: me queda el pensar",
-            "r": "En Persia, hacia el año 1000, **Avicena** propone un experimento: un hombre creado de golpe, flotando en el vacío, sin ver ni tocar nada, ni siquiera sus propios miembros. No sabría que tiene cuerpo, y sin embargo afirmaría que existe. Entonces, lo que afirma y lo que ignora son cosas distintas, y el alma no es el cuerpo.\n**Descartes** llega a un lugar parecido por la duda: puedo suponer que un genio maligno me engaña en todo, pero para ser engañado tengo que existir mientras lo pienso. Soy, dice en la segunda Meditación, una cosa que piensa. A los dos se les puede hacer la misma objeción: que yo **conozca** mi pensar sin conocer mi cuerpo no prueba que **sean** dos cosas; alguien puede saber que hay agua sin saber que es H2O. Y hay otra, más budista: la experiencia muestra que hay pensamiento, y la «cosa» que lo tiene la agregamos nosotros.",
-            "semanas": [33, 46, 47],
+            "r": "En Persia, hacia el año 1000, **Avicena** propone un experimento: un hombre creado de golpe, flotando en el vacío, sin ver ni tocar nada, ni siquiera sus propios miembros. No sabría que tiene cuerpo, y sin embargo afirmaría que existe. Entonces, lo que afirma y lo que ignora son cosas distintas, y el alma no es el cuerpo.\n**Descartes** llega a un lugar parecido por la duda: puedo suponer que un genio maligno me engaña en todo, pero para ser engañado tengo que existir mientras lo pienso. Soy, dice en la segunda Meditación, una cosa que piensa. A los dos se les puede hacer la misma objeción: que yo **conozca** mi pensar sin conocer mi cuerpo no prueba que **sean** dos cosas; alguien puede saber que hay agua sin saber que es H2O. Y hay otra, más budista: la experiencia muestra que hay pensamiento, y la «cosa» que lo tiene la agregamos nosotros. **John Perry** contó qué raro es ese «yo»: siguió por el supermercado un rastro de azúcar, buscando al que tenía el paquete roto, hasta que cayó en la cuenta de que era él.",
+            "semanas": [33, 46, 47, 237],
         },
         {
             "h": "Locke, Hume y Reid: memoria, manojo, oficial",
@@ -55,7 +55,7 @@ HILO = {
         {
             "h": "Ricoeur: el que cumple lo que prometió",
             "r": "**Ricoeur** intenta salvar algo de las dos partes distinguiendo dos maneras de seguir siendo uno. Una es la **mismidad**: lo que se conserva igual, como una huella digital o un carácter. La otra es la **ipseidad**: la de quien cambió por completo y aun así mantiene su palabra. A la segunda no la garantiza ninguna sustancia; se sostiene actuando, y se entiende contando una historia en la que lo que me pasó y lo que hice forman una vida. A eso lo llama **identidad narrativa**.\nLa ventaja es que explica la foto del comienzo: el chico y vos son el mismo porque hay un relato que los une y alguien que se hace cargo de él. El costo es que los relatos mienten, se los cuentan a uno los demás, y hay quien pierde el hilo, como un enfermo de Alzheimer, y no por eso deja de ser alguien.",
-            "semanas": [90, 99],
+            "semanas": [90, 99, 253, 259],
         },
     ],
     "tabla": {

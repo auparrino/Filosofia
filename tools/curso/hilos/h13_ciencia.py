@@ -10,17 +10,17 @@ HILO = {
         {
             "h": "El Nyaya y los moístas: cuándo una señal prueba",
             "r": "Antes de haber laboratorios hubo reglas para no engañarse. La escuela india **Nyaya** exige que quien infiere muestre todos los pasos: hay fuego en el cerro; porque hay humo; donde hay humo hay fuego, como en la cocina; acá hay humo de ese tipo; entonces hay fuego. El centro es el lazo constante entre humo y fuego (*vyapti*), que se controla con casos a favor y **buscando casos en contra**: un hierro al rojo es fuego sin humo, así que al revés no vale.\nEn China, los discípulos de **Mozi** escribieron definiciones, reglas para comparar y observaciones de óptica, como la imagen invertida que forma un agujero chico. **Aristóteles** pide más: saber es conocer la causa, y mostrar por qué no podía ser de otro modo. Entre las dos exigencias, un lazo que se comprueba y una causa que explica, va a moverse toda la historia.",
-            "semanas": [15, 121, 132],
+            "semanas": [15, 121, 132, 235],
         },
         {
             "h": "Alhacén: enemigo de lo que lee",
             "r": "En El Cairo, hacia el año 1020, **Alhacén** (Ibn al-Haytham) estudia la luz con cuartos oscuros, aberturas y mediciones, y descarta que el ojo mande rayos hacia las cosas. En sus *Dudas sobre Ptolomeo* deja escrita una actitud. El que busca la verdad no es el que lee a los antiguos y confía en ellos; es el que sospecha de lo que lee, se vuelve su adversario y lo ataca por todos los lados, y también sospecha de sí mismo mientras lo hace, para no ser injusto ni blando.\nSu contemporáneo **al-Biruni** aprendió sánscrito para describir la India sin burlarse, y midió el radio de la Tierra desde una montaña. La ciencia, vista así, es una **disciplina del carácter** antes que un método. Hay una pregunta que Alhacén no se hizo: si todos sospechan de todo, por qué sus resultados se fueron acumulando.",
-            "semanas": [145],
+            "semanas": [145, 236],
         },
         {
             "h": "Galileo y Bacon: medir y juntarse",
-            "r": "Para **Galileo**, el libro de la naturaleza está escrito en lengua matemática. Lo que se puede medir (tamaño, figura, movimiento) está en las cosas; el color, el olor y las cosquillas están en nosotros. Con esa decisión, la física gana una precisión que nunca había tenido, y deja en el pasillo todo lo que se siente. Va a haber que volver a buscarlo.\n**Bacon** desconfía del genio suelto. La mente humana es un espejo torcido, llena de **ídolos**: ve orden donde no lo hay, se enamora de sus ejemplos, repite lo que se dice en la plaza. Hacen falta tablas de casos, incluidos los que contradicen, y muchos trabajando juntos con un fin: aliviar la vida humana. También escribió que saber y poder van juntos. Los barcos que traían novedades para sus tablas traían además conquista, como vieron desde América.",
-            "semanas": [42, 44],
+            "r": "Para **Galileo**, el libro de la naturaleza está escrito en lengua matemática. Lo que se puede medir (tamaño, figura, movimiento) está en las cosas; el color, el olor y las cosquillas están en nosotros. Con esa decisión, la física gana una precisión que nunca había tenido, y deja en el pasillo todo lo que se siente. Va a haber que volver a buscarlo.\n**Francis Bacon** desconfía del genio suelto, como otro Bacon, el fraile **Roger**, que en el siglo XIII ya había hecho la lista de por qué se equivoca la gente inteligente. La mente humana es un espejo torcido, llena de **ídolos**: ve orden donde no lo hay, se enamora de sus ejemplos, repite lo que se dice en la plaza. Hacen falta tablas de casos, incluidos los que contradicen, y muchos trabajando juntos con un fin: aliviar la vida humana. También escribió que saber y poder van juntos. Los barcos que traían novedades para sus tablas traían además conquista, como vieron desde América.",
+            "semanas": [42, 44, 249],
         },
         {
             "h": "Hume y Kant: el agujero en el medio",
@@ -35,7 +35,12 @@ HILO = {
         {
             "h": "Kuhn, Lakatos, Feyerabend: cómo es de verdad",
             "r": "**Kuhn** mira la historia y no encuentra a los científicos de Popper. Encuentra gente que trabaja dentro de un **paradigma** y resuelve acertijos; las anomalías se guardan en un cajón hasta que son demasiadas y hay una revolución. Después se mira otra cosa en el mismo cielo. No hay una regla neutral que obligue a pasarse, aunque sí buenas razones: precisión, alcance, sencillez.\n**Lakatos** junta a los dos. No se juzga una teoría suelta sino un **programa**: si predice hechos nuevos, progresa; si solo inventa excusas, degenera. **Feyerabend** aplaude el desorden y recuerda que Galileo ganó también con propaganda; no quiere que la ciencia mande sobre los demás saberes como antes la Iglesia. Lo acusan de abrirle la puerta a cualquier charlatán. Queda la pregunta que Kuhn no quiso contestar del todo: si con cada revolución estamos más cerca de cómo son las cosas.",
-            "semanas": [93],
+            "semanas": [93, 236],
+        },
+        {
+            "h": "Hempel, Salmon y Woodward: ¿y por qué pasa?",
+            "r": "Confiar en una predicción es una cosa y entender es otra. En 1948, **Hempel** propone que explicar es deducir: con una ley general y los datos del caso, el hecho era de esperar. Pero con el largo de la sombra y las leyes de la óptica se deduce la altura de un mástil, y nadie diría que mide ocho metros **por** su sombra. Aristóteles lo había notado con los planetas. Que no titilen permite saber que están cerca; la causa es la cercanía.\n**Salmon** vuelve entonces a las causas, de las que Hume había enseñado a desconfiar, y **Woodward** da una prueba de taller: si movés una cosa, y solo esa, ¿cambia la otra? Cortá el mástil y se acorta la sombra; al revés, no. En la Viena de 1846, **Semmelweis** preguntó por qué morían más madres en una sala que en la de al lado. Hizo lavarse las manos con cloro a los estudiantes que venían de hacer autopsias, y las muertes bajaron. Tenía una causa, y todavía le faltaba el mecanismo.",
+            "semanas": [235],
         },
         {
             "h": "Bunge, Klimovsky, Varsavsky: la discusión argentina",
@@ -54,8 +59,8 @@ HILO = {
         },
         {
             "h": "Husserl, Weber, la teología: lo que no ve",
-            "r": "**Husserl** advierte en los años treinta que las ciencias se olvidaron de dónde salieron: del mundo en que vivimos, con colores y preocupaciones. Sus fórmulas son un vestido excelente para ese mundo, y lo confundimos con el cuerpo. **Max Weber** lo dice a los estudiantes en 1917, citando a Tolstói: la ciencia no contesta qué debemos hacer ni cómo debemos vivir. Puede decir qué costará cada camino.\nLa teología discutió el mapa. **Ian Barbour** distinguió cuatro relaciones posibles entre ciencia y religión: conflicto, independencia, diálogo e integración. Los que las creen independientes evitan peleas y pagan con el aislamiento; **Teilhard de Chardin** apostó por integrar la evolución en la fe, y lo criticaron desde los dos lados. El que sostiene que solo existe lo que la ciencia mide está diciendo algo que ningún experimento midió.",
-            "semanas": [83, 201, 207, 218],
+            "r": "**Husserl** advierte en los años treinta que las ciencias se olvidaron de dónde salieron: del mundo en que vivimos, con colores y preocupaciones. Sus fórmulas son un vestido excelente para ese mundo, y lo confundimos con el cuerpo. **Windelband** había separado ya las ciencias que buscan leyes de las que cuentan lo que pasó una sola vez. **Max Weber** lo dice a los estudiantes en 1917, citando a Tolstói: la ciencia no contesta qué debemos hacer ni cómo debemos vivir. Puede decir qué costará cada camino.\nLa teología discutió el mapa. **Ian Barbour** distinguió cuatro relaciones posibles entre ciencia y religión: conflicto, independencia, diálogo e integración. Los que las creen independientes evitan peleas y pagan con el aislamiento; **Teilhard de Chardin** apostó por integrar la evolución en la fe, y lo criticaron desde los dos lados. El que sostiene que solo existe lo que la ciencia mide está diciendo algo que ningún experimento midió.",
+            "semanas": [83, 201, 207, 218, 252],
         },
     ],
     "tabla": {

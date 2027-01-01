@@ -54,8 +54,8 @@ HILO = {
         },
         {
             "h": "Mencio, Xunzi y Arendt: la gente común",
-            "r": "Queda el mal que hacemos. **Mencio** dice que cualquiera que ve a un chico a punto de caer en un pozo se sobresalta: el brote de la bondad está en todos, y se lo arruina como a un monte pelado por el hacha y el ganado. **Xunzi** opone que por naturaleza buscamos ganancia, y que la bondad es una obra trabajosa del maestro y los ritos.\n**Hannah Arendt** fue en 1961 al juicio de Eichmann, que había organizado los trenes a los campos, y le llamó la atención la distancia entre los hechos y el hombre: un funcionario que hablaba con frases hechas, incapaz de pensar desde el lugar de otro. Lo llamó **banalidad del mal**. Historiadores posteriores mostraron que Eichmann era más fanático de lo que aparentó. La idea sobrevive a su ejemplo: para que el daño sea enorme alcanza con mucha gente que cumple y no se pregunta.",
-            "semanas": [108, 131, 132],
+            "r": "Queda el mal que hacemos. **Mencio** dice que cualquiera que ve a un chico a punto de caer en un pozo se sobresalta: el brote de la bondad está en todos, y se lo arruina como a un monte pelado por el hacha y el ganado. **Xunzi** opone que por naturaleza buscamos ganancia, y que la bondad es una obra trabajosa del maestro y los ritos.\n**Hannah Arendt** fue en 1961 al juicio de Eichmann, que había organizado los trenes a los campos, y le llamó la atención la distancia entre los hechos y el hombre: un funcionario que hablaba con frases hechas, incapaz de pensar desde el lugar de otro. Lo llamó **banalidad del mal**. Historiadores posteriores mostraron que Eichmann era más fanático de lo que aparentó. La idea sobrevive a su ejemplo: para que el daño sea enorme alcanza con mucha gente que cumple y no se pregunta. En Ruanda, en 1994, una radio llamó *cucarachas* a los tutsis durante meses, y buena parte de los que mataron eran vecinos.",
+            "semanas": [108, 131, 132, 245],
         },
     ],
     "tabla": {
