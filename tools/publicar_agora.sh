@@ -10,7 +10,7 @@ if [ ! -d "$dest/.git" ] || [ ! -f "$dest/.nojekyll" ]; then
   exit 1
 fi
 # lo que publica docs/, exacto; README.md y .nojekyll son del otro repo
-for x in css fonts icons js lang index.html manifest.webmanifest sw.js; do
+for x in $(ls "$aca/docs"); do
   rm -rf "${dest:?}/$x"
   cp -R "$aca/docs/$x" "$dest/$x"
 done

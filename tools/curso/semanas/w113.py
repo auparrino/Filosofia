@@ -56,7 +56,7 @@ WEEK = {
                     ["el riesgo", "aplastar al disidente", "acercarse al liberalismo"],
                 ]},
                 "ex": [
-                    ["Los chicos y los muertos recientes son, en el uso de algunas lenguas, un «eso»: todavía no o ya no son plenamente personas.", "el ejemplo de Menkiti (1984), en resumen"],
+                    ["En inglés, a un bebé se lo puede llamar *it*, «eso»; también son un «eso», para Menkiti, los muertos antiguos cuyo nombre ya nadie recuerda. Unos todavía no son plenamente personas; los otros ya no.", "el ejemplo de Menkiti (1984), en resumen"],
                     ["La comunidad tiene valor, pero no tanto como para borrar la autonomía y los derechos del individuo.", "Gyekye, *Tradición y modernidad* (1997), en resumen"],
                 ],
                 "warn": "La discusión no es «África comunitaria contra Occidente individualista»: Gyekye es africano y defiende derechos individuales; y en Occidente hay comunitaristas (Sandel, Taylor, semana 107).",
@@ -443,7 +443,7 @@ WEEK = {
     ],
     "vocab": [
         ["ubuntu", "palabra nguni (zulú, xhosa) para la humanidad, entendida como el llegar a ser persona por medio de las relaciones con otras personas", "*Umuntu ngumuntu ngabantu*; Mbiti: «soy porque somos».", "No es una descripción biológica, sino moral; y no es solo colectivismo: hay versiones con derechos (Gyekye, Metz)."],
-        ["persona como logro (Menkiti)", "la tesis de Menkiti (1984) de que la persona no se es por nacer, sino que se llega a ser cumpliendo con la comunidad", "Los chicos y los muertos recientes, en algunas lenguas, son un «eso».", "No es la persona de Boecio (semana 30) ni la de Locke (semana 53), definidas por la razón o la conciencia."],
+        ["persona como logro (Menkiti)", "la tesis de Menkiti (1984) de que la persona no se es por nacer, sino que se llega a ser cumpliendo con la comunidad", "El bebé al que en inglés se llama *it*, «eso», y los muertos antiguos de los que ya nadie recuerda el nombre.", "No es la persona de Boecio (semana 30) ni la de Locke (semana 53), definidas por la razón o la conciencia."],
         ["comunitarismo moderado", "la posición de Gyekye: la comunidad forma al individuo, pero este tiene dignidad y derechos que ella no le da ni le puede quitar", "Gyekye, *Tradición y modernidad* (1997).", "No es el comunitarismo radical de Menkiti ni el liberalismo individualista."],
         ["justicia restaurativa", "la que busca reparar las relaciones dañadas, con la verdad y el reconocimiento, más que castigar en proporción al daño", "La Comisión de la Verdad y la Reconciliación de Sudáfrica (1996-1998).", "No es impunidad ni simple perdón: exige verdad y reconocimiento; su opuesta es la justicia retributiva."],
         ["etnofilosofía", "el programa de reconstruir la filosofía colectiva e implícita de un pueblo a partir de su lengua, sus mitos y sus costumbres", "Tempels, *La filosofía bantú* (1945); Kagame (1956).", "No es la antropología sin más, aunque se le parece; el nombre lo usaron sus críticos en sentido negativo."],

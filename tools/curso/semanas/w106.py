@@ -206,7 +206,7 @@ WEEK = {
                     ["¿qué decide el caso?", "aplicar el principio", "el juicio que pesa los deberes", "la sensibilidad al conjunto del caso"],
                 ]},
                 "ex": [
-                    ["Que me prestaste un libro es una razón para devolvértelo; pero si me entero de que lo robaste de la biblioteca, deja de serlo.", "un ejemplo de Dancy (*Ética sin principios*, 2004), en resumen: la razón cambia con el contexto"],
+                    ["Que me prestaste un libro es una razón para devolvértelo; pero si me entero de que lo robaste de la biblioteca, deja de serlo.", "un ejemplo de Dancy en *Razones morales* (1993), en resumen: la razón cambia con el contexto"],
                 ],
                 "warn": "El particularista **no** dice que todo valga ni que no haya razones: dice que las razones dependen del contexto. Tiene que responder cómo se enseña y cómo se discute moral sin principios generales.",
                 "q": [
