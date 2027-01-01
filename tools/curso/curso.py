@@ -34,7 +34,8 @@ SEASONS = [{"n": n, "name": name, "weeks": [13 * (n - 1) + 1, min(13 * n, NWEEKS
            for n, name in temario.SEASON_NAMES]
 
 # Las épocas: la estética de la app avanza con la historia (data-era en
-# <html>, docs/lang/<edición>/theme.css).  Cada semana cae en una.
+# <html>, docs/lang/<edición>/theme.css).  Cada semana cae en una; las del
+# tercer ciclo, en la que dice temario_tercero.ERA.
 ERAS = [
     {"n": 1, "id": "antigua", "name": "El ágora", "weeks": [1, 19]},
     {"n": 2, "id": "romana", "name": "La stoa", "weeks": [20, 26]},
@@ -53,12 +54,14 @@ ERAS = [
     {"n": 14, "id": "icono", "name": "El ícono", "weeks": [183, 195]},
     {"n": 15, "id": "vitral", "name": "El vitral", "weeks": [196, 208]},
     {"n": 16, "id": "cafe", "name": "El café", "weeks": [209, 221]},
-    {"n": 17, "id": "escritorio", "name": "El escritorio", "weeks": [222, NWEEKS]},
+    {"n": 17, "id": "escritorio", "name": "El escritorio", "weeks": [222, temario.SEGUNDO_FIN]},
 ]
 EXAMS = [t["n"] for t in temario.TEMARIO if t["exam"]]
 
 
 def era_of(week):
+    if week in temario.ERA:              # the third cycle is read among the other weeks
+        return temario.ERA[week]
     for e in ERAS:
         if e["weeks"][0] <= week <= e["weeks"][1]:
             return e["n"]

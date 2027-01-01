@@ -18,7 +18,7 @@ salen.  Salen cinco clases de archivo, en docs/lang/<edición>/data/:
 - hilos.json: los grandes problemas, uno por hilo (hilos.py);
 - historias.json: las historias por entregas, una por estación (historias.py);
 - estacion-N.json: las semanas de la estación N enteras, para leer.  Las
-  semanas de examen (13, 26, …, 234) son el «Repaso de la estación»: la
+  semanas de examen (13, 26, …, 260) son el «Repaso de la estación»: la
   lista de las semanas que repasan (la app muestra lo esencial de cada una).
 
 Run: python3 tools/curso/build_course.py
@@ -198,7 +198,7 @@ def build(ed="es"):
             break
         name = "estacion-%d.json" % sn
         out_seasons.append({"n": sn, "name": s["name"], "weeks": [s["weeks"][0], min(s["weeks"][1], last)],
-                            "ciclo": 1 if s["weeks"][1] <= temario.PRIMERO else 2, "file": name})
+                            "ciclo": 1 if s["weeks"][1] <= temario.PRIMERO else 2 if s["weeks"][1] <= temario.SEGUNDO_FIN else 3, "file": name})
         files[name] = {"season": sn, "weeks": [w for w in weeks if w["season"] == sn]}
     for w in weeks:
         w["min"] = minutos(w)
@@ -206,7 +206,8 @@ def build(ed="es"):
              "seasons": out_seasons, "eras": eras, "extra": ["pensadores.json", "hilos.json", "historias.json"],
              "recorridos": [dict(r, semanas=[n for n in r["semanas"] if n <= last]) for r in recorridos.armar(curso.NWEEKS)],
              "weeks": [dict({"week": w["week"], "season": w["season"], "era": w["era"], "title": w["title"],
-                             "rama": w["rama"], "tema": w["tema"], "min": w["min"]}, **({"repaso": True} if w.get("repaso") else {}))
+                             "rama": w["rama"], "tema": w["tema"], "min": w["min"]}, **({"repaso": True} if w.get("repaso") else {}),
+                            **({"tras": temario.LUGAR[w["week"]]} if w["week"] in temario.LUGAR else {}))
                        for w in weeks]}
     files["course.json"] = index
     files["pensadores.json"] = {"tradiciones": pensadores.TRADICIONES, "pensadores": pensadores_json(curso.WEEKS)}

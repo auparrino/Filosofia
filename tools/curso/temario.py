@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
-"""El temario: 234 semanas en dieciocho estaciones de 13, en dos ciclos.
+"""El temario: 260 semanas en veinte estaciones de 13, en tres ciclos.
 
-Acá está el primero (1-117); el segundo (118-234), en temario_segundo.py.
+Acá está el primero (1-117); el segundo (118-234), en temario_segundo.py;
+el tercero (235-260), que se lee intercalado, en temario_tercero.py.
 
 Es la guía para escribir cada semana (tools/curso/semanas/wNN.py): el título,
 las ramas, qué tiene que cubrir y la fuente del seminario semanal.  Sale de
@@ -379,9 +380,12 @@ SEASON_NAMES = [
 # El segundo ciclo (118-234), en temario_segundo.py.
 from temario_segundo import SEGUNDO, SEGUNDO_NAMES  # noqa: E402
 
+from temario_tercero import ERA, LUGAR, REPASOS, TERCERO, TERCERO_NAMES  # noqa: E402,F401
+
 PRIMERO = len(TEMARIO)
-TEMARIO += SEGUNDO
-SEASON_NAMES += SEGUNDO_NAMES
+SEGUNDO_FIN = PRIMERO + len(SEGUNDO)
+TEMARIO += SEGUNDO + TERCERO
+SEASON_NAMES += SEGUNDO_NAMES + TERCERO_NAMES
 
 assert [t["n"] for t in TEMARIO] == list(range(1, len(TEMARIO) + 1))
 assert all(t["exam"] == (t["n"] % 13 == 0) for t in TEMARIO)

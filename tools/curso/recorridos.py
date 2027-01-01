@@ -1,12 +1,16 @@
 # -*- coding: utf-8 -*-
-"""Los recorridos: maneras de caminar las 234 semanas.
+"""Los recorridos: maneras de caminar las 260 semanas.
 
 Un recorrido es una lista ordenada de semanas.  El lector elige uno en la app
 y «lo que sigue» sale de ahí; todas las semanas quedan abiertas siempre, y lo
 leído cuenta para todos.  En los que tienen repasos=True, el build pone el
 repaso de cada estación después de la última de sus semanas que aparezca, si
 están las doce.
+
+Las semanas del tercer ciclo (235-260) se leen donde les toca: LUGAR, en
+temario_tercero.py.
 """
+from temario_tercero import LUGAR, REPASOS
 
 
 def r(a, b=None):
@@ -16,6 +20,14 @@ def r(a, b=None):
 def lectura(a, b):
     """The weeks a..b without the reviews."""
     return [n for n in r(a, b) if n % 13]
+
+
+def intercalar(ws, lugar):
+    """ws with every week of the third cycle after the one it follows."""
+    ws = list(ws)
+    for n, tras in sorted(lugar.items()):
+        ws.insert(ws.index(tras) + 1, n)
+    return ws
 
 
 # Las dos vueltas trenzadas: cada tradición, cuando le toca.
@@ -47,11 +59,11 @@ EPOCAS = (
 
 RECORRIDOS = [
     {"id": "todo", "nombre": "Entero, en orden", "repasos": False,
-     "bajada": "Las 234 semanas como están numeradas: primero la historia completa, con cada tradición en su momento; después, la vuelta despacio por el mundo, la teología y el oficio.",
-     "semanas": r(1, 234)},
+     "bajada": "Las 260 semanas: primero la historia completa, con cada tradición en su momento; después, la vuelta despacio por el mundo, la teología y el oficio. Las del tercer ciclo van intercaladas donde les toca.",
+     "semanas": intercalar(r(1, 234), {**LUGAR, **REPASOS})},
     {"id": "epocas", "nombre": "Entero, por épocas", "repasos": True,
-     "bajada": "También las 234, con las dos vueltas trenzadas: Egipto y los Vedas antes que Sócrates, Shankara y al-Kindi al lado de Anselmo, Haití al lado de Kant.",
-     "semanas": EPOCAS},
+     "bajada": "También las 260, con las vueltas trenzadas: Egipto y los Vedas antes que Sócrates, Shankara y al-Kindi al lado de Anselmo, Haití al lado de Kant.",
+     "semanas": intercalar(EPOCAS, LUGAR)},
     {"id": "primera", "nombre": "Para empezar: veinte semanas", "repasos": False,
      "bajada": "Una muestra de todo el mapa, para quien nunca leyó filosofía o quiere ver de qué se trata antes de largarse.",
      "semanas": [1, 8, 11, 5, 6, 18, 23, 28, 34, 46, 56, 64, 73, 77, 87, 111, 113, 202, 116, 233]},

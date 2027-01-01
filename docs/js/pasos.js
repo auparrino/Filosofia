@@ -351,8 +351,10 @@ window.Pasos = function (L) {
   }
   /* How far into its era a week is, 0 to 1: the light goes with it. */
   function avance(ix, w) {
-    var e = ix.eras.filter(function (x) { return x.n === w.era; })[0];
-    return (w.week - e.weeks[0]) / Math.max(1, e.weeks[1] - e.weeks[0]);
+    var era = {};
+    ix.weeks.forEach(function (x) { era[x.week] = x.era; });
+    var ws = ix.recorridos[0].semanas.filter(function (n) { return era[n] === w.era; });
+    return ws.indexOf(w.week) / Math.max(1, ws.length - 1);
   }
   function noche() {
     var t = document.documentElement.getAttribute("data-theme");

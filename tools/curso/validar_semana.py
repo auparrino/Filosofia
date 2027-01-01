@@ -178,7 +178,7 @@ def check_segundo(w, tag, err):
         if s.count("«") != s.count("»"):
             err(tag, "comillas sin cerrar: %s" % s[:70])
         for m in REF.finditer(s):
-            if not 1 <= int(m.group(1)) <= 234 or int(m.group(1)) % 13 == 0:
+            if not 1 <= int(m.group(1)) <= 259 or int(m.group(1)) % 13 == 0:
                 err(tag, "cita la semana %s, que no es de lectura" % m.group(1))
 
 
