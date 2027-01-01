@@ -604,3 +604,15 @@ autor, oración por oración, con su original o con una traducción reconocida.
 En el primer ciclo casi todos tenían cortes sin marcar, y algunos (Alberdi,
 Wollstonecraft, Abelardo, Husserl) frases que el autor no escribió: están
 rehechos. Lo que no se pudo confirmar sigue en `REVISAR.md`.
+
+## 11. Las palabras de los autores (v1.2.0)
+
+El dueño pidió leer a los autores, y no resúmenes. La app es pública, así que
+hay dos maneras:
+
+- **Dominio público** (el autor y quien lo tradujo murieron hace 70 años): el
+  texto entero, en `docs/lang/es/textos/`, con su manifiesto en
+  `tools/curso/enteros/`. Lo que no existe en castellano libre está en
+  `FALTAN`, con el original, para traducirlo.
+- **Con derechos:** el resumen sigue, y debajo de cada tramo van citas cortas y
+  exactas (`tools/curso/citas/`), con el lugar donde se vieron.

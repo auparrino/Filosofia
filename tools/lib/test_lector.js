@@ -299,6 +299,12 @@ function terms(k) { var out = []; for (var i = 0; i < k; i++) out.push("concepto
       var sm = w.seminario || {};
       if (!(sm.autor && sm.obra && sm.pasaje && sm.contexto && sm.derechos)) bad(w, "el texto: autor, obra, pasaje, contexto, derechos");
       if (!(sm.tramos && sm.tramos.length >= 3 && sm.tramos.every(function (t) { return t.texto && Array.isArray(t.glosas); }))) bad(w, "los tramos");
+      if (sm.derechos === "breve" && !sm.tramos.some(function (t) { return t.citas && t.citas.length; })) bad(w, "sin las palabras del autor");
+      (sm.tramos || []).forEach(function (t) { (t.citas || []).forEach(function (c) { if (!c[0] || !c[1] || c[0].split(/\s+/).length > 60) bad(w, "una cita larga o sin fuente"); }); });
+      (w.enteros || []).forEach(function (x) {
+        var f = path.join(ROOT, "docs", "lang", "es", "textos", x[0] + ".json");
+        if (!fs.existsSync(f) || !JSON.parse(fs.readFileSync(f, "utf8")).partes[x[1] - 1]) bad(w, "el texto completo " + x[0] + ", parte " + x[1]);
+      });
       if (sm.tramos && sm.tramos.some(function (t) { return t.preguntas || t.chequeo; })) bad(w, "tramos con preguntas");
       var mp = sm.mapa || {};
       if (!(mp.conclusion && mp.premisas && mp.premisas.length >= 2 && mp.objecion && mp.replica)) bad(w, "el argumento");

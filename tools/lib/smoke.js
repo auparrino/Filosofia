@@ -349,6 +349,21 @@ async function biblioteca(browser, base) {
   await waitH1(page, /Índice/, "índice");
   await page.locator('[data-ir="est-13"]').click();
   ok(await page.locator('a.fila[href="#semana/157"]').isVisible(), "índice: el botón de una estación la abre");
+  await go(page, "#textos");
+  await waitH1(page, /Textos completos/, "textos completos");
+  await clean(page, "textos completos");
+  await shot(page, "textos");
+  await page.locator("#buscar-texto").fill("platon");
+  ok(await page.locator(".de-autor:visible").count() === 1, "textos: se busca un autor");
+  await page.locator(".de-autor:visible li a").first().click();
+  await page.waitForSelector(".texto-fuente.entero");
+  await clean(page, "un texto completo");
+  ok((await txt(page, ".texto-fuente.entero")).length > 2000, "textos: la parte entera");
+  if (await page.locator('.partes [rel="next"]').count()) {
+    await page.locator('.partes [rel="next"]').click();
+    await page.waitForFunction(function () { return /\/2$/.test(location.hash) && document.querySelector("#ir-parte").value === "2"; });
+  }
+  await shot(page, "texto");
   await go(page, "#linea");
   await waitH1(page, /línea/, "línea de tiempo");
   var todos = await page.locator("ul.linea > li").count();

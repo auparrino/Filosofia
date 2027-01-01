@@ -34,6 +34,8 @@ tools/
   curso/                  el contenido y sus herramientas:
     temario.py            las semanas 1-117: título, ramas, qué cubre, el texto del seminario
     temario_segundo.py    las semanas 118-234
+    citas.py, citas/      las palabras del autor en las semanas resumidas
+    enteros.py, enteros/  qué texto completo abre cada semana (docs/lang/es/textos)
     temario_tercero.py    las semanas 235-260, y dónde se lee cada una (LUGAR, ERA)
     literatura.py         las obras de ficción de las semanas 1-117, con el porqué
     lecturas.py           qué leer entero en las semanas 1-117 (lecturas/*.py)
@@ -81,6 +83,7 @@ la app anda igual en la raíz de un dominio que en una carpeta
   el texto entero de cada semana, que arma en memoria la primera vez);
 - `#hilos` y `#hilo/ID`; `#linea`, con filtro por tradición; `#recorridos` y
   `#recorrido/ID`; `#cuaderno`, con lo anotado, para releer y descargar;
+- `#textos`, los textos completos, y `#entero/ID/parte`, uno de ellos;
 - `#ajustes`: tema, tamaño de letra, exportar, importar y reiniciar el
   progreso (con o sin el cuaderno).
 

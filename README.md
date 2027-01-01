@@ -85,6 +85,9 @@ una frase, sin que importen las tildes) y siete puertas:
 - **Las historias** por entregas.
 - **Las láminas:** una por semana; las leídas, en color.
 - **La línea de tiempo** de los pensadores, siglo por siglo, con un filtro.
+- **Los textos completos,** de los autores que ya son de dominio público: la
+  obra o el capítulo entero, sin recortes ni comentarios. Cada semana abre el
+  suyo en la parte que corresponde.
 - **El glosario,** con qué no confundir cada concepto.
 
 **El cuaderno** junta lo que anotaste y las posiciones que tomaste en los
