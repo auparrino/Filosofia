@@ -50,7 +50,7 @@ cite { font-style: italic; }
 :focus-visible { outline: 3px solid var(--sol); outline-offset: 2px; border-radius: 4px; }
 h1:focus, h2:focus, main:focus { outline: none; }
 
-.saltar { position: absolute; left: 8px; top: -60px; z-index: 50; background: var(--papel); color: var(--tinta);
+.saltar { position: absolute; left: 8px; top: -120px; z-index: 50; background: var(--papel); color: var(--tinta);
   padding: 8px 12px; border-radius: 8px; box-shadow: var(--sombra); }
 .saltar:focus { top: 8px; }
 
@@ -458,7 +458,13 @@ html[data-theme="dark"] .ico-c { color: var(--coral-claro); }
   @keyframes viene-atras { from { opacity: 0; transform: translateX(-28px); } }
 }
 @media (min-width: 720px) {
-  .camino .hero { height: 400px; }
-  .hero .tit { left: calc(50% - 32ch); top: 90px; }
+  /* on a wide screen the landscape is a picture in the column, not a strip */
+  body.con-hero header.top { position: sticky; background: var(--papel); border-bottom: 1px solid var(--cinza-claro); }
+  body.con-hero .engranaje { background: none; }
+  body.con-hero .wrap { padding-top: 24px; }
+  .camino { max-width: 560px; margin: 0 auto; }
+  .camino .hero { width: 100%; margin-left: 0; height: auto; aspect-ratio: 430 / 342; border-radius: 20px 20px 0 0; }
+  .hero .tit { left: 28px; top: 44px; }
+  .hero h1 { font-size: 2.3rem; }
   #puertas { grid-template-columns: 1fr 1fr 1fr; }
 }
