@@ -50,7 +50,7 @@ window.Pasos = function (L) {
       paso("texto", "texto", "El texto: " + md(sm.autor), "pantalla", "pantallas", [
         cab("El texto", sm.obra) + '<p class="fuente"><strong>' + md(sm.autor) + "</strong>, " + md(sm.pasaje) + "</p>" + L.parrafos(sm.contexto) +
         '<p class="aviso">' + esc(L.derechos(sm)) + "</p>"].concat(sm.tramos.map(function (t, i) {
-        return '<p class="sobre">' + md(sm.autor) + " · tramo " + (i + 1) + " de " + sm.tramos.length + '</p><h1 tabindex="-1" class="oculto">Tramo ' + (i + 1) + "</h1>" + L.tramo(t);
+        return '<p class="sobre">' + md(sm.autor) + " · tramo " + (i + 1) + " de " + sm.tramos.length + '</p><h1 tabindex="-1" class="oculto">Tramo ' + (i + 1) + "</h1>" + L.tramo(t) + (i === sm.tramos.length - 1 ? L.enteros(w) : "");
       })));
       paso("argumento", "argumento", "El argumento, paso a paso", "pantalla", "pantallas", [
         { html: argumentoHTML(sm.mapa), on: destapar },

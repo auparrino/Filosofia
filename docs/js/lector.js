@@ -143,7 +143,7 @@
   // ------------------------------------------------------------------ navegación
   var NAV = [["inicio", "Camino", "camino"], ["repaso", "Repaso", "repaso"], ["explorar", "Biblioteca", "biblio"], ["cuaderno", "Cuaderno", "cuaderno"]];
   // the button of the bar that each screen lights up
-  var EN_NAV = { semana: "inicio", corrido: "inicio", paso: "inicio", indice: "explorar", recorridos: "explorar", recorrido: "explorar", hilos: "explorar",
+  var EN_NAV = { semana: "inicio", corrido: "inicio", paso: "inicio", indice: "explorar", textos: "explorar", entero: "explorar", recorridos: "explorar", recorrido: "explorar", hilos: "explorar",
                  hilo: "explorar", linea: "explorar", glosario: "explorar", historias: "explorar", historia: "explorar", laminas: "explorar" };
   function pintarNav(actual) {
     var n = N.paraHoy(S, hoy()).length;
@@ -307,6 +307,13 @@
       (tr.glosas && tr.glosas.length ? '<aside class="glosas" aria-label="Notas"><h4>Notas</h4><dl>' +
         tr.glosas.map(function (g) { return "<div><dt>" + md(g[0]) + "</dt><dd>" + md(g[1]) + "</dd></div>"; }).join("") + "</dl></aside>" : "");
   }
+  /* The way from a week to the whole text, at the part of its passage. */
+  function enterosHTML(w) {
+    return (w.enteros || []).map(function (x) {
+      return '<p class="al-entero"><a class="btn" href="#entero/' + esc(x[0]) + "/" + x[1] + '">Leer el texto completo</a> <span class="muted">' +
+        md(x[3]) + (x[4] ? ", " + md(x[4]) : "") + " · " + x[5] + " min esta parte</span></p>";
+    }).join("");
+  }
   function literaturaHTML(w) {
     return '<p class="muted">Ficción, poesía, teatro y cine donde aparecen las ideas de la semana.</p><ul class="obras">' + w.literatura.map(function (o) {
       return "<li><p><strong>" + md(o.autor) + "</strong>, <cite>" + md(o.obra) + "</cite> <span class=\"muted\">(" + esc(anio(o.año)) + ", " + esc(o.tipo) + ")</span>" +
@@ -343,7 +350,7 @@
         sm.tramos.map(function (tr, i) {
           return '<div class="tramo"><h3><span class="sobre">Tramo ' + (i + 1) + " de " + sm.tramos.length + "</span></h3>" +
             tramoHTML(tr) + "</div>";
-        }).join("")]);
+        }).join("") + enterosHTML(w)]);
       var mp = sm.mapa;
       secs.push(["argumento",
         '<p class="muted">El argumento central del texto, paso a paso: las premisas, en orden, llevan a la conclusión.</p>' +
@@ -818,7 +825,7 @@
     datos: datos, cargarIndice: cargarIndice, semana: semana, estacion: estacion, todas: todas, entradas: entradas, infoSemana: infoSemana,
     recorrido: recorrido, leidasDe: leidasDe, vecina: vecina, noHay: noHay, todoLeido: todoLeido, terminar: leida, alSalir: alSalir,
     barra: barra, filaSemana: filaSemana, mostrar: mostrar, enfocar: enfocar, notaHTML: notaHTML, conectarNotas: conectarNotas,
-    parrafosLlanos: parrafosLlanos, bloque: bloque, tramo: tramoHTML, derechos: derechos, literatura: literaturaHTML, paraLeer: leerHTML,
+    parrafosLlanos: parrafosLlanos, bloque: bloque, tramo: tramoHTML, enteros: enterosHTML, getJSON: getJSON, derechos: derechos, literatura: literaturaHTML, paraLeer: leerHTML,
     quienes: quienesHTML, app: $app, bajar: bajar
   };
   var pasos = window.Pasos(comun), otras = window.Explorar(comun);

@@ -34,6 +34,7 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import citas  # noqa: E402
 import curso  # noqa: E402
+import enteros  # noqa: E402
 import hilos  # noqa: E402
 import historias  # noqa: E402
 import laminas  # noqa: E402
@@ -53,6 +54,7 @@ BLOCK = ("h", "r", "table", "ex", "warn", "tip", "more")
 
 LEER, PENS, HILOS, HISTORIAS, PIES = lecturas.cargar(), pensadores.cargar(), hilos.cargar(), historias.cargar(), laminas.cargar()
 CITAS, SIN_CITAS = citas.cargar()
+ENTEROS, FALTAN, TEXTOS = enteros.cargar()
 
 
 def nfc(x):
@@ -178,6 +180,7 @@ def week_json(w, ed, missing):
         "leer": g("leer", None) or LEER.get(n, []),
         "quienes": [[p["nombre"], p["desde"], p["hasta"], p["donde"], p["linea"]]
                     for p in (w.get("pensadores") or PENS.get(n, []))],
+        "enteros": enteros.de_semana(ENTEROS, TEXTOS, n),
         "lamina": PIES.get(n, ""),
         "historia": historias.de_semana(HISTORIAS, n),
         "hilos": [[h["id"], h["titulo"]] for h in HILOS if any(n in p["semanas"] for p in h["pasos"])],
@@ -244,7 +247,7 @@ def build(ed="es"):
     for w in weeks:
         w["min"] = minutos(w)
     index = {"app": "agora", "title": TITLE[ed], "lang": ed, "nweeks": curso.NWEEKS,
-             "seasons": out_seasons, "eras": eras, "extra": ["pensadores.json", "hilos.json", "historias.json"],
+             "seasons": out_seasons, "eras": eras, "extra": ["pensadores.json", "hilos.json", "historias.json", "textos.json"],
              "recorridos": [dict(r, semanas=[n for n in r["semanas"] if n <= last]) for r in recorridos.armar(curso.NWEEKS)],
              "weeks": [dict({"week": w["week"], "season": w["season"], "era": w["era"], "title": w["title"],
                              "rama": w["rama"], "tema": w["tema"], "min": w["min"]}, **({"repaso": True} if w.get("repaso") else {}),
@@ -253,6 +256,7 @@ def build(ed="es"):
     files["course.json"] = index
     files["pensadores.json"] = {"tradiciones": pensadores.TRADICIONES, "pensadores": pensadores_json(curso.WEEKS)}
     files["hilos.json"] = {"hilos": HILOS}
+    files["textos.json"] = {"textos": enteros.indice(ENTEROS, TEXTOS)}
     files["historias.json"] = {"historias": HISTORIAS}
     return {k: nfc(v) for k, v in files.items()}
 

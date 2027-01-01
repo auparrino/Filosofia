@@ -48,6 +48,7 @@
       en: {},              // {semana: {paso: pantallas vistas}}: los que quedaron a medias
       posturas: {},        // {"semana-caso": {k: la opción elegida, d: día}}
       episodios: {},       // {historia: cuántos episodios leyó}
+      lectura: {},         // {texto completo: la parte donde quedó}
       notas: {},           // {id: {t: el texto, d: día}}: el cuaderno («w12», «h-yo», «suelta»)
       ajustes: { tema: "auto", letra: 1, recorrido: "todo" },
       era: 1               // la época pintada en Inicio (la de la última semana leída)
@@ -61,7 +62,7 @@
     var s = nuevo();
     x = obj(x);
     if (!x) return s;
-    ["leidas", "pos", "tarjetas", "hechos", "en", "posturas", "episodios"].forEach(function (k) { if (obj(x[k])) s[k] = x[k]; });
+    ["leidas", "pos", "tarjetas", "hechos", "en", "posturas", "episodios", "lectura"].forEach(function (k) { if (obj(x[k])) s[k] = x[k]; });
     if (obj(x.donde) && x.donde.semana) s.donde = x.donde;
     if (obj(x.notas)) {
       Object.keys(x.notas).forEach(function (id) {

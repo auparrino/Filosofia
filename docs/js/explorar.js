@@ -19,6 +19,8 @@ window.Explorar = function (L) {
   function pensadores() { return datos("pensadores.json"); }
   function hilos() { return datos("hilos.json").then(function (x) { return x.hilos; }); }
 
+  function enteros() { return datos("textos.json").then(function (x) { return x.textos; }); }
+
   /* The links to some weeks, as chips with their number and title. */
   function semanasHTML(ix, ns) {
     return '<ul class="chips">' + ns.map(function (n) {
@@ -62,13 +64,14 @@ window.Explorar = function (L) {
   }
 
   function verExplorar(r, t) {
-    return Promise.all([L.cargarIndice(), pensadores(), hilos(), L.entradas()]).then(function (d) {
+    return Promise.all([L.cargarIndice(), pensadores(), hilos(), L.entradas(), enteros()]).then(function (d) {
       var ix = d[0], pens = d[1].pensadores, hs = d[2], conc = d[3];
       var out = '<h1 tabindex="-1">Biblioteca</h1>' +
         '<div class="buscador"><label for="buscar-todo">Buscar en todo el curso</label>' +
         '<input type="search" id="buscar-todo" autocomplete="off" spellcheck="false" placeholder="Por ejemplo: Nagarjuna, gracia, el barco de Teseo"></div>' +
         '<div id="hallado" role="status" aria-live="polite"></div><div id="puertas" class="puertas">' +
         puerta("#indice", "camino", "El curso entero", ix.nweeks + " semanas en " + ix.seasons.length + " estaciones") +
+        (d[4].length ? puerta("#textos", "leer", "Textos completos", d[4].length + " obras y capítulos enteros, de dominio público") : "") +
         puerta("#recorridos", "alrededor", "Recorridos", ix.recorridos.length + " órdenes: por épocas, por región, por tema") +
         puerta("#hilos", "hilo", "Los hilos", hs.length + " grandes problemas, de punta a punta") +
         puerta("#historias", "historia", "Historias", "Verdaderas y por entregas, de tres minutos") +
@@ -159,6 +162,75 @@ window.Explorar = function (L) {
       if (!L.mostrar(t, out, S().era)) return;
       L.conectarNotas(L.app);
       L.enfocar();
+    });
+  }
+
+  // ------------------------------------------------------------------ los textos completos
+  function horas(m) { return m < 60 ? m + " min" : Math.round(m / 60) + " h"; }
+  function verTextos(r, t) {
+    return enteros().then(function (ts) {
+      var autores = [];
+      ts.forEach(function (x) {
+        var a = autores[autores.length - 1];
+        if (!a || a.n !== x.autor) autores.push(a = { n: x.autor, ts: [] });
+        a.ts.push(x);
+      });
+      var out = '<h1 tabindex="-1">Textos completos</h1><p class="lead">' + ts.length + " obras y capítulos enteros de los autores, para leer sin recortes ni comentarios.</p>" +
+        '<p class="muted">Son de dominio público, también la traducción: por eso algunas son antiguas y se nota. Cada uno se guarda en el teléfono al abrirlo.</p>' +
+        '<div class="buscador"><label for="buscar-texto">Buscar un autor o una obra</label><input id="buscar-texto" type="search" autocomplete="off" spellcheck="false"></div>' +
+        '<div id="lista-textos">' + autores.map(function (a) {
+          return '<section class="card de-autor"><h2>' + md(a.n) + '</h2><ul class="obras">' + a.ts.map(function (x) {
+            var k = S().lectura[x.id];
+            return '<li><p><a href="#entero/' + x.id + "/" + (k || 1) + '"><strong>' + md(x.obra) + "</strong></a>" + (x.que ? ", " + md(x.que) : "") + '</p><p class="muted">' +
+              (x.traductor ? "Trad. de " + esc(x.traductor) + (x.año ? " (" + x.año + ")" : "") + " · " : "") + L.plural(x.partes, "parte", "partes") + " · " + horas(x.min) +
+              (k ? " · vas por la " + k : "") + "</p>" + (x.semanas.length ? '<p class="en-semanas">' + (x.semanas.length === 1 ? "Semana " : "Semanas ") + x.semanas.map(function (n) {
+                return '<a href="#semana/' + n + '">' + n + "</a>";
+              }).join(", ") + "</p>" : "") + "</li>";
+          }).join("") + "</ul></section>";
+        }).join("") + "</div>";
+      if (!L.mostrar(t, out, S().era)) return;
+      var input = document.getElementById("buscar-texto");
+      input.addEventListener("input", function () {
+        var q = N.llano(input.value.trim());
+        L.app.querySelectorAll(".de-autor").forEach(function (c) {
+          var todo = !q || N.llano(c.querySelector("h2").textContent).indexOf(q) >= 0, hay = 0;
+          c.querySelectorAll("li").forEach(function (li) { li.hidden = !(todo || N.llano(li.textContent).indexOf(q) >= 0); if (!li.hidden) hay++; });
+          c.hidden = !hay;
+        });
+      });
+      L.enfocar();
+    });
+  }
+  var abiertos = {};
+  function entero(id) {
+    if (!abiertos[id]) abiertos[id] = L.getJSON("../textos/" + id + ".json").catch(function (e) { delete abiertos[id]; throw e; });
+    return abiertos[id];
+  }
+  function verEntero(r, t) {
+    return enteros().then(function (ts) {
+      var x = ts.filter(function (y) { return y.id === r.id; })[0];
+      if (!x) return noEsta(t, "Ver los textos completos", "#textos");
+      return entero(x.id).then(function (d) {
+        var k = Math.min(Math.max(parseInt(r.sec, 10) || 1, 1), d.partes.length), p = d.partes[k - 1];
+        var ir = function (n, rel, que) { return '<a rel="' + rel + '" class="btn sec" href="#entero/' + x.id + "/" + n + '">' + que + "</a>"; };
+        var out = '<p class="sobre"><a href="#textos">Textos completos</a></p><h1 tabindex="-1">' + md(d.obra) + "</h1>" +
+          '<p class="fuente"><strong>' + md(d.autor) + "</strong>" + (d.que ? " · " + md(d.que) : "") + "</p>" +
+          (k === 1 ? '<p class="aviso">' + (d.traductor ? "Traducción de " + esc(d.traductor) + (d.año ? ", " + d.año : "") + ". " : "") + "Texto de dominio público" +
+            (d.fuente ? ", tomado de " + (/^https:\/\//.test(d.url || "") ? '<a href="' + esc(d.url) + '" rel="noopener">' + esc(d.fuente) + "</a>" : esc(d.fuente)) : "") + ".</p>" : "") +
+          (d.partes.length > 1 ? '<div class="buscador"><label for="ir-parte">Parte ' + k + " de " + d.partes.length + '</label><select id="ir-parte">' +
+            d.partes.map(function (q, i) { return '<option value="' + (i + 1) + '"' + (i + 1 === k ? " selected" : "") + ">" + esc(q.h.replace(/\*/g, "")) + "</option>"; }).join("") + "</select></div>" : "") +
+          "<h2>" + md(p.h) + '</h2><div class="texto-fuente entero">' + L.parrafos(p.t) + "</div>" +
+          '<nav class="partes" aria-label="Las partes del texto">' + (k > 1 ? ir(k - 1, "prev", "Anterior") : "") + (k < d.partes.length ? ir(k + 1, "next", "Seguir leyendo") : "") + "</nav>" +
+          (x.semanas.length ? "<h3>Las semanas que lo leen</h3>" : "");
+        return L.cargarIndice().then(function (ix) {
+          if (!L.mostrar(t, out + (x.semanas.length ? semanasHTML(ix, x.semanas) : ""), S().era)) return;
+          S().lectura[x.id] = k;
+          L.save();
+          var sel = document.getElementById("ir-parte");
+          if (sel) sel.addEventListener("change", function () { location.hash = "#entero/" + x.id + "/" + sel.value; });
+          L.enfocar();
+        });
+      });
     });
   }
 
@@ -283,5 +355,5 @@ window.Explorar = function (L) {
   }
 
   return { explorar: verExplorar, hilos: verHilos, hilo: verHilo, linea: verLinea, recorridos: verRecorridos, recorrido: verRecorrido,
-           cuaderno: verCuaderno };
+           cuaderno: verCuaderno, textos: verTextos, entero: verEntero };
 };
