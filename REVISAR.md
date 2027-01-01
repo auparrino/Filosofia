@@ -466,6 +466,16 @@ Las marcadas «de memoria» no las pude confirmar en una fuente.
 - **18, de memoria:** la descripción física de las hojas de la apuesta y la raya con que Pascal separaba las ideas antes de cortar.
 - **18, fecha 1658 de la clasificación:** es la hipótesis corriente y va con «quizás».
 
+## Hilos
+
+- **05, el mal:** que para Gyekye el mal venga de divinidades menores y de la voluntad humana; falta ver el *Essay*.
+- **11, la verdad:** la glosa de Wiredu «es así si es así»; apareció un resumen afín, no el pasaje.
+- **21, la belleza:** los criterios de la crítica yoruba en Thompson se confirman en parte («claridad», no); lo de Hallen sale de una reseña.
+- **09, el alma:** la imagen del filo y el cuchillo de Fan Zhen, sin cotejar.
+- **02, la duda:** la estrella que parece una moneda, en al-Ghazali, sin cotejar.
+- **25, el género:** la discusión sobre sexo, género y personas trans presenta las dos posiciones; convendría que la relea alguien del tema.
+- Explicados solo en el hilo, sin semana que los trate: Makkhali Gosala, los *kalama*, Kisa Gotami, Todorov, Coulthard, Nygren, David Albert, el debate entre Russell y Copleston, los *yuga* y los quinientos años de Mencio.
+
 ## Lecturas recomendadas (semanas 1-116)
 
 - **Comprobadas con búsqueda web:**
