@@ -345,7 +345,7 @@ WEEK = {
            "Para el antirreduccionista, la confianza por defecto es racional. Hume pediría alguna razón inductiva (la gente suele indicar bien).")),
     ],
     "seminario": seminario(
-        "Hilary Putnam", "Razón, verdad e historia (1981)", "cap. 1, «Cerebros en una cubeta»", "breve",
+        "Hilary Putnam", "Razón, verdad e historia (1981)", "cap. 1, «Cerebros en una cubeta», en resumen y citas breves", "breve",
         "Hilary Putnam (1926-2016), profesor en Harvard, fue uno de los grandes filósofos analíticos del siglo XX y cambió varias veces de posición. En este capítulo usa una tesis suya de filosofía del lenguaje (que el significado depende de la conexión con el mundo) contra el escéptico y contra una idea «mágica» de la referencia. Como murió hace menos de setenta años, el texto va en nuestras palabras, con citas breves.",
         [
             tramo("Putnam empieza con una hormiga. Camina por la arena y, por azar, deja una línea que se parece muchísimo a una caricatura de Winston Churchill. ¿Dibujó a Churchill? Casi todos diríamos que no: la hormiga nunca vio a Churchill y no quería representar nada. El parecido, entonces, **no alcanza** para que algo represente otra cosa. Y tampoco hace falta: la palabra «Churchill» no se parece en nada a Churchill y, sin embargo, lo nombra. La tentación contra la que escribe Putnam es lo que llama una teoría **mágica** de la referencia: la idea de que una palabra o una imagen mental están unidas a su objeto por sí mismas, por lo que son, sin importar cómo llegaron a la cabeza del que las usa.",
@@ -358,7 +358,7 @@ WEEK = {
                   ["Si dos personas tienen exactamente la misma imagen en la cabeza, ¿pueden estar pensando en cosas distintas?",
                    "¿Qué ventaja tiene, para el argumento, apoyarse en el significado y no en la percepción?"],
                   glosas=[["externismo semántico", "la tesis de que el significado (o la referencia) depende de factores externos a la mente del hablante"]]),
-            tramo("La historia es esta. Un científico malvado te saca el cerebro, lo pone en una cubeta con nutrientes y conecta las terminaciones nerviosas a una supercomputadora que te da la ilusión perfecta de que todo sigue normal: ves gente, leés este libro, sentís el viento. Putnam la lleva más lejos: supongamos que **todos** los seres que sienten son cerebros en cubetas, que no hay científico, que el universo consiste en una maquinaria automática que cuida cerebros y les da una alucinación colectiva. Esta suposición no viola ninguna ley física y es coherente con todo lo que experimentamos. Y hace entonces la pregunta que parece tonta: si esto fuera así, ¿podríamos **decir o pensar** que somos cerebros en una cubeta? Su respuesta: no. La suposición, dice, «no puede ser verdadera» porque «en cierto modo, se refuta a sí misma».",
+            tramo("La historia es esta. Un científico malvado te saca el cerebro, lo pone en una cubeta con nutrientes y conecta las terminaciones nerviosas a una supercomputadora que te da la ilusión perfecta de que todo sigue normal: hay gente, objetos, el cielo; hasta te parece estar leyendo estas mismas palabras. Putnam la lleva más lejos: supongamos que **todos** los seres que sienten son cerebros en cubetas, que no hay científico, que el universo consiste en una maquinaria automática que cuida cerebros y les da una alucinación colectiva. Esta suposición no viola ninguna ley física y es coherente con todo lo que experimentamos. Y hace entonces la pregunta que parece tonta: si esto fuera así, ¿podríamos **decir o pensar** que somos cerebros en una cubeta? Su respuesta: no. La suposición, dice, «no puede ser verdadera» porque «en cierto modo, se refuta a sí misma».",
                   ["¿Por qué Putnam elimina al científico malvado de la historia? ¿Qué cambia?",
                    "¿Qué querría decir que una suposición «se refuta a sí misma»? Pensá en «no existo» o en «todo lo que digo es falso»."],
                   glosas=[["alucinación colectiva", "en el relato, todos los cerebros comparten el mismo mundo simulado y pueden «hablar» entre sí"]],
@@ -393,6 +393,7 @@ WEEK = {
          "¿Por qué tu certeza de tener manos debería pesar más que un argumento válido?",
          "¿Cambia algo la respuesta de Putnam si el que te conectó a la cubeta lo hizo ayer?",
          "¿Qué tienen en común el cerebro en la cubeta y el prófugo de *La invención de Morel*? ¿Qué los diferencia?"],
+        traduccion="resumen",
     ),
     "dilemas": [
         dilema(

@@ -199,11 +199,13 @@ async function lector(browser, base) {
   await go(page, "#inicio");
   await page.reload();
   await waitH1(page, /milesios/, "al otro día, la semana 2");
-  ok(/14 tarjetas/.test(await txt(page, ".tira")), "inicio: 14 tarjetas para hoy");
-  ok((await page.locator(".nav .badge").innerText()).trim() === "14", "la barra de abajo avisa 14");
+  // the first week's summary and its concepts
+  var NT = 1 + JSON.parse(fs.readFileSync(path.join(__dirname, "..", "..", "docs", "lang", "es", "data", "estacion-1.json"), "utf8")).weeks[0].vocab.length;
+  ok(new RegExp("\\b" + NT + " tarjetas").test(await txt(page, ".tira")), "inicio: " + NT + " tarjetas para hoy");
+  ok((await page.locator(".nav .badge").innerText()).trim() === String(NT), "la barra de abajo avisa " + NT);
   await page.locator(".tira").click();
   await waitH1(page, /Repaso/, "repaso");
-  ok(/1 de 14/.test(await txt(page, "#quedan")) && /Lo esencial/.test(await txt(page, ".tarjeta")), "repaso: de a una, primero el resumen");
+  ok(new RegExp("1 de " + NT + "\\b").test(await txt(page, "#quedan")) && /Lo esencial/.test(await txt(page, ".tarjeta")), "repaso: de a una, primero el resumen");
   await page.locator("[data-releido]").click();
   ok(await page.locator(".dorso").isHidden(), "repaso: el concepto, primero de frente");
   await shot(page, "repaso");
@@ -211,7 +213,7 @@ async function lector(browser, base) {
   ok(await page.locator(".dorso").isVisible() && /No confundir/.test(await txt(page, ".dorso")), "repaso: se da vuelta");
   await clean(page, "repaso");
   await page.locator("[data-otra]").click();
-  for (i = 0; i < 12; i++) { await page.locator("[data-vuelta]").click(); await page.locator("[data-releido]").click(); }
+  for (i = 0; i < NT - 2; i++) { await page.locator("[data-vuelta]").click(); await page.locator("[data-releido]").click(); }
   ok(/Nada más para hoy/.test(await txt(page, "#mazo")) && await page.locator(".nav .badge").count() === 0, "repaso: nada más para hoy");
   await page.clock.setSystemTime(T0 + 2 * DAY + 3600000);
   await page.reload();

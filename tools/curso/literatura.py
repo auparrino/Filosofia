@@ -722,4 +722,4 @@ def _extra():
 
 _extra()
 
-EXAM_WEEKS = tuple(range(13, 235, 13))
+EXAM_WEEKS = tuple(range(13, 261, 13))

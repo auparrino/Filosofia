@@ -362,7 +362,7 @@ WEEK = {
            "Es el originalismo, emparentado con Hirsch. Para Gadamer, la ley se entiende al aplicarla, y eso no la deja librada al capricho del intérprete.")),
     ],
     "seminario": seminario(
-        "Hans-Georg Gadamer", "Verdad y método", "segunda parte, II, 1: la historicidad de la comprensión (el círculo, el prejuicio, la distancia temporal, la historia efectual y la fusión de horizontes)", "breve",
+        "Hans-Georg Gadamer", "Verdad y método", "segunda parte, II, 1: la historicidad de la comprensión (el círculo, el prejuicio, la distancia temporal, la historia efectual y la fusión de horizontes), con el comienzo de II, 2 (la aplicación), en resumen y citas breves", "breve",
         "Heidelberg, 1960. Gadamer, a los sesenta años, publica la obra de su vida. Discute a la vez con el ideal ilustrado de un conocimiento sin prejuicios, con la hermenéutica romántica de Schleiermacher y con el historicismo de Dilthey, que querían reconstruir el pasado tal como fue. Parte del § 32 de *Ser y tiempo* de su maestro Heidegger. Lo que sigue es un resumen en nuestras palabras, con citas breves traducidas por nosotros.",
         [
             tramo("Gadamer parte del círculo de Heidegger. Quien quiere comprender un texto **proyecta** siempre: apenas aparece en él un primer sentido, anticipa un sentido del todo, y lo lee con ciertas expectativas. Comprender es elaborar ese proyecto previo y revisarlo una y otra vez a medida que el texto avanza. El peligro no es tener anticipaciones, sino las que no nacen de la cosa misma: las ocurrencias propias y los conceptos populares que se imponen sin que lo notemos. Por eso la tarea no es vaciarse, sino estar atento: «quien quiere comprender un texto está dispuesto a dejarse decir algo por él». Una conciencia formada hermenéuticamente es receptiva a la alteridad del texto desde el principio. Pero esa receptividad no supone neutralidad ni olvido de sí mismo: supone apropiarse, de manera consciente, de las propias opiniones previas y prejuicios, para que el texto pueda mostrarse en su alteridad y hacer valer su verdad contra nuestras opiniones.",
@@ -416,6 +416,7 @@ WEEK = {
          "¿Hay casos en que la intención del autor sí debería decidir? ¿Un testamento, una ley penal, una carta de amor?",
          "¿Cómo sabrías que tu tradición está distorsionada, si la mirás desde adentro de ella?",
          "¿Qué significa que un texto «te diga algo»? ¿Te pasó alguna vez con un texto de este curso?"],
+        traduccion="resumen",
     ),
     "dilemas": [
         dilema(

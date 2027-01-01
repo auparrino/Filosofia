@@ -361,7 +361,7 @@ WEEK = {
            "La creencia básica es sobre cómo me parece (y eso no falla por la luz); lo que puede fallar es «la pared es roja», que ya no es básica.")),
     ],
     "seminario": seminario(
-        "Edmund Gettier", "¿Es el conocimiento creencia verdadera justificada? (Analysis 23, 1963)", "los dos casos (pp. 121-123)", "breve",
+        "Edmund Gettier", "¿Es el conocimiento creencia verdadera justificada? (Analysis 23, 1963)", "el artículo completo (pp. 121-123), en resumen", "breve",
         "Edmund Gettier (1927-2021) enseñaba en la Wayne State University de Detroit cuando publicó estas tres páginas en la revista *Analysis*. Discute con las definiciones de Ayer (1956) y Chisholm (1957), y de paso con la tradición que se remonta al *Teeteto*. Como Gettier murió hace menos de setenta años, el texto va en nuestras palabras, sin citas largas.",
         [
             tramo("Gettier empieza recordando que en los últimos años hubo varios intentos de decir qué condiciones son necesarias y suficientes para que alguien sepa algo. Muchos tienen la forma de una misma definición: S sabe que p si y solo si p es verdadera, S cree que p y S está justificado en creer que p. Chisholm la formula con «tener evidencia adecuada»; Ayer, con «tener derecho a estar seguro»; Gettier propone tratarlas a todas como variantes de la misma idea. Anota de paso, en una nota al pie, que Platón parece considerar algo así en el *Teeteto* y quizás aceptarlo en el *Menón*. Su tesis es breve y destructiva: la definición es falsa, porque las condiciones no son suficientes. No discute si son necesarias. Para probarlo no da un argumento general, sino **dos casos**, y le alcanza con que uno funcione.",
@@ -410,6 +410,7 @@ WEEK = {
          "¿Tu propuesta da el veredicto correcto en los graneros falsos? ¿Y en el caso del reloj?",
          "¿Por qué confiar en tu intuición sobre un caso inventado más que en una definición elegante?",
          "Si Smith hubiera mirado su propio bolsillo, ¿sabría? ¿Qué cambió exactamente?"],
+        traduccion="resumen",
     ),
     "dilemas": [
         dilema(
