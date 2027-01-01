@@ -21,7 +21,7 @@ var DOCS = path.join(__dirname, "..", "..", "docs"), out = process.argv[2], eras
         // the two copies share a page: the ids of the night one are its own
         var ids = function (h) { return n ? h.replace(/(id="|url\(#)/g, "$1n-") : h; };
         return '<div style="width:430px;height:1180px;overflow:hidden;' + (n ? "--tinta:#f1e9dc;--cinza:#b3a690;color:#f1e9dc;background:#15120f" : "background:var(--areia)") + '">' + ids(
-          window.Camino.hero({ era: e, title: "Un título de dos renglones", kick: '<span class="kick">Semana 6 de 234</span>', night: n }) +
+          window.Camino.hero({ era: e, title: "Un título de dos renglones", kick: '<span class="kick">Semana 6 de 260</span>', night: n }) +
           window.Camino.sendero(e, K.map(function (k) { return { key: k[0], st: k[1], title: k[0], sub: "4 pantallas", href: "#", btn: k[1] === "ac" ? "Seguir" : "" }; }), { w: 430, night: n })) + "</div>";
       }).join("");
     }, e);

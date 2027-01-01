@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""El modelo de una semana del segundo ciclo (118-234): la semana 113 en el formato de lectura.
+"""El modelo de una semana del segundo y el tercer ciclo (118-260): la semana 113 en el formato de lectura.
 
 No se carga en el curso: es para mirar y copiar la forma.
 """

@@ -78,25 +78,31 @@ RECORRIDOS = [
      "semanas": [157, 158, 113, 159, 160, 161, 167, 162, 163, 164, 165, 166, 168, 204]},
     {"id": "america", "nombre": "América Latina y Abya Yala", "repasos": True,
      "bajada": "Del pensamiento náhuatl y andino a las filosofías de la liberación, con un buen tramo argentino.",
-     "semanas": [170, 171, 172, 42, 173, 174, 75, 175, 111, 176, 177, 112, 178, 179, 180, 181, 202, 203]},
+     "semanas": [170, 171, 172, 42, 173, 174, 75, 175, 111, 176, 177, 254, 255, 112, 178, 179, 180, 181, 202, 203]},
     {"id": "teologia", "nombre": "Teología", "repasos": True,
      "bajada": "Dios pensado, de la Biblia hebrea a hoy, con el islam, el judaísmo y la India de Ramanuja en el camino.",
-     "semanas": [183, 184, 185, 27, 186, 28, 188, 30, 187, 31, 144, 35, 128, 189, 36, 146, 190, 151, 191, 192, 193, 48, 194, 71] +
-                [196, 197, 198, 199, 153, 200, 201, 202, 203, 204, 205, 206, 101, 207]},
+     "semanas": [183, 184, 185, 27, 186, 28, 188, 30, 248, 187, 31, 144, 35, 128, 189, 36, 146, 190, 256, 151, 191, 192, 193, 48, 194, 71] +
+                [196, 197, 198, 199, 153, 200, 257, 201, 202, 203, 204, 205, 206, 101, 207]},
     {"id": "etica-politica", "nombre": "Ética y política", "repasos": False,
      "bajada": "Cómo vivir y cómo vivir juntos: la virtud, el deber, la justicia, el poder y la emancipación, sin fronteras.",
-     "semanas": [7, 8, 10, 157, 120, 131, 132, 18, 19, 21, 23, 134, 37, 150, 41, 42, 45, 54, 59, 60, 61, 64, 74, 72, 73, 211, 77, 87] +
-                [105, 106, 107, 108, 215, 216, 160, 163, 164, 129, 153, 178, 110, 180, 115, 218]},
+     "semanas": [7, 8, 10, 157, 120, 131, 132, 18, 19, 21, 23, 134, 37, 150, 41, 42, 45, 250, 54, 59, 60, 61, 64, 74, 72, 73, 211, 77, 87] +
+                [105, 106, 240, 107, 242, 108, 243, 215, 216, 160, 163, 164, 129, 153, 178, 110, 245, 180, 246, 115, 218]},
     {"id": "conocer-ser", "nombre": "Conocimiento, mente y realidad", "repasos": False,
      "bajada": "Qué hay, qué se puede saber y quién es el que sabe, de Parménides y Nagarjuna a la conciencia y los cuantos.",
-     "semanas": [3, 9, 12, 14, 16, 24, 121, 122, 125, 126, 127, 33, 34, 145, 149, 44, 46, 47, 49, 51, 53, 55, 56, 62, 63, 68, 83, 84] +
-                [114, 92, 93, 94, 95, 96, 97, 98, 99, 100, 214, 217, 159, 161, 220]},
+     "semanas": [3, 9, 12, 14, 16, 24, 121, 122, 125, 126, 127, 33, 34, 145, 149, 44, 46, 47, 49, 51, 53, 55, 56, 62, 63, 68, 252, 83, 84, 253] +
+                [114, 92, 93, 235, 94, 237, 95, 96, 238, 97, 98, 239, 99, 100, 240, 214, 217, 159, 161, 220]},
     {"id": "filosofas", "nombre": "Las filósofas", "repasos": False,
      "bajada": "Las que el canon dejó afuera y las que lo cambiaron: de Hiparquia y Gargi a Butler, Gonzalez y Oyěwùmí.",
      "semanas": [20, 119, 32, 190, 47, 209, 173, 61, 74, 87, 108, 212, 110, 129, 166, 180, 205, 155]},
     {"id": "oficio", "nombre": "Lógica y oficio", "repasos": True,
      "bajada": "Las herramientas: argumentar, demostrar, leer, escribir y discutir. Sirve en cualquier momento del recorrido.",
-     "semanas": [1, 4, 17, 121, 132, 79, 80, 102] + lectura(222, 233)},
+     "semanas": [1, 4, 17, 121, 132, 79, 80, 102] + [222, 258] + lectura(223, 232) + [259, 233]},
+    {"id": "ciencia", "nombre": "La ciencia por dentro", "repasos": False,
+     "bajada": "De los átomos de Demócrito a la doble hélice: qué busca la ciencia, cómo cambia, qué puede explicar y qué le queda grande.",
+     "semanas": [2, 3, 15, 132, 145, 249, 44, 46, 51, 56, 75, 252, 79, 81, 92, 93, 235, 236, 226, 217, 218, 181, 102, 97, 220, 227]},
+    {"id": "historia", "nombre": "La historia y la memoria", "repasos": False,
+     "bajada": "¿Va a alguna parte? ¿Quién la cuenta? De Agustín e Ibn Jaldún a los archivos, los monumentos y el Nunca más.",
+     "semanas": [29, 34, 59, 251, 69, 73, 89, 90, 92, 109, 244, 118, 129, 165, 199, 176, 177, 254, 255, 203, 230]},
 ]
 
 

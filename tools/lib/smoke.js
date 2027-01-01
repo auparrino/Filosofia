@@ -337,7 +337,14 @@ async function biblioteca(browser, base) {
   }
   await go(page, "#indice");
   await waitH1(page, /Índice/, "índice");
-  ok(await page.locator(".estacion").count() === NW / 13 && await page.locator("a.fila").count() === NW, "índice: todas las estaciones y semanas");
+  ok(await page.locator(".estacion").count() === NW / 13 && await page.locator("li:not(.viene) > a.fila").count() === NW, "índice: todas las estaciones y semanas");
+  ok(await page.locator("li.viene > a.fila").count() === 24, "índice: las del tercer ciclo, también en su lugar");
+  ok(await page.locator('li:has(> a[href="#semana/30"]) + li.viene a').getAttribute("href") === "#semana/248", "índice: después de la 30 se lee la 248");
+  await go(page, "#semana/30");
+  await waitH1(page, /./, "la 30");
+  ok(await page.locator('.vecinas a[rel="next"]').getAttribute("href") === "#semana/248", "entero: después de la 30 viene la 248");
+  await go(page, "#indice");
+  await waitH1(page, /Índice/, "índice");
   await page.locator('[data-ir="est-13"]').click();
   ok(await page.locator('a.fila[href="#semana/157"]').isVisible(), "índice: el botón de una estación la abre");
   await go(page, "#linea");

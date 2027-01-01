@@ -170,3 +170,11 @@ resumen». Los textos `"dp"` se traducen desde una fuente que hayas mirado
 siempre que se pueda (sacred-texts, Wikisource, Perseus, SuttaCentral,
 ctext.org, GRETIL, CCEL, Sefaria…), y nunca copiando una traducción moderna
 con derechos. Los datos que no pudiste comprobar van a `REVISAR.md`.
+
+## El tercer ciclo (semanas 235-260)
+
+El temario está en `tools/curso/temario_tercero.py`. Vale todo lo del segundo,
+con el mismo modelo, y algo más: **estas semanas se leen intercaladas**
+(`LUGAR`). Quien las abre puede no haber leído las que vienen más adelante en
+el camino: se las cita como algo que va a venir, y acá se explica lo que haga
+falta. Lo que ya está contado en otra semana se cita, no se repite.

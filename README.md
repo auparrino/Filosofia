@@ -1,13 +1,13 @@
 # Ágora — la filosofía de todo el mundo, para leer
 
-Una app para **leer** filosofía y teología desde el celular: **234 semanas en
-dieciocho estaciones**, explicadas en castellano rioplatense. Cada semana es
+Una app para **leer** filosofía y teología desde el celular: **260 semanas en
+veinte estaciones**, explicadas en castellano rioplatense. Cada semana es
 un **camino** con su paisaje: pasos cortos, de a una pantalla, que dicen cuánto
 llevan, y al final de cada uno, cómo seguir. Después la app te trae de vuelta
 lo que leíste para releerlo. Sin puntaje, sin racha. A una semana por semana
-son cuatro años y medio, lo que dura una carrera.
+son cinco años, lo que dura una carrera.
 
-Son dos ciclos:
+Son tres ciclos:
 
 - **El primero (1-117), la historia:** de los presocráticos a hoy, con todas
   las ramas y con la India, China, el islam, el judaísmo, África y América
@@ -25,6 +25,14 @@ Son dos ciclos:
 | 16 · Teología II | 196-208 | Schleiermacher, Barth, Bonhoeffer, el Vaticano II, la liberación, la teología del pueblo, las teologías negras, asiáticas, feministas y queer, y la de hoy |
 | 17 · Europa y los Estados Unidos: lo que faltaba | 209-221 | las filósofas borradas, Freud y Lacan, el anarquismo, Weil y Zambrano, Emerson y Rorty, el derecho, la física y la biología, Latour y Haraway |
 | 18 · El oficio de filosofar | 222-234 | leer, argumentar, demostrar, calcular con dudas, analizar conceptos, escribir, discutir y armar la propia filosofía |
+
+- **El tercero (235-260), lo que faltaba** al compararlo con otros cursos. Cada
+  una de estas semanas se lee **en su lugar**, entre las de los otros dos:
+
+| Estación | Semanas | De qué va |
+|---|---|---|
+| 19 · Problemas abiertos | 235-247 | explicar, la historia de la ciencia, el lenguaje, la percepción, las emociones, la acción y la suerte moral, la música y el cine, la justicia global y la discapacidad, la democracia y las pantallas, el pasado, las palabras que hieren, educar |
+| 20 · Las piezas que faltaban | 248-260 | Bizancio, la ciencia medieval, Bodino y Grocio, Vico y Herder, los neokantianos, la fenomenología de lo social, la Argentina de la Reforma al peronismo y después, María, el Espíritu y la liturgia, griego y latín para leer, el trabajo final |
 
 > Las citas y fechas que hay que revisar a mano están en
 > [REVISAR.md](REVISAR.md), y la historia del proyecto, en [PLAN.md](PLAN.md).
@@ -65,7 +73,7 @@ seis. «Mañana otra vez» la adelanta. Son como mucho 20 por día.
 
 **La biblioteca** tiene el buscador de todo el curso (personas, conceptos o
 una frase, sin que importen las tildes) y siete puertas:
-- **El curso entero**, con sus dieciocho estaciones, todas abiertas.
+- **El curso entero**, con sus veinte estaciones, todas abiertas.
 - **Los recorridos:** las mismas semanas en orden; trenzadas por época (Egipto
   y los Vedas antes que Sócrates, Haití al lado de Kant); veinte para empezar;
   o por región o tema: Asia, el islam y el judaísmo, África, América Latina,
@@ -111,6 +119,8 @@ de Zenón, el barril de Diógenes, el murciélago de Nagel), que le da su tono.
 | El vitral | 196-208 | una capilla moderna y su barrio; la luz del vitral en las losas |
 | El café | 209-221 | un café de esquina; un damero |
 | El escritorio | 222-234 | la mesa frente a la ventana; lápices |
+
+Las semanas del tercer ciclo usan el paisaje del lugar donde se leen.
 
 `?era=1` a `?era=17` en la URL fija los colores de una época, para mirarlos.
 

@@ -101,7 +101,7 @@ def dilema(caso, pregunta, opciones, despues=""):
 
 
 # ---------------------------------------------------------------- el segundo ciclo
-# Las semanas 118-234 se escriben para leer: sin ejercicios ni preguntas.
+# Las semanas 118-260 se escriben para leer: sin ejercicios ni preguntas.
 # Usan tramo_l y texto_l en lugar de tramo y seminario, y traen adentro su
 # literatura (obra), qué leer entero (leer) y sus pensadores (pensador).
 

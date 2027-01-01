@@ -155,6 +155,7 @@ ol.semanas { list-style: none; padding: 0; margin: 10px 0 0; border-top: 1px sol
 .fila small { display: block; color: var(--cinza); font-size: .78rem; margin-top: 2px; }
 .fila .ok { color: var(--mata-escuro); font-weight: 700; font-size: 1.1rem; text-align: center; }
 .fila.es-repaso .tit { font-style: italic; }
+.viene .fila { background: color-mix(in srgb, var(--papel) 55%, transparent); box-shadow: inset 4px 0 0 var(--coral); }
 @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .fila .num { color: var(--coral-claro); } html:not([data-theme="light"]) .fila .ok { color: var(--mata-claro); } }
 html[data-theme="dark"] .fila .num { color: var(--coral-claro); }
 html[data-theme="dark"] .fila .ok { color: var(--mata-claro); }

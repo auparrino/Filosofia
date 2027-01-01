@@ -20,6 +20,7 @@
 | 16 | **El segundo ciclo** (118-234): Asia, el islam y el judaísmo, África, América Latina, la teología de la Biblia a hoy, lo que faltaba de Occidente y el oficio de filosofar | **hecho** (v1.0.0, §8) |
 | 17 | Recorridos, hilos, línea de tiempo, buscador de todo, qué leer entero y cuaderno | **hecho** (v1.0.0, §8) |
 | 18 | **El rediseño a la manera de La Via 4.0:** el camino con su paisaje, los pasos de a una pantalla, el caso con tu posición, el duelo, las fichas del repaso, las historias y las láminas | **hecho** (v1.0.0, §9) |
+| 19 | **El tercer ciclo** (235-260): lo que faltaba al comparar con otros cursos, intercalado | **hecho** (v1.1.0, §10) |
 | 13 | Ediciones it, pt y de desde la misma fuente, con un test de paridad | pendiente |
 | 14 | Leer las obras de dominio público completas dentro de la app | pendiente |
 
@@ -38,7 +39,7 @@ Los pasos 15 a 18 se hicieron antes que el 13 y el 14, que son los que siguen.
 - **La estética** avanza con la historia.
 - **Una sola fuente de contenido** para las cuatro ediciones, y la interfaz
   en castellano.
-- **La extensión** es la que haga falta: hoy son 234 semanas.
+- **La extensión** es la que haga falta: hoy son 260 semanas.
 - **Los números de las semanas no se cambian:** lo nuevo va al final, y el
   orden por épocas es un recorrido.
 
@@ -572,3 +573,27 @@ un idioma:
   (nada de ejercitar como si fuese un idioma) sigue en pie.
 - **La estética en tres escalas:** el paisaje de la época, la luz que avanza
   del amanecer al atardecer y la lámina de cada semana, que da el tono.
+
+## 10. El tercer ciclo (v1.1.0)
+
+El dueño pidió comparar el curso con otros y agregar lo que faltara, «donde
+corresponda». Se cruzó Ágora con:
+
+- el [plan 2024 de la Licenciatura en Filosofía de la UBA](https://filosofia.filo.uba.ar/sites/filosofia.filo.uba.ar/files/PE%20Licenciatura%20Filosof%C3%ADa%202024.pdf), con sus contenidos mínimos;
+- el [grado en Filosofía de la Autónoma de Madrid](https://www.uam.es/uam/media/doc/1607020321573/g-filo-26-27-final.pdf);
+- el índice de la [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/contents.html);
+- la lista de episodios de [History of Philosophy Without Any Gaps](https://historyofphilosophy.net/all-episodes).
+
+No se pudieron abrir los planes de la UNAM, Oxford y el MIT, y de teología solo
+se vieron resúmenes de planes. No faltaba ninguna gran materia, pero sí temas: la
+explicación científica, la percepción, las emociones, la acción, la filosofía
+de la historia, la educación, la justicia global, la discapacidad; Bizancio,
+la ciencia medieval, el derecho natural, Vico, los neokantianos; la Argentina
+entre la Reforma y el peronismo; María, el Espíritu y la liturgia; las lenguas
+clásicas y una monografía.
+
+**Cómo entra.** Los números siguen (235-260), porque el progreso guardado
+depende de ellos, y cada semana declara después de cuál se lee (`LUGAR`) y con
+qué paisaje (`ERA`) en `temario_tercero.py`. Los dos recorridos enteros, el
+índice y la luz del paisaje salen de ahí. Quien ya pasó ese punto las
+encuentra como semanas sin leer al llegar al final.

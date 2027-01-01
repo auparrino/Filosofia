@@ -34,6 +34,7 @@ tools/
   curso/                  el contenido y sus herramientas:
     temario.py            las semanas 1-117: título, ramas, qué cubre, el texto del seminario
     temario_segundo.py    las semanas 118-234
+    temario_tercero.py    las semanas 235-260, y dónde se lee cada una (LUGAR, ERA)
     literatura.py         las obras de ficción de las semanas 1-117, con el porqué
     lecturas.py           qué leer entero en las semanas 1-117 (lecturas/*.py)
     pensadores.py         los pensadores de las semanas 1-117 (pensadores/*.py) y las tradiciones
@@ -68,12 +69,12 @@ la app anda igual en la raíz de un dominio que en una carpeta
   `argumento`, `caso`, `conceptos`; opcionales, `historia`, `duelo`,
   `alrededor`, `cuaderno`), de a una pantalla. Al terminar dice cómo seguir;
   al hacer el último obligatorio, la semana queda leída. Las semanas 13, 26,
-  …, 234 son el repaso de su estación, con un paso por semana;
+  …, 260 son el repaso de su estación, con un paso por semana;
 - `#corrido/N`: la semana entera en una página, con un índice de secciones y
   «Terminé de leer». `#semana/N/sec` y `#corrido/N/c-N-i` abren ahí en una
   sección o en un concepto;
 - `#historias`, `#historia/ID` y `#laminas`;
-- `#indice`: las dieciocho estaciones, en dos ciclos; se despliega la que toca;
+- `#indice`: las veinte estaciones, en tres ciclos, con las del tercero también en su lugar; se despliega la que toca;
 - `#repaso`: las tarjetas que vencen hoy, para releer;
 - `#glosario`: todos los conceptos, con buscador;
 - `#explorar`: la biblioteca, con el buscador de todo (semanas, pensadores, hilos, conceptos y
@@ -186,7 +187,7 @@ con `APP_VERSION` de `docs/js/lector.js` y con `VERSION = "agora-v…"` de
   como en GitHub Pages. En paralelo: un lector que hace la semana 1 paso por
   paso, repasa con el reloj adelantado, cambia los ajustes, exporta, borra,
   importa y lee sin red; la biblioteca con todas sus puertas, los hilos y las
-  historias; las 234 semanas, por el camino y de corrido; y las diecisiete
+  historias; las 260 semanas, por el camino y de corrido; y las diecisiete
   épocas en oscuro y a 360 px. Falla con cualquier error de consola, respuesta
   404, «undefined» o «NaN» en pantalla o scroll horizontal.
 - El CI (`.github/workflows/test.yml`) corre todo eso y controla que
