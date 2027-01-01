@@ -66,7 +66,7 @@ WEEK = {
                 "h": "La sabiduría de Sileno",
                 "r": "Nietzsche cuenta un mito: el rey Midas persigue mucho tiempo a **Sileno**, el compañero de Dioniso, y cuando lo atrapa le pregunta qué es lo mejor para el hombre. Sileno se ríe y contesta que lo mejor es no haber nacido, y lo segundo, morir pronto. Los griegos, dice Nietzsche, conocían ese horror, y por eso inventaron el mundo luminoso de los dioses olímpicos: no para huir de la verdad, sino para poder vivir con ella. De ahí la tesis central del libro: la existencia no se justifica moralmente, sino **estéticamente**.",
                 "ex": [
-                    ["«Lo mejor de todo es totalmente inalcanzable para ti: no haber nacido, no ser, ser nada. Y lo mejor en segundo lugar es para ti morir pronto.»", "Sileno a Midas, en Nietzsche, *El nacimiento de la tragedia* 3 (la frase viene de la tradición griega: Teognis, Sófocles en *Edipo en Colono* 1224-1227)"],
+                    ["«Lo mejor de todo es totalmente inalcanzable para vos: no haber nacido, no ser, ser nada. Y lo mejor en segundo lugar es, para vos, morir pronto.»", "Sileno a Midas, en Nietzsche, *El nacimiento de la tragedia* 3 (la frase viene de la tradición griega: Teognis, Sófocles en *Edipo en Colono* 1224-1227)"],
                     ["«Solo como fenómeno estético están eternamente justificados la existencia y el mundo.»", "Nietzsche, *El nacimiento de la tragedia* 5"],
                 ],
                 "warn": "Nietzsche no es un pesimista como Schopenhauer: los dos parten del dolor, pero Schopenhauer concluye que hay que negar la voluntad de vivir, y Nietzsche, que los griegos la afirmaron. Más tarde va a decir que en este libro ya estaba su oposición al pesimismo.",
@@ -136,7 +136,7 @@ WEEK = {
             },
             {
                 "h": "El hombre racional y el hombre intuitivo",
-                "r": "La segunda parte del texto opone dos tipos. El **hombre racional** se protege de la vida con conceptos: es previsor, no sufre menos, pero sufre con método, y cuando llueve se tapa con su capa estoica. El **hombre intuitivo** vive del **impulso a formar metáforas**, que no se deja encerrar en conceptos y se refugia en el mito y en el arte; cosecha más alegría y también más dolor. Es la oposición de la tragedia (Sócrates contra Dioniso) trasladada a la teoría del conocimiento.",
+                "r": "La segunda parte del texto opone dos tipos. El **hombre racional** se protege de la vida con conceptos: es previsor, busca sobre todo no sufrir, y cuando la desgracia le cae encima como un aguacero se envuelve en su capa y se va a paso lento, como un estoico. El **hombre intuitivo** vive del **impulso a formar metáforas**, que no se deja encerrar en conceptos y se refugia en el mito y en el arte; cosecha más alegría y también más dolor. Es la oposición de la tragedia (Sócrates contra Dioniso) trasladada a la teoría del conocimiento.",
                 "table": {"head": ["", "Hombre racional", "Hombre intuitivo"], "rows": [
                     ["vive de", "conceptos y abstracciones", "metáforas nuevas, arte, mito"],
                     ["ante el dolor", "se protege con la previsión", "sufre más, y goza más"],
@@ -164,7 +164,7 @@ WEEK = {
             },
             {
                 "h": "Cómo el «mundo verdadero» se volvió una fábula",
-                "r": "En *El crepúsculo de los ídolos* (1888), Nietzsche cuenta en seis pasos la historia de un error. Primero, el mundo verdadero está al alcance del sabio (Platón); después, es prometido al piadoso (el cristianismo); después, es inalcanzable pero obliga como un imperativo (Kant); después, es desconocido y ya no obliga (el positivismo, el canto del gallo); después, se lo elimina (la mañana de los espíritus libres). Y al final: al eliminar el mundo verdadero, eliminamos también el **aparente**. Es el mediodía: empieza Zaratustra.",
+                "r": "En *El crepúsculo de los ídolos* (escrito en 1888, publicado en 1889), Nietzsche cuenta en seis pasos la historia de un error. Primero, el mundo verdadero está al alcance del sabio (Platón); después, es prometido al piadoso (el cristianismo); después, es inalcanzable pero obliga como un imperativo (Kant); después, es desconocido y ya no obliga (el positivismo, el canto del gallo); después, se lo elimina (la mañana de los espíritus libres). Y al final: al eliminar el mundo verdadero, eliminamos también el **aparente**. Es el mediodía: empieza Zaratustra.",
                 "table": {"head": ["Paso", "El mundo verdadero…", "Quién"], "rows": [
                     ["1", "es alcanzable para el sabio", "Platón (semanas 9-12)"],
                     ["2", "es prometido al virtuoso, para después", "el cristianismo"],

@@ -232,7 +232,7 @@ LEER = {
         leer("Władysław Tatarkiewicz", "Historia de seis ideas (Tecnos)", "El capítulo sobre el arte: cuenta cómo la palabra pasó de nombrar cualquier oficio a nombrar las bellas artes, y de ahí a la crisis."),
     ],
     105: [
-        leer("J. L. Mackie", "Ética: la invención de lo bueno y lo malo (1977; Gedisa)", "El capítulo 1, que empieza con la tesis en una línea: no hay valores objetivos. El resto muestra que se puede ser así y tener una moral."),
+        leer("J. L. Mackie", "Ética: la invención de lo bueno y lo malo (1977; Gedisa)", "El capítulo 1, que empieza con la tesis en una línea: no hay valores objetivos. El resto muestra que se puede pensar eso y tener una moral."),
         leer("G. E. Moore", "Principia Ethica (1903)", "El capítulo I, §§ 5-14, con lo indefinible de «bueno» y la pregunta abierta. De ahí sale toda la metaética del siglo."),
         leer("R. M. Hare", "El lenguaje de la moral (1952; UNAM)", "La primera parte, sobre los imperativos. Seco y ordenado: bueno para aprender a leer filosofía analítica."),
         leer("James Rachels", "Introducción a la filosofía moral (FCE)", "Los capítulos 2 y 3, sobre el relativismo cultural y el subjetivismo. Desarma en pocas páginas el «todo es relativo»."),
@@ -253,7 +253,7 @@ LEER = {
         leer("Amartya Sen", "La idea de la justicia (2009; Taurus)", "La introducción, con los tres chicos que se pelean por una flauta. Critica a Rawls, a cuya memoria está dedicado el libro."),
     ],
     108: [
-        leer("Hannah Arendt", "Eichmann en Jerusalén (1963)", "Entero si podés: es una crónica. Si no, los capítulos II, III y VIII, el epílogo y la posdata. La frase famosa aparece una sola vez en el relato."),
+        leer("Hannah Arendt", "Eichmann en Jerusalén (1963)", "Entero si podés: es una crónica. Si no, los capítulos II, III y VIII, el epílogo y la posdata. La frase famosa aparece una sola vez en el relato, al final del capítulo XV."),
         leer("Hannah Arendt", "La condición humana (1958)", "El capítulo I y el V, sobre la acción. Es su libro más propio; el prólogo empieza con el Sputnik."),
         leer("Hannah Arendt", "Los orígenes del totalitarismo (1951)", "El capítulo 9, sobre los apátridas y el fin de los derechos del hombre, y el último, «Ideología y terror»."),
         leer("Elisabeth Young-Bruehl", "Hannah Arendt. Una biografía", "La escribió una alumna suya. Los capítulos sobre el exilio y sobre la polémica por Eichmann muestran lo que le costó cada libro."),

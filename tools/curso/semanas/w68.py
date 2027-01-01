@@ -220,7 +220,7 @@ WEEK = {
                 "ex": [
                     ["Hay que demorarse en lo negativo: la vida del espíritu no es la que se espanta de la muerte, sino la que la soporta y se mantiene en ella.", "prólogo § 32, en resumen"],
                 ],
-                "warn": "**Apócrifa**: «Solo un hombre me entendió, y tampoco me entendió». Es una anécdota sobre el lecho de muerte de Hegel que circula desde el siglo XIX sin fuente seria.",
+                "warn": "**Apócrifa**: «Solo un hombre me entendió, y tampoco me entendió». Es un chiste que Heine puso en boca de Hegel moribundo (en *El salón*, 1834), y no hay otra fuente.",
                 "tip": "Popper (semana 92) lo puso entre los enemigos de la sociedad abierta; otros lo leen como el filósofo de la libertad moderna. Antes de elegir, leé el texto.",
                 "q": [
                     q("¿Qué es el saber absoluto?", "el espíritu que entiende que todo el camino era el saber", ["el espíritu que entiende que todo el camino era el saber", "saber todos los hechos del mundo", "la fe en Dios"]),

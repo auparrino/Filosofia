@@ -99,7 +99,7 @@ WEEK = {
                     ["Después de poner todos los sufrimientos y tormentos en el infierno, para el cielo no quedó más que el aburrimiento.", "*El mundo…* I § 57, en resumen"],
                     ["Así como la necesidad es el azote constante del pueblo, el aburrimiento lo es de la gente distinguida.", "*El mundo…* I § 57, en resumen"],
                 ],
-                "warn": "No es mal humor ni una queja de jubilado: es un argumento. Si la voluntad no tiene meta final, ninguna satisfacción la puede calmar del todo.",
+                "warn": "No es mal humor: es un argumento. Si la voluntad no tiene meta final, ninguna satisfacción la puede calmar del todo.",
                 "tip": "Probalo con el celular: el deseo de la notificación, el alivio corto, el aburrimiento del *scroll*, otra vez el deseo.",
                 "q": [
                     q("¿Entre qué dos polos oscila la vida, según el § 57?", "el dolor y el aburrimiento", ["el dolor y el aburrimiento", "el placer y el dolor", "la razón y la pasión"]),
@@ -123,7 +123,7 @@ WEEK = {
                 "h": "El arte: unos momentos sin querer",
                 "r": "En la **contemplación estética** dejamos de mirar las cosas según el principio de razón (¿para qué me sirve?, ¿qué causa tiene?) y vemos la **Idea**: el árbol, no este árbol. El que contempla se vuelve **puro sujeto del conocimiento**, sin voluntad, «claro ojo del mundo». El **genio** es el que puede quedarse en esa contemplación y comunicarla; mientras dura, la rueda de Ixión se detiene.",
                 "ex": [
-                    ["Es el sábado del trabajo forzado de la voluntad: la rueda de Ixión se detiene.", "*El mundo…* I § 38, en resumen (Ixión, en el mito, gira atado a una rueda para siempre)"],
+                    ["Es el día de descanso (el *sabbat*) en el trabajo forzado del querer: la rueda de Ixión se detiene.", "*El mundo…* I § 38, en resumen (Ixión, en el mito, gira atado a una rueda para siempre)"],
                     ["El talento acierta a un blanco que los demás no pueden alcanzar; el genio, a uno que los demás ni siquiera ven.", "tomo II, cap. 31 («Del genio»), en resumen"],
                 ],
                 "warn": "Se parece al juicio de gusto «desinteresado» de Kant (semana 66), pero no es lo mismo: Kant habla del placer de un juicio; Schopenhauer, de un conocimiento de las Ideas que suspende la voluntad.",
@@ -189,7 +189,7 @@ WEEK = {
                 "table": {"head": ["", "Afirmación de la voluntad", "Negación de la voluntad"], "rows": [
                     ["actitud", "seguir queriendo, reproducirse", "dejar de querer"],
                     ["figura", "el que vive para sus deseos (y el suicida)", "el asceta, el santo"],
-                    ["resultado", "el péndulo sigue", "la paz, el «nada» relativo"],
+                    ["resultado", "el péndulo sigue", "la paz; para el que sigue queriendo, parece la nada"],
                 ]},
                 "warn": "Schopenhauer no vivió como un asceta (le gustaban la buena mesa y la flauta). Él mismo dice que el filósofo no tiene por qué ser santo, así como el escultor no tiene que ser bello.",
                 "q": [
@@ -199,7 +199,7 @@ WEEK = {
             },
             {
                 "h": "Las Upanishads, el Buda y la herencia",
-                "r": "Schopenhauer leyó las Upanishads en el *Oupnek'hat*, una traducción latina (hecha desde el persa) de Anquetil-Duperron (1801-1802), y dijo que había sido el consuelo de su vida y sería el de su muerte (*Parerga* II § 185). Con lo poco que se sabía en Europa del budismo, vio que coincidía con su doctrina: la vida es sufrimiento, el sufrimiento viene del deseo, hay una salida. Lo leyeron Wagner, Nietzsche (semana 76), Freud, Thomas Mann, Tolstói y Borges.",
+                "r": "Schopenhauer leyó las Upanishads en el *Oupnek'hat*, una traducción latina (hecha desde el persa) de Anquetil-Duperron (1801-1802), y dijo que había sido el consuelo de su vida y sería el de su muerte (*Parerga* II § 184). Con lo poco que se sabía en Europa del budismo, vio que coincidía con su doctrina: la vida es sufrimiento, el sufrimiento viene del deseo, hay una salida. Lo leyeron Wagner, Nietzsche (semana 76), Freud, Thomas Mann, Tolstói y Borges.",
                 "ex": [
                     ["Thomas Buddenbrook lee un libro de Schopenhauer y por una noche la muerte deja de asustarlo.", "Thomas Mann, *Los Buddenbrook* (1901), parte X, cap. 5"],
                     ["Nietzsche lo llama su educador y después rompe con él: hay que decir «sí» a la vida.", "Nietzsche, *Schopenhauer como educador* (1874); semana 76"],
@@ -349,7 +349,7 @@ WEEK = {
               "En el ensayo de 1839 Schopenhauer distingue la libertad de hacer (física) de la libertad de querer, que niega: el carácter es inmutable y los motivos lo determinan.")),
         ch(2, "Elegí.", "¿En qué texto leyó Schopenhauer las Upanishads?", "el *Oupnek'hat*, traducción latina de Anquetil-Duperron hecha desde el persa",
            ["el *Oupnek'hat*, traducción latina de Anquetil-Duperron hecha desde el persa", "el original sánscrito", "una traducción alemana de Max Müller"],
-           "1801-1802. Max Müller traduce después (desde 1879). Dijo que había sido el consuelo de su vida (*Parerga* II § 185)."),
+           "1801-1802. Max Müller traduce después (desde 1879). Dijo que había sido el consuelo de su vida (*Parerga* II § 184)."),
         ap(ch(2, "¿Budismo o Schopenhauer?", "«La vida es sufrimiento; el sufrimiento nace del deseo; el deseo puede extinguirse.» ¿Por qué Schopenhauer veía una coincidencia?", "porque su voluntad sin fin y su negación se parecen a la sed (*tṛṣṇā*) y su extinción",
               ["porque su voluntad sin fin y su negación se parecen a la sed (*tṛṣṇā*) y su extinción", "porque había estudiado en un monasterio", "porque el budismo afirma la voluntad"],
               "Las Cuatro Nobles Verdades (semana 5). Schopenhauer conocía poco del budismo, y lo leía desde su sistema, pero la cercanía es real.")),

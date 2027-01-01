@@ -32,7 +32,7 @@ WEEK = {
                 "h": "El loco del mercado",
                 "r": "En *La gaya ciencia* 125 (1882), un loco enciende una linterna a plena mañana, corre al mercado y grita que busca a Dios. Los que están ahí **no creen en Dios** y se ríen: ¿se perdió?, ¿emigró? El loco responde que lo matamos nosotros, y que no medimos lo que hicimos: borramos el horizonte, desencadenamos la tierra de su sol, erramos por una nada infinita. Al final rompe la linterna: llegó demasiado pronto, el acontecimiento está todavía en camino. Ese mismo día, cuentan, entró en las iglesias a cantar un réquiem a Dios.",
                 "ex": [
-                    ["«¡Dios ha muerto! ¡Dios sigue muerto! ¡Y nosotros lo hemos matado!»", "Nietzsche, *La gaya ciencia* 125 (traducción nuestra)"],
+                    ["«¡Dios ha muerto! ¡Dios sigue muerto! ¡Y nosotros lo matamos!»", "Nietzsche, *La gaya ciencia* 125 (traducción nuestra)"],
                     ["«¿Qué son estas iglesias, sino las tumbas y los monumentos fúnebres de Dios?»", "*La gaya ciencia* 125 (traducción nuestra)"],
                 ],
                 "warn": "El loco no les habla a los creyentes, sino a los **ateos** del mercado: los que ya no creen pero siguen viviendo como si nada hubiera cambiado. La burla es contra ellos.",
@@ -72,7 +72,7 @@ WEEK = {
                 "h": "El peso más grande",
                 "r": "*La gaya ciencia* 341 plantea un experimento: un demonio se mete en tu soledad y te dice que vas a vivir esta misma vida otra vez, infinitas veces, sin nada nuevo, cada dolor y cada placer en el mismo orden. ¿Te tirarías al suelo maldiciéndolo, o le dirías que nunca oíste nada más divino? Es el **eterno retorno**, presentado como pregunta: si ese pensamiento te dominara, la pregunta «¿querés esto una vez más?» pesaría sobre cada acto como **el peso más grande**. Responder que sí es el **amor fati**: no querer que nada sea distinto.",
                 "ex": [
-                    ["«¿Quieres esto una vez más e innumerables veces más?»", "*La gaya ciencia* 341 (traducción nuestra)"],
+                    ["«¿Querés esto una vez más e innumerables veces más?»", "*La gaya ciencia* 341 (traducción nuestra)"],
                     ["«Mi fórmula para la grandeza en el hombre es *amor fati*: no querer que nada sea distinto, ni hacia adelante ni hacia atrás ni por toda la eternidad.»", "Nietzsche, *Ecce homo*, «Por qué soy tan inteligente» 10 (traducción nuestra)"],
                 ],
                 "warn": "No es el eterno retorno de los estoicos (semana 22), una tesis física sobre ciclos del cosmos: en *La gaya ciencia* es un **criterio** para la vida. Nietzsche coqueteó en sus cuadernos con una prueba física, pero lo que publicó es una pregunta.",
@@ -188,7 +188,7 @@ WEEK = {
                 "r": "Nietzsche se derrumbó en Turín en enero de 1889 y vivió once años más sin volver a escribir. Su hermana **Elisabeth Förster-Nietzsche**, casada con el antisemita Bernhard Förster, con quien había fundado una colonia «aria» en Paraguay (Nueva Germania, 1887), tomó el control de sus papeles: fundó el Archivo Nietzsche en Weimar, armó *La voluntad de poder* con fragmentos elegidos y retocó cartas. El archivo terminó cerca del nazismo, y Hitler lo visitó. La edición crítica de **Colli y Montinari** (desde 1967) devolvió los textos a su orden, y Walter Kaufmann (1950) había mostrado ya al Nietzsche europeísta y antiantisemita.",
                 "ex": [
                     ["Nietzsche rompió con Wagner, entre otras cosas, por su antisemitismo, y le escribió a su hermana que su matrimonio con un antisemita lo alejaba de ella.", "cartas de 1887, en resumen"],
-                    ["La «bestia rubia» es el león, y Nietzsche la ve en la nobleza romana, árabe, germana, japonesa, en los héroes homéricos y los vikingos.", "*La genealogía de la moral* I 11, en resumen: no es una raza"],
+                    ["La «bestia rubia» es una imagen del animal de presa (el león, según la lectura más aceptada), y Nietzsche la ve en la nobleza romana, árabe, germana, japonesa, en los héroes homéricos y los vikingos.", "*La genealogía de la moral* I 11, en resumen: no es una raza"],
                 ],
                 "warn": "Que Nietzsche no fuera nazi no lo vuelve inocente de todo: desprecia la democracia y la igualdad, y su lenguaje de crueldad y jerarquía se presta a lecturas brutales. La lectura justa no lo limpia ni lo condena: lo lee entero.",
                 "q": [
@@ -385,7 +385,7 @@ WEEK = {
          "Conceptos: usás con precisión al menos dos (muerte de Dios, nihilismo, amor fati, transvaloración, resentimiento).",
          "Objeción: discutís la objeción de la vida atroz y das una respuesta propia.",
          "Texto: te apoyás en al menos una frase de los §§ 125 o 341, bien entendida."],
-        "Si el demonio me hablara hoy, creo que no podría decirle que sí entero: hay años que no querría repetir. Y sin embargo me parece que su pregunta es un buen criterio, justamente porque no la paso del todo. El eterno retorno no pregunta si mi vida fue feliz, sino si puedo afirmarla sin excepción, y eso me obliga a mirar qué hago con lo que todavía depende de mí. Después de la muerte de Dios, ningún juez exterior va a decir que mi vida valió la pena; el criterio tiene que estar en la vida misma, y la pregunta «¿querés esto otra vez?» es la forma más exigente de ese criterio. La objeción más fuerte es que un tirano satisfecho podría decir que sí. Pero creo que Nietzsche respondería que la mayoría de las crueldades nacen del resentimiento, de un no a la vida propia que se descarga en otros, y que ese no es lo que la prueba descubre. No es una garantía: el criterio puede fallar. Pero un criterio que puede fallar es mejor que ninguno, que es lo que nos dejaría el nihilismo.",
+        "Si el demonio me hablara hoy, creo que no podría decirle que sí entero: hay años que no querría repetir. Y sin embargo me parece que su pregunta es un buen criterio, justamente porque no la paso del todo. El eterno retorno no pregunta si mi vida fue feliz, sino si puedo afirmarla sin excepción, y eso me obliga a mirar qué hago con lo que todavía depende de mí. Después de la muerte de Dios, ningún juez exterior va a decir que mi vida valió la pena; el criterio tiene que estar en la vida misma, y la pregunta «¿querés esto otra vez?» es la forma más exigente de ese criterio. La objeción más fuerte es que un tirano satisfecho podría decir que sí. Pero creo que Nietzsche respondería que la mayoría de las crueldades nacen del resentimiento, de un no a la vida propia que se descarga en otros, y que eso es justamente lo que la prueba saca a la luz. No es una garantía: el criterio puede fallar. Pero un criterio que puede fallar es mejor que ninguno, que es lo que nos dejaría el nihilismo.",
         ["¿Qué quiere decir «matar» a Dios? ¿Quién es ese «nosotros»?",
          "Si los valores se crean, ¿con qué se los mide? ¿El eterno retorno es un criterio o solo una pregunta?",
          "¿Puede alguien decir que sí al eterno retorno y ser cruel? ¿Qué diría la *Genealogía* de esa crueldad?",

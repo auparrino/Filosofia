@@ -20,7 +20,7 @@ WEEK = {
         "Contra Hegel: el sistema olvida al que **existe**. «La subjetividad es la verdad.»",
     ],
     "lesson": {
-        "intro": "En Copenhague, mientras Hegel (semanas 68-69) era la filosofía oficial de Europa, un danés solitario escribió, bajo nombres falsos, contra la idea de que pensar es entrar en un sistema. Kierkegaard no da una teoría de la existencia: quiere que el lector, a solas, se dé cuenta de que tiene que elegir. El existencialismo del siglo XX (semana 86) sale de acá.",
+        "intro": "En Copenhague, cuando la filosofía de Hegel (semanas 68-69) dominaba la universidad, un danés solitario escribió, bajo nombres falsos, contra la idea de que pensar es entrar en un sistema. Kierkegaard no da una teoría de la existencia: quiere que el lector, a solas, se dé cuenta de que tiene que elegir. El existencialismo del siglo XX (semana 86) sale de acá.",
         "parts": [
             {"h": "El individuo contra el sistema", "blocks": [0, 1, 2]},
             {"h": "Lo uno o lo otro: los estadios", "blocks": [3, 4, 5]},
@@ -193,7 +193,7 @@ WEEK = {
             },
             {
                 "h": "El ataque a la cristiandad y la herencia",
-                "r": "Para Kierkegaard, ser cristiano es una tarea casi imposible, y la **cristiandad** —una sociedad donde todos son cristianos por nacer— es su caricatura. En 1855, cuando el teólogo Martensen llama «testigo de la verdad» al obispo Mynster, Kierkegaard lanza *El instante* contra la Iglesia oficial. Lo recogen Unamuno, que lo leyó en danés y lo llamó hermano, Karl Barth, Jaspers, Heidegger, Sartre y Camus.",
+                "r": "Para Kierkegaard, ser cristiano es una tarea casi imposible, y la **cristiandad** —una sociedad donde todos son cristianos por nacer— es su caricatura. En 1854 el teólogo Martensen, en la prédica por la muerte del obispo Mynster, lo cuenta entre los «testigos de la verdad», como a los apóstoles. Kierkegaard contesta a fin de año en los diarios y en 1855 lanza *El instante* contra la Iglesia oficial. Lo recogen Unamuno, que lo leyó en danés y lo llamó hermano, Karl Barth, Jaspers, Heidegger, Sartre y Camus.",
                 "ex": [
                     ["Abraham, en Sartre: ¿cómo sé que la voz es de Dios y que soy yo el elegido? Elegir es también elegir interpretar.", "Sartre, *El existencialismo es un humanismo* (1946), en resumen: semana 86"],
                     ["La agonía del cristianismo como lucha interior.", "Unamuno, *Del sentimiento trágico de la vida* (1913) y *La agonía del cristianismo* (1925)"],

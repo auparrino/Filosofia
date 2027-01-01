@@ -623,12 +623,12 @@ LITERATURA = {
     # 105 · Metaética: ¿hay hechos morales?
     105: [
         o('Herman Melville', 'Billy Budd, marinero', 1924, 'novela',
-          'Un capitán debe ahorcar a un marinero inocente porque la ley lo manda: ¿qué hace verdadero a un juicio moral?', dp=True),
+          'Un marinero bueno mata de un golpe al que lo acusó en falso, y el capitán, que lo cree inocente en lo moral, lo hace ahorcar porque la ley lo manda: ¿qué hace verdadero a un juicio moral?', dp=True),
     ],
     # 106 · Ética normativa hoy: el tranvía, las virtudes y el cuidado
     106: [
         o('William Styron', 'La decisión de Sophie', 1979, 'novela',
-          'En Auschwitz, un oficial obliga a una madre a elegir cuál de sus hijos vive: un dilema que ninguna teoría resuelve.'),
+          'En Auschwitz, un médico de las SS obliga a una madre a elegir cuál de sus hijos vive: un dilema que ninguna teoría resuelve.'),
     ],
     # 107 · Justicia: Rawls, Nozick y sus críticos
     107: [

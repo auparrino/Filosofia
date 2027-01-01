@@ -23,8 +23,8 @@ WEEK = {
         "intro": "En las semanas 62 a 64 viste las dos primeras críticas: qué podemos conocer y qué debemos hacer. La *Crítica del juicio* (1790) busca el puente entre la naturaleza y la libertad, y lo encuentra en un lugar inesperado: el placer ante una flor, el vértigo ante una tormenta. Cinco años después, Kant escribe un proyecto filosófico para terminar con las guerras. Y un poeta, Schiller, lo lee y concluye que la política empieza por la educación estética.",
         "parts": [
             {"h": "El juicio de gusto", "blocks": [0, 1, 2, 3, 4]},
-            {"h": "Lo sublime y el genio", "blocks": [5, 6, 7]},
-            {"h": "La paz perpetua y la educación estética", "blocks": [8, 9, 10, 11]},
+            {"h": "Lo sublime, el genio y los seres vivos", "blocks": [5, 6, 7, 8]},
+            {"h": "La paz perpetua y la educación estética", "blocks": [9, 10, 11, 12]},
         ],
         "blocks": [
             {
@@ -163,6 +163,14 @@ WEEK = {
                     q("Para Kant, ¿hay genio en la ciencia?", "no: el científico puede mostrar sus pasos", ["no: el científico puede mostrar sus pasos", "sí, Newton es el ejemplo", "solo en la matemática"]),
                     q("El genio…", "da la regla al arte", ["da la regla al arte", "aplica las reglas del arte", "no tiene reglas ni modelos"]),
                 ],
+            },
+            {
+                "h": "Los seres vivos: fines sin diseñador a la vista",
+                "r": "La segunda parte del libro deja el arte y mira a los **organismos**. En un reloj una rueda mueve a otra, pero ninguna fabrica a las demás ni se arregla sola. En un árbol, en cambio, cada parte existe por las otras y para las otras, y el conjunto crece, se repara y se reproduce: **se organiza a sí mismo** (§§64-65). Por eso no lo entendemos sin pensarlo como un **fin natural**. Pero ese fin es una regla del juicio reflexionante: nos guía al investigar (¿para qué sirve esta parte?) y no demuestra que alguien lo haya diseñado. Acá aparece el puente que el libro buscaba: si podemos pensar la naturaleza *como si* tuviera fines, también podemos pensar que en ella hay lugar para los fines de un ser libre.",
+                "ex": [
+                    ["Es absurdo esperar que algún día aparezca un Newton capaz de explicar siquiera una brizna de hierba por leyes naturales que ninguna intención haya ordenado.", "Kant, *Crítica del juicio* §75 (resumido)"],
+                ],
+                "warn": "No es el argumento del diseño que criticó Hume (semana 57): Kant no pasa de «no podemos entenderlo de otro modo» a «hay un diseñador». Y muchos vieron en Darwin (semana 75) a ese Newton que Kant no esperaba.",
             },
             {
                 "h": "La insociable sociabilidad",
@@ -457,7 +465,7 @@ WEEK = {
          "Razones: reconstruís el argumento de Kant (desinterés y universalidad) y lo aplicás, no solo lo citás.",
          "Conceptos: usás bien al menos dos conceptos de la semana y no confundís lo bello con lo agradable.",
          "Objeción: considerás la objeción del desacuerdo real o del gusto como marca social, y le respondés."],
-        "Elijo una disputa familiar: mi abuela dice que el cuarteto es ruido y yo digo que una canción de La Mona es hermosa. Si yo solo dijera que me gusta bailarla, hablaría de lo agradable, y ahí cada uno tiene su gusto. Pero cuando digo «es hermosa» no digo eso: digo que, escuchada con atención y sin prejuicios, cualquiera tendría que encontrar algo en esa forma, en cómo el ritmo y la voz se ajustan como si estuvieran hechos uno para el otro. Es lo que Kant llama universalidad sin concepto: no puedo probarlo con una regla, pero puedo pedirle a mi abuela que la escuche de nuevo, señalarle detalles, discutir. Se puede objetar que el gusto es una marca de clase: a mi abuela no le gusta porque se asocia con los bailes populares. Es cierto, pero eso muestra justamente que su juicio no es desinteresado: mezcla la existencia social de la música con su forma. Kant no niega que la mayoría de los juicios sean impuros; dice que, cuando juzgamos lo bello, pretendemos algo más que nuestro agrado, y por eso discutimos.",
+        "¿Tiene sentido discutir sobre gustos? Pienso en una disputa familiar: mi abuela dice que el cuarteto es ruido y yo digo que una canción de La Mona es hermosa. Si yo solo dijera que me gusta bailarla, hablaría de lo agradable, y ahí cada uno tiene su gusto. Pero cuando digo «es hermosa» no digo eso: digo que, escuchada con atención y sin prejuicios, cualquiera tendría que encontrar algo en esa forma, en cómo el ritmo y la voz se ajustan como si estuvieran hechos uno para el otro. Es lo que Kant llama universalidad sin concepto: no puedo probarlo con una regla, pero puedo pedirle a mi abuela que la escuche de nuevo, señalarle detalles, discutir. Se puede objetar que el gusto es una marca de clase: a mi abuela no le gusta porque se asocia con los bailes populares. Es cierto, pero eso muestra justamente que su juicio no es desinteresado: mezcla la existencia social de la música con su forma. Kant no niega que la mayoría de los juicios sean impuros; dice que, cuando juzgamos lo bello, pretendemos algo más que nuestro agrado, y por eso discutimos.",
         ["¿Qué diferencia hay, en tu propia experiencia, entre que algo te guste y que te parezca bello?",
          "Si nadie puede probar que algo es bello, ¿de dónde sale el derecho a pedir que el otro esté de acuerdo?",
          "¿Podés juzgar sin ningún interés algo que te importa mucho? ¿Qué tendrías que dejar afuera?",
@@ -501,8 +509,9 @@ WEEK = {
         ["finalidad sin fin", "la forma de algo que parece hecho a propósito sin que pensemos ningún propósito", "Un tulipán (§17, nota).", "No es el lema del «arte por el arte», que es posterior y francés."],
         ["libre juego de las facultades", "la armonía de la imaginación y el entendimiento sin un concepto que las ate; de ella sale el placer de lo bello", "*Crítica del juicio* §9.", "No es el «impulso de juego» de Schiller, aunque Schiller parte de esta idea."],
         ["belleza libre y belleza adherente", "la que no supone un concepto de lo que la cosa debe ser y la que sí lo supone", "Una flor o una guarda (libre); un caballo o una iglesia (adherente) (§16).", "No es la distinción entre belleza natural y artística: hay arte libre (la música sin texto)."],
-        ["sublime matemático", "lo absolutamente grande, ante lo cual fracasa la imaginación y se siente la razón", "El cielo estrellado, las pirámides vistas a la distancia justa (§§25-26).", "No está en el objeto: está en el ánimo que juzga (§28)."],
+        ["sublime matemático", "lo absolutamente grande, ante lo cual fracasa la imaginación y se siente la razón", "Las pirámides vistas a la distancia justa, la Vía Láctea (§26).", "No está en el objeto: está en el ánimo que juzga (§28)."],
         ["sublime dinámico", "la naturaleza como fuerza que, sin embargo, no tiene poder sobre nosotros", "Una tormenta o una cascada vista desde un lugar seguro (§28).", "No es el terror: el que tiene miedo de verdad no juzga, huye."],
+        ["fin natural", "un ser cuyas partes existen unas por otras y para otras, y que por eso se organiza a sí mismo: un organismo", "El árbol, a diferencia del reloj (*Crítica del juicio* §§64-65).", "No es la obra de un diseñador: es la manera en que tenemos que pensar a los seres vivos para estudiarlos."],
         ["genio", "el talento natural por el que la naturaleza le da la regla al arte", "*Crítica del juicio* §46.", "No es la mera originalidad (puede haber disparates originales) ni existe en la ciencia (§47)."],
         ["insociable sociabilidad", "la tendencia a vivir en sociedad unida a la resistencia a los otros, que la naturaleza usa para desarrollar nuestras capacidades", "*Idea para una historia universal*, cuarta proposición.", "No es el egoísmo puro de Hobbes: produce cultura dentro de un orden legal."],
         ["federación de Estados libres (foedus pacificum)", "liga de paz entre Estados que conservan su soberanía y renuncian a la guerra entre sí", "*Hacia la paz perpetua*, segundo artículo definitivo.", "No es un Estado mundial, que Kant temía como «despotismo sin alma»."],

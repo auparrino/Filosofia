@@ -110,7 +110,7 @@ WEEK = {
                     ["Si se mantiene a los pobres sin trabajo, se niega el principio de la sociedad civil; si se les da trabajo, aumenta la producción y faltan consumidores.", "Hegel, *Filosofía del derecho* § 245, en resumen"],
                     ["La **corporación** (la asociación de oficio) da a sus miembros pertenencia, reconocimiento y ayuda.", "§§ 250-256: la segunda familia del individuo"],
                 ],
-                "warn": "Hegel no es un defensor ingenuo del mercado: es uno de los primeros en decir que su pobreza no es un accidente sino un producto suyo. Marx (semana 73) va a hacer de esa plebe el proletariado.",
+                "warn": "Hegel no es un defensor ingenuo del mercado: es uno de los primeros en decir que su pobreza no es un accidente sino un producto suyo. Marx (semana 73) va a partir de este problema, aunque su proletariado no es la plebe de Hegel: no es el que quedó afuera del trabajo, sino el que vive de él.",
                 "q": [
                     q("¿Qué es la plebe para Hegel?", "una masa empobrecida que pierde el honor de vivir de su trabajo", ["una masa empobrecida que pierde el honor de vivir de su trabajo", "el pueblo como soberano", "los campesinos"]),
                     q("Para Hegel, ¿la pobreza masiva es un accidente del mercado?", "no: la sociedad civil misma la produce", ["no: la sociedad civil misma la produce", "sí: se corrige sola", "sí: viene de la pereza individual"]),
@@ -198,7 +198,7 @@ WEEK = {
                 "h": "El arte, cosa del pasado",
                 "r": "En las *Lecciones de estética* lo bello es **«la apariencia sensible de la idea»**: la verdad que se muestra en un material. El arte pasa por tres formas: **simbólica** (Egipto: la pirámide, la idea todavía busca su forma), **clásica** (Grecia: la estatua del dios, el equilibrio perfecto) y **romántica** (la cristiana: pintura, música, poesía, donde el espíritu desborda lo sensible). Por eso el arte es, «en su destino más alto, cosa del pasado»: la verdad ahora se piensa en la religión y la filosofía.",
                 "table": {"head": ["Forma", "Relación idea-materia", "Arte típico"], "rows": [
-                    ["simbólica", "la idea es más pobre que la forma", "arquitectura (la pirámide)"],
+                    ["simbólica", "la idea, todavía vaga, no encuentra su forma", "arquitectura (la pirámide)"],
                     ["clásica", "equilibrio perfecto", "escultura (los dioses griegos)"],
                     ["romántica", "el espíritu excede lo sensible", "pintura, música, poesía"],
                 ]},
@@ -419,7 +419,7 @@ WEEK = {
          "Caso: analizás un caso concreto, no solo en general.",
          "Conceptos: usás bien al menos uno (astucia de la razón, pasiones, conciencia de la libertad, búho de Minerva, efectividad).",
          "Objeción: considerás la objeción de que el progreso justifica a los vencedores y le respondés."],
-        "Creo que hay progreso, pero no garantizado. El voto femenino en la Argentina (1947) muestra las dos cosas. Hubo lucha consciente: desde las sufragistas de principios de siglo hasta Eva Perón. Pero también hubo algo parecido a la astucia de la razón: un gobierno que buscaba ampliar su base electoral terminó haciendo efectiva una libertad que lo excedía, y que después nadie pudo quitar. Hegel diría que ahí el principio de que «todos son libres» dio un paso más en la conciencia. La objeción es fuerte: si llamo progreso a lo que triunfó, ¿no le doy la razón al vencedor? Para evitarlo, no hay que medir el progreso por quién ganó, sino por un criterio independiente: cuántos pueden decidir sobre su vida. Con ese criterio, 1976 fue un retroceso aunque haya triunfado, y 1983 un avance. El progreso no es una ley que se cumple sola: es lo que, mirando hacia atrás, como el búho de Minerva, podemos reconocer y defender.",
+        "Creo que hay progreso en la historia, pero no garantizado. El voto femenino en la Argentina (1947) muestra las dos cosas. Hubo lucha consciente: desde las sufragistas de principios de siglo hasta Eva Perón. Pero también hubo algo parecido a la astucia de la razón: un gobierno que buscaba ampliar su base electoral terminó haciendo efectiva una libertad que lo excedía, y que después nadie pudo quitar. Hegel diría que ahí el principio de que «todos son libres» dio un paso más en la conciencia. La objeción es fuerte: si llamo progreso a lo que triunfó, ¿no le doy la razón al vencedor? Para evitarlo, no hay que medir el progreso por quién ganó, sino por un criterio independiente: cuántos pueden decidir sobre su vida. Con ese criterio, 1976 fue un retroceso aunque haya triunfado, y 1983 un avance. El progreso no es una ley que se cumple sola: es lo que, mirando hacia atrás, como el búho de Minerva, podemos reconocer y defender.",
         ["¿Qué tendría que pasar para que dijeras que la historia retrocedió? ¿Hegel podría aceptarlo?",
          "Si la razón obra a través de pasiones ciegas, ¿quién es responsable de lo que se hace?",
          "¿El esquema «uno, algunos, todos» describe la historia o la ordena desde el final?",

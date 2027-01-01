@@ -270,7 +270,7 @@ EXTRA = {
         o("Jorge Luis Borges", "«Deutsches Requiem» (El Aleph)", 1949, "cuento",
           "Un nazi condenado justifica sus crímenes con una filosofía de la violencia: si los valores son invención, ¿qué se le contesta? La pregunta del realismo moral.", arg=True),
         o("Ernest Hemingway", "Muerte en la tarde", 1932, "ensayo literario",
-          "«Sobre la moral, solo sé que es moral lo que te hace sentir bien después e inmoral lo que te hace sentir mal»: el emotivismo dicho en un libro sobre toros."),
+          "«Sobre la moral, solo sé que es moral lo que te hace sentir bien después e inmoral lo que te hace sentir mal»: un subjetivismo dicho al pasar en un libro sobre toros. Fijate si Ayer lo firmaría."),
         o("Patricia Highsmith", "El talento de Mr. Ripley", 1955, "novela",
           "Tom Ripley mata, suplanta y no siente culpa: el amoralista que entiende las reglas y no se siente obligado por ellas."),
         o("Joseph Conrad", "El corazón de las tinieblas", 1899, "novela",
@@ -283,7 +283,7 @@ EXTRA = {
         o("Jane Austen", "Mansfield Park", 1814, "novela",
           "Fanny Price se mantiene firme cuando todos ceden: MacIntyre, en Tras la virtud, ve en Austen la última gran voz de la tradición de las virtudes y en la constancia su virtud central.", dp=True),
         o("Claudia Piñeiro", "Elena sabe", 2007, "novela",
-          "Una mujer con Parkinson, cuidada por su hija, cruza Buenos Aires para averiguar la verdad sobre su muerte: la dependencia, el cuidado y sus límites.", arg=True),
+          "Una mujer con Parkinson, cuidada por su hija, cruza Buenos Aires para averiguar cómo murió esa hija: la dependencia, el cuidado y sus límites.", arg=True),
         o("Kazuo Ishiguro", "Lo que queda del día", 1989, "novela",
           "Un mayordomo que dedicó la vida a la «dignidad» de su oficio descubre que sirvió a un simpatizante nazi y que dejó pasar el amor: una virtud sin buena vida."),
     ],
@@ -296,7 +296,7 @@ EXTRA = {
         o("Juan Rulfo", "«Nos han dado la tierra» (El llano en llamas)", 1953, "cuento",
           "La reforma agraria les da a unos campesinos un llano reseco donde no crece nada: la justicia de los papeles contra lo que la gente realmente puede hacer, las capacidades de Sen y Nussbaum.", arg=True),
         o("Victor Hugo", "Los miserables", 1862, "novela",
-          "Jean Valjean pasa diecinueve años preso por robar un pan: la ley, la necesidad y lo que una sociedad le debe al más desfavorecido.", dp=True),
+          "Jean Valjean pasa diecinueve años preso por robar un pan y por intentar escaparse: la ley, la necesidad y lo que una sociedad le debe al más desfavorecido.", dp=True),
     ],
     # 108 · Hannah Arendt
     108: [
