@@ -297,10 +297,13 @@
   function derechos(sm) {
     return sm.derechos === "dp"
       ? "Texto de dominio público, " + (sm.traduccion === "original" ? "en su castellano original, con la ortografía de hoy." : sm.traduccion === "resumen" ? "contado en nuestras palabras." : "en traducción propia, abreviada donde hace falta.")
-      : "El texto no es de dominio público: va contado en nuestras palabras, con citas textuales breves entre comillas.";
+      : "El texto no es de dominio público: va contado en nuestras palabras, con citas breves del autor, traducidas por nosotros cuando hace falta.";
   }
   function tramoHTML(tr) {
     return '<div class="texto-fuente">' + parrafos(tr.texto) + "</div>" +
+      (tr.citas || []).map(function (c) {
+        return '<figure class="cita palabras"><p class="etq">En sus palabras</p><blockquote><p>«' + md(c[0]) + "»</p></blockquote><figcaption>" + md(c[1]) + "</figcaption></figure>";
+      }).join("") +
       (tr.glosas && tr.glosas.length ? '<aside class="glosas" aria-label="Notas"><h4>Notas</h4><dl>' +
         tr.glosas.map(function (g) { return "<div><dt>" + md(g[0]) + "</dt><dd>" + md(g[1]) + "</dd></div>"; }).join("") + "</dl></aside>" : "");
   }

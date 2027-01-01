@@ -32,6 +32,7 @@ import unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
+import citas  # noqa: E402
 import curso  # noqa: E402
 import hilos  # noqa: E402
 import historias  # noqa: E402
@@ -51,6 +52,7 @@ BLOCK = ("h", "r", "table", "ex", "warn", "tip", "more")
 
 
 LEER, PENS, HILOS, HISTORIAS, PIES = lecturas.cargar(), pensadores.cargar(), hilos.cargar(), historias.cargar(), laminas.cargar()
+CITAS, SIN_CITAS = citas.cargar()
 
 
 def nfc(x):
@@ -119,7 +121,7 @@ def sin_pregunta(d):
     return caso[:-len(q)].rstrip() if q and caso.endswith(q) else caso
 
 
-def seminario_json(sm):
+def seminario_json(sm, citas=()):
     """The seminar to read: the source, the sections with their glosses,
     the map of the argument and the model text («una lectura posible»)."""
     if not sm:
@@ -127,7 +129,10 @@ def seminario_json(sm):
     return {
         "autor": sm["autor"], "obra": sm["obra"], "pasaje": sm["pasaje"],
         "derechos": sm["derechos"], "traduccion": sm.get("traduccion", "propia"), "contexto": sm["contexto"],
-        "tramos": [{"texto": aire(t["texto"]), "glosas": t.get("glosas") or []} for t in sm["tramos"]],
+        "tramos": [dict({"texto": aire(t["texto"]), "glosas": t.get("glosas") or []},
+                        **({"citas": [[c["t"], c["f"]] for c in citas if c["tramo"] == i + 1]}
+                           if any(c["tramo"] == i + 1 for c in citas) else {}))
+                   for i, t in enumerate(sm["tramos"])],
         "mapa": sm["mapa"],
         "modelo": aire((sm.get("escribir") or {}).get("modelo", "")),
     }
@@ -162,7 +167,7 @@ def week_json(w, ed, missing):
         "rama": w.get("rama", []), "tema": g("tema"), "focus": g("focus"), "keys": g("keys", []),
         "lesson": {"intro": lesson["intro"],
                    "parts": [{"h": p["h"], "blocks": [blocks[i] for i in p["blocks"]]} for p in lesson["parts"]]},
-        "seminario": seminario_json(g("seminario", None)),
+        "seminario": seminario_json(g("seminario", None), CITAS.get(n, ())),
         "dilemas": [dict(d, caso=sin_pregunta(d)) for d in g("dilemas", [])],
         "vocab": [list(v) for v in g("vocab", [])],
         "literatura": [{"autor": o["autor"], "obra": pick(o["obra"], ed, tag + " literatura", missing),

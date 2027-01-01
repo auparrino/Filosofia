@@ -80,7 +80,10 @@ literatura.
     propia, abreviada si hace falta, fiel al original.
   - `"breve"`: si no, el texto va **en nuestras palabras** («Rawls propone…»),
     con citas textuales cortas, de 60 palabras como mucho cada una.
-    `traduccion="resumen"`.
+    `traduccion="resumen"`. Las palabras del autor van aparte, en
+    `tools/curso/citas/` (de una a cuatro por semana, de 60 palabras como
+    mucho cada una y 180 entre todas), y la app las muestra debajo del tramo
+    que explican. Solo las que se vieron en la obra.
 - **De 3 a 6 tramos** (`tramo(texto, preguntas, glosas)`), de 80 a 320
   palabras cada uno. Las glosas ([palabra, explicación]) se muestran como
   notas debajo del tramo.

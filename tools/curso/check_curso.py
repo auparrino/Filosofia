@@ -146,6 +146,7 @@ if [h["estacion"] for h in build_course.HISTORIAS] != list(range(1, NW // 13 + 1
 if len({h["id"] for h in build_course.HILOS}) != len(build_course.HILOS):
     err("hilos", "hay dos con el mismo id")
 recorridos.armar(NW)
+build_course.citas.check(build_course.CITAS, build_course.SIN_CITAS, {w["week"]: w for w in curso.WEEKS}, err)
 for where, x in (("hilos", build_course.HILOS), ("historias", build_course.HISTORIAS), ("lecturas", build_course.LEER), ("pensadores", build_course.PENS)):
     for s in textos(x):
         if s.replace("**", "").count("*") % 2 or s.count("«") != s.count("»"):
