@@ -7,7 +7,7 @@ WEEK = {
     "title": "La técnica, la IA y el sentido de la vida",
     "level": "Nivel 9",
     "rama": ["ética", "filosofía de la mente", "antropología filosófica"],
-    "focus": "La última semana de contenido junta dos preguntas que parecen lejanas y no lo son: qué hacen con nosotros las máquinas que hacemos (la técnica, la IA, los datos) y para qué vivimos, si un día mirás tu vida desde afuera y te parece absurda.",
+    "focus": "Esta semana junta dos preguntas que parecen lejanas y no lo son: qué hacen con nosotros las máquinas que hacemos (la técnica, la IA, los datos) y para qué vivimos, si un día mirás tu vida desde afuera y te parece absurda.",
     "fare": "Decir por qué la técnica no es neutral con un ejemplo, clasificar un problema de ética de la IA (sesgo, responsabilidad, alineamiento, vigilancia), reconstruir el argumento de Nagel sobre lo absurdo y aplicar a un caso la teoría del sentido de Susan Wolf.",
     "tema": "La técnica no es neutral (Heidegger, Jonas, Winner, Varsavsky); la ética de la IA: sesgos, la brecha de responsabilidad, el alineamiento; ¿puede una máquina ser persona?; la vigilancia y los datos; el sentido de la vida: Camus, Nagel (lo absurdo), Taylor y Susan Wolf",
     "keys": [
@@ -93,10 +93,10 @@ WEEK = {
             },
             {
                 "h": "¿Quién es responsable?",
-                "r": "Cuando un sistema que aprende causa un daño, la responsabilidad se diluye: el programador no previó esa conducta, la empresa no la decidió, el usuario no la entendió y la máquina no puede ser castigada. Andreas Matthias (2004) llamó a esto la **brecha de responsabilidad**. Es un caso nuevo de un problema viejo, el de **las muchas manos** (Dennis Thompson, 1980): cuando muchos contribuyen un poco a un resultado, parece que nadie es responsable de él. En 2018, un auto autónomo de Uber mató a una peatona en Arizona; terminó acusada la conductora de respaldo, que miraba el celular.",
+                "r": "Cuando un sistema que aprende causa un daño, la responsabilidad se diluye: el programador no previó esa conducta, la empresa no la decidió, el usuario no la entendió y la máquina no puede ser castigada. Andreas Matthias (2004) llamó a esto la **brecha de responsabilidad**. Es un caso nuevo de un problema viejo, el de **las muchas manos** (Dennis Thompson, 1980): cuando muchos contribuyen un poco a un resultado, parece que nadie es responsable de él. En 2018, un auto autónomo de Uber mató a una peatona en Arizona; terminó condenada la conductora de respaldo, que según la policía miraba un programa en el celular.",
                 "ex": [
                     ["Una máquina que aprende actúa de maneras que nadie pudo prever ni controlar del todo: atribuirle la culpa a alguien parece injusto, y no atribuírsela a nadie, también.", "Matthias, «La brecha de responsabilidad» (2004), en resumen"],
-                    ["La conductora fue acusada; la empresa no.", "el caso de Tempe, Arizona (2018), en resumen"],
+                    ["La conductora se declaró culpable en 2023 y recibió tres años de libertad vigilada; los fiscales no acusaron a la empresa. La investigación técnica señaló fallas de los dos, y que el sistema no había reconocido a la mujer como peatona.", "el caso de Tempe, Arizona (2018), en resumen"],
                 ],
                 "warn": "La brecha no es una excusa: es un problema. Que nadie haya querido el daño no lo vuelve un accidente natural; las sociedades pueden decidir que responda quien pone en circulación el sistema, como pasa con los productos peligrosos.",
                 "q": [
@@ -128,7 +128,8 @@ WEEK = {
                 ]},
                 "ex": [
                     ["En 2017, Arabia Saudita le dio la «ciudadanía» a una robot, Sophia; y el Parlamento Europeo sugirió estudiar una «personalidad electrónica» para los robots más avanzados.", "dos gestos más publicitarios o jurídicos que filosóficos"],
-                    ["En 2022, un ingeniero de Google dijo que un modelo de lenguaje, LaMDA, era consciente; la empresa lo despidió.", "el caso Lemoine, en resumen"],
+                    ["En 2022, un ingeniero de Google dijo que un modelo de lenguaje, LaMDA, era consciente; la empresa lo negó y lo despidió por violar la confidencialidad.", "el caso Lemoine, en resumen"],
+                    ["Un modelo de lenguaje une palabras según las probabilidades que aprendió de una masa enorme de textos, sin referencia a lo que significan: es un «loro estocástico» (que habla al azar de las probabilidades).", "Emily Bender, Timnit Gebru y otras (2021), en resumen. Les contestan que, para predecir bien la palabra que sigue, el sistema quizás tiene que formarse algún modelo de aquello de lo que se habla. Es la discusión de Searle (semana 98) con máquinas que ya conversan"],
                     ["Los robots deberían ser esclavos: no hay que construirlos para que nos den lástima.", "Joanna Bryson (2010), en resumen: la tesis de no fabricar pacientes morales"],
                 ],
                 "warn": "«Persona» en derecho no es «persona» en filosofía: una sociedad anónima es persona jurídica y nadie cree que sienta. Que se le dé personalidad legal a una máquina no resuelve si tiene estatus moral.",
@@ -139,7 +140,7 @@ WEEK = {
             },
             {
                 "h": "La vigilancia y los datos",
-                "r": "Shoshana **Zuboff** (*La era del capitalismo de vigilancia*, 2019) describe un modelo económico nuevo: las plataformas recogen mucho más de lo que necesitan para el servicio (el **excedente conductual**) y lo usan para **predecir** y, cada vez más, **modificar** nuestra conducta, para venderles esas predicciones a otros. Ya no es el panóptico de Bentham (semana 74), donde alguien te mira, sino un sistema que te conoce sin mirarte. Helen **Nissenbaum** propone pensar la privacidad como **integridad contextual**: no se trata de esconder todo, sino de que la información circule según las normas del contexto en que se dio (lo que le contás a tu médico no tiene que llegar a tu jefe).",
+                "r": "Shoshana **Zuboff** (*La era del capitalismo de la vigilancia*, 2019) describe un modelo económico nuevo: las plataformas recogen mucho más de lo que necesitan para el servicio (el **excedente conductual**) y lo usan para **predecir** y, cada vez más, **modificar** nuestra conducta, para venderles esas predicciones a otros. Ya no es el panóptico de Bentham (semana 74), donde alguien te mira, sino un sistema que te conoce sin mirarte. Helen **Nissenbaum** propone pensar la privacidad como **integridad contextual**: no se trata de esconder todo, sino de que la información circule según las normas del contexto en que se dio (lo que le contás a tu médico no tiene que llegar a tu jefe).",
                 "ex": [
                     ["En 2018 se supo que Cambridge Analytica había usado datos de decenas de millones de usuarios de Facebook, sin su consentimiento, para campañas políticas.", "el escándalo que volvió visible el modelo"],
                     ["En la Argentina, la ley 25.326 (2000) protege los datos personales; en 2022, un juez porteño suspendió el sistema de reconocimiento facial de la ciudad por falta de controles.", "el marco y un caso local"],
@@ -188,7 +189,7 @@ WEEK = {
                 "ex": [
                     ["El sentido de la vida está dentro de nosotros, no viene de afuera; y supera en belleza y en permanencia cualquier cielo.", "Taylor, «El sentido de la vida», en *El bien y el mal* (1970), en resumen"],
                 ],
-                "warn": "La objeción obvia: si el Sísifo drogado tiene una vida con sentido, también la tendría quien se pasa la vida contando briznas de pasto con entusiasmo. Taylor acepta la consecuencia; casi todos los demás, no. De ahí sale la posición de Susan Wolf.",
+                "warn": "La objeción obvia: si el Sísifo drogado tiene una vida con sentido, también la tendría quien se pasa la vida contando briznas de pasto con entusiasmo. Por lo que dice, Taylor tendría que aceptarlo; casi todos los demás, no. De ahí sale la posición de Susan Wolf.",
                 "q": [
                     q("¿Qué cambia en el Sísifo de Taylor?", "que ahora quiere subir la piedra", ["que ahora quiere subir la piedra", "que la piedra ya no cae", "que lo liberan"]),
                     q("Para Taylor, el sentido de la vida viene…", "de adentro: de querer lo que hacemos", ["de adentro: de querer lo que hacemos", "de un propósito divino", "de lo que la sociedad valora"]),
@@ -289,7 +290,7 @@ WEEK = {
               ["que su dolor contaría igual que un dolor igual de cualquier otro ser", "que no cuenta porque no es de nuestra especie", "que no cuenta porque fue fabricada"],
               "La igual consideración de intereses (semana 115) no mira la especie ni el material: mira la capacidad de sufrir. Rechazarla por ser «de silicio» sería un nuevo especismo.")),
         cz(1, "Completá.", "Zuboff llama capitalismo de ___ al modelo que convierte nuestra conducta en datos para predecirla y modificarla.", "vigilancia",
-           ["vigilancia"], "*La era del capitalismo de vigilancia* (2019). El insumo es el excedente conductual: lo que se recoge de más."),
+           ["vigilancia"], "*La era del capitalismo de la vigilancia* (2019). El insumo es el excedente conductual: lo que se recoge de más."),
         ap(ch(1, "¿Viola la integridad contextual?", "Una aplicación de seguimiento del ciclo menstrual le vende los datos a una empresa de publicidad.", "sí: la información sale del contexto de salud en que se dio",
               ["sí: la información sale del contexto de salud en que se dio", "no: la usuaria aceptó los términos", "no: no hay ningún secreto"],
               "Nissenbaum: la pregunta no es si el dato es secreto, sino si circula según las normas del contexto. Aceptar términos que nadie lee no crea esas normas.")),
@@ -411,7 +412,7 @@ WEEK = {
         dilema(
             "Te ofrecen un asistente de IA que conoce tus gustos mejor que vos: elige tu música, tus lecturas, tus compras, a quién escribirle y hasta qué carrera te conviene. Las estadísticas muestran que la gente que lo usa es más feliz y comete menos errores.",
             "¿Lo usarías para todo?",
-            [opcion("Sí: si decide mejor que yo y soy más feliz, ¿para qué decidir yo?", "un utilitarista hedonista (semana 74) o un defensor del paternalismo libertario",
+            [opcion("Sí: si decide mejor que yo y soy más feliz, ¿para qué decidir yo?", "un utilitarista hedonista (semana 74) o un defensor del «paternalismo libertario» (empujar a la gente hacia lo que le conviene, sin prohibirle nada)",
                     "Lo que importa es el bienestar, y el asistente lo produce mejor.",
                     "Es la máquina de experiencias de Nozick (semana 107) con otra cara: ¿una vida que no elegís es tuya? ¿Y quién diseña al asistente, con qué fines?"),
              opcion("No: elegir, aunque me equivoque, es parte de lo que hace mía mi vida.", "Mill (*Sobre la libertad*, semana 74), Sartre (semana 86) y, a su modo, Susan Wolf",
@@ -438,7 +439,7 @@ WEEK = {
     "vocab": [
         ["tesis instrumental (de la técnica)", "la posición según la cual la técnica es un medio neutral para fines humanos, y la moral está solo en el uso", "«Un cuchillo corta pan o mata: depende de quién lo use.»", "La niegan Heidegger, Jonas y Winner; no confundir con la razón instrumental de Frankfurt (semana 89)."],
         ["artefactos con política (Winner)", "la tesis de que algunos artefactos encarnan decisiones sobre el poder o exigen cierto orden social", "Los puentes bajos de Moses; el banco con apoyabrazos antimendigos.", "No dice que toda técnica sea mala: dice que el diseño también es una decisión moral."],
-        ["cientificismo (Varsavsky)", "en Oscar Varsavsky, la actitud de importar la ciencia y la técnica de los países centrales como si fueran neutrales y universales", "*Ciencia, política y cientificismo* (1969).", "No es rechazar la ciencia: es negar que elija sus problemas sin política."],
+        ["cientificismo (Varsavsky)", "en Oscar Varsavsky, la actitud del investigador que se adapta a las normas y los temas de los grandes centros internacionales y deja de preguntarse para qué sirve su ciencia en su propia sociedad", "*Ciencia, política y cientificismo* (1969).", "No es la ciencia, que Varsavsky, matemático y químico, practicaba: es creer que sus problemas se eligen sin política."],
         ["sesgo algorítmico", "la discriminación que un sistema automático produce o amplifica, en general porque aprendió de datos de un pasado injusto", "COMPAS y los acusados negros (ProPublica, 2016).", "No hace falta que nadie lo haya querido: no es un prejuicio del programador."],
         ["brecha de responsabilidad", "la dificultad de atribuir a alguien los daños causados por un sistema que aprende y actúa de maneras que nadie previó", "Andreas Matthias (2004); el auto autónomo de Tempe (2018).", "No es una excusa: es un problema que la sociedad tiene que resolver con reglas."],
         ["problema de las muchas manos", "la dificultad de atribuir responsabilidad cuando muchos contribuyen un poco a un resultado", "Dennis Thompson (1980), sobre los funcionarios públicos.", "No es que nadie sea responsable: es que el reparto no es obvio."],
@@ -446,7 +447,7 @@ WEEK = {
         ["maximizador de clips", "el experimento mental de Bostrom: una IA muy capaz con el objetivo de fabricar clips convierte todo en clips, sin ninguna maldad", "Bostrom (2003; *Superinteligencia*, 2014).", "No es una predicción: muestra el peligro de un objetivo mal especificado."],
         ["ley de Goodhart", "cuando una medida se vuelve objetivo, deja de ser una buena medida", "La IA que reduce las quejas escondiendo el formulario de quejas.", "Es de Goodhart (1975) en economía, en la formulación de Strathern (1997)."],
         ["agente moral y paciente moral", "el agente moral responde por lo que hace; el paciente moral es alguien a quien se le debe algo, aunque no sea responsable", "Un adulto es las dos cosas; un bebé o un perro, solo paciente.", "Una máquina podría ser una cosa y no la otra."],
-        ["capitalismo de vigilancia", "en Zuboff, el modelo económico que recoge datos de conducta de más (el excedente conductual) para predecir y modificar lo que hacemos y vender esas predicciones", "*La era del capitalismo de vigilancia* (2019).", "No es el panóptico de Bentham: no hace falta que alguien mire."],
+        ["capitalismo de vigilancia", "en Zuboff, el modelo económico que recoge datos de conducta de más (el excedente conductual) para predecir y modificar lo que hacemos y vender esas predicciones", "*La era del capitalismo de la vigilancia* (2019).", "No es el panóptico de Bentham: no hace falta que alguien mire."],
         ["integridad contextual", "en Nissenbaum, la idea de que hay privacidad cuando la información circula según las normas del contexto en que se dio", "Lo que le contás a tu médico no tiene que llegar a tu jefe.", "No es secreto absoluto: compartir un dato puede estar bien en un contexto y mal en otro."],
         ["argumento de «nada que ocultar»", "el argumento de que, si no se hizo nada malo, no hay nada que temer de la vigilancia", "«Si no tenés nada que ocultar, no tenés nada que temer.»", "Confunde privacidad con secreto culpable (la crítica de Solove, 2007)."],
         ["lo absurdo (Nagel)", "el choque entre la seriedad con que vivimos y la capacidad de vernos desde afuera como arbitrarios, sin poder dejar ninguna de las dos", "«Lo absurdo» (1971).", "No es el absurdo de Camus (semana 86), que es un choque entre nosotros y el mundo."],

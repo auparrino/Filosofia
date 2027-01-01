@@ -365,7 +365,7 @@ EXTRA = {
     # 114 · Asia: el budismo madhyamaka, el neoconfucianismo y la Escuela de Kioto
     114: [
         o("Matsuo Bashō", "Sendas de Oku", 1702, "testimonio",
-          "El diario de viaje de Bashō, con haikus como «el viejo estanque»: el zen de la atención a lo que pasa. Octavio Paz lo tradujo al castellano.", dp=True),
+          "El diario de viaje de Bashō, con haikus como el de las cigarras, cuya voz se hunde en las rocas de un templo de montaña: la atención a lo que pasa. Octavio Paz lo tradujo al castellano.", dp=True),
         o("Yukio Mishima", "El pabellón de oro", 1956, "novela",
           "Un novicio de un templo zen escucha el koan de Nansen, que mata un gato, y lo discute con su amigo: el zen y la belleza, hasta que quema el templo."),
         o("R. K. Narayan", "Esperando al Mahatma", 1955, "novela",

@@ -137,7 +137,7 @@ WEEK = {
             },
             {
                 "h": "Oruka: la filosofía sagaz",
-                "r": "El keniano Henry **Odera Oruka** (1944-1995) buscó otra respuesta: salió con un grabador a entrevistar a ancianos sabios de Kenia, que no sabían leer, y encontró que algunos razonaban de modo crítico y personal, en desacuerdo con su propia tradición. Distinguió el **sabio popular**, que repite con sabiduría lo que su cultura dice, del **sabio filosófico**, que lo examina y lo discute. Así mostró, contra la etnofilosofía, que hay individuos que filosofan, y contra Hountondji, que no hace falta escritura para eso (*Filosofía sagaz*, 1990).",
+                "r": "El keniano Henry **Odera Oruka** (1944-1995) buscó otra respuesta: salió con un grabador a entrevistar a ancianos sabios de Kenia, muchos de los cuales no sabían leer, y encontró que algunos razonaban de modo crítico y personal, en desacuerdo con su propia tradición. Distinguió el **sabio popular**, que repite con sabiduría lo que su cultura dice, del **sabio filosófico**, que lo examina y lo discute. Así mostró, contra la etnofilosofía, que hay individuos que filosofan, y contra Hountondji, que no hace falta escritura para eso (*Filosofía sagaz*, 1990).",
                 "table": {"head": ["Las corrientes según Oruka", "Qué hacen"], "rows": [
                     ["etnofilosofía", "reconstruye la filosofía colectiva de un pueblo"],
                     ["filosofía sagaz", "recoge el pensamiento crítico de sabios individuales"],
@@ -148,7 +148,7 @@ WEEK = {
                     ["Un sabio luo, por ejemplo, que discute las costumbres de su propio pueblo sobre la muerte o el matrimonio con razones que no son las de la tradición.", "el tipo de entrevista de Oruka, en *Filosofía sagaz* (1990), en resumen"],
                 ],
                 "warn": "Hay una objeción seria: el que pregunta, graba, traduce y selecciona es el filósofo profesional, y el sabio puede terminar diciendo lo que el entrevistador quería encontrar. Oruka la conocía; respondió que el diálogo crítico era real y que el sabio sostenía sus tesis contra él.",
-                "tip": "Pensá en Sócrates: no escribió nada y es el modelo del filósofo (semana 7). Oruka usa ese mismo argumento.",
+                "tip": "Pensá en Sócrates: no escribió nada y es el modelo del filósofo (semana 8). Oruka usa ese mismo argumento.",
                 "q": [
                     q("¿Qué distingue al sabio filosófico del sabio popular, en Oruka?", "el filosófico examina críticamente su tradición", ["el filosófico examina críticamente su tradición", "el filosófico sabe escribir", "el popular es más viejo"]),
                     q("¿Contra qué tesis de Hountondji discute Oruka?", "que la filosofía necesita escritura", ["que la filosofía necesita escritura", "que la etnofilosofía es unanimista", "que hay filosofía africana"]),
@@ -170,7 +170,7 @@ WEEK = {
             },
             {
                 "h": "La negritud y sus críticos",
-                "r": "En París, en los años treinta, estudiantes de las colonias francesas crearon el movimiento de la **negritud**: el martiniqués Aimé **Césaire** (*Cuaderno de un retorno al país natal*, 1939; *Discurso sobre el colonialismo*, 1950) y el senegalés Léopold Sédar **Senghor**, después presidente de Senegal (1960-1980). La negritud reivindica con orgullo la cultura y la experiencia negras que la colonia despreciaba. Sartre, en «Orfeo negro» (1948), la llamó un «racismo antirracista»: un momento necesario que debía superarse.",
+                "r": "En París, en los años treinta, estudiantes de las colonias francesas, que se encontraban en el salón de las hermanas martiniquesas Paulette y Jane Nardal (semana 162), crearon el movimiento de la **negritud**: el martiniqués Aimé **Césaire** (*Cuaderno de un retorno al país natal*, 1939; *Discurso sobre el colonialismo*, 1950) y el senegalés Léopold Sédar **Senghor**, después presidente de Senegal (1960-1980). La negritud reivindica con orgullo la cultura y la experiencia negras que la colonia despreciaba. Sartre, en «Orfeo negro» (1948), la llamó un «racismo antirracista»: un momento necesario que debía superarse.",
                 "ex": [
                     ["Colonización = cosificación.", "Césaire, *Discurso sobre el colonialismo* (1950), en resumen de su fórmula"],
                     ["«La emoción es negra, como la razón es helena.»", "Senghor, «Lo que el hombre negro aporta», en el volumen colectivo *L'homme de couleur* (1939): la frase más criticada de la negritud"],
@@ -447,7 +447,7 @@ WEEK = {
         ["comunitarismo moderado", "la posición de Gyekye: la comunidad forma al individuo, pero este tiene dignidad y derechos que ella no le da ni le puede quitar", "Gyekye, *Tradición y modernidad* (1997).", "No es el comunitarismo radical de Menkiti ni el liberalismo individualista."],
         ["justicia restaurativa", "la que busca reparar las relaciones dañadas, con la verdad y el reconocimiento, más que castigar en proporción al daño", "La Comisión de la Verdad y la Reconciliación de Sudáfrica (1996-1998).", "No es impunidad ni simple perdón: exige verdad y reconocimiento; su opuesta es la justicia retributiva."],
         ["etnofilosofía", "el programa de reconstruir la filosofía colectiva e implícita de un pueblo a partir de su lengua, sus mitos y sus costumbres", "Tempels, *La filosofía bantú* (1945); Kagame (1956).", "No es la antropología sin más, aunque se le parece; el nombre lo usaron sus críticos en sentido negativo."],
-        ["fuerza vital", "en Tempels, el concepto central de la filosofía bantú: el ser como fuerza que crece o disminuye y une a vivos, muertos y cosas", "*La filosofía bantú*, cap. 2.", "No es el *élan vital* de Bergson (semana 85), aunque Tempels lo conocía."],
+        ["fuerza vital", "en Tempels, el concepto central de la filosofía bantú: el ser como fuerza que crece o disminuye y une a vivos, muertos y cosas", "*La filosofía bantú*, cap. 2.", "No es el *élan vital* de Bergson (semana 85), aunque se discute cuánto le debe."],
         ["unanimismo", "en Hountondji, el mito de que un pueblo entero comparte una única filosofía, sin disidentes", "*Sobre la «filosofía africana»* (1976).", "No es el consenso de Wiredu, que es un acuerdo buscado entre personas que discrepan."],
         ["descolonización conceptual", "en Wiredu, el examen de los problemas filosóficos en la propia lengua para separar lo universal de lo que es herencia lingüística o colonial", "El *cogito* traducido al akan: «pienso, luego estoy en algún lugar».", "No es rechazar todo lo europeo: Wiredu defendía la lógica, la ciencia y los derechos."],
         ["democracia por consenso", "en Wiredu, la forma de gobierno sin partidos, inspirada en la política tradicional akan, que busca el acuerdo de todos los representantes", "«Democracia y consenso en la política tradicional africana» (1995).", "No es el partido único, ni la regla de la mayoría."],

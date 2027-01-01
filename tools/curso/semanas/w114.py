@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Nagarjuna y el camino del medio",
-                "r": "**Nagarjuna** (*Nāgārjuna*, c. siglo II-III d. C., en el sur de la India) es el fundador del **Madhyamaka**, la «escuela del medio», dentro del budismo **Mahāyāna** (el «gran vehículo», el del *bodhisattva* que posterga su liberación para ayudar a todos). Su obra central son los **Versos fundamentales del camino medio** (*Mūlamadhyamakakārikā*): 27 capítulos y unos 450 versos breves que examinan, uno por uno, los conceptos con que pensamos (causa, movimiento, tiempo, yo, nirvana) y muestran que ninguno resiste si se lo toma como algo con existencia propia.",
+                "r": "**Nagarjuna** (*Nāgārjuna*, c. siglo II-III d. C., en el sur de la India) es el fundador del **Madhyamaka**, la «escuela del medio», dentro del budismo **Mahāyāna** (el «gran vehículo», el del *bodhisattva*, que no busca liberarse solo, sino despertar para ayudar a todos). Su obra central son los **Versos fundamentales del camino medio** (*Mūlamadhyamakakārikā*): 27 capítulos y unos 450 versos breves que examinan, uno por uno, los conceptos con que pensamos (causa, movimiento, tiempo, yo, nirvana) y muestran que ninguno resiste si se lo toma como algo con existencia propia.",
                 "table": {"head": ["", "El budismo antiguo (semana 5)", "Nagarjuna"], "rows": [
                     ["el yo", "no hay un yo (*anātman*): solo agregados", "tampoco los agregados tienen ser propio"],
                     ["la originación dependiente", "explica el sufrimiento y su fin", "es lo mismo que la vacuidad"],
@@ -159,11 +159,11 @@ WEEK = {
                     ["ejemplo", "—", "la marcha de la sal (1930): unos 385 km hasta Dandi"],
                 ]},
                 "ex": [
-                    ["Gandhi leyó a Tolstói (*El reino de Dios está en vosotros*), a Thoreau (*La desobediencia civil*) y a Ruskin, además de la *Bhagavad Gita* y el jainismo de su región.", "las fuentes, según su *Autobiografía*"],
+                    ["Gandhi leyó a Tolstói (*El reino de Dios está en vosotros*), a Thoreau (*La desobediencia civil*) y a Ruskin, además de la *Bhagavad Gita* y el jainismo de su región.", "sus fuentes, según contó él mismo"],
                     ["«Ojo por ojo, y el mundo entero quedará ciego.»", "atribuida a Gandhi, pero apócrifa: no aparece en sus escritos"],
                     ["«Sé el cambio que querés ver en el mundo.»", "también apócrifa: es una síntesis tardía de un texto más largo de Gandhi sobre cambiarse a uno mismo"],
                 ],
-                "warn": "Gandhi no es un santo de póster sin críticas: Ambedkar le discutió su defensa de las castas tradicionales, y Orwell («Reflexiones sobre Gandhi», 1949) se preguntó si la no violencia funciona contra un régimen que hace desaparecer a sus opositores sin que nadie se entere.",
+                "warn": "Gandhi no es un santo de póster sin críticas: Ambedkar le discutió que, aunque combatía la intocabilidad, defendiera un orden ideal de castas, y Orwell («Reflexiones sobre Gandhi», 1949) se preguntó si la no violencia funciona contra un régimen que hace desaparecer a sus opositores sin que nadie se entere.",
                 "q": [
                     q("¿Qué significa *satyagraha*?", "firmeza en la verdad", ["firmeza en la verdad", "resistencia pasiva", "autogobierno"]),
                     q("Para Gandhi, el *swaraj* es…", "gobernarse a uno mismo, no solo echar a los ingleses", ["gobernarse a uno mismo, no solo echar a los ingleses", "la independencia con una India industrial", "la vuelta al sistema de castas"]),
@@ -185,7 +185,7 @@ WEEK = {
             },
             {
                 "h": "Nishida: la experiencia pura",
-                "r": "**Nishida Kitarō** (1870-1945), profesor en la Universidad de Kioto y practicante de zen en su juventud, es el fundador de la **Escuela de Kioto**, el primer intento de hacer filosofía japonesa con los conceptos de la europea. En su primer libro, *Indagación del bien* (1911), parte de la **experiencia pura**: el momento en que vemos un color o escuchamos un sonido *antes* de pensar que hay un yo que siente y un objeto afuera. La separación entre sujeto y objeto no es el punto de partida sino una abstracción posterior. La expresión la tomó de William James (semana 82).",
+                "r": "**Nishida Kitarō** (1870-1945), profesor en la Universidad de Kioto y practicante de zen en su juventud, es el fundador de la **Escuela de Kioto**, el movimiento que discutió con la filosofía europea desde la experiencia budista y en japonés. En su primer libro, *Indagación del bien* (1911), parte de la **experiencia pura**: el momento en que vemos un color o escuchamos un sonido *antes* de pensar que hay un yo que siente y un objeto afuera. La separación entre sujeto y objeto no es el punto de partida sino una abstracción posterior. La expresión la tomó de William James (semana 82).",
                 "ex": [
                     ["Cuando un músico toca una pieza que domina, no hay un yo que mira las teclas: hay solo la música que fluye.", "uno de los ejemplos de experiencia pura de *Indagación del bien*, en resumen"],
                     ["No es que haya experiencia porque hay un individuo; hay individuo porque hay experiencia.", "Nishida, prólogo de *Indagación del bien*, en resumen"],
@@ -216,7 +216,7 @@ WEEK = {
             },
             {
                 "h": "Watsuji: el ser humano como «entre»",
-                "r": "**Watsuji Tetsurō** (1889-1960) leyó *Ser y tiempo* en Berlín en 1927 y le objetó que pensaba la existencia desde el tiempo y el individuo, olvidando el espacio y los otros. En *Clima y cultura* (*Fūdo*, 1935) muestra que nos entendemos desde un clima (el monzón, el desierto, la pradera); en su *Ética* (1937-1949) parte de la palabra japonesa para «ser humano», ***ningen*** (人間), que se escribe «persona» + «entre»: no somos individuos que después se relacionan, sino **relaciones** (*aidagara*, el «entre») de las que después se recortan individuos. La ética es el orden de ese entre.",
+                "r": "**Watsuji Tetsurō** (1889-1960) leyó *Ser y tiempo* en Berlín en 1927 y le objetó que pensaba la existencia desde el tiempo y el individuo, olvidando el espacio y los otros. En *Fūdo* (1935; en castellano, *Antropología del paisaje*) muestra que nos entendemos desde un clima (el monzón, el desierto, la pradera); en su *Ética* (1937-1949) parte de la palabra japonesa para «ser humano», ***ningen*** (人間), que se escribe «persona» + «entre»: no somos individuos que después se relacionan, sino **relaciones** (*aidagara*, el «entre») de las que después se recortan individuos. La ética es el orden de ese entre.",
                 "table": {"head": ["", "Heidegger (semana 84)", "Watsuji"], "rows": [
                     ["la existencia se piensa desde", "el tiempo (ser-para-la-muerte)", "el espacio y el clima"],
                     ["la unidad básica", "el Dasein, cada vez mío", "el entre (*aidagara*)"],
@@ -431,7 +431,7 @@ WEEK = {
          "Conceptos: usás bien la vacuidad, el ser propio o las dos verdades, sin confundir vacuidad con nada.",
          "Objeción: discutís la objeción del capítulo XXIV o la del nihilismo, y la respondés.",
          "Consecuencia: decís qué cambia (o no) en tu manera de vivir con esa cosa si es vacía."],
-        "Elijo la Argentina. Parece tener una naturaleza propia: un «ser nacional» que la haría ser lo que es. Pero si busco ese núcleo, no lo encuentro: hay un territorio que cambió de límites, una lengua que vino de España, inmigrantes de todas partes, pueblos que ya estaban, leyes, una camiseta y un nombre que viene del latín de la plata. Todo eso depende de otras cosas y de que lo llamemos así. En el sentido de Nagarjuna, la Argentina es vacía. Eso no quiere decir que no exista: en la verdad convencional hay un país, con deudas, elecciones y fronteras, y en ese nivel puedo quererlo y discutirlo. Se puede objetar que entonces nada me obliga con ella, que si no tiene ser propio da lo mismo. Pero la conclusión es la contraria: justamente porque no tiene una esencia fija, la Argentina puede cambiar, y lo que hagamos la hace. Lo que me libera la vacuidad es de la pelea por el «verdadero ser nacional», que siempre deja a alguien afuera.",
+        "Pruebo la vacuidad con algo cercano: la Argentina. Parece tener una naturaleza propia: un «ser nacional» que la haría ser lo que es. Pero si busco ese núcleo, no lo encuentro: hay un territorio que cambió de límites, una lengua que vino de España, inmigrantes de todas partes, pueblos que ya estaban, leyes, una camiseta y un nombre que viene del latín de la plata. Todo eso depende de otras cosas y de que lo llamemos así. En el sentido de Nagarjuna, la Argentina es vacía. Eso no quiere decir que no exista: en la verdad convencional hay un país, con deudas, elecciones y fronteras, y en ese nivel puedo quererlo y discutirlo. Se puede objetar que entonces nada me obliga con ella, que si no tiene ser propio da lo mismo. Pero la conclusión es la contraria: justamente porque no tiene una esencia fija, la Argentina puede cambiar, y lo que hagamos la hace. Lo que me libera la vacuidad es de la pelea por el «verdadero ser nacional», que siempre deja a alguien afuera.",
         ["¿Qué tendría que tener una cosa para que dijeras que tiene ser propio?",
          "Si todo es vacío, ¿es vacía también la diferencia entre lo que es vacío y lo que no?",
          "¿En qué se distingue «no existe por sí» de «no existe»? ¿Podés dar un ejemplo donde la diferencia importe?",
@@ -461,7 +461,7 @@ WEEK = {
              opcion("El sabotaje sin víctimas.", "una parte del movimiento anticolonial (en Sudáfrica, el giro de Mandela en 1961)",
                     "La no violencia ya se intentó y no funcionó; dañar cosas no es dañar personas.",
                     "Gandhi diría que la violencia contra las cosas prepara la violencia contra las personas, y que el fin queda contaminado por el medio."),
-             opcion("Ninguno de los dos: negociar en silencio y esperar.", "un prudente (y Tagore, que desconfiaba de las movilizaciones masivas)",
+             opcion("Ninguno de los dos: negociar en silencio y esperar.", "un prudente (con algo de la desconfianza de Tagore ante las movilizaciones masivas)",
                     "Las movilizaciones arrastran sin dejar pensar, y la cárcel de los dirigentes puede empeorar.",
                     "Esperar también es elegir: los presos siguen presos y la tierra sigue tomada.")],
             despues="Supongamos que la marcha funciona, pero solo porque hay cámaras de televisión extranjeras. ¿Sigue siendo satyagraha, o es una estrategia de prensa? ¿Importa la diferencia?"),

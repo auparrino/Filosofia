@@ -87,8 +87,9 @@ WEEK = {
                     ["pasiva", "el paciente rechaza el respirador", "se retira el soporte a quien no puede decidir"],
                 ]},
                 "ex": [
-                    ["En la Argentina, la ley 26.742 (2012), llamada «de muerte digna», permite rechazar tratamientos que solo prolongan la agonía, pero no la eutanasia activa.", "el marco legal actual"],
+                    ["En la Argentina, la ley 26.742 (2012), llamada «de muerte digna», permite rechazar tratamientos que solo prolongan la agonía, pero no la eutanasia activa. Uruguay la legalizó por ley en 2025.", "el marco legal actual"],
                     ["Smith y Jones hacen lo mismo con la misma intención: la diferencia entre matar y dejar morir no agrega nada moralmente.", "Rachels, «Eutanasia activa y pasiva» (1975), en resumen"],
+                    ["Que en un caso las dos conductas sean igual de malas no prueba que la diferencia no cuente nunca: la mala intención de Smith y de Jones puede estar tapándola. Y el médico que retira un respirador deja que actúe la enfermedad; no busca la muerte, renuncia a un tratamiento inútil.", "la respuesta de quienes defienden la distinción, en resumen; se apoyan en el doble efecto (semana 37)"],
                 ],
                 "warn": "El argumento de la **pendiente resbaladiza** (semana 17) es el más usado contra la eutanasia activa: hoy los enfermos terminales que la piden, mañana los deprimidos, después los que no la piden. Puede ser falaz o legítimo: depende de que haya razones (por ejemplo, datos de otros países) para creer que se va a resbalar.",
                 "q": [
@@ -153,7 +154,7 @@ WEEK = {
                     ["un experimento que salva a mil", "podría estar justificado", "no, si viola los derechos del animal"],
                 ]},
                 "ex": [
-                    ["En 2014-2015, la justicia porteña reconoció a la orangutana Sandra, del zoológico de Buenos Aires, como «persona no humana» con derechos.", "el caso Sandra (desde 2019 vive en un santuario en Estados Unidos)"],
+                    ["Entre 2014 y 2015, la justicia argentina reconoció a la orangutana Sandra, del zoológico de Buenos Aires, como «persona no humana» con derechos.", "el caso Sandra (desde 2019 vive en un santuario en Estados Unidos)"],
                     ["En 2016, una jueza de Mendoza concedió un hábeas corpus a la chimpancé Cecilia, como «sujeto de derecho no humano», y la mandó a un santuario en Brasil.", "el caso Cecilia"],
                 ],
                 "warn": "Regan no dice que los animales tengan todos los derechos de los humanos. En su caso del bote salvavidas (cuatro humanos y un perro, y lugar para cuatro), él mismo concluye que hay que tirar al perro, porque la muerte le quita menos. Los críticos dicen que eso ya es pesar consecuencias.",
@@ -219,7 +220,7 @@ WEEK = {
                     ["Obrá de tal modo que los efectos de tu acción no destruyan la posibilidad futura de esa vida.", "Jonas, *El principio de responsabilidad*, cap. 1, la versión negativa del imperativo, en resumen"],
                     ["Si la política de hoy cambia quiénes nacen mañana, los que nazcan no pueden quejarse: sin esa política, no existirían.", "el **problema de la no identidad** de Derek Parfit (*Razones y personas*, parte IV, 1984), en resumen"],
                 ],
-                "warn": "La heurística del temor no es pánico ni oposición a toda técnica: Jonas la limita a riesgos catastróficos e irreversibles. Fuera de ahí, sería un **principio de precaución** que paraliza (no se habría aprobado ninguna vacuna).",
+                "warn": "La heurística del temor no es pánico ni oposición a toda técnica: Jonas la limita a riesgos catastróficos e irreversibles. Aplicada a cualquier riesgo, paralizaría: no se habría aprobado ninguna vacuna. El **principio de precaución** del derecho ambiental es más moderado: dice que, ante un daño grave, la falta de certeza científica no es excusa para no tomar medidas (Declaración de Río, 1992).",
                 "tip": "Fijate cómo el imperativo de Jonas imita la forma del de Kant (semana 64), pero cambia el criterio: no la universalidad de la máxima, sino la permanencia de la vida humana.",
                 "q": [
                     q("¿Por qué Jonas cree que hace falta una ética nueva?", "porque la técnica amplió el alcance de nuestras acciones a todo el planeta y al futuro", ["porque la técnica amplió el alcance de nuestras acciones a todo el planeta y al futuro", "porque la religión desapareció", "porque Kant estaba equivocado en todo"]),
@@ -377,7 +378,7 @@ WEEK = {
     ],
     "seminario": seminario(
         "Peter Singer", "Hambre, riqueza y moralidad (Famine, Affluence, and Morality)", "1972, el argumento completo: el principio, el niño que se ahoga, la distancia y las objeciones", "breve",
-        "Singer, un filósofo australiano de 25 años que estudiaba en Oxford, escribió el artículo en noviembre de 1971, cuando nueve millones de refugiados huían de la guerra en Bengala Oriental (hoy Bangladesh) y morían de hambre en la India. Salió en el primer volumen de *Philosophy & Public Affairs* (1972) y es uno de los textos de ética más leídos del siglo XX. Va en nuestras palabras, con algunas frases breves traducidas por nosotros.",
+        "Singer, un filósofo australiano de 25 años que enseñaba en Oxford, escribió el artículo en noviembre de 1971, cuando nueve millones de refugiados huían de la guerra en Bengala Oriental (hoy Bangladesh) y morían de hambre en la India. Salió en el primer volumen de *Philosophy & Public Affairs* (1972) y es uno de los textos de ética más leídos del siglo XX. Va en nuestras palabras, con algunas frases breves traducidas por nosotros.",
         [
             tramo("Singer empieza con un hecho: mientras escribe, en noviembre de 1971, en Bengala Oriental hay gente que muere por falta de comida, de techo y de atención médica. No es inevitable: los países ricos podrían reducir mucho ese sufrimiento, y casi no lo hacen. Los gobiernos dan poco, y los individuos, menos. Singer no quiere describir esto como una mala suerte del mundo, sino mostrar que nuestra manera de reaccionar **no tiene justificación moral**, y que, si el argumento es bueno, tenemos que cambiar la forma en que vivimos y también la forma en que pensamos la moral. Para eso necesita dos premisas. La primera, que da por aceptada: el sufrimiento y la muerte por falta de comida, techo y atención médica **son malos**. Quien no acepte eso, dice, no va a leer el resto con provecho.",
                   ["¿Por qué Singer empieza con un hecho y una fecha y no con un principio general?",
@@ -456,7 +457,7 @@ WEEK = {
         ["argumento del violinista", "el experimento de Thomson (1971): aunque el feto fuera persona, el derecho a la vida no incluye el derecho a usar el cuerpo de otro", "Te despertás conectada a un violinista inconsciente durante nueve meses.", "No concluye que todo aborto sea siempre permisible; se aplica sobre todo a los embarazos no elegidos."],
         ["samaritano mínimamente decente", "en Thomson, lo que la moral exige: ayudar cuando cuesta poco, sin la obligación de hacer grandes sacrificios", "Llamar a la policía si ves que atacan a alguien.", "No es el buen samaritano, que va más allá de lo debido."],
         ["futuro como el nuestro", "en Marquis (1989), lo que hace malo matar: privar a la víctima de experiencias, proyectos y alegrías futuras", "Por eso matar a un joven sano es tan grave.", "No apela a la especie ni a ser persona; la objeción es que alcanzaría a la anticoncepción."],
-        ["eutanasia activa y pasiva", "provocar la muerte de alguien por su bien (activa) o dejarlo morir suspendiendo o no iniciando un tratamiento (pasiva)", "El caso de Smith y Jones de Rachels (1975).", "No confundir con voluntaria y no voluntaria, que dicen si el paciente la pidió."],
+        ["eutanasia activa y pasiva", "provocar la muerte de alguien por su bien (activa) o dejarlo morir suspendiendo o no iniciando un tratamiento (pasiva)", "El caso de Smith y Jones de Rachels (1975).", "No es la distinción entre voluntaria y no voluntaria, que dice si el paciente la pidió."],
         ["deber y caridad (en Singer)", "la distinción tradicional entre lo obligatorio y lo generoso, que Singer dice que está mal trazada: ayudar contra el hambre es un deber", "Comprarse ropa nueva para estar bien vestido, cuando esa plata salvaría a alguien, no es algo permitido.", "No niega que haya actos supererogatorios: dice que este no lo es."],
         ["objeción de la exigencia", "la crítica de que una teoría moral (como la de Singer o el utilitarismo) pide sacrificios que ninguna persona razonable podría hacer", "«Si Singer tiene razón, cada helado es una falta.»", "Ataca la conclusión, no una premisa: hay que decir cuál premisa falla."],
         ["especismo", "discriminar a un ser por su especie, dando menos peso a sus intereses, como el racista por la raza", "Probar un champú en los ojos de un conejo porque «es solo un conejo».", "La palabra es de Richard Ryder (1970); Singer la hizo famosa. No implica que todos tengan los mismos derechos."],
@@ -468,7 +469,7 @@ WEEK = {
         ["ecocentrismo", "la posición que pone el valor moral en los todos naturales (especies, ecosistemas), y no solo en los individuos", "Salvar el humedal entero, no cada sapo.", "No es biocentrismo (todo ser vivo) ni sensocentrismo (todo ser que siente)."],
         ["argumento del último hombre (Routley)", "el experimento mental de Routley (1973): si el último humano destruye la naturaleza que queda, ¿hace algo malo?; si sí, la naturaleza tiene valor no instrumental", "Nadie va a sufrir por los árboles talados.", "No es el «último hombre» de Nietzsche (semana 77)."],
         ["imperativo de la responsabilidad (Jonas)", "actuá de modo que los efectos de tu acción sean compatibles con la permanencia de una vida humana auténtica en la Tierra", "*El principio de responsabilidad* (1979), cap. 1.", "Imita la forma del imperativo de Kant, pero su criterio es el futuro de la humanidad, no la universalidad."],
-        ["heurística del temor", "en Jonas, la regla de darle más peso al pronóstico malo que al bueno cuando hay riesgos catastróficos e irreversibles", "No apostar con el clima del planeta aunque las chances parezcan buenas.", "No es oponerse a toda técnica ni un principio de precaución general."],
+        ["heurística del temor", "en Jonas, la regla de darle más peso al pronóstico malo que al bueno cuando hay riesgos catastróficos e irreversibles", "No apostar con el clima del planeta aunque las chances parezcan buenas.", "No es oponerse a toda técnica; y va más lejos que el principio de precaución del derecho ambiental."],
         ["problema de la no identidad", "en Parfit, la dificultad de explicar por qué está mal una política que cambia quiénes van a nacer, si sin ella esas personas no existirían", "Agotar los recursos hoy no «daña» a los que nacerán de esa política.", "No dice que la política esté bien: dice que su mal no se explica como un daño a individuos."],
     ],
 }

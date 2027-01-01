@@ -650,7 +650,7 @@ LITERATURA = {
     # 110 · Feminismos y filosofía del género
     110: [
         o('Sor Juana Inés de la Cruz', 'Respuesta a sor Filotea de la Cruz', 1691, 'ensayo literario',
-          'La monja novohispana defiende el derecho de las mujeres a estudiar: el primer texto feminista de América.', dp=True, arg=True),
+          'La monja novohispana defiende el derecho de las mujeres a estudiar: uno de los textos fundadores del feminismo en América.', dp=True, arg=True),
         o('Virginia Woolf', 'Un cuarto propio', 1929, 'ensayo literario',
           'Si Shakespeare hubiera tenido una hermana igual de genial: las condiciones materiales de la creación y el género.', dp=True),
         o('Margaret Atwood', 'El cuento de la criada', 1985, 'novela',

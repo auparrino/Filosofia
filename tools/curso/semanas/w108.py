@@ -7,7 +7,7 @@ WEEK = {
     "title": "Hannah Arendt",
     "level": "Nivel 9",
     "rama": ["filosofía política", "ética"],
-    "focus": "Una judía alemana que tuvo que huir de Hitler se pregunta qué pasó: cómo fue posible el totalitarismo, qué perdemos cuando perdemos el espacio público, y cómo un funcionario sin odio ni ideas pudo organizar la deportación de millones. Su respuesta cambió la manera de pensar el mal: no hace falta un monstruo; alcanza con alguien que no piensa.",
+    "focus": "Una judía alemana que tuvo que huir de Hitler se pregunta qué pasó: cómo fue posible el totalitarismo, qué perdemos cuando perdemos el espacio público, y cómo un funcionario que a ella le pareció sin odio ni ideas pudo organizar la deportación de millones. Su respuesta cambió la manera de pensar el mal: no hace falta un monstruo; alcanza con alguien que no piensa.",
     "fare": "Distinguir en un caso la labor, el trabajo y la acción; reconocer el totalitarismo frente a la tiranía; explicar qué quiere decir y qué no quiere decir la banalidad del mal; y usar la idea de juicio de Arendt contra la defensa de la obediencia debida.",
     "tema": "Los orígenes del totalitarismo (ideología, terror, el derecho a tener derechos), La condición humana (labor, trabajo y acción, la pluralidad, la natalidad, el espacio público), Eichmann en Jerusalén (la banalidad del mal), pensar y juzgar",
     "keys": [
@@ -30,7 +30,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Una vida entre dos mundos",
-                "r": "**Hannah Arendt** (1906-1975) nace cerca de Hannover y crece en Königsberg, la ciudad de Kant. Estudia con **Heidegger** en Marburgo, con Husserl en Friburgo y con **Jaspers** en Heidelberg, donde se doctora con una tesis sobre el amor en Agustín (1929). En 1933 la Gestapo la detiene unos días; huye a París, pierde la nacionalidad alemana (1937), pasa por el campo de internación de Gurs (1940) y llega a Nueva York en 1941. Es **apátrida** hasta 1951, cuando se hace ciudadana estadounidense.",
+                "r": "**Hannah Arendt** (1906-1975) nace cerca de Hannover y crece en Königsberg, la ciudad de Kant. Estudia con **Heidegger** en Marburgo (fueron además amantes, en secreto), con Husserl en Friburgo y con **Jaspers** en Heidelberg, donde se doctora con una tesis sobre el amor en Agustín (1929). En 1933 la Gestapo la detiene unos días; huye a París, pierde la nacionalidad alemana (1937), pasa por el campo de internación de Gurs (1940) y llega a Nueva York en 1941. Es **apátrida** hasta 1951, cuando se hace ciudadana estadounidense.",
                 "ex": [
                     ["«¿Qué queda? Queda la lengua materna.»", "Arendt, entrevista con Günter Gaus en el programa *Zur Person* (televisión alemana, 1964), sobre la Alemania anterior a Hitler (traducción nuestra)"],
                     ["En la misma entrevista rechaza que la llamen filósofa: su oficio, dice, es la teoría política.", "entrevista con Gaus (1964), en resumen"],
@@ -70,7 +70,7 @@ WEEK = {
                     ["estar a solas (*solitude*)", "estar conmigo mismo, en compañía de mi pensamiento", "la condición del pensar"],
                 ]},
                 "ex": [
-                    ["«El súbdito ideal del régimen totalitario no es el nazi convencido ni el comunista convencido, sino la gente para la que ya no existe la distinción entre hecho y ficción, ni entre verdadero y falso.»", "*Los orígenes del totalitarismo*, cap. 13, «Ideología y terror» (traducción nuestra)"],
+                    ["«El súbdito ideal del régimen totalitario no es el nazi convencido ni el comunista convencido, sino la gente para la que ya no existe la distinción entre hecho y ficción […], ni entre verdadero y falso […].»", "*Los orígenes del totalitarismo*, cap. 13, «Ideología y terror» (traducción nuestra)"],
                 ],
                 "warn": "La soledad que le interesa a Arendt no es la del que vive solo: es la del que está rodeado de gente y no tiene un mundo en común con nadie. Por eso la piensa como un fenómeno **de masas**.",
                 "tip": "Leé la cita del «súbdito ideal» pensando en la desinformación de hoy: lo peligroso no es creer una mentira, sino que deje de importar la diferencia entre la mentira y el hecho.",
@@ -120,7 +120,7 @@ WEEK = {
                 "ex": [
                     ["«La acción […] corresponde a la condición humana de la pluralidad, al hecho de que son los hombres, no el Hombre, quienes viven en la tierra y habitan el mundo.»", "*La condición humana*, cap. I, § 1 (traducción nuestra)"],
                     ["El milagro que salva al mundo de su ruina «natural» es, en última instancia, el hecho de la natalidad.", "*La condición humana*, cap. V, § 34, en resumen"],
-                    ["*Initium ut esset homo creatus est*: para que hubiera un comienzo, fue creado el hombre.", "Agustín, *La ciudad de Dios* XII 21 (semana 28), citado por Arendt"],
+                    ["*Initium ut esset homo creatus est*: para que hubiera un comienzo, fue creado el hombre.", "Agustín, *La ciudad de Dios* XII 21 (semana 29), citado por Arendt"],
                 ],
                 "warn": "La natalidad no es un elogio de tener hijos: es una categoría política. Cada recién llegado puede interrumpir lo que parecía inevitable. Arendt la opone a la tradición que piensa al hombre desde la **mortalidad** (el ser-para-la-muerte de Heidegger, semana 84).",
                 "q": [
@@ -176,7 +176,7 @@ WEEK = {
             },
             {
                 "h": "La banalidad del mal",
-                "r": "Arendt esperaba ver a un monstruo y vio a un funcionario aplicado, que hablaba con frases hechas («el lenguaje burocrático es mi único lenguaje», dijo) y que no tenía más motivo que ascender en su carrera. Eso es la **banalidad del mal**: hechos monstruosos sin un autor monstruoso. Lo que tenía Eichmann no era estupidez sino **irreflexión** (*thoughtlessness*): la incapacidad de pensar, y en particular de pensar desde el lugar de otro. En 1951 Arendt había hablado de **mal radical**; en 1963 le escribe a Scholem que el mal nunca es radical, solo extremo: se extiende como un hongo por la superficie, porque no tiene raíces.",
+                "r": "Muchos esperaban ver a un monstruo en el banquillo; Arendt vio a un funcionario aplicado, que hablaba con frases hechas («el lenguaje burocrático es mi único lenguaje», dijo) y que no tenía más motivo que ascender en su carrera. Eso es la **banalidad del mal**: hechos monstruosos sin un autor monstruoso. Lo que tenía Eichmann no era estupidez sino **irreflexión** (*thoughtlessness*): la incapacidad de pensar, y en particular de pensar desde el lugar de otro. En 1951 Arendt había hablado de **mal radical**; en 1963 le escribe a Scholem que el mal nunca es radical, solo extremo: se extiende como un hongo por la superficie, porque no tiene raíces.",
                 "ex": [
                     ["«Eichmann no era Yago ni Macbeth.» Simplemente, dicho en lenguaje coloquial, nunca se dio cuenta de lo que hacía.", "*Eichmann en Jerusalén*, posdata (traducción nuestra)"],
                     ["El mal nunca es radical, solo extremo; no tiene profundidad ni dimensión demoníaca; solo el bien es profundo y puede ser radical.", "carta de Arendt a Gershom Scholem (24 de julio de 1963), en resumen"],
@@ -195,7 +195,7 @@ WEEK = {
                     ["Sería mejor que mi lira desafinara, y que la mayoría estuviera en desacuerdo conmigo, antes que estar yo, siendo uno, en desacuerdo conmigo mismo.", "Platón, *Gorgias* 482b-c (semana 8), en resumen, la frase que Arendt pone en el centro"],
                     ["Pensar sin barandas (*Denken ohne Geländer*).", "la fórmula con que Arendt describió su modo de pensar en un coloquio de 1972, sin apoyarse en la tradición"],
                 ],
-                "warn": "Arendt no dice que los intelectuales sean mejores: muchos se plegaron al nazismo (pensá en Heidegger). El pensar del que habla no es una profesión sino una actividad que cualquiera puede ejercer, y que muchos eruditos no ejercen.",
+                "warn": "Arendt no dice que los intelectuales sean mejores: muchos se plegaron al nazismo (pensá en Heidegger). El pensar del que habla es una actividad al alcance de cualquiera, y muchos eruditos no la ejercen.",
                 "q": [
                     q("¿Qué es pensar para Arendt?", "un diálogo silencioso conmigo mismo, el dos-en-uno", ["un diálogo silencioso conmigo mismo, el dos-en-uno", "calcular los mejores medios", "conocer verdades científicas"]),
                     q("¿Qué filósofo es el modelo del pensar para Arendt?", "Sócrates", ["Sócrates", "Platón en la *República*", "Hegel"]),
@@ -428,7 +428,7 @@ WEEK = {
          "Conceptos: usás bien al menos dos conceptos de Arendt, sin confundir banal con trivial.",
          "Objeción: considerás la objeción de Stangneth (o la de que la obediencia bajo amenaza excusa) y le respondés.",
          "Juicio: distinguís entre culpa personal y responsabilidad colectiva."],
-        "Sí: el mal no necesita malvados, alcanza con gente que no se pregunta qué hace. Pienso en los empleados de una financiera que venden a jubilados productos que saben ruinosos: nadie odia a los jubilados; cada uno cumple su meta, repite las frases del manual y se dice que si no vende él, venderá otro. Es la teoría del engranaje, y Arendt la desarma: en un juicio se pregunta qué hizo esta persona, y en una organización obedecer es apoyar. Lo que les falta no es inteligencia sino el diálogo consigo mismos, el dos-en-uno: ninguno se pregunta si podría vivir con quien hace eso, ni se pone en el lugar del jubilado. Se puede objetar que Arendt se equivocó con Eichmann, que era un fanático. Puede ser; pero el concepto no depende de él: los crímenes masivos necesitan, además de algunos fanáticos, a miles de funcionarios irreflexivos. Por eso son responsables, cada uno de su parte, aunque no sean culpables de todo.",
+        "Creo que Arendt tiene razón en lo principal: para hacer un mal enorme no hacen falta malvados, alcanza con gente que no se pregunta qué hace. Pienso en los empleados de una financiera que venden a jubilados productos que saben ruinosos: nadie odia a los jubilados; cada uno cumple su meta, repite las frases del manual y se dice que si no vende él, venderá otro. Es la teoría del engranaje, y Arendt la desarma: en un juicio se pregunta qué hizo esta persona, y en una organización obedecer es apoyar. Lo que les falta no es inteligencia sino el diálogo consigo mismos, el dos-en-uno: ninguno se pregunta si podría vivir con quien hace eso, ni se pone en el lugar del jubilado. Se puede objetar que Arendt se equivocó con Eichmann, que era un fanático. Puede ser; pero el concepto no depende de él: los crímenes masivos necesitan, además de algunos fanáticos, a miles de funcionarios irreflexivos. Por eso son responsables, cada uno de su parte, aunque no sean culpables de todo.",
         ["¿Qué diferencia hay entre hacer el mal y quererlo?",
          "Si Eichmann no odiaba a nadie, ¿qué es exactamente lo que le faltaba?",
          "¿Podés pensar un caso en el que obedecer no sea apoyar? ¿Qué lo distingue?",
@@ -445,7 +445,7 @@ WEEK = {
              opcion("Me quedo y firmo, pero hago lo posible por suavizar cada caso desde adentro.", "el argumento del mal menor (que Arendt criticó)",
                     "Mi renuncia no salva a nadie; quedándome, al menos puedo demorar o mejorar algunos casos.",
                     "Arendt responde que el mal menor es la forma en que muchos funcionarios terminaron colaborando con el mal mayor: el argumento sirve para cualquier cosa."),
-             opcion("Firmo: la ley es la ley, y no me corresponde a mí juzgarla.", "el positivismo de la obediencia (y la defensa de Eichmann como «ciudadano respetuoso de la ley»)",
+             opcion("Firmo: la ley es la ley, y no me corresponde a mí juzgarla.", "el legalismo: la ley se cumple porque es ley (así se defendió Eichmann, como «ciudadano respetuoso de la ley»)",
                     "En una democracia, las leyes se cambian por vías legales; si cada funcionario decide qué cumplir, no hay Estado.",
                     "Es la teoría del engranaje: en política, obedecer es apoyar, y la legalidad no reemplaza el juicio propio."),
              opcion("Me organizo con otros colegas y denunciamos en público las expulsiones, aunque nos sancionen.", "la desobediencia civil según Arendt (1970) y la acción concertada",
@@ -468,17 +468,17 @@ WEEK = {
     ],
     "vocab": [
         ["totalitarismo (en Arendt)", "una forma de gobierno nueva, distinta de la tiranía, que busca la dominación total de los hombres por medio de la ideología y el terror", "Los ejemplos de Arendt: la Alemania nazi y la URSS de Stalin (*Los orígenes del totalitarismo*, 1951).", "No es una dictadura muy cruel: la tiranía quiere obediencia, el totalitarismo quiere rehacer la vida entera."],
-        ["ideología (en Arendt)", "la lógica de una idea: deducir todo de una premisa (la raza, la clase) sin dejarse corregir por la experiencia", "«Ideología y terror», capítulo agregado en 1958 a *Los orígenes*.", "No con la ideología en Marx (semana 73), que es la falsa conciencia que refleja una base económica."],
-        ["soledad (Verlassenheit)", "la experiencia de no pertenecer al mundo, de haber perdido a los otros y el sentido común; base del totalitarismo", "El hombre de masas, rodeado de gente y sin un mundo en común.", "No con el aislamiento (no poder actuar con otros) ni con el estar a solas (estar con uno mismo, la condición del pensar)."],
+        ["ideología (en Arendt)", "la lógica de una idea: deducir todo de una premisa (la raza, la clase) sin dejarse corregir por la experiencia", "«Ideología y terror», capítulo agregado en 1958 a *Los orígenes*.", "No es la ideología en Marx (semana 73), que es la falsa conciencia que refleja una base económica."],
+        ["soledad (Verlassenheit)", "la experiencia de no pertenecer al mundo, de haber perdido a los otros y el sentido común; base del totalitarismo", "El hombre de masas, rodeado de gente y sin un mundo en común.", "No es el aislamiento (no poder actuar con otros) ni el estar a solas (estar con uno mismo, la condición del pensar)."],
         ["superfluidad", "lo que el totalitarismo hace con los hombres en los campos: volverlos reemplazables, sobrantes, destruyendo su persona jurídica, moral e individual", "*Los orígenes*, cap. 12: los campos como laboratorio de que «todo es posible».", "No es solo matar: es borrar que alguien haya existido como alguien."],
         ["derecho a tener derechos", "el derecho a pertenecer a una comunidad política donde se nos juzgue por lo que hacemos y opinamos; condición de todos los demás", "Los apátridas de entreguerras: tenían todos los derechos en los papeles y ninguno en los hechos (*Los orígenes*, cap. 9).", "No niega los derechos humanos: niega que alcance con la naturaleza humana para que valgan."],
-        ["vita activa", "la vida activa, con sus tres actividades fundamentales: labor, trabajo y acción", "*La condición humana* (1958), cap. I.", "No con la *vita contemplativa*, la vida del pensamiento, que la tradición puso por encima."],
-        ["labor (animal laborans)", "la actividad que responde a la vida biológica: produce lo que se consume y hay que volver a producir", "Cocinar, cosechar, limpiar.", "No con el trabajo (*homo faber*), que fabrica objetos durables; en castellano la palabra confunde."],
-        ["trabajo (homo faber)", "la actividad que fabrica un mundo de objetos durables según un plan de medios y fines", "Una mesa, una casa, un libro.", "No con la labor, que se consume, ni con la acción, que no produce cosas sino historias."],
-        ["acción (en Arendt)", "la actividad que se da directamente entre las personas, sin cosas de por medio; responde a la pluralidad y empieza algo nuevo", "Fundar una asamblea, hablar en público, prometer.", "No con la conducta previsible que estudian las ciencias sociales: la acción es imprevisible e irreversible."],
+        ["vita activa", "la vida activa, con sus tres actividades fundamentales: labor, trabajo y acción", "*La condición humana* (1958), cap. I.", "No es la *vita contemplativa*, la vida del pensamiento, que la tradición puso por encima."],
+        ["labor (animal laborans)", "la actividad que responde a la vida biológica: produce lo que se consume y hay que volver a producir", "Cocinar, cosechar, limpiar.", "No es el trabajo (*homo faber*), que fabrica objetos durables; en castellano la palabra confunde."],
+        ["trabajo (homo faber)", "la actividad que fabrica un mundo de objetos durables según un plan de medios y fines", "Una mesa, una casa, un libro.", "No es la labor, que se consume, ni la acción, que no produce cosas sino historias."],
+        ["acción (en Arendt)", "la actividad que se da directamente entre las personas, sin cosas de por medio; responde a la pluralidad y empieza algo nuevo", "Fundar una asamblea, hablar en público, prometer.", "No es la conducta previsible que estudian las ciencias sociales: la acción es imprevisible e irreversible."],
         ["pluralidad", "el hecho de que viven en la tierra los hombres, no el Hombre: iguales para entenderse, distintos para necesitar hablar", "«Son los hombres, no el Hombre…» (*La condición humana*, cap. I).", "No es el pluralismo de opiniones: es una condición de la existencia humana."],
         ["natalidad", "el hecho de haber nacido, que hace de cada ser humano un comienzo y la raíz de la capacidad de actuar", "*Initium ut esset homo creatus est* (Agustín, *La ciudad de Dios* XII 21).", "No es un mandato de tener hijos; Arendt la opone a pensar al hombre desde la muerte."],
-        ["espacio de aparición", "el espacio público donde los iguales actúan y hablan a la vista de los otros y revelan quiénes son", "La plaza de la *polis*; una asamblea barrial.", "No con la esfera pública de Habermas (semana 89), centrada en la argumentación racional."],
+        ["espacio de aparición", "el espacio público donde los iguales actúan y hablan a la vista de los otros y revelan quiénes son", "La plaza de la *polis*; una asamblea barrial.", "No es la esfera pública de Habermas (semana 89), centrada en la argumentación racional."],
         ["auge de lo social", "la invasión del espacio público por las preocupaciones de la casa (la economía, la administración), que convierte la acción en conducta", "*La condición humana*, cap. II, § 6.", "No es una crítica a la justicia social: es una tesis sobre cómo se pierde el espacio de la acción."],
         ["poder (en Arendt)", "la capacidad humana de actuar en conjunto; pertenece a un grupo mientras se mantiene unido", "«El poder y la violencia son opuestos» (*Sobre la violencia*, 1970).", "No es dominio de uno sobre otros (Weber) ni violencia: la violencia es un instrumento."],
         ["banalidad del mal", "el fenómeno de crímenes monstruosos cometidos por alguien sin motivos monstruosos, por irreflexión", "Eichmann, según *Eichmann en Jerusalén* (1963).", "No quiere decir que el crimen sea trivial, ni que todos seamos Eichmann, ni que el autor sea inocente."],
@@ -486,6 +486,6 @@ WEEK = {
         ["teoría del engranaje", "la defensa de que el funcionario de un sistema no es responsable porque era una pieza reemplazable", "«Si no lo hacía yo, lo hacía otro.»", "Arendt la rechaza: un tribunal juzga personas, y en política obedecer es apoyar."],
         ["dos-en-uno", "el pensar como diálogo silencioso conmigo mismo, que me obliga a convivir con un testigo", "Sócrates prefiere estar en desacuerdo con todos antes que consigo mismo (*Gorgias* 482c).", "No es conocer ni calcular: no da reglas, pero impide hacer lo que no podría soportar en mí."],
         ["mentalidad ampliada", "juzgar poniéndose en el lugar de los otros, sin dejar de juzgar uno mismo", "Kant, *Crítica del juicio* § 40 (semana 66), leído por Arendt.", "No es adoptar la opinión de los otros ni la empatía: es ampliar los puntos de vista desde los que uno juzga."],
-        ["desobediencia civil (en Arendt)", "la acción de minorías organizadas que desobedecen una ley en público para cambiarla", "«La desobediencia civil» (1970), sobre los movimientos por los derechos civiles y contra la guerra de Vietnam.", "No con la objeción de conciencia individual (Thoreau), que Arendt considera apolítica."],
+        ["desobediencia civil (en Arendt)", "la acción de minorías organizadas que desobedecen una ley en público para cambiarla", "«La desobediencia civil» (1970), sobre los movimientos por los derechos civiles y contra la guerra de Vietnam.", "No es la objeción de conciencia individual (Thoreau), que Arendt considera apolítica."],
     ],
 }
