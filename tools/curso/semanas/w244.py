@@ -42,7 +42,7 @@ WEEK = {
             },
             {
                 "h": "Vico: la hicimos nosotros",
-                "r": "Giambattista **Vico** (1668-1744), profesor mal pagado de Nápoles, tuvo una idea a contramano de su siglo. Todos admiraban la física. Él respondió con un principio viejo que afiló: conoce de verdad una cosa el que la **hizo**. La naturaleza la hizo Dios y solo él la conoce por dentro. El mundo de las leyes, los mitos, los matrimonios y los entierros lo hicimos los seres humanos, y por eso podemos entenderlo. Su *Ciencia nueva* (1725, rehecha hasta 1744) lee a Homero como un pueblo entero que pensaba en imágenes, y propone que las naciones pasan por una edad de dioses, una de héroes y una de hombres, y que a veces recaen.",
+                "r": "A Giambattista **Vico** (1668-1744) le tocó una semana entera (la 251); acá alcanza con su idea más fuerte, que iba a contramano de su siglo. Todos admiraban la física. Él respondió con un principio viejo que afiló: conoce de verdad una cosa el que la **hizo**. La naturaleza la hizo Dios y solo él la conoce por dentro. El mundo de las leyes, los mitos, los matrimonios y los entierros lo hicimos los seres humanos, y por eso podemos entenderlo. Su *Ciencia nueva* (1725, rehecha hasta 1744) lee a Homero como un pueblo entero que pensaba en imágenes, y propone que las naciones pasan por una edad de dioses, una de héroes y una de hombres, y que a veces recaen.",
                 "ex": [
                     ["En la noche espesa que cubre la antigüedad más remota aparece una luz que no se apaga: este mundo civil ha sido hecho por los hombres, y por eso sus principios pueden encontrarse dentro de nuestra propia mente.", "Vico, *Ciencia nueva* (1744) § 331, en resumen"],
                 ],
