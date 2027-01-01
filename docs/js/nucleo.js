@@ -95,6 +95,15 @@
     return nuevo();
   }
 
+  /* Empezar de nuevo: el camino, el repaso y las historias, a cero.  Quedan los
+     ajustes y, si se pide, el cuaderno (lo anotado y las posturas). */
+  function reiniciar(s, conCuaderno) {
+    var n = nuevo();
+    n.ajustes = s.ajustes;
+    if (conCuaderno) { n.notas = s.notas; n.posturas = s.posturas; }
+    return n;
+  }
+
   function idResumen(w) { return "s" + w; }
   function idConcepto(w, term) { return "c" + w + ":" + term; }
 
@@ -304,7 +313,7 @@
   }
 
   var api = { CLAVE: CLAVE, PASOS: PASOS, DESPUES: DESPUES, TOPE: TOPE, dia: dia, fecha: fecha,
-              nuevo: nuevo, sano: sano, cargar: cargar, guardar: guardar, borrar: borrar,
+              nuevo: nuevo, sano: sano, cargar: cargar, guardar: guardar, borrar: borrar, reiniciar: reiniciar,
               idResumen: idResumen, idConcepto: idConcepto, marcarLeida: marcarLeida, intervalo: intervalo,
               releida: releida, otraVez: otraVez, duelo: duelo, vencidas: vencidas, paraHoy: paraHoy, proxima: proxima, limpiar: limpiar,
               siguiente: siguiente, vecinas: vecinas, anotar: anotar, siglo: siglo, nombreSiglo: nombreSiglo,

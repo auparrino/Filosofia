@@ -80,8 +80,8 @@ la app anda igual en la raíz de un dominio que en una carpeta
   el texto entero de cada semana, que arma en memoria la primera vez);
 - `#hilos` y `#hilo/ID`; `#linea`, con filtro por tradición; `#recorridos` y
   `#recorrido/ID`; `#cuaderno`, con lo anotado, para releer y descargar;
-- `#ajustes`: tema, tamaño de letra, exportar, importar y borrar el
-  progreso.
+- `#ajustes`: tema, tamaño de letra, exportar, importar y reiniciar el
+  progreso (con o sin el cuaderno).
 
 **Los datos.** `build_course.py` arma, por edición, el índice
 (`course.json`, unos 90 KB: lo único que hace falta para la primera
@@ -134,8 +134,8 @@ cambia de nombre, su tarjeta vieja se borra sola.
 clave, `agora.lector.v1`: las semanas leídas, dónde quedaste en cada una
 (la sección y cuánto adentro), los pasos hechos y a medias, las posiciones, las historias, las tarjetas, el cuaderno, el tema, la letra, el recorrido y la
 última época. La app vive en el mismo origen que La Via C1 (`auparrino.github.io`)
-y nunca lee ni borra una clave que no empiece con `agora`; «Borrar el
-progreso» borra solo la suya. Las copias exportadas son
+y nunca lee ni borra una clave que no empiece con `agora`; «Reiniciar»
+vacía solo la suya. Las copias exportadas son
 `{app: "agora", tipo: "lector", version: 1, exportado, estado}`. El
 guardado del curso-juego (`agora-es.save.v1`) no se lee ni se borra.
 

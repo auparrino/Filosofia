@@ -192,6 +192,11 @@ function terms(k) { var out = []; for (var i = 0; i < k; i++) out.push("concepto
   N.borrar(st);
   ok(st.writes.length >= 2 && st.writes.every(function (k) { return k === N.CLAVE; }), "solo se escribe y se borra " + N.CLAVE + ": " + st.writes);
   ok(/^agora/.test(N.CLAVE), "la clave empieza con agora");
+  var lleno = N.sano({ leidas: { 1: 1 }, hechos: { 1: { l1: 1 } }, tarjetas: { s1: {} }, episodios: { a: 2 }, donde: { semana: 9 }, era: 5,
+                       notas: { w1: { t: "mía", d: 1 } }, posturas: { "1-0": { k: 0, d: 1 } }, ajustes: { tema: "oscuro", letra: 2, recorrido: "todo" } });
+  var conC = N.reiniciar(lleno, true), sinC = N.reiniciar(lleno, false);
+  eq(conC, Object.assign(N.nuevo(), { ajustes: lleno.ajustes, notas: lleno.notas, posturas: lleno.posturas }), "reiniciar conserva el cuaderno y los ajustes, y nada más");
+  eq(sinC, Object.assign(N.nuevo(), { ajustes: lleno.ajustes }), "reiniciar todo conserva solo los ajustes");
   Object.keys(otros).forEach(function (k) { eq(st.m[k], otros[k], "la clave ajena «" + k + "» queda intacta"); });
   eq(N.cargar(fake({ "agora.lector.v1": "{roto" })), N.nuevo(), "un guardado roto se lee como nuevo");
   var bloqueado = { getItem: function () { throw new Error("bloqueado"); }, setItem: function () { throw new Error("bloqueado"); },

@@ -83,7 +83,7 @@ una frase, sin que importen las tildes) y siete puertas:
 casos, para ver si se llevan bien entre ellas. Se puede descargar.
 
 **Ajustes** (el engranaje de arriba): tema claro, oscuro o el del teléfono;
-cuatro tamaños de letra; exportar el progreso, importarlo y borrarlo.
+cuatro tamaños de letra; exportar el progreso, importarlo y reiniciarlo (con el cuaderno o sin él).
 
 ## La estética avanza con la historia
 

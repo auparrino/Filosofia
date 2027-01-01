@@ -1,6 +1,6 @@
 {
   "name": "agora",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Ágora: la filosofía y la teología de todo el mundo para leer, en 234 semanas, con recorridos, hilos, línea de tiempo y un repaso para releer lo leído. En castellano. Sitio estático sin dependencias.",
   "engines": {

@@ -20,7 +20,7 @@
 (function () {
   "use strict";
   var N = window.Nucleo;
-  var APP_VERSION = "v1.0";
+  var APP_VERSION = "v1.0.1";
   var DATA = "lang/es/data/";
   var html = document.documentElement;
   var $app = document.getElementById("app");
@@ -721,25 +721,26 @@
     };
     var leidas = cuantasLeidas(), tarjetas = Object.keys(S.tarjetas).length;
     var out = '<h1 tabindex="-1">Ajustes</h1>' +
-      '<section class="card"><fieldset><legend><h2>Tema</h2></legend>' +
-      radio("tema", "auto", "Automático (el del teléfono)", tema === "auto") + radio("tema", "claro", "Claro", tema === "claro") +
-      radio("tema", "oscuro", "Oscuro", tema === "oscuro") + "</fieldset></section>" +
-      '<section class="card"><fieldset><legend><h2>Tamaño de la letra</h2></legend>' +
-      LETRAS.map(function (l, i) { return radio("letra", i, l, letra === i); }).join("") +
-      '<p class="muestra">«Una vida sin examen no merece ser vivida.» (Platón, <cite>Apología</cite> 38a)</p></fieldset></section>' +
       '<section class="card" aria-labelledby="h-prog"><h2 id="h-prog">Tu progreso</h2>' +
       "<p>" + plural(leidas, "semana leída", "semanas leídas") + ", " + plural(tarjetas, "tarjeta", "tarjetas") + " de repaso" + (Object.keys(S.notas).length ? " y " + plural(Object.keys(S.notas).length, "nota", "notas") + " en el cuaderno" : "") + ". Queda guardado en este teléfono.</p>" +
       '<p class="acciones"><button type="button" class="btn" id="exportar">Exportar el progreso</button>' +
       '<button type="button" class="btn sec" id="importar">Importar una copia</button></p>' +
       '<input type="file" id="archivo" accept="application/json,.json" hidden>' +
       '<p id="msg-prog" role="status"></p></section>' +
-      '<section class="card peligro" aria-labelledby="h-borrar"><h2 id="h-borrar">Borrar el progreso</h2>' +
-      "<p>Borra las semanas leídas, dónde quedaste, el repaso y lo que escribiste en el cuaderno. No toca nada más.</p>" +
-      '<p><button type="button" class="btn alerta" id="borrar">Borrar el progreso</button></p>' +
-      '<div id="confirmar" hidden><p><strong>¿Seguro?</strong> No se puede deshacer (salvo que tengas una copia exportada).</p>' +
-      '<p class="acciones"><button type="button" class="btn alerta" id="borrar-si">Sí, borrar todo</button>' +
-      '<button type="button" class="btn sec" id="borrar-no">Cancelar</button></p></div>' +
-      '<p id="msg-borrar" role="status"></p></section>' +
+      '<section class="card peligro" aria-labelledby="h-reset"><h2 id="h-reset">Reiniciar</h2>' +
+      "<p>Para volver a empezar desde la primera semana.</p>" +
+      '<p><button type="button" class="btn alerta" id="reset">Reiniciar</button></p>' +
+      '<div id="confirmar" role="group" aria-labelledby="h-reset" hidden><p><strong>¿Qué querés borrar?</strong> No se puede deshacer; si dudás, antes exportá una copia.</p>' +
+      '<p class="acciones col"><button type="button" class="btn alerta" id="reset-camino">El progreso, y conservar el cuaderno</button>' +
+      '<button type="button" class="btn alerta" id="reset-todo">Todo, también el cuaderno</button>' +
+      '<button type="button" class="btn sec" id="reset-no">Cancelar</button></p></div>' +
+      '<p id="msg-reset" role="status"></p></section>' +
+      '<section class="card"><fieldset><legend><h2>Tema</h2></legend>' +
+      radio("tema", "auto", "Automático (el del teléfono)", tema === "auto") + radio("tema", "claro", "Claro", tema === "claro") +
+      radio("tema", "oscuro", "Oscuro", tema === "oscuro") + "</fieldset></section>" +
+      '<section class="card"><fieldset><legend><h2>Tamaño de la letra</h2></legend>' +
+      LETRAS.map(function (l, i) { return radio("letra", i, l, letra === i); }).join("") +
+      '<p class="muestra">«Una vida sin examen no merece ser vivida.» (Platón, <cite>Apología</cite> 38a)</p></fieldset></section>' +
       '<p class="muted pie">Ágora ' + APP_VERSION + ". Funciona sin internet: lo que se abre una vez queda en el teléfono.</p>";
     if (!mostrar(t, out, S.era)) return;
     if (aviso) { document.getElementById(aviso[0]).textContent = aviso[1]; aviso = null; }
@@ -775,22 +776,22 @@
       fr.readAsText(f);
     });
     var conf = document.getElementById("confirmar");
-    document.getElementById("borrar").addEventListener("click", function () {
+    document.getElementById("reset").addEventListener("click", function () {
       conf.hidden = false;
-      document.getElementById("borrar-no").focus();
+      document.getElementById("reset-no").focus();
     });
-    document.getElementById("borrar-no").addEventListener("click", function () {
+    document.getElementById("reset-no").addEventListener("click", function () {
       conf.hidden = true;
-      document.getElementById("borrar").focus();
+      document.getElementById("reset").focus();
     });
-    document.getElementById("borrar-si").addEventListener("click", function () {
-      var aj = S.ajustes;
-      S = N.borrar(store);
-      S.ajustes = aj;            // the look of the app stays
+    var reiniciar = function (conCuaderno) {
+      S = N.reiniciar(S, conCuaderno);
       save();
-      aviso = ["msg-borrar", "Listo: el progreso está borrado."];
+      aviso = ["msg-reset", "Listo: empezás de nuevo desde la semana 1" + (conCuaderno ? "; el cuaderno sigue como estaba." : ", con el cuaderno en blanco.")];
       render();
-    });
+    };
+    document.getElementById("reset-camino").addEventListener("click", function () { reiniciar(true); });
+    document.getElementById("reset-todo").addEventListener("click", function () { reiniciar(false); });
     enfocar();
   }
 

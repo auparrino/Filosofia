@@ -122,6 +122,7 @@ p { margin: 0 0 .9em; }
 .btn.principal:hover { background: var(--boton-hover); color: var(--boton-tinta); }
 .btn.sec { border-color: var(--cinza-claro); }
 .btn.alerta { border-color: var(--coral-escuro); color: var(--coral-escuro); }
+.acciones.col { flex-direction: column; align-items: stretch; }
 @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .btn.alerta { color: var(--coral-claro); border-color: var(--coral-claro); } }
 html[data-theme="dark"] .btn.alerta { color: var(--coral-claro); border-color: var(--coral-claro); }
 .acciones { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
