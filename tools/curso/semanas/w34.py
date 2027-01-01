@@ -122,7 +122,7 @@ WEEK = {
                     ["comentario mayor (*tafsir*)", "cita cada frase y la explica", "los de la *Física*, *Acerca del alma* y la *Metafísica*"],
                 ]},
                 "ex": [
-                    ["«Averroís, que 'l gran comento feo.» (Averroes, que hizo el gran comentario.)", "Dante, *Infierno* IV 144: lo pone en el limbo, entre los sabios paganos"],
+                    ["«Averoìs, che 'l gran comento feo.» (Averroes, que hizo el gran comentario.)", "Dante, *Infierno* IV 144: lo pone en el limbo, entre los sabios paganos"],
                 ],
                 "warn": "Su Aristóteles no es neutral: también tiene su lectura (por ejemplo, la del intelecto). Y de varias obras el original árabe se perdió y lo conocemos por las traducciones latinas o hebreas.",
                 "tip": "En «La busca de Averroes» (*El Aleph*), Borges lo muestra trabado con la *Poética*: no puede traducir «tragedia» y «comedia» porque en su mundo no hay teatro.",
@@ -444,7 +444,7 @@ WEEK = {
         dilema(
             "Vas a tomar un avión. Volaron miles de millones de vuelos y la física explica por qué vuela. Un amigo te dice: «Igual no sabés que va a volar; solo sabés que hasta ahora voló».",
             "¿Sabés que el avión va a volar?",
-            [opcion("Sí: conozco las causas, y conocer las causas es saber.", "Averroes (*La incoherencia de la incoherencia*)",
+            [opcion("Contestarle que sí lo sé: conozco las causas, y conocer las causas es saber.", "Averroes (*La incoherencia de la incoherencia*)",
                     "Las cosas tienen naturalezas, y la aerodinámica las describe. Negar eso es negar el intelecto.",
                     "Conocer las causas también se basa en experiencias pasadas: ¿cómo sabés que las leyes van a seguir valiendo mañana?"),
              opcion("Lo sé, pero no porque sea necesario: confío en una regularidad que podría romperse.", "al-Ghazali (la costumbre, discusión 17)",
@@ -465,7 +465,7 @@ WEEK = {
         ["tres clases de asentimiento", "para Averroes, los modos en que las personas asienten a la verdad: demostrativo, dialéctico y retórico", "Los filósofos, los teólogos y la mayoría.", "No son tres verdades, sino tres caminos hacia una."],
         ["interpretación (ta'wil)", "leer un pasaje de la Escritura más allá de su sentido literal cuando choca con una demostración", "*Tratado decisivo*: la interpretación no se divulga a quien no puede seguir la demostración.", "No es inventar un sentido: sigue las reglas de la lengua árabe y de la metáfora."],
         ["obligación de filosofar", "tesis de Averroes: la ley religiosa manda estudiar filosofía a quien es capaz", "El Corán pide reflexionar sobre la creación, y la mejor reflexión es la demostración.", "No es obligación para todos: solo para la clase demostrativa."],
-        ["el Comentador", "el nombre con que los latinos llaman a Averroes, por sus comentarios de Aristóteles", "«Averroís, que 'l gran comento feo.» (Dante, *Infierno* IV 144)", "El Filósofo es Aristóteles; el Segundo Maestro, al-Farabi."],
+        ["el Comentador", "el nombre con que los latinos llaman a Averroes, por sus comentarios de Aristóteles", "«Averoìs, che 'l gran comento feo.» (Dante, *Infierno* IV 144)", "El Filósofo es Aristóteles; el Segundo Maestro, al-Farabi."],
         ["unidad del intelecto (monopsiquismo)", "tesis de Averroes: el intelecto material es uno solo para todos los seres humanos", "Comentario mayor a *Acerca del alma* III.", "No es lo mismo que decir que todos pensamos lo mismo: cada uno piensa por sus imágenes."],
         ["averroísmo latino", "los maestros de París del siglo XIII que siguen a Averroes en filosofía, como Siger de Brabante", "Condenados en 1270 y 1277 por el obispo Tempier.", "No es la doctrina de Averroes sin más: es una lectura latina."],
         ["doble verdad", "la acusación de que algo podría ser verdadero en filosofía y falso en la fe", "Prólogo de la condena de 1277: «como si hubiera dos verdades contrarias» (en resumen).", "No es tesis de Averroes, que dice que la verdad no contradice a la verdad."],

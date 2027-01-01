@@ -141,7 +141,7 @@ WEEK = {
             },
             {
                 "h": "Pico: la concordia de las filosofías",
-                "r": "Las 900 tesis de Pico quieren mostrar que todas las sabidurías, griegas, árabes, hebreas y cristianas, dicen en el fondo lo mismo: Platón y Aristóteles concuerdan, y la **Cábala** judía confirma el cristianismo. El papa Inocencio VIII prohibió el debate y condenó las tesis (1487). El *Discurso* se publicó recién en 1496, después de su muerte, y el título «sobre la dignidad del hombre» se lo pusieron editores posteriores.",
+                "r": "Las 900 tesis de Pico quieren mostrar que todas las sabidurías, griegas, árabes, hebreas y cristianas, dicen en el fondo lo mismo: Platón y Aristóteles concuerdan, y la **Cábala** (una tradición mística judía) confirma el cristianismo. El papa Inocencio VIII prohibió el debate y condenó las tesis (1487). El *Discurso* se publicó recién en 1496, después de su muerte, y el título «sobre la dignidad del hombre» se lo pusieron editores posteriores.",
                 "ex": [
                     ["«Gran milagro es el hombre, oh Asclepio.»", "la frase del *Asclepio* hermético con la que Pico abre el *Discurso*"],
                     ["Nada más admirable que el hombre.", "la respuesta del «sarraceno Abdala», que Pico cita al principio"],
@@ -154,7 +154,7 @@ WEEK = {
             },
             {
                 "h": "Erasmo: el *Elogio de la locura*",
-                "r": "Erasmo de Rotterdam (c. 1466-1536) escribe el *Elogio de la locura* (1511) en casa de su amigo Tomás Moro: el título griego, *Moriae encomium*, es un juego con su apellido. Habla la Locura en persona: se elogia, se ríe de los **teólogos** que discuten sutilezas, de los monjes, de los reyes que hacen guerras y de los papas guerreros. Al final, la burla da un giro: la verdadera locura es la **cristiana**, la de la cruz, que el mundo toma por necedad.",
+                "r": "Erasmo de Rotterdam (c. 1466-1536) escribe el *Elogio de la locura* en 1509, en casa de su amigo Tomás Moro, y lo publica en 1511: el título griego, *Moriae encomium*, es un juego con su apellido. Habla la Locura en persona: se elogia, se ríe de los **teólogos** que discuten sutilezas, de los monjes, de los reyes que hacen guerras y de los papas guerreros. Al final, la burla da un giro: la verdadera locura es la **cristiana**, la de la cruz, que el mundo toma por necedad.",
                 "ex": [
                     ["La Locura dice que sin ella nadie se casaría, nadie tendría hijos y ningún amigo soportaría a otro.", "en resumen, el comienzo del *Elogio de la locura*: la ironía de que la vida se sostiene en ilusiones"],
                     ["*Dulce bellum inexpertis*: la guerra es dulce para quien no la probó.", "uno de los *Adagios* de Erasmo (1515), un alegato contra la guerra"],
@@ -432,7 +432,7 @@ WEEK = {
                     "¿Dónde termina la enfermedad y empieza el carácter? La línea no es obvia.")],
             despues="¿Y si en lugar de tu hijo se tratara de vos, hoy, por decisión propia? ¿Elegir no tener que elegir más sería un uso de la libertad de Pico o su renuncia?"),
         dilema(
-            "En una isla imaginaria, como en *Utopía*, no hay propiedad privada, nadie pasa hambre y todos trabajan seis horas; a cambio, para viajar de una ciudad a otra hace falta permiso, y cada uno vive a la vista de los vecinos.",
+            "En una isla imaginaria, como en *Utopía*, no hay propiedad privada, nadie pasa hambre y todos trabajan seis horas; a cambio, para viajar de una ciudad a otra hace falta permiso, y cada uno vive a la vista de los vecinos. Te ofrecen mudarte ahí.",
             "¿Te mudarías?",
             [opcion("Sí: la seguridad material de todos vale más que la privacidad.", "Hitlodeo, el narrador de *Utopía*",
                     "Donde hay propiedad privada, unos pocos se quedan con todo y los demás viven en la miseria.",
@@ -453,7 +453,7 @@ WEEK = {
         ["docta ignorancia", "el saber de que la verdad infinita excede la mente finita, que se le acerca sin alcanzarla", "El polígono inscrito que nunca llega a ser el círculo (Cusa, *La docta ignorancia* I 3).", "No es el escepticismo: no suspende el juicio, sabe por qué no alcanza."],
         ["coincidencia de los opuestos", "en el infinito, los contrarios (máximo y mínimo, recta y curva) coinciden", "Un círculo infinito es una línea recta (Cusa).", "No es la unidad de los contrarios de Heráclito (semana 3), que se da en el mundo que cambia."],
         ["prisca theologia", "una sabiduría antigua (Hermes, Zoroastro, Orfeo, Pitágoras, Platón) que habría anticipado la verdad cristiana", "Ficino traduce el *Corpus hermético* antes que a Platón.", "No es la teología de los Padres de la Iglesia: es pagana."],
-        ["Corpus hermético", "textos griegos atribuidos a Hermes Trismegisto, que el Renacimiento creyó egipcios y antiquísimos", "«Gran milagro es el hombre, oh Asclepio.» (*Asclepio*, citado por Pico)", "Casaubon mostró en 1614 que son de los primeros siglos después de Cristo."],
+        ["Corpus hermético", "textos griegos atribuidos a Hermes Trismegisto, que el Renacimiento creyó egipcios y antiquísimos", "«Gran milagro es el hombre, oh Asclepio.» (*Asclepio*, un texto hermético que circulaba aparte, en latín; lo cita Pico)", "Casaubon mostró en 1614 que son de los primeros siglos después de Cristo."],
         ["copula mundi", "en Ficino, el alma racional como vínculo y centro de la jerarquía de los seres", "Entre Dios y el ángel, arriba, y la cualidad y el cuerpo, abajo (*Teología platónica* III).", "Ficino le da al alma un lugar fijo; Pico, ninguno."],
         ["dignidad del hombre (Pico)", "la excelencia humana de no tener naturaleza fija y poder elegir lo que se llega a ser", "«Te puse en el centro del mundo… para que te modeles en la forma que prefieras.»", "No es un rango alto en la escala de los seres: es no tener rango asignado."],
         ["hombre camaleón", "la imagen de Pico del ser humano que cambia de forma según lo que cultiva", "«¿Quién no admirará a este camaleón nuestro?»", "No es inconstancia moral: es la capacidad de subir o bajar en la escala de los seres."],

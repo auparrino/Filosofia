@@ -82,7 +82,7 @@ WEEK = {
             },
             {
                 "h": "Hay una sola sustancia",
-                "r": "De las definiciones Spinoza deduce que no puede haber dos sustancias del mismo atributo (E1P5), que existir pertenece a la naturaleza de la sustancia (E1P7) y que Dios, la sustancia de **infinitos atributos** (def. 6), existe necesariamente (E1P11). Si Dios tiene todos los atributos y no puede haber dos sustancias con el mismo, no queda lugar para otra: «fuera de Dios no puede darse ni concebirse ninguna sustancia» (E1P14).",
+                "r": "De las definiciones Spinoza deduce que no puede haber dos sustancias del mismo atributo (E1P5: si compartieran la esencia, no quedaría nada que las distinguiera), que existir pertenece a la naturaleza de la sustancia (E1P7) y que Dios, la sustancia de **infinitos atributos** (def. 6), existe necesariamente (E1P11). Si Dios tiene todos los atributos y no puede haber dos sustancias con el mismo, no queda lugar para otra: «fuera de Dios no puede darse ni concebirse ninguna sustancia» (E1P14).",
                 "table": {"head": ["Autor", "¿Cuántas sustancias?", "Cuáles"], "rows": [
                     ["Aristóteles (semana 14)", "muchas", "cada individuo"],
                     ["Descartes (semana 47)", "dos tipos creados, más Dios", "las mentes y los cuerpos; Dios infinito"],
@@ -112,7 +112,7 @@ WEEK = {
                     ["«Todo lo que es, es en Dios, y nada puede ser ni concebirse sin Dios.»", "*Ética* I, prop. 15"],
                     ["«Dios es causa inmanente, pero no transitiva, de todas las cosas.»", "*Ética* I, prop. 18"],
                 ],
-                "warn": "Spinoza nunca usó la palabra **panteísmo**: la inventó John Toland en 1705. Y hay discusión sobre si le cabe, porque los modos son en Dios pero Dios no es la suma de los modos.",
+                "warn": "Spinoza nunca usó la palabra **panteísmo**: aparece después de su muerte: en latín la usa Joseph Raphson en 1697, hablando justamente de él, y John Toland difunde «panteísta» en 1705. Y hay discusión sobre si le cabe, porque los modos son en Dios pero Dios no es la suma de los modos.",
                 "q": [
                     q("¿Qué afirma E1P15?", "que todo lo que es, es en Dios", ["que todo lo que es, es en Dios", "que Dios creó el mundo de la nada", "que Dios es una de las cosas del mundo"]),
                     q("Que Dios sea causa inmanente quiere decir que…", "sus efectos quedan en él", ["sus efectos quedan en él", "actúa desde fuera del mundo", "solo causa las cosas buenas"]),
@@ -215,7 +215,7 @@ WEEK = {
             },
             {
                 "h": "El asilo de la ignorancia",
-                "r": "Una teja cae de un techo y mata a un hombre. El finalista pregunta: ¿por qué sopló el viento justo entonces?, ¿por qué el hombre pasaba justo por ahí?, y así hasta refugiarse en la **voluntad de Dios**, «el asilo de la ignorancia». Para Spinoza la verdad habría quedado oculta para siempre si la **matemática**, que no trata de fines sino de esencias y propiedades, no hubiera mostrado otra norma de verdad.",
+                "r": "Una piedra cae de un techo y mata a un hombre. El finalista pregunta: ¿por qué sopló el viento justo entonces?, ¿por qué el hombre pasaba justo por ahí?, y así hasta refugiarse en la **voluntad de Dios**, «el asilo de la ignorancia». Para Spinoza la verdad habría quedado oculta para siempre si la **matemática**, que no trata de fines sino de esencias y propiedades, no hubiera mostrado otra norma de verdad.",
                 "ex": [
                     ["La voluntad de Dios, ese asilo de la ignorancia.", "*Ética* I, apéndice, en resumen"],
                     ["Los que buscan las causas verdaderas de los milagros son tenidos por herejes por quienes viven del asombro del vulgo.", "*Ética* I, apéndice, en resumen"],
@@ -438,7 +438,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "Una amiga sobrevivió a un choque en la General Paz en el que el auto quedó destruido. Te dice: «Algo me salvó. Esto pasó por algo, tengo que descubrir para qué».",
+            "Una amiga sobrevivió a un choque en la General Paz en el que el auto quedó destruido. Te dice: «Algo me salvó. Esto pasó por algo, tengo que descubrir para qué». Y espera que le digas algo.",
             "¿Qué le decís?",
             [opcion("Que pasó por causas (la velocidad, el airbag, el ángulo), pero no para nada: buscarle un fin es el asilo de la ignorancia.", "Spinoza (*Ética* I, apéndice)",
                     "Todo se sigue con necesidad; el «para qué» es una proyección de nuestros deseos sobre la naturaleza.",
@@ -451,7 +451,7 @@ WEEK = {
                     "Si el sentido lo pone ella, ¿no se está engañando al decir que «algo» la salvó?")],
             despues="¿Y si en vez de salvarse hubiera quedado paralítica? ¿Seguirías respondiendo lo mismo? Si tu respuesta cambia según el resultado, ¿qué dice eso del «para qué»?"),
         dilema(
-            "En una charla, alguien dice: «Spinoza llama Dios a la naturaleza, pero un Dios que no piensa en vos, no te escucha y no te salva no es Dios. Spinoza era ateo con otras palabras».",
+            "En una charla, alguien dice: «Spinoza llama Dios a la naturaleza, pero un Dios que no piensa en vos, no te escucha y no te salva no es Dios. Spinoza era ateo con otras palabras». Los demás no se ponen de acuerdo.",
             "¿Spinoza era ateo?",
             [opcion("Sí: un Dios sin voluntad ni providencia es la naturaleza con otro nombre.", "Pierre Bayle (*Diccionario histórico y crítico*, 1697) y muchos de sus contemporáneos",
                     "Lo que la religión llama Dios es una persona que crea, juzga y salva; eso es justo lo que Spinoza niega.",
@@ -478,7 +478,7 @@ WEEK = {
         ["paralelismo (orden y conexión)", "la tesis de que el orden de las ideas es el mismo que el de las cosas", "«El orden y conexión de las ideas es el mismo que el orden y conexión de las cosas.» (E2P7)", "No son dos series de cosas distintas que interactúan: es una sola, bajo dos atributos."],
         ["necesitarismo", "la tesis de que todo lo que ocurre ocurre necesariamente y no podría haber sido de otro modo", "«En la naturaleza no hay nada contingente.» (E1P29; también E1P33)", "Es más fuerte que el determinismo causal: tampoco las leyes ni el mundo podrían ser otros."],
         ["prejuicio finalista", "creer que la naturaleza y Dios obran por fines, como los hombres", "Los ojos para ver, el sol para iluminar, los peces para comer (E1, apéndice).", "No niega que los hombres tengan fines: niega que la naturaleza los tenga."],
-        ["asilo de la ignorancia", "recurrir a la voluntad de Dios para explicar lo que no se sabe explicar por causas", "La teja que cae y mata a un hombre (E1, apéndice).", "No es una crítica a la religión entera, sino a una manera de argumentar: reducir a la ignorancia."],
+        ["asilo de la ignorancia", "recurrir a la voluntad de Dios para explicar lo que no se sabe explicar por causas", "La piedra que cae y mata a un hombre (E1, apéndice).", "No es una crítica a la religión entera, sino a una manera de argumentar: reducir a la ignorancia."],
         ["herem", "la expulsión de la comunidad judía, con prohibición de trato", "El herem contra Spinoza en Ámsterdam, el 27 de julio de 1656.", "No es una excomunión de la Iglesia ni una condena de la Inquisición."],
     ],
 }

@@ -146,7 +146,7 @@ WEEK = {
                     ["Dos definiciones de causa: un objeto seguido de otro, cuando todos los parecidos al primero son seguidos por parecidos al segundo; o un objeto seguido de otro cuya aparición siempre lleva el pensamiento al otro.", "*Investigación* VII, 2, en resumen"],
                 ],
                 "warn": "Hume no niega que digamos «causa» con sentido: le da **dos definiciones** (una por la regularidad, otra por la expectativa de la mente). Lo que niega es que conozcamos un poder oculto en las cosas.",
-                "tip": "Por eso a la de Hume se la llama **teoría de la regularidad**: ser causa es ser seguido regularmente. La discusión sigue hoy (contrafácticos, leyes de la naturaleza).",
+                "tip": "Por eso a la de Hume se la llama **teoría de la regularidad**: ser causa es ser seguido regularmente. La discusión sigue hoy: algunos prefieren definir la causa por lo que habría pasado sin ella (si no hubiera tirado la piedra, el vidrio estaría sano).",
                 "q": [
                     q("¿Qué ve Hume cuando mira una causa y su efecto?", "contigüidad, prioridad y conjunción constante", ["contigüidad, prioridad y conjunción constante", "la fuerza que pasa de uno a otro", "la necesidad del efecto"]),
                     q("¿De dónde viene, según Hume, la idea de conexión necesaria?", "de la determinación de la mente a pasar de la causa al efecto", ["de la determinación de la mente a pasar de la causa al efecto", "de una impresión de los objetos", "de una idea innata"]),

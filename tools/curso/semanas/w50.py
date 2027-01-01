@@ -187,17 +187,17 @@ WEEK = {
             },
             {
                 "h": "Derecho es potencia; la democracia",
-                "r": "En el capítulo XVI Spinoza define el **derecho natural** de cada cosa como su **potencia**: los peces grandes, por derecho natural, comen a los chicos. Como Hobbes, explica el Estado por un pacto; pero, a diferencia de él, sostiene que nadie transfiere todo su derecho, y en una carta lo dice así: él conserva siempre intacto el derecho natural (Carta 50, a Jelles, 1674). La **democracia** es, para él, el régimen más natural y el que más se acerca a la libertad que la naturaleza concede a cada uno.",
+                "r": "En el capítulo XVI Spinoza define el **derecho natural** de cada cosa como su **potencia**: los peces grandes, por derecho natural, comen a los chicos. Como Hobbes, explica el Estado por un pacto; pero sostiene que nadie puede transferirle al soberano todo su derecho (cap. XVII). En una carta marca así la diferencia con Hobbes: él conserva siempre intacto el derecho natural (Carta 50, a Jelles, 1674). La **democracia** es, para él, el régimen más natural y el que más se acerca a la libertad que la naturaleza concede a cada uno.",
                 "table": {"head": ["", "Hobbes (semana 45)", "Spinoza"], "rows": [
                     ["derecho natural", "libertad de usar el propio poder", "igual a la potencia"],
-                    ["con el pacto", "se transfiere todo al soberano", "nunca se transfiere todo"],
-                    ["el mejor régimen", "la monarquía absoluta", "la democracia, la más natural"],
+                    ["con el pacto", "se cede casi todo: queda el derecho a defender la propia vida", "nunca se transfiere todo"],
+                    ["el mejor régimen", "la monarquía", "la democracia, la más natural"],
                     ["el miedo", "el fundamento de la obediencia", "lo que el Estado debe quitar"],
                 ]},
                 "ex": [
                     ["Los peces están determinados por naturaleza a nadar, y los grandes a comerse a los chicos.", "*Tratado teológico-político* XVI, en resumen"],
                 ],
-                "warn": "Que el derecho sea potencia no quiere decir que «el que puede, tiene razón» en sentido moral: describe el estado de naturaleza. Por eso la potencia de muchos unidos (la multitud) es la base del Estado.",
+                "warn": "Que el derecho sea potencia no quiere decir que «el que puede, tiene razón» en sentido moral: describe el estado de naturaleza. Por eso la potencia de muchos unidos (la multitud) es la base del Estado. Y su democracia tenía un límite grande: en el *Tratado político* (XI, 3-4) deja afuera a las mujeres y a los sirvientes.",
                 "q": [
                     q("Para Spinoza, el derecho natural de una cosa es…", "su potencia", ["su potencia", "lo que Dios le permite", "lo que la razón aprueba"]),
                     q("¿En qué se separa Spinoza de Hobbes sobre el pacto?", "en que nadie transfiere todo su derecho", ["en que nadie transfiere todo su derecho", "en que no hay pacto", "en que el soberano tiene que ser un rey"]),
@@ -436,7 +436,7 @@ WEEK = {
                     "¿Quién decide qué es «presentar bien» la otra posición? El criterio puede volverse una censura disfrazada.")],
             despues="¿Y si la docente, con los mismos argumentos, defendiera una ley que a vos te parece injusta? ¿Mantenés la respuesta?"),
         dilema(
-            "Hace un año tu mejor amigo se separó y sigue revisando todos los días las redes de su ex. Sabe que le hace mal, dice que lo quiere dejar, y no puede.",
+            "Hace un año tu mejor amigo se separó y sigue revisando todos los días las redes de su ex. Sabe que le hace mal, dice que lo quiere dejar, y no puede. Te pide un consejo.",
             "¿Qué le aconsejás?",
             [opcion("Que trate de entender de dónde viene lo que siente, sus causas: entender una pasión ya es dejar de padecerla.", "Spinoza (*Ética* V, prop. 3)",
                     "La servidumbre es ignorar las causas; una idea clara del afecto lo vuelve activo.",

@@ -50,6 +50,7 @@ cite { font-style: italic; }
 :focus-visible { outline: 3px solid var(--sol); outline-offset: 2px; border-radius: 4px; }
 h1:focus, h2:focus, main:focus { outline: none; }
 
+.la-pregunta { font-size: 1.15rem; line-height: 1.35; margin: 18px 0 10px; }
 p.verso { line-height: 1.55; padding-left: 1.2em; text-indent: -1.2em; }
 .saltar { position: absolute; left: 8px; top: -120px; z-index: 50; background: var(--papel); color: var(--tinta);
   padding: 8px 12px; border-radius: 8px; box-shadow: var(--sombra); }

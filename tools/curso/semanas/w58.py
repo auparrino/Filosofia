@@ -38,7 +38,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["La *Enciclopedia* quiere «cambiar la manera común de pensar».", "Diderot, artículo «Enciclopedia» (*Enciclopedia*, vol. V, 1755)"],
-                    ["Malesherbes, el director de la censura, escondió en su propia casa los manuscritos de la *Enciclopedia* cuando se ordenó secuestrarlos.", "un episodio de 1752, según los historiadores de la *Enciclopedia*"],
+                    ["Malesherbes, el director de la censura, escondió en su propia casa los manuscritos de la *Enciclopedia* cuando se ordenó secuestrarlos.", "un episodio que unos historiadores ponen en 1752 y otros, en 1759"],
                 ],
                 "warn": "Los *philosophes* no eran todos ateos ni todos revolucionarios: Voltaire era deísta y admiraba a los reyes «ilustrados»; Rousseau (semana 59) peleó con casi todos ellos.",
                 "q": [
@@ -48,7 +48,7 @@ WEEK = {
             },
             {
                 "h": "Voltaire, Inglaterra y el deísmo",
-                "r": "François-Marie Arouet, **Voltaire** (1694-1778), pasó dos veces por la Bastilla y vivió exiliado en Inglaterra (1726-1728). De ahí sacó las ***Cartas filosóficas*** (1734), que elogian la tolerancia inglesa, a Locke y a Newton, y que el Parlamento de París mandó quemar. Su religión es el **deísmo**: hay un Dios, autor del orden del mundo como un relojero lo es del reloj, pero sin revelación, dogmas, milagros ni Iglesia. Contra el fanatismo firmaba sus cartas con un lema: ***Écrasez l'infâme*** («aplastad a la infame»).",
+                "r": "François-Marie Arouet, **Voltaire** (1694-1778), pasó dos veces por la Bastilla y vivió exiliado en Inglaterra (1726-1728). De ahí sacó las ***Cartas filosóficas*** (1734), que elogian la tolerancia inglesa, a Locke y a Newton, y que el Parlamento de París mandó quemar. Su religión es el **deísmo**: hay un Dios, autor del orden del mundo como un relojero lo es del reloj, pero sin revelación, dogmas, milagros ni Iglesia. Contra el fanatismo firmaba sus cartas con un lema: ***Écrasez l'infâme*** («aplasten a la infame»).",
                 "table": {"head": ["Posición", "¿Dios?", "¿Revelación, milagros, Iglesia?", "Quién"], "rows": [
                     ["teísmo cristiano", "sí, personal y providente", "sí", "la Iglesia; Pascal (semana 48)"],
                     ["deísmo", "sí, autor del orden", "no", "Voltaire"],
@@ -95,7 +95,7 @@ WEEK = {
             },
             {
                 "h": "La Enciclopedia",
-                "r": "La ***Enciclopedia o diccionario razonado de las ciencias, las artes y los oficios*** (1751-1772: diecisiete tomos de texto y once de láminas) la dirigieron **Diderot** y el matemático **d'Alembert**. Su *Discurso preliminar* (d'Alembert, 1751) ordena el saber con un **árbol** tomado de Bacon (semana 44): memoria (historia), razón (filosofía) e imaginación (poesía). Era revolucionaria por lo que ponía al lado de la teología: los **oficios** (cómo se hace un alfiler, una media, una impresión), dibujados con detalle, y artículos que criticaban por debajo, con remisiones irónicas entre entradas. En 1759 le retiraron el permiso real y la pusieron en el Índice; Diderot siguió casi solo, en secreto.",
+                "r": "La ***Enciclopedia o diccionario razonado de las ciencias, las artes y los oficios*** (1751-1772: diecisiete tomos de texto y once de láminas) la dirigieron **Diderot** y el matemático **d'Alembert**. Su *Discurso preliminar* (d'Alembert, 1751) ordena el saber con un **árbol** tomado de Bacon (semana 44): memoria (historia), razón (filosofía) e imaginación (poesía). Era revolucionaria por lo que ponía al lado de la teología: los **oficios** (cómo se hace un alfiler, una media, una impresión), dibujados con detalle, y artículos que criticaban por debajo, con remisiones irónicas entre entradas. En 1759 le retiraron el permiso real y la pusieron en el Índice de libros prohibidos; Diderot siguió casi solo, en secreto.",
                 "table": {"head": ["Facultad", "Rama del saber", "Ejemplo"], "rows": [
                     ["memoria", "historia (incluida la natural)", "la historia de los metales"],
                     ["razón", "filosofía (y la teología, como una rama más)", "la lógica, la física"],
@@ -148,7 +148,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["«El hombre no es desdichado más que porque desconoce la naturaleza.»", "d'Holbach, *Sistema de la naturaleza* (1770), primera frase del prefacio"],
-                    ["Hume, en una cena en lo de d'Holbach, habría dicho que nunca había visto un ateo; el barón le habría contestado que estaba sentado a la mesa con diecisiete.", "anécdota famosa, de transmisión indirecta (se la atribuye a un relato de Diderot)"],
+                    ["En la mesa de d'Holbach, Hume dijo que no creía en los ateos porque nunca había visto uno. El barón le pidió que contara a los presentes: eran dieciocho, quince ateos, y los otros tres no sabían qué pensar.", "lo cuenta Diderot en una carta a Sophie Volland (octubre de 1765), en resumen; en otra versión, los ateos son diecisiete"],
                 ],
                 "warn": "Voltaire no se sumó: le contestó a d'Holbach que el orden del mundo pide un ordenador, y que el ateísmo es tan peligroso para la sociedad como el fanatismo. El materialismo dividió a los *philosophes*.",
                 "q": [
@@ -158,7 +158,7 @@ WEEK = {
             },
             {
                 "h": "Émilie du Châtelet: Leibniz y Newton",
-                "r": "**Gabrielle Émilie Le Tonnelier de Breteuil, marquesa du Châtelet** (1706-1749), vivió con Voltaire en Cirey, donde montaron un laboratorio. En las ***Instituciones de física*** (1740) hace algo que casi nadie intentaba: fundar la física de **Newton** en la metafísica de **Leibniz** (el principio de contradicción y el de **razón suficiente**). Intervino en la gran disputa de la **fuerza viva**: con los experimentos de 's Gravesande (bolas que caen sobre arcilla) defendió que la fuerza de un cuerpo en movimiento crece con el **cuadrado** de la velocidad (*mv*²), como decía Leibniz, contra los newtonianos. Su traducción comentada de los *Principia* de Newton, terminada antes de morir y publicada en 1756-1759, sigue siendo la francesa de referencia.",
+                "r": "**Gabrielle Émilie Le Tonnelier de Breteuil, marquesa du Châtelet** (1706-1749), vivió con Voltaire en Cirey, donde montaron un laboratorio. En las ***Instituciones de física*** (1740) hace algo que casi nadie intentaba: fundar la física de **Newton** en la metafísica de **Leibniz** (el principio de contradicción y el de **razón suficiente**). Intervino en la gran disputa de la **fuerza viva**: con los experimentos de 's Gravesande (bolas que caen sobre arcilla) defendió que la fuerza de un cuerpo en movimiento crece con el **cuadrado** de la velocidad (*mv*²; hoy diríamos que discutían sobre la energía cinética), como decía Leibniz, contra los newtonianos. Su traducción comentada de los *Principia* de Newton, terminada antes de morir y publicada en 1756-1759, sigue siendo la francesa de referencia.",
                 "ex": [
                     ["Si yo fuera rey, repararía un abuso que recorta, por así decir, la mitad del género humano: haría participar a las mujeres de todos los derechos de la humanidad, y sobre todo de los del espíritu.", "du Châtelet, prefacio a su traducción de *La fábula de las abejas* de Mandeville (c. 1735), en resumen"],
                     ["La felicidad depende de nosotros: de tener pasiones, salud, gusto, ilusiones y de librarnos de los prejuicios.", "du Châtelet, *Discurso sobre la felicidad* (escrito c. 1746-1747), en resumen"],
@@ -171,7 +171,7 @@ WEEK = {
             },
             {
                 "h": "Condorcet: el progreso indefinido",
-                "r": "**Nicolas de Condorcet** (1743-1794), matemático y el último gran *philosophe*, apoyó la Revolución y fue diputado. Condenado por los jacobinos, se escondió nueve meses en una pensión de París y escribió el ***Bosquejo de un cuadro histórico de los progresos del espíritu humano*** (publicado en 1795): la historia en **diez épocas**, de las tribus a la Revolución, y una décima sobre el futuro. Sus tres esperanzas: que se destruya la **desigualdad entre naciones**, que avance la **igualdad dentro de cada pueblo** y que el hombre se **perfeccione** realmente. La **perfectibilidad** humana, dice, es **indefinida**. Lo detuvieron en marzo de 1794 y murió en la cárcel al día siguiente.",
+                "r": "**Nicolas de Condorcet** (1743-1794), matemático y el último gran *philosophe*, apoyó la Revolución y fue diputado. Condenado por los jacobinos, se escondió nueve meses en una pensión de París y escribió el ***Bosquejo de un cuadro histórico de los progresos del espíritu humano*** (publicado en 1795): la historia en **diez épocas**: nueve van de las tribus a la Revolución, y la décima es el futuro. Sus tres esperanzas: que se destruya la **desigualdad entre naciones**, que avance la **igualdad dentro de cada pueblo** y que el hombre se **perfeccione** realmente. La **perfectibilidad** humana, dice, es **indefinida**. Lo detuvieron en marzo de 1794 y a los dos días apareció muerto en la celda.",
                 "ex": [
                     ["La naturaleza no puso ningún término al perfeccionamiento de las facultades humanas: la perfectibilidad del hombre es realmente indefinida.", "Condorcet, *Bosquejo*, introducción, en resumen"],
                     ["Las tres esperanzas de la décima época: la igualdad entre naciones, la igualdad dentro de un pueblo y el perfeccionamiento real del hombre.", "*Bosquejo*, décima época, en resumen"],
@@ -185,7 +185,7 @@ WEEK = {
             },
             {
                 "h": "Condorcet: votos, mujeres y esclavos",
-                "r": "Condorcet aplicó la matemática a la política. En el *Ensayo sobre la aplicación del análisis a la probabilidad de las decisiones tomadas por mayoría* (1785) muestra dos cosas: el **teorema del jurado** (si cada votante tiene más de la mitad de probabilidad de acertar, la mayoría acierta más cuanto más votantes hay) y la **paradoja de Condorcet** (con tres opciones, la mayoría puede preferir A a B, B a C y C a A: la «voluntad de la mayoría» puede ser incoherente). Y llevó el universalismo hasta donde pocos: contra la **esclavitud** (*Reflexiones sobre la esclavitud de los negros*, 1781) y a favor del **voto de las mujeres** (*Sobre la admisión de las mujeres al derecho de ciudadanía*, 1790).",
+                "r": "Condorcet aplicó la matemática a la política. En el *Ensayo sobre la aplicación del análisis a la probabilidad de las decisiones tomadas por mayoría* (1785) muestra dos cosas: el **teorema del jurado** (si hay dos respuestas posibles, cada uno vota por su cuenta y tiene más de la mitad de probabilidad de acertar, la mayoría acierta más cuanto más votantes hay) y la **paradoja de Condorcet** (con tres opciones, la mayoría puede preferir A a B, B a C y C a A: la «voluntad de la mayoría» puede ser incoherente). Y llevó el universalismo hasta donde pocos: contra la **esclavitud** (*Reflexiones sobre la esclavitud de los negros*, 1781) y a favor del **voto de las mujeres** (*Sobre la admisión de las mujeres al derecho de ciudadanía*, 1790).",
                 "table": {"head": ["Votante", "1.ª preferencia", "2.ª", "3.ª"], "rows": [
                     ["1", "A", "B", "C"],
                     ["2", "B", "C", "A"],
@@ -446,7 +446,7 @@ WEEK = {
         ["Enciclopedia (Diderot y d'Alembert)", "el *Diccionario razonado de las ciencias, las artes y los oficios* (1751-1772), obra colectiva de la Ilustración", "Diderot: «cambiar la manera común de pensar» (artículo «Enciclopedia»).", "No era neutral: criticaba por remisiones y daba a los oficios el lugar de la teología."],
         ["árbol de los conocimientos", "la clasificación del saber del *Discurso preliminar* según tres facultades: memoria, razón e imaginación", "d'Alembert, *Discurso preliminar* (1751), siguiendo a Bacon.", "La teología queda como una rama de la razón, no como la cima."],
         ["deísmo", "creencia en un Dios autor del orden del mundo, sin revelación, milagros ni Iglesia", "El relojero de Voltaire.", "No es ateísmo (niega a Dios) ni teísmo cristiano (acepta revelación)."],
-        ["écrasez l'infâme", "«aplastad a la infame»: el lema de Voltaire contra la superstición y el fanatismo", "Lo usaba para cerrar sus cartas desde comienzos de la década de 1760.", "*L'infâme* no es Dios: es el fanatismo institucional."],
+        ["écrasez l'infâme", "«aplasten a la infame»: el lema de Voltaire contra la superstición y el fanatismo", "Lo usaba para cerrar sus cartas desde comienzos de la década de 1760.", "*L'infâme* no es Dios: es el fanatismo institucional."],
         ["tolerancia (en Voltaire)", "aceptar a los que creen distinto como hermanos, porque la creencia no se fuerza y las diferencias son mínimas", "*Tratado sobre la tolerancia* (1763), con el caso Calas.", "La frase «defenderé hasta la muerte tu derecho a decirlo» es apócrifa (E. B. Hall, 1906)."],
         ["cultivar nuestro jardín", "la consigna final de *Cándido*: ocuparse de lo que está a mano en lugar de especular sobre la providencia", "«Hay que cultivar nuestro jardín» (*Cándido* XXX).", "No es necesariamente quietismo: el trabajo aleja el aburrimiento, el vicio y la necesidad."],
         ["hombre máquina", "la tesis de La Mettrie de que el hombre, como el animal, es un cuerpo organizado sin alma inmaterial", "«El cuerpo humano es una máquina que da cuerda a sus propios resortes» (1747).", "Descartes decía máquinas a los animales, no al hombre (semana 47)."],
@@ -456,6 +456,6 @@ WEEK = {
         ["fuerza viva (vis viva)", "la medida de la fuerza de un cuerpo en movimiento por *mv*², defendida por Leibniz y du Châtelet", "Los experimentos de 's Gravesande con bolas sobre arcilla.", "No es la cantidad de movimiento (*mv*) de los cartesianos: hoy se ve que miden cosas distintas."],
         ["perfectibilidad indefinida", "la tesis de Condorcet de que la naturaleza no puso límite al perfeccionamiento humano", "*Bosquejo de un cuadro histórico de los progresos del espíritu humano* (1795).", "No es progreso garantizado; y en Rousseau (semana 59) la perfectibilidad también trae desdichas."],
         ["paradoja de Condorcet", "con tres o más opciones, las preferencias de la mayoría pueden formar un ciclo aunque cada votante sea coherente", "A gana a B, B a C y C a A (*Ensayo*, 1785).", "No es el teorema del jurado, que habla de la probabilidad de acertar."],
-        ["teorema del jurado", "si cada votante acierta con probabilidad mayor que la mitad, la mayoría acierta más cuanto más votantes hay", "Condorcet, *Ensayo* (1785).", "No dice que la mayoría siempre tenga razón: con votantes peores que el azar, falla más."],
+        ["teorema del jurado", "entre dos opciones, si cada votante decide por su cuenta y acierta con probabilidad mayor que la mitad, la mayoría acierta más cuanto más votantes hay", "Condorcet, *Ensayo* (1785).", "No dice que la mayoría siempre tenga razón: con votantes peores que el azar, falla más."],
     ],
 }

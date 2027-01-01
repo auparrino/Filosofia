@@ -17,7 +17,7 @@ WEEK = {
         "Las categorías valen **solo para fenómenos**; el **noúmeno** es un concepto límite, que se piensa pero no se conoce (A255/B310-311).",
         "La razón busca lo **incondicionado** y produce tres ideas: el **alma**, el **mundo** y **Dios**. Al tomarlas por objetos cae en una **ilusión trascendental**.",
         "Los **paralogismos** (el alma), las **antinomias** (el mundo: ¿tuvo comienzo?) y el **ideal** (Dios) son los tres errores de la metafísica.",
-        "«El ser no es un **predicado real**» (A598/B626): cien táleros reales no tienen ni un céntimo más que cien posibles.",
+        "«El ser no es un **predicado real**» (A598/B626): cien táleros (monedas de plata) reales no contienen nada más que cien posibles.",
         "Kant «tuvo que suprimir el saber para dejar lugar a la fe» (B XXX): las ideas no se conocen, pero sirven como **reglas** y quedan abiertas para la razón práctica.",
     ],
     "lesson": {
@@ -74,6 +74,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["«El yo pienso tiene que poder acompañar todas mis representaciones.»", "Kant, *Crítica de la razón pura* B131"],
+                            ["Si de una melodía cada nota la oyera una persona distinta, no habría melodía para nadie: hace falta uno que las oiga todas y las junte en un orden.", "un ejemplo nuestro para la unidad de la apercepción"],
                     ["Hume buscó el yo entre sus percepciones y no lo encontró (semana 57).", "Kant le da la razón en que no es una impresión; pero sin esa unidad no habría ni siquiera percepciones «mías»"],
                 ],
                 "warn": "El yo pienso de Kant no es el cogito de Descartes (semana 46): Descartes concluía que soy una **cosa** pensante; Kant dice que el yo pienso es una **función** de unidad, y que de ella no se sigue nada sobre qué sustancia soy (ver los paralogismos).",
@@ -211,7 +212,7 @@ WEEK = {
             },
             {
                 "h": "Las pruebas de Dios y el ser que no es predicado",
-                "r": "Kant reduce las pruebas especulativas de Dios a tres: la **ontológica** (del concepto a la existencia), la **cosmológica** (de la existencia de algo contingente a un ser necesario) y la **fisicoteológica** (del orden del mundo a un autor). Contra la primera: **el ser no es un predicado real**, no es un concepto que se agregue al de una cosa; es la mera **posición** de la cosa con todas sus notas (A598/B626). Cien táleros reales no contienen ni uno más que cien posibles. La cosmológica descansa, sin decirlo, en la ontológica (A607/B635); la fisicoteológica daría a lo sumo un arquitecto, no un creador (A627/B655).",
+                "r": "Kant reduce las pruebas especulativas de Dios a tres: la **ontológica** (del concepto a la existencia), la **cosmológica** (de la existencia de algo contingente a un ser necesario) y la **fisicoteológica** (del orden del mundo a un autor). Contra la primera: **el ser no es un predicado real**, no es un concepto que se agregue al de una cosa; es la mera **posición** de la cosa con todas sus notas (A598/B626). Cien táleros reales no contienen nada más que cien posibles: si los reales tuvieran algo extra, mi concepto no sería el de esos cien táleros. La cosmológica descansa, sin decirlo, en la ontológica (A607/B635); la fisicoteológica daría a lo sumo un arquitecto, no un creador (A627/B655).",
                 "table": {"head": ["Prueba", "Va de… a…", "Crítica de Kant"], "rows": [
                     ["ontológica (Anselmo, Descartes)", "el concepto del ser perfectísimo → su existencia", "la existencia no es un predicado: negar que exista no es contradictorio"],
                     ["cosmológica (Leibniz, Wolff)", "algo existe contingentemente → existe un ser necesario", "aplica la causa más allá de la experiencia y supone la ontológica"],
@@ -423,7 +424,7 @@ WEEK = {
                   glosas=[["ser realísimo", "*ens realissimum*: el ser que reúne todas las realidades o perfecciones"],
                           ["tautología", "decir dos veces lo mismo: una afirmación que no informa nada"]],
                   chequeo=[q("Según Kant, las proposiciones de existencia son…", "sintéticas", ["sintéticas", "analíticas", "contradictorias"])]),
-            tramo("Ser no es, evidentemente, un predicado real, es decir, un concepto de algo que pueda agregarse al concepto de una cosa. Es solo la posición de una cosa, o de ciertas determinaciones en sí mismas. En el uso lógico es únicamente la cópula de un juicio. La proposición «Dios es omnipotente» contiene dos conceptos que tienen sus objetos: Dios y omnipotencia; la palabrita «es» no es un predicado más, sino solo lo que pone el predicado en relación con el sujeto. Si tomo el sujeto, Dios, con todos sus predicados, y digo «Dios es» o «hay un Dios», no agrego ningún predicado nuevo al concepto de Dios: pongo el sujeto en sí mismo, con todos sus predicados, como objeto en relación con mi concepto. Lo real no contiene nada más que lo meramente posible. Cien táleros reales no contienen ni un céntimo más que cien táleros posibles. Pero en mi estado de fortuna hay más con cien táleros reales que con su mero concepto.",
+            tramo("Ser no es, evidentemente, un predicado real, es decir, un concepto de algo que pueda agregarse al concepto de una cosa. Es solo la posición de una cosa, o de ciertas determinaciones en sí mismas. En el uso lógico es únicamente la cópula de un juicio. La proposición «Dios es omnipotente» contiene dos conceptos que tienen sus objetos: Dios y omnipotencia; la palabrita «es» no es un predicado más, sino solo lo que pone el predicado en relación con el sujeto. Si tomo el sujeto, Dios, con todos sus predicados, y digo «Dios es» o «hay un Dios», no agrego ningún predicado nuevo al concepto de Dios: pongo el sujeto en sí mismo, con todos sus predicados, como objeto en relación con mi concepto. Lo real no contiene nada más que lo meramente posible. Cien táleros reales no contienen absolutamente nada más que cien táleros posibles. Pero en mi estado de fortuna hay más con cien táleros reales que con su mero concepto.",
                   ["¿Qué quiere decir que el ser es «posición» y no predicado?",
                    "Si los cien táleros reales no tienen nada más que los posibles, ¿por qué preferimos los reales? ¿Dónde está la diferencia?"],
                   glosas=[["predicado real", "una determinación que agrega contenido al concepto de una cosa (no un predicado meramente lógico, que puede ser cualquier cosa)"],

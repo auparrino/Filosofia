@@ -114,7 +114,8 @@ window.Pasos = function (L) {
 
   // ------------------------------------------------------------------ el caso: tomar posición
   function casoHTML(w, d, i) {
-    return cab(w.dilemas.length > 1 ? "Caso " + (i + 1) + " de " + w.dilemas.length : "Un caso", "¿Qué harías?") + L.parrafos(d.caso) +
+    return cab(w.dilemas.length > 1 ? "Caso " + (i + 1) + " de " + w.dilemas.length : "Un caso", "Para tomar posición") + L.parrafos(d.caso) +
+      '<p class="la-pregunta"><strong>' + md(d.pregunta || "¿Qué harías?") + "</strong></p>" +
       '<p class="muted">No hay una respuesta correcta. Elegí la que defenderías y mirá con quién quedás.</p>' +
       '<div class="posturas">' + d.opciones.map(function (o, k) {
         return '<div class="postura" data-k="' + k + '"><button type="button" aria-expanded="false">' + md(o.texto) + '</button><div class="con-quien" hidden>' +

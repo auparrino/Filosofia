@@ -78,7 +78,7 @@ WEEK = {
                     ["Un hombre solo en una isla cerca un campo, siembra, cría cabras y se llama a sí mismo señor de todo lo que trabajó.", "Defoe, *Robinson Crusoe* (1719): la propiedad por el trabajo, contada como novela"],
                 ],
                 "warn": "Locke escribe que el pasto que comió **su caballo** y la turba que cortó **su sirviente** también son suyos (§ 28): el trabajo que cuenta no es solo el del propio cuerpo, y eso ya complica la lectura igualitaria.",
-                "tip": "Pensá en la usucapión del Código Civil y Comercial (la prescripción adquisitiva): quien posee y trabaja un inmueble durante veinte años puede llegar a ser su dueño. Es una idea con aire lockeano, aunque dentro de una ley positiva.",
+                "tip": "Pensá en la usucapión del Código Civil y Comercial (la prescripción adquisitiva): quien posee un inmueble como si fuera su dueño durante veinte años puede llegar a serlo. Tiene un aire lockeano, con una diferencia: lo que la ley pide es la posesión en el tiempo, no el trabajo.",
                 "q": [
                     q("¿Qué hace que algo común pase a ser de alguien, según Locke?", "que lo mezcle con su trabajo", ["que lo mezcle con su trabajo", "que lo reparta el soberano", "que todos den su consentimiento"]),
                     q("¿Cuándo empezaron a ser suyas las bellotas?", "al juntarlas", ["al juntarlas", "al comerlas", "al digerirlas"]),

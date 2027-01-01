@@ -115,7 +115,7 @@ WEEK = {
                 "ex": [
                     ["«La primera hace que los hombres invadan por ganancia; la segunda, por seguridad; y la tercera, por reputación.»", "Hobbes, *Leviatán* XIII"],
                 ],
-                "warn": "La desconfianza no supone que los hombres sean malos: basta con que **algunos** puedan serlo y que no se sepa quiénes. Es la estructura que la teoría de juegos (siglo XX) llamará **dilema del prisionero**.",
+                "warn": "La desconfianza no supone que los hombres sean malos: basta con que **algunos** puedan serlo y que no se sepa quiénes. La teoría de juegos (siglo XX) la comparó con el **dilema del prisionero**: cada uno, por miedo a que el otro traicione, traiciona primero, y los dos terminan peor que si hubieran cooperado. Si el parecido es exacto se sigue discutiendo.",
                 "q": [
                     q("¿Cuáles son las tres causas de discordia en *Leviatán* XIII?", "competencia, desconfianza y gloria", ["competencia, desconfianza y gloria", "pobreza, ignorancia y fe", "envidia, avaricia y lujuria"]),
                     q("¿Por qué la desconfianza lleva a atacar aunque uno sea pacífico?", "porque, sin saber qué hará el otro, anticiparse es lo más seguro", ["porque, sin saber qué hará el otro, anticiparse es lo más seguro", "porque todos son malvados", "porque la ley lo manda"]),

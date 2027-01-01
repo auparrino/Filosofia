@@ -13,7 +13,7 @@ WEEK = {
     "keys": [
         "La **mónada** es una sustancia simple, sin partes: el verdadero átomo de la naturaleza, pero sin extensión (*Monadología* 1-3).",
         "Las mónadas **no tienen ventanas**: nada entra ni sale; todo su cambio viene de un principio interno (§ 7 y 11).",
-        "Su vida es **percepción** y **apetición**; hay percepciones de las que no tenemos conciencia (**apercepción**).",
+        "Su vida es **percepción** y **apetición**; muchas percepciones no son conscientes (la conciencia se llama **apercepción**).",
         "El **molino**: si entraras en una máquina que piensa, solo verías piezas que se empujan, nunca una percepción (§ 17).",
         "Dos grandes principios: el de **contradicción** y el de **razón suficiente**; dos clases de verdades: **de razón** y **de hecho** (§ 31-33).",
         "No hay dos cosas perfectamente iguales: **identidad de los indiscernibles**.",
@@ -30,7 +30,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "El último genio universal",
-                "r": "Gottfried Wilhelm Leibniz (1646-1716) nació en Leipzig y pasó casi toda su vida al servicio de los duques de Hannover, como bibliotecario, historiador, jurista y diplomático. Inventó el **cálculo infinitesimal** a la vez que Newton (publicó primero, en 1684, y la disputa por la prioridad lo amargó), una máquina de calcular y la **aritmética binaria**. Casi no publicó libros: su filosofía está en cartas, artículos y textos breves.",
+                "r": "Gottfried Wilhelm Leibniz (1646-1716) nació en Leipzig y trabajó los últimos cuarenta años de su vida para los duques de Hannover, como bibliotecario, historiador, jurista y diplomático. Inventó el **cálculo infinitesimal** por su cuenta, igual que Newton (publicó primero, en 1684, y la disputa por la prioridad lo amargó), una máquina de calcular y la **aritmética binaria**. Casi no publicó libros: su filosofía está en cartas, artículos y textos breves.",
                 "table": {"head": ["Año", "Obra"], "rows": [
                     ["1686", "*Discurso de metafísica* (inédito en vida)"],
                     ["c. 1704", "*Nuevos ensayos sobre el entendimiento humano*, contra Locke (publicados en 1765)"],

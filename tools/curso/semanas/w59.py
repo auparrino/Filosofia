@@ -16,7 +16,7 @@ WEEK = {
         "La libertad política pide que **el poder frene al poder**: legislativo, ejecutivo y judicial en manos distintas (*Del espíritu de las leyes* XI 4 y 6).",
         "Rousseau distingue la desigualdad **natural** (edad, fuerza, salud) de la **moral o política**, que depende de una convención.",
         "El hombre natural de Rousseau tiene **amor de sí** y **piedad**; lo distinguen del animal la **libertad** y la **perfectibilidad**.",
-        "«El primero que, después de cercar un terreno, dijo *esto es mío*… fue el verdadero fundador de la sociedad civil» (*Discurso*, segunda parte).",
+        "«El primero que cercó un terreno, tuvo la idea de decir *esto es mío*… fue el verdadero fundador de la sociedad civil» (*Discurso*, segunda parte).",
         "En la sociedad nace el **amor propio**: vivir en la mirada de los otros; *ser* y *parecer* se separan.",
     ],
     "lesson": {
@@ -73,7 +73,7 @@ WEEK = {
             },
             {
                 "h": "El clima y el espíritu general",
-                "r": "En los libros XIV a XVII, Montesquieu sostiene que el **clima** influye en el carácter: el frío daría vigor y coraje; el calor, languidez (cuenta incluso un experimento con una lengua de cordero congelada, XIV 2). Pero el clima no lo decide todo: muchas cosas gobiernan a los hombres, y de todas junta se forma el **espíritu general** de una nación (XIX 4). Y el legislador no está condenado al clima: los malos legisladores favorecen sus vicios; los buenos se les oponen (XIV 5).",
+                "r": "En los libros XIV a XVII, Montesquieu sostiene que el **clima** influye en el carácter: el frío daría vigor y coraje; el calor, languidez (cuenta incluso un experimento con una lengua de cordero congelada, XIV 2). Pero el clima no lo decide todo: muchas cosas gobiernan a los hombres, y de todas juntas se forma el **espíritu general** de una nación (XIX 4). Y el legislador no está condenado al clima: los malos legisladores favorecen sus vicios; los buenos se les oponen (XIV 5).",
                 "ex": [
                     ["«Muchas cosas gobiernan a los hombres: el clima, la religión, las leyes, las máximas del gobierno, los ejemplos de las cosas pasadas, las costumbres, los modales; de donde se forma un espíritu general que resulta de ellas.»", "*Del espíritu de las leyes* XIX 4"],
                     ["Los malos legisladores son los que favorecieron los vicios del clima, y los buenos los que se opusieron a ellos.", "*Del espíritu de las leyes* XIV 5, en resumen"],
@@ -110,7 +110,7 @@ WEEK = {
                     ["«El efecto natural del comercio es llevar a la paz.»", "*Del espíritu de las leyes* XX 2"],
                     ["«No se puede concebir que Dios, que es un ser muy sabio, haya puesto un alma, sobre todo un alma buena, en un cuerpo enteramente negro.»", "*Del espíritu de las leyes* XV 5, «De la esclavitud de los negros»: ironía, no la opinión de Montesquieu"],
                 ],
-                "warn": "El capítulo XV 5 se leyó a veces al pie de la letra, como si Montesquieu defendiera la esclavitud. Es al revés: el capítulo anterior (XV 1-2) refuta los fundamentos de la esclavitud, y XV 5 imita para ridiculizarlos los argumentos de los esclavistas. Leer una ironía como tesis es la confusión típica.",
+                "warn": "El capítulo XV 5 se leyó a veces al pie de la letra, como si Montesquieu defendiera la esclavitud. Es al revés: los primeros capítulos del libro (XV 1-2) refutan los fundamentos de la esclavitud, y XV 5 imita para ridiculizarlos los argumentos de los esclavistas. Su condena tiene, de todos modos, una grieta: en XV 7 dice que la esclavitud es contra la naturaleza, pero que en ciertos países muy calurosos se funda en «una razón natural».",
                 "q": [
                     q("¿Qué hace Montesquieu en XV 5, «De la esclavitud de los negros»?", "ridiculiza con ironía los argumentos de los esclavistas", ["ridiculiza con ironía los argumentos de los esclavistas", "defiende la esclavitud por el clima", "describe el comercio de esclavos sin juzgarlo"]),
                     q("Según la tesis del dulce comercio, el comercio…", "suaviza las costumbres y lleva a la paz", ["suaviza las costumbres y lleva a la paz", "corrompe la virtud republicana y lleva a la guerra", "solo enriquece al rey"]),
@@ -168,7 +168,7 @@ WEEK = {
                     ["«El hombre que medita es un animal depravado.»", "*Discurso*, primera parte: si la naturaleza nos destinó a estar sanos, el estado de reflexión es contrario a la naturaleza"],
                 ],
                 "warn": "La perfectibilidad no es el progreso moral: es solo la capacidad de cambiar. Puede llevar a las luces y también a los vicios. Rousseau le quita al «progreso» de la Ilustración (el de Condorcet, semana 58) su garantía de mejora.",
-                "tip": "La perfectibilidad explica por qué no hay «naturaleza humana» fija que la sociedad simplemente exprese: el ser humano se hace con su historia. Es una idea que van a retomar Kant (semana 64) y Hegel (semana 69).",
+                "tip": "La perfectibilidad explica por qué no hay «naturaleza humana» fija que la sociedad simplemente exprese: el ser humano se hace con su historia. Es una idea que van a retomar Kant (semana 66) y Hegel (semana 69).",
                 "q": [
                     q("¿Qué distingue al hombre del animal según Rousseau?", "la libertad y la perfectibilidad", ["la libertad y la perfectibilidad", "solo la razón", "la piedad"]),
                     q("La perfectibilidad, para Rousseau, es…", "la capacidad de cambiar, que lleva tanto a las luces como a los vicios", ["la capacidad de cambiar, que lleva tanto a las luces como a los vicios", "la garantía del progreso moral", "la virtud del sabio"]),
@@ -178,7 +178,7 @@ WEEK = {
                 "h": "El primero que cercó un terreno",
                 "r": "La segunda parte del *Discurso* empieza con una frase famosa: el verdadero fundador de la sociedad civil fue el primero que cercó un terreno, dijo «esto es mío» y encontró gente lo bastante simple para creerle. Pero Rousseau agrega enseguida que la idea de propiedad no nace de golpe: supone muchos progresos anteriores. La historia hipotética tiene etapas: las primeras herramientas, las cabañas y las familias (una «primera revolución»), la vida en pequeños grupos, y por fin la metalurgia y la agricultura.",
                 "ex": [
-                    ["«El primero que, después de cercar un terreno, se le ocurrió decir *esto es mío* y encontró gente lo bastante simple para creerle, fue el verdadero fundador de la sociedad civil.»", "*Discurso*, segunda parte, comienzo (el seminario de esta semana)"],
+                    ["«El primero que cercó un terreno, tuvo la idea de decir *esto es mío* y encontró gente lo bastante simple para creerle, fue el verdadero fundador de la sociedad civil.»", "*Discurso*, segunda parte, comienzo (el seminario de esta semana)"],
                     ["«Los frutos son de todos, y la tierra no es de nadie.»", "lo que habría tenido que gritar el que arrancara las estacas (*Discurso*, segunda parte)"],
                 ],
                 "warn": "Rousseau no propone abolir la propiedad, como se le atribuye a veces: muestra que su origen es una convención y no un derecho natural evidente. Compará con Locke (semana 54), para quien el trabajo funda la propiedad antes de todo acuerdo.",
@@ -309,7 +309,7 @@ WEEK = {
         ap(ch(1, "¿Qué escuela razona así?", "«El hombre natural no es malo: los vicios vienen de la sociedad, de la comparación y de la propiedad.»", "Rousseau",
            ["Rousseau", "Hobbes", "Agustín"], "Hobbes pone la guerra en la naturaleza; Agustín (semana 28), el mal en la voluntad caída por el pecado original. Rousseau saca el mal de la naturaleza y lo pone en la historia.")),
         # parte 2 — la historia de la desigualdad
-        ch(2, "¿Quién lo dijo?", "«El primero que, después de cercar un terreno, se le ocurrió decir *esto es mío* y encontró gente lo bastante simple para creerle, fue el verdadero fundador de la sociedad civil.»", "Rousseau",
+        ch(2, "¿Quién lo dijo?", "«El primero que cercó un terreno, tuvo la idea de decir *esto es mío* y encontró gente lo bastante simple para creerle, fue el verdadero fundador de la sociedad civil.»", "Rousseau",
            ["Rousseau", "Locke", "Marx"], "*Discurso*, comienzo de la segunda parte. Locke (semana 54) funda la propiedad en el trabajo; Marx (semana 73) va a hablar de la «acumulación originaria»."),
         ty(2, "Escribí la palabra.", "Para el poeta, lo que civilizó a los hombres fueron el oro y la plata; para el filósofo, el hierro y el ___.", "trigo",
            [], "*Discurso*, segunda parte: la metalurgia y la agricultura, «las dos artes» de la gran revolución."),
@@ -344,7 +344,7 @@ WEEK = {
         "Jean-Jacques Rousseau", "Discurso sobre el origen y los fundamentos de la desigualdad entre los hombres", "segunda parte (selección)", "dp",
         "Rousseau escribe en 1754 para el concurso de la Academia de Dijon y publica en 1755. Después de describir en la primera parte un hombre natural solitario, movido por el amor de sí y la piedad, la segunda cuenta, como una historia hipotética, cómo se llegó a la sociedad desigual. Discute con Hobbes y con Locke. La traducción es nuestra y abreviada.",
         [
-            tramo("El primero que, después de cercar un terreno, se le ocurrió decir «esto es mío» y encontró gente lo bastante simple para creerle, fue el verdadero fundador de la sociedad civil. ¡Cuántos crímenes, guerras, asesinatos, cuántas miserias y horrores le habría ahorrado al género humano el que, arrancando las estacas o rellenando la zanja, hubiera gritado a sus semejantes: «No escuchen a este impostor; están perdidos si olvidan que los frutos son de todos y que la tierra no es de nadie»! Pero es muy probable que, para entonces, las cosas ya hubieran llegado al punto de no poder seguir como estaban. Porque esta idea de propiedad, que depende de muchas ideas anteriores que solo pudieron nacer una tras otra, no se formó de golpe en el espíritu humano. Hubo que hacer muchos progresos, adquirir mucha industria y muchas luces, transmitirlas y aumentarlas de época en época, antes de llegar a este último término del estado de naturaleza.",
+            tramo("El primero que cercó un terreno, tuvo la idea de decir «esto es mío» y encontró gente lo bastante simple para creerle, fue el verdadero fundador de la sociedad civil. ¡Cuántos crímenes, guerras, asesinatos, cuántas miserias y horrores le habría ahorrado al género humano el que, arrancando las estacas o rellenando la zanja, hubiera gritado a sus semejantes: «No escuchen a este impostor; están perdidos si olvidan que los frutos son de todos y que la tierra no es de nadie»! Pero es muy probable que, para entonces, las cosas ya hubieran llegado al punto de no poder seguir como estaban. Porque esta idea de propiedad, que depende de muchas ideas anteriores que solo pudieron nacer una tras otra, no se formó de golpe en el espíritu humano. Hubo que hacer muchos progresos, adquirir mucha industria y muchas luces, transmitirlas y aumentarlas de época en época, antes de llegar a este último término del estado de naturaleza.",
                   ["¿Qué hace que el primer cerco funde la sociedad civil: el gesto del que cerca o la credulidad de los que le creen?",
                    "Rousseau celebra al que habría arrancado las estacas, pero enseguida dice que ya era tarde. ¿Por qué esa vuelta?"],
                   glosas=[["sociedad civil", "en el siglo XVIII, la sociedad organizada políticamente, con leyes y propiedad (lo opuesto al estado de naturaleza)"],

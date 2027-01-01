@@ -132,7 +132,7 @@ WEEK = {
                     ["«El hombre no es ni ángel ni bestia, y la desgracia quiere que el que quiere hacer el ángel haga la bestia.»", "*Pensamientos* B 358, L 678"],
                     ["«Verdad de este lado de los Pirineos, error del otro.»", "*Pensamientos* B 294, L 60: la justicia según la costumbre, un eco de Montaigne"],
                 ],
-                "warn": "«El yo es odioso» (B 455) no es un consejo de baja autoestima: Pascal critica al yo que se hace centro de todo y quiere que los demás lo amen.",
+                "warn": "«El yo es odioso» (B 455, L 597) no es un consejo de baja autoestima: Pascal critica al yo que se hace centro de todo y quiere que los demás lo amen.",
                 "q": [
                     q("Según Pascal, ¿qué ve Montaigne y qué no ve?", "ve la miseria del hombre y no su grandeza", ["ve la miseria del hombre y no su grandeza", "ve la grandeza y no la miseria", "ve las dos"]),
                     q("«El que quiere hacer el ángel hace la bestia» advierte contra…", "olvidar que no somos puro espíritu", ["olvidar que no somos puro espíritu", "la religión", "la geometría"]),
@@ -143,7 +143,7 @@ WEEK = {
                 "r": "«Toda la desgracia de los hombres viene de una sola cosa: **no saber quedarse quietos en una habitación**» (B 139, L 136). No soportamos estar solos con nosotros mismos, porque pensaríamos en nuestra condición: la muerte, la miseria, la ignorancia. Por eso buscamos la **diversión** (*divertissement*, de *divertir*, «desviar»): el juego, la caza, la guerra, los cargos. Lo que buscamos no es la liebre, sino la **agitación** que nos aparta de pensar.",
                 "ex": [
                     ["Al que va a cazar, no le regales la liebre: no la quiere. Quiere la caza.", "*Pensamientos* B 139, en resumen"],
-                    ["Un rey sin diversión es un hombre lleno de miserias.", "*Pensamientos* B 142, en resumen: por eso al rey lo rodean de gente que no lo deja solo"],
+                    ["Un rey sin diversión es un hombre lleno de miserias.", "*Pensamientos* B 142, L 137, en resumen: por eso al rey lo rodean de gente que no lo deja solo"],
                 ],
                 "warn": "La diversión no es solo el entretenimiento: también son diversión el trabajo frenético, la política y la ambición, todo lo que nos mantiene ocupados para no pensar.",
                 "tip": "Probá pasar veinte minutos sin celular, sin música y sin tarea, solo en un cuarto. ¿Qué aparece? Es el experimento de Pascal.",
@@ -176,7 +176,7 @@ WEEK = {
                     ["hay muchos dioses posibles: «un imán puede decir lo mismo que Pascal»", "Diderot, *Adición a los pensamientos filosóficos* (1770) § 59", "que las opciones sean solo dos"],
                     ["la creencia no se elige", "el libertino del propio texto", "que se pueda «apostar» por una creencia"],
                     ["un Dios justo no premiaría una fe por interés", "William James (semana 82), entre otros", "que la apuesta lleve a la fe que salva"],
-                    ["con infinitos en juego, cualquier cosa se justifica", "la «extorsión de Pascal» (Bostrom, 2009)", "el uso de valores infinitos en una decisión"],
+                    ["con infinitos en juego, cualquier cosa se justifica", "el «asalto a Pascal»: un ladrón sin arma le pide la billetera a cambio de un premio enorme (Yudkowsky, 2007; Bostrom, 2009)", "el uso de valores infinitos en una decisión"],
                 ]},
                 "ex": [
                     ["«Naturalmente, eso mismo te hará creer y te embrutecerá.»", "*Pensamientos* B 233: el famoso *vous abêtira*, que tanto escandalizó"],
@@ -189,14 +189,14 @@ WEEK = {
             },
             {
                 "h": "El corazón tiene sus razones",
-                "r": "«**El corazón tiene sus razones, que la razón no conoce**» (B 277, L 423). El corazón no es acá el sentimiento contra el pensamiento, sino la **facultad de conocer los primeros principios** sin demostración: que hay espacio, tiempo, movimiento, números; que no estamos soñando (B 282, L 110). La razón demuestra a partir de ellos, pero no los demuestra. Contra los escépticos, el corazón nos da certezas; contra los dogmáticos, la razón no puede probarlas. Y «es el corazón el que siente a Dios, no la razón» (B 278).",
+                "r": "«**El corazón tiene sus razones, que la razón no conoce**» (B 277, L 423). El corazón no es acá el sentimiento contra el pensamiento, sino la **facultad de conocer los primeros principios** sin demostración: que hay espacio, tiempo, movimiento, números; que no estamos soñando (B 282, L 110). La razón demuestra a partir de ellos, pero no los demuestra. Contra los escépticos, el corazón nos da certezas; contra los dogmáticos, la razón no puede probarlas. Y «es el corazón el que siente a Dios, no la razón» (B 278, L 424).",
                 "table": {"head": ["Facultad", "Qué conoce", "Cómo"], "rows": [
                     ["el corazón", "los primeros principios (espacio, tiempo, número; Dios)", "de golpe, por sentimiento, sin demostración"],
                     ["la razón", "las conclusiones (las proposiciones de la geometría)", "por demostración, a partir de los principios"],
                 ]},
                 "ex": [
-                    ["Nada es tan conforme a la razón como desconocer la razón.", "*Pensamientos* B 272, en resumen"],
-                    ["Dos excesos: excluir la razón, no admitir más que la razón.", "*Pensamientos* B 253"],
+                    ["Nada es tan conforme a la razón como que la razón se desautorice a sí misma.", "*Pensamientos* B 272, L 182, en resumen"],
+                    ["Dos excesos: excluir la razón, no admitir más que la razón.", "*Pensamientos* B 253, L 183"],
                 ],
                 "warn": "«El corazón tiene razones» no es un elogio del sentimentalismo ni del «seguí tu corazón»: Pascal habla de una forma de **conocimiento**, la de los primeros principios, que también usa la geometría.",
                 "tip": "Compará con el cogito: Descartes también dice que hay verdades que se ven por intuición. La diferencia es que para Pascal esa intuición no alcanza para llegar a Dios por la razón: Dios es «sensible al corazón».",
@@ -431,12 +431,12 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "Un amigo tuyo, ateo, se entera de que tiene una enfermedad grave. Una tía le dice: «Total, ¿qué perdés? Empezá a ir a misa: si Dios existe, ganás todo; si no, no perdiste nada».",
+            "Un amigo tuyo, ateo, se entera de que tiene una enfermedad grave. Una tía le dice: «Total, ¿qué perdés? Empezá a ir a misa: si Dios existe, ganás todo; si no, no perdiste nada». Él no sabe si es un buen consejo.",
             "¿Es un buen consejo?",
             [opcion("Sí: en la duda, conviene apostar por la opción con más para ganar.", "Pascal (la apuesta, B 233)",
                     "La razón no decide; la apuesta sí: con una ganancia infinita, cualquier probabilidad alcanza.",
                     "¿Y si hay otros dioses posibles, o un Dios que desprecia la fe interesada? La tabla cambia."),
-             opcion("No: creer por conveniencia es deshonesto, y quizás imposible.", "Clifford y la ética de la creencia; William James discute el caso (semana 82)",
+             opcion("No: creer por conveniencia es deshonesto, y quizás imposible.", "W. K. Clifford (siglo XIX): está mal creer algo sin pruebas suficientes; William James lo discute (semana 82)",
                     "Hay que creer en proporción a las razones; lo demás es engañarse a uno mismo.",
                     "Pascal responde que la razón no decide en ningún sentido: si no hay razones a favor ni en contra, ¿qué exige la honestidad?"),
              opcion("Depende de lo que él viva: no es un cálculo, es una búsqueda.", "Pascal mismo, del lado del corazón (B 277), o Kierkegaard y el salto de fe (semana 71)",

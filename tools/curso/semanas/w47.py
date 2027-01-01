@@ -7,7 +7,7 @@ WEEK = {
     "title": "Descartes II: Dios, el mundo y el dualismo",
     "level": "Nivel 4",
     "rama": ["metafísica", "filosofía de la mente", "filosofía de la religión"],
-    "focus": "Desde el cogito, Descartes reconstruye el mundo: prueba a Dios por la idea de infinito, separa la mente del cuerpo, y una princesa de 24 años le pregunta lo que nadie había preguntado: ¿cómo se tocan?",
+    "focus": "Desde el cogito, Descartes reconstruye el mundo: prueba a Dios por la idea de infinito, separa la mente del cuerpo, y una princesa de 24 años le hace la pregunta que él no va a poder contestar del todo: ¿cómo se tocan?",
     "fare": "Reconstruir la prueba de Dios de la Meditación III y el argumento de la distinción real, explicar el círculo cartesiano y formular la objeción de Isabel de Bohemia.",
     "tema": "La idea de infinito, el círculo cartesiano, la prueba ontológica, el dualismo, los animales máquina e Isabel de Bohemia",
     "keys": [
@@ -156,7 +156,7 @@ WEEK = {
                 "ex": [
                     ["Un mundo de pura extensión en movimiento: sin vacío, sin átomos, sin formas sustanciales.", "la física de Descartes, que explica todo por choques: el mecanicismo (*Principios* II)"],
                 ],
-                "warn": "El argumento no es «puedo dudar de mi cuerpo pero no de mi mente, luego son distintos» (eso sería una falacia: puedo dudar de que Clark Kent sea Superman). Descartes usa una premisa más fuerte: **concibo clara y distintamente** una sin la otra, y Dios puede hacer lo que concibo así.",
+                "warn": "El argumento no es «puedo dudar de mi cuerpo pero no de mi mente, luego son distintos» (eso sería una falacia: Luisa Lane duda de que Clark Kent vuele y no duda de que vuele Superman, y sin embargo son el mismo). Descartes usa una premisa más fuerte: **concibo clara y distintamente** una sin la otra, y Dios puede hacer lo que concibo así.",
                 "tip": "Dualismo de **sustancias** (dos cosas) no es lo mismo que dualismo de **propiedades** (una cosa con propiedades físicas y mentales). Lo vas a ver en la semana 97.",
                 "q": [
                     q("¿Cuál es la esencia de la cosa extensa?", "la extensión en largo, ancho y profundidad", ["la extensión en largo, ancho y profundidad", "el pensamiento", "el color y el sabor"]),
@@ -170,7 +170,7 @@ WEEK = {
                     ["Una máquina podría decir palabras, y hasta «¿qué querés?» si la tocás en un lugar; no podría arreglarlas de modos distintos para contestar a todo lo que se dice.", "*Discurso del método* V (AT VI 56-57), en resumen"],
                     ["Edison fabrica a Hadaly, una mujer artificial perfecta: ¿qué le falta?", "Villiers de l'Isle-Adam, *La Eva futura* (1886): la pregunta cartesiana en novela"],
                 ],
-                "warn": "Descartes niega a los animales el **pensamiento** (y por lo tanto el alma), pero en una carta a More (1649) dice que no les niega la vida ni la sensación en cuanto depende de los órganos. La imagen del Descartes que disfrutaba torturando perros es una leyenda posterior.",
+                "warn": "Descartes niega a los animales el **pensamiento** (y por lo tanto el alma), pero en una carta a More (1649) dice que no les niega la vida ni la sensación en cuanto depende de los órganos. La historia de que torturó a un perro de la casa no tiene respaldo; que abrió animales vivos para estudiar el corazón, sí: lo cuenta él mismo, con un conejo, en una carta a Plempius (1638).",
                 "tip": "Las dos pruebas son la prehistoria del test de Turing (semana 116): ¿qué tendría que hacer una IA para que dijéramos que piensa? ¿Un chatbot pasa la primera prueba?",
                 "q": [
                     q("¿Cuál es la primera prueba para distinguir una máquina de un hombre?", "que no podría combinar palabras para responder al sentido de lo que se dice", ["que no podría combinar palabras para responder al sentido de lo que se dice", "que no podría moverse", "que no tendría forma humana"]),
@@ -189,7 +189,7 @@ WEEK = {
                 "ex": [
                     ["Me sería más fácil concederle materia y extensión al alma que concederle a un ser inmaterial la capacidad de mover un cuerpo y de ser movido por él.", "Isabel a Descartes, carta del 10 (20) de junio de 1643, en resumen"],
                 ],
-                "warn": "Isabel no es una alumna que pregunta algo ingenuo: usa **las premisas de Descartes** contra Descartes. Su objeción es el **problema de la interacción**, y todavía no tiene una solución aceptada. Descartes le dedicó los *Principios* (1644) y *Las pasiones del alma* nacieron de esas cartas.",
+                "warn": "Isabel no es una alumna que pregunta algo ingenuo: usa **las premisas de Descartes** contra Descartes. Gassendi ya había objetado algo parecido en las *Quintas objeciones* (1641), y Descartes lo había despachado en unas líneas; a ella le contesta en serio. La objeción es el **problema de la interacción**, y todavía no tiene una solución aceptada. Descartes le dedicó los *Principios* (1644) y *Las pasiones del alma* nacieron de esas cartas.",
                 "q": [
                     q("¿Qué le pregunta Isabel a Descartes?", "cómo un alma inextensa puede mover un cuerpo", ["cómo un alma inextensa puede mover un cuerpo", "si Dios existe", "si los animales piensan"]),
                     q("¿En qué premisa se apoya Isabel?", "que todo movimiento requiere contacto, y el contacto, extensión", ["que todo movimiento requiere contacto, y el contacto, extensión", "que el alma es divisible", "que Dios es engañador"]),
@@ -202,7 +202,7 @@ WEEK = {
                     ["Las seis pasiones primitivas: la admiración, el amor, el odio, el deseo, la alegría y la tristeza.", "*Las pasiones del alma* II, art. 69"],
                     ["Descartes creyó que el alma no puede darle fuerza al cuerpo, pero sí cambiarle la dirección.", "así lo lee Leibniz, *Monadología* 80 (semana 51), para proponer en cambio la armonía preestablecida"],
                 ],
-                "warn": "La glándula pineal **ubica** el problema, no lo resuelve: sigue sin explicarse cómo algo inextenso empuja algo extenso, por chico que sea. Las salidas posteriores son el ocasionalismo de Malebranche, el paralelismo de Spinoza (semana 49), la armonía de Leibniz (semana 51) y el «fantasma en la máquina» de Ryle (semana 97).",
+                "warn": "La glándula pineal **ubica** el problema, no lo resuelve: sigue sin explicarse cómo algo inextenso empuja algo extenso, por chico que sea. Las salidas del siglo XVII son el ocasionalismo de Malebranche (Dios mueve el cuerpo en ocasión de lo que el alma quiere), el paralelismo de Spinoza (semana 49) y la armonía de Leibniz (semana 51). En el siglo XX, Ryle va a decir que el problema estaba mal planteado, y se va a burlar del «fantasma en la máquina» (semana 97).",
                 "q": [
                     q("¿Cuáles son las tres nociones primitivas?", "cuerpo, alma y unión", ["cuerpo, alma y unión", "Dios, alma y mundo", "extensión, figura y movimiento"]),
                     q("¿Dónde ubica Descartes la interacción del alma con el cuerpo?", "en la glándula pineal", ["en la glándula pineal", "en el corazón", "en todo el cuerpo por igual"]),
@@ -453,8 +453,8 @@ WEEK = {
         ["círculo cartesiano", "la objeción de Arnauld: Dios garantiza la verdad de lo claro y distinto, pero a Dios se lo prueba con percepciones claras y distintas", "*Cuartas objeciones*; Descartes responde que Dios garantiza la memoria de las demostraciones, no la evidencia presente.", "No es el círculo hermenéutico (semana 90): es una acusación de petición de principio."],
         ["cosa extensa (res extensa)", "la sustancia corporal, cuya esencia es la extensión en largo, ancho y profundidad", "La cera derretida: queda «algo extenso, flexible y mudable».", "No tiene colores ni sabores en sí: esos son modos de sentir de la mente."],
         ["dualismo de sustancias", "la tesis de que la mente y el cuerpo son dos sustancias realmente distintas, cada una con su atributo principal", "Pensamiento y extensión: la *Meditación* VI.", "No es el dualismo de propiedades (una sola cosa con propiedades mentales y físicas, semana 97)."],
-        ["distinción real", "la distinción entre dos cosas que pueden existir una sin la otra, porque se conciben clara y distintamente separadas", "La mente y el cuerpo, según la *Meditación* VI (AT VII 78).", "No es la distinción de razón (dos aspectos de una sola cosa, como la extensión y la figura)."],
-        ["animales máquina", "la tesis de que los animales son autómatas sin pensamiento, que obran por la disposición de sus órganos", "Ni el loro ni la urraca combinan palabras para responder al sentido de lo que se dice (*Discurso* V).", "Descartes les niega el pensamiento, no la vida; la crueldad que se le atribuye es una leyenda posterior."],
+        ["distinción real", "la distinción entre dos cosas que pueden existir una sin la otra, porque se conciben clara y distintamente separadas", "La mente y el cuerpo, según la *Meditación* VI (AT VII 78).", "No es la distinción de razón (dos maneras de pensar una sola cosa, como el cuerpo y su extensión)."],
+        ["animales máquina", "la tesis de que los animales son autómatas sin pensamiento, que obran por la disposición de sus órganos", "Ni el loro ni la urraca combinan palabras para responder al sentido de lo que se dice (*Discurso* V).", "Descartes les niega el pensamiento, no la vida ni la sensación en cuanto depende de los órganos."],
         ["problema de la interacción", "la dificultad de explicar cómo una mente inextensa puede causar movimientos en un cuerpo, y el cuerpo producir sensaciones en ella", "La pregunta de Isabel de Bohemia (mayo de 1643).", "No es negar que haya relación entre mente y cuerpo: es preguntar cómo es posible si son sustancias tan distintas."],
         ["nociones primitivas", "en la carta a Isabel del 21 de mayo de 1643, las ideas básicas de las que dependen las demás: la extensión (cuerpo), el pensamiento (alma) y la unión de ambos", "El error es explicar la unión con la noción de la extensión, como si el alma empujara.", "No son las «naturalezas simples» como figura o número: la unión es una noción propia, que no se reduce a las otras."],
         ["glándula pineal", "la pequeña glándula en el centro del cerebro donde, según Descartes, el alma actúa sobre los espíritus animales y recibe sus impresiones", "*Las pasiones del alma* I 31-32.", "No explica cómo se tocan alma y cuerpo: solo dice dónde."],

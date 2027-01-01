@@ -39,7 +39,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["La *Crítica de la razón pura* se cita por la página de la primera edición (A) y de la segunda (B); el resto de Kant, por la edición de la Academia (Ak.).", "«B XVI» es una página del prólogo de 1787, numerada en romanos"],
-                    ["Thomas De Quincey cuenta su vejez en *Los últimos días de Immanuel Kant* (1827), a partir de los recuerdos de su secretario Wasianski.", "una biografía que Borges admiraba"],
+                    ["Thomas De Quincey cuenta su vejez en *Los últimos días de Immanuel Kant* (1827), a partir de los recuerdos de Wasianski, el antiguo alumno que lo cuidó.", "una biografía que Borges admiraba"],
                 ],
                 "warn": "Las anécdotas de la rutina (los vecinos que ponían el reloj en hora cuando Kant salía a caminar; el único día que no salió, por leer el *Emilio* de Rousseau) son tradición, no datos seguros: la primera la popularizó Heine. Kant no era un ermitaño: daba clases muy concurridas de geografía y antropología y era un anfitrión conversador.",
                 "q": [
@@ -202,7 +202,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["Newton: el espacio es un recipiente absoluto. Leibniz: es el orden de las relaciones entre las cosas (semana 51).", "Kant propone una tercera vía: ni cosa ni relación entre cosas en sí, sino forma de nuestra intuición"],
-                    ["La mano derecha y la izquierda son iguales en todos sus conceptos y, sin embargo, no se pueden superponer.", "los «contrapartes incongruentes»: Kant los usa para mostrar que el espacio no se reduce a conceptos (*Prolegómenos* § 13)"],
+                    ["La mano derecha y la izquierda son iguales en todos sus conceptos y, sin embargo, no se pueden superponer.", "las «contrapartes incongruentes»: Kant los usa para mostrar que el espacio no se reduce a conceptos (*Prolegómenos* § 13)"],
                 ],
                 "warn": "Kant no dice que el espacio esté «en la cabeza» como una imagen interior: dice que es la **forma** según la cual nos aparece todo lo exterior. La cabeza misma es algo en el espacio.",
                 "q": [

@@ -49,7 +49,7 @@ WEEK = {
             },
             {
                 "h": "La buena voluntad",
-                "r": "Los talentos (inteligencia, coraje), los dones de la fortuna (poder, riqueza, salud) y hasta la felicidad pueden ser malos si los usa una mala voluntad: el sangre fría de un malvado lo hace más peligroso. Lo único bueno **sin restricción** es una **buena voluntad**, y no es buena por lo que logra sino por el **querer** mismo. Aunque, por mala suerte, no consiguiera nada, brillaría por sí misma como una joya (Ak. IV, 393-394).",
+                "r": "Los talentos (inteligencia, coraje), los dones de la fortuna (poder, riqueza, salud) y hasta la felicidad pueden ser malos si los usa una mala voluntad: la sangre fría de un malvado lo hace más peligroso. Lo único bueno **sin restricción** es una **buena voluntad**, y no es buena por lo que logra sino por el **querer** mismo. Aunque, por mala suerte, no consiguiera nada, brillaría por sí misma como una joya (Ak. IV, 393-394).",
                 "table": {"head": ["", "Bueno con restricción", "Bueno sin restricción"], "rows": [
                     ["ejemplos", "inteligencia, coraje, riqueza, salud, felicidad", "la buena voluntad"],
                     ["por qué", "puede servir al mal", "su valor no depende del uso ni del resultado"],
@@ -215,7 +215,7 @@ WEEK = {
                 "r": "En 1797, Benjamin Constant atacó a «un filósofo alemán» que sostenía que sería un crimen mentirle incluso a un asesino que pregunta si nuestro amigo, al que persigue, se refugió en nuestra casa. Kant contestó ese mismo año en *Sobre un supuesto derecho a mentir por filantropía*: aceptó la tesis. La veracidad en las declaraciones es un deber hacia todos; la mentira, aunque no dañe a un individuo, daña a la humanidad en general y quita fuerza al derecho. Además, quien miente se hace responsable de las consecuencias: si mentís y el amigo, que había salido, se cruza con el asesino, la culpa es tuya.",
                 "table": {"head": ["", "Constant", "Kant"], "rows": [
                     ["tesis", "decir la verdad es un deber solo hacia quien tiene derecho a la verdad", "la veracidad es un deber incondicionado, hacia cualquiera"],
-                    ["el asesino", "no tiene derecho a la verdad: se le puede mentir", "no se le debe mentir (se puede callar)"],
+                    ["el asesino", "no tiene derecho a la verdad: se le puede mentir", "no se le debe mentir (Kant discute el caso en que no hay manera de evitar la respuesta)"],
                     ["si se miente", "se evita un mal", "uno responde por todas las consecuencias"],
                 ]},
                 "ex": [
@@ -479,7 +479,7 @@ WEEK = {
              opcion("Miento, pero no por una regla: es lo que haría una persona prudente y buena en esa situación.", "la ética de la virtud (Aristóteles, semana 18)",
                     "No hay regla que prevea todos los casos; la prudencia ve lo que pide la situación concreta.",
                     "¿Cómo sé que mi «prudencia» no es solo miedo o conveniencia? Sin un criterio, todo depende del carácter de cada uno.")],
-            despues="Ahora la patrulla es una inspectora de AFIP y lo que escondés es mercadería sin facturar. ¿Mentís? Si tu respuesta cambia, ¿qué principio usaste para distinguir los dos casos?"),
+            despues="Ahora la patrulla es una inspectora de ARCA (la ex AFIP) y lo que escondés es mercadería sin facturar. ¿Mentís? Si tu respuesta cambia, ¿qué principio usaste para distinguir los dos casos?"),
         dilema(
             "Una empresa de alimentos dona toneladas de comida a comedores populares todos los años. En una entrevista, su gerente admite: «Lo hacemos porque mejora la imagen de la marca y nos da beneficios impositivos».",
             "¿Tiene valor moral lo que hace la empresa?",

@@ -111,6 +111,7 @@ WEEK = {
                     ["la defensa de inocentes", "impedir sacrificios humanos y antropofagia"],
                     ["la elección libre y verdadera", "que un pueblo acepte de verdad al rey"],
                     ["la alianza", "ayudar a aliados en guerras justas (Tlaxcala)"],
+                    ["la tutela de pueblos que no supieran gobernarse", "queda en duda: Vitoria no se atreve a afirmarla ni a condenarla, y solo sería lícita por el bien de ellos"],
                 ]},
                 "ex": [
                     ["«Lo que la razón natural estableció entre todos los pueblos se llama derecho de gentes.»", "Vitoria, *Relección sobre los indios* III 2, reescribiendo las *Instituciones* de Justiniano"],
@@ -144,7 +145,7 @@ WEEK = {
             },
             {
                 "h": "Una escuela, y su llegada a América",
-                "r": "La **Escuela de Salamanca** son los discípulos y continuadores de Vitoria: Domingo de **Soto**, Melchor **Cano**, y luego los jesuitas como Suárez. No solo discutieron la conquista: también la economía. Martín de **Azpilcueta** (1556) explicó que el dinero vale menos donde abunda (el oro americano subía los precios en España), y Tomás de **Mercado**, en *Suma de tratos y contratos* (1569), discutió la justicia de los precios y criticó la trata de esclavos. En México, Alonso de la **Veracruz** enseñó desde 1553 las mismas preguntas sobre el dominio de los infieles.",
+                "r": "La **Escuela de Salamanca** son los discípulos y continuadores de Vitoria: Domingo de **Soto**, Melchor **Cano**, y luego los jesuitas como Suárez. No solo discutieron la conquista: también la economía. Martín de **Azpilcueta** (1556) explicó que el dinero vale menos donde abunda (el oro americano subía los precios en España), y Tomás de **Mercado**, en *Suma de tratos y contratos* (1569, ampliada en 1571), discutió la justicia de los precios y criticó la trata de esclavos. En México, Alonso de la **Veracruz** enseñó desde 1553 las mismas preguntas sobre el dominio de los infieles.",
                 "ex": [
                     ["El dinero vale más donde hay poco y menos donde hay mucho.", "en resumen, Azpilcueta, *Comentario resolutorio de cambios* (1556): una de las primeras formulaciones de la teoría cuantitativa del dinero"],
                 ],

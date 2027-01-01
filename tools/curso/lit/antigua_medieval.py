@@ -132,7 +132,7 @@ EXTRA = {
         o('Georges Perec', 'Pensar/Clasificar', 1985, 'ensayo literario',
           'Perec ensaya maneras de ordenar libros, palabras y cosas y muestra que toda clasificación deja restos: la pregunta por las categorías, con humor.'),
         o('Pablo Neruda', 'Odas elementales', 1954, 'poema',
-          'Odas a la cebolla, al tomate, a los calcetines: la poesía que celebra esta cosa singular y no la especie, como la sustancia primera de las Categorías («este hombre, este caballo»).', arg=True),
+          'Odas a la cebolla, al tomate, a la alcachofa: la poesía que celebra esta cosa singular y no la especie, como la sustancia primera de las Categorías («este hombre, este caballo»).', arg=True),
     ],
     # 15 · Aristóteles II: la naturaleza (Física)
     15: [
@@ -154,7 +154,7 @@ EXTRA = {
         o('Heinrich von Kleist', '«Sobre el teatro de marionetas»', 1810, 'ensayo literario',
           'Un bailarín sostiene que las marionetas tienen más gracia que los hombres porque su «alma» está en su centro de gravedad: la relación entre el alma y el cuerpo que mueve.', dp=True),
         o('Philip K. Dick', '¿Sueñan los androides con ovejas eléctricas?', 1968, 'novela',
-          'Un test de empatía separa a los humanos de los androides: ¿qué alma tiene algo que vive, siente y razona? Las tres almas de Acerca del alma frente a una máquina.'),
+          'Un test de empatía separa a los humanos de los androides: ¿qué alma tiene algo que vive, siente y razona? Las facultades de Acerca del alma (nutrirse, sentir, pensar) frente a una máquina.'),
     ],
     # 17 · Lógica II: el silogismo y las falacias
     17: [
@@ -199,7 +199,7 @@ EXTRA = {
     # 21 · Epicuro y el epicureísmo
     21: [
         o('Omar Jayyam', 'Rubaiyat', 1120, 'poema',
-          'Cuartetas persas sobre el vino, la brevedad de la vida y el no saber qué hay después: gozar del presente sin miedo a los dioses ni al mañana.', dp=True),
+          'Cuartetas persas sobre el vino, la brevedad de la vida y el no saber qué hay después: gozar del presente sin miedo al más allá ni al mañana.', dp=True),
         o('Garcilaso de la Vega', 'Soneto XXIII («En tanto que de rosa y azucena»)', 1543, 'poema',
           '«Coged de vuestra alegre primavera / el dulce fruto»: el carpe diem de Horacio en el soneto castellano.', dp=True),
         o('Walter Pater', 'Mario el epicúreo', 1885, 'novela',
@@ -214,7 +214,7 @@ EXTRA = {
         o('Denis Diderot', 'Jacques el fatalista y su amo', 1796, 'novela',
           'Jacques repite que «todo lo que nos pasa de bueno y de malo aquí abajo está escrito allá arriba», y sin embargo actúa, elige y discute: el destino estoico y el argumento perezoso, en comedia.', dp=True),
         o('Jorge Luis Borges', '«Poema conjetural»', 1943, 'poema',
-          'Laprida, perseguido por los montoneros, acepta su muerte: «al fin he descubierto la recóndita clave de mis años… mi destino sudamericano». Aceptar el destino como propio, a la manera estoica.', arg=True),
+          'Laprida, perseguido por los montoneros, acepta su muerte: «Al fin me encuentro / con mi destino sudamericano». Aceptar el destino como propio, a la manera estoica.', arg=True),
         o('Rudyard Kipling', '«Si…»', 1910, 'poema',
           '«Si podés encontrarte con el Triunfo y el Desastre y tratar igual a esos dos impostores»: la serenidad ante los indiferentes, el ideal del sabio estoico.', dp=True),
     ],
@@ -355,7 +355,7 @@ EXTRA = {
     # 38 · Duns Escoto, Ockham y el fin de la escolástica
     38: [
         o('Christine de Pizan', 'La ciudad de las damas', 1405, 'ensayo literario',
-          'Razón, Rectitud y Justicia ayudan a Christine a construir una ciudad para las mujeres ilustres, contra los sabios que hablan mal de ellas: la primera escritora profesional discute con la tradición.', dp=True),
+          'Razón, Derechura y Justicia ayudan a Christine a construir una ciudad para las mujeres ilustres, contra los sabios que hablan mal de ellas: la primera escritora profesional discute con la tradición.', dp=True),
         o('Angelus Silesius', 'El peregrino querubínico', 1657, 'poema',
           '«La rosa es sin porqué; florece porque florece»: epigramas místicos que vienen de Eckhart, Dios y el alma sin razones ni causas.', dp=True),
         o('Gerard Manley Hopkins', '«Como los martines pescadores prenden fuego»', 1918, 'poema',

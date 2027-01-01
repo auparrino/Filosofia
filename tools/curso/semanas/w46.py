@@ -165,7 +165,7 @@ WEEK = {
                     ["*Ego cogito, ergo sum.*", "la versión latina está en los *Principios de la filosofía* I 7 (1644), no en las *Meditaciones*"],
                     ["Si me engaño, existo (*si fallor, sum*).", "Agustín, *La ciudad de Dios* XI 26 (semana 29); Arnauld, en las *Cuartas objeciones*, le señaló a Descartes un pasaje parecido de Agustín (*Del libre albedrío* II 3)"],
                 ],
-                "warn": "La fórmula «cogito, ergo sum» **no aparece** en las *Meditaciones*: ahí la certeza es «ego sum, ego existo». Y «dudo, luego pienso, luego existo» es una fórmula de manual: Descartes no la escribió así.",
+                "warn": "La fórmula «cogito, ergo sum» **no aparece** en las *Meditaciones*: ahí la certeza es «ego sum, ego existo». Y «dudo, luego pienso, luego existo» tampoco es suya: resume un elogio que le escribió Antoine Léonard Thomas en 1765. Lo más parecido que dejó Descartes es «dudo, luego existo», en *La búsqueda de la verdad*, un diálogo póstumo.",
                 "tip": "Fijate en el «cada vez que»: la certeza es del presente y en primera persona. «Descartes existía» no es indudable para vos; «yo existo», pensado por vos ahora, sí.",
                 "q": [
                     q("¿En qué obra está «pienso, luego existo»?", "en el *Discurso del método*", ["en el *Discurso del método*", "en las *Meditaciones*", "en las *Pasiones del alma*"]),
@@ -177,7 +177,7 @@ WEEK = {
                 "r": "Si el cogito fuera un silogismo, necesitaría una premisa mayor («todo lo que piensa existe») que habría que saber antes, y que la duda también alcanza. Descartes responde que no: se conoce por una **simple intuición de la mente** (*Segundas respuestas*). Las objeciones que vinieron después apuntan a qué prueba exactamente.",
                 "table": {"head": ["Objeción", "Quién", "Respuesta posible"], "rows": [
                     ["«Camino, luego existo» prueba lo mismo", "Gassendi, *Quintas objeciones*", "no: puedo soñar que camino; lo indudable es *pensar* que camino"],
-                    ["solo se sigue «hay pensamiento», no «yo pienso»: habría que decir «piensa», como se dice «llueve»", "Lichtenberg (siglo XVIII), y antes Gassendi a su modo", "¿puede haber un pensamiento sin alguien que lo piense?"],
+                    ["solo se sigue «hay pensamiento», no «yo pienso»: habría que decir «piensa», como se dice «llueve»", "Lichtenberg (siglo XVIII)", "¿puede haber un pensamiento sin alguien que lo piense?"],
                     ["que la cosa que piensa no sea un cuerpo no está probado", "Hobbes, *Terceras objeciones* (semana 45)", "Descartes lo intenta recién en la *Meditación* VI (semana 47)"],
                 ]},
                 "warn": "«Pienso, luego existo» parece una inferencia por el «luego», pero Descartes lo niega: no se deduce de una regla general, se **ve** en el acto de pensar.",
@@ -461,7 +461,7 @@ WEEK = {
                     "Pero Descartes plantea justamente que podría ser verdad algo que no podemos verificar: ¿quién decide que esa pregunta no tiene sentido?")],
             despues="¿Y si te dijeran que ya estás conectado desde hace años? ¿Querrías salir, aunque afuera la vida fuera peor?"),
         dilema(
-            "Una médica tiene que decidir en minutos un tratamiento para un paciente grave. Los estudios no son concluyentes: ninguna opción es «clara y distinta».",
+            "Una médica tiene que decidir en minutos un tratamiento para un paciente grave. Los estudios no son concluyentes: ninguna opción es «clara y distinta», y Descartes pedía no aceptar nada que no fuera evidente.",
             "¿Qué debería hacer con la regla de Descartes de no aceptar nada que no sea evidente?",
             [opcion("Actuar con firmeza según lo más probable, aunque no sea cierto.", "la moral provisional de Descartes (*Discurso* III, segunda máxima)",
                     "En la acción no se puede esperar la certeza: dar vueltas es peor que elegir y sostener la elección.",

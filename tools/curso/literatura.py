@@ -122,7 +122,7 @@ LITERATURA = {
     # 17 · Lógica II: el silogismo y las falacias
     17: [
         o('Lewis Carroll', 'Alicia en el país de las maravillas', 1865, 'novela',
-          'La merienda del Sombrerero y la discusión del gato de Cheshire están llenas de *non sequiturs* y de inversiones («decir lo que pienso» no es «pensar lo que digo»): un laboratorio de falacias.', dp=True),
+          'La merienda del Sombrerero y la discusión del gato de Cheshire están llenas de conclusiones que no se siguen y de inversiones («decir lo que pienso» no es «pensar lo que digo»): un laboratorio de falacias.', dp=True),
         o('Jonathan Swift', 'Una modesta proposición', 1729, 'ensayo literario',
           'Propone, con frialdad lógica, comerse a los hijos de los pobres: la sátira como reducción al absurdo de un argumento económico.', dp=True),
     ],
@@ -138,12 +138,12 @@ LITERATURA = {
         o('Sófocles', 'Edipo rey', -429, 'teatro',
           'La tragedia que Aristóteles pone de modelo en la *Poética*: la peripecia, el reconocimiento y la catarsis por compasión y temor.', dp=True),
         o('Umberto Eco', 'El nombre de la rosa', 1980, 'novela',
-          'Una abadía mata por el segundo libro de la Poética, el perdido sobre la comedia: ¿es peligrosa la risa? Platón y Aristóteles sobre el arte, en un policial medieval.'),
+          'En una abadía se mata por el segundo libro de la Poética, el perdido sobre la comedia: ¿es peligrosa la risa? Platón y Aristóteles sobre el arte, en un policial medieval.'),
     ],
     # 20 · Cínicos y cirenaicos
     20: [
         o('Diógenes Laercio', 'Vidas de los filósofos ilustres, libro VI', 230, 'testimonio',
-          'Las anécdotas de Diógenes el cínico (el tonel, la linterna, «correte que me tapás el sol») son la forma en que nos llegó su filosofía.', dp=True),
+          'Las anécdotas de Diógenes el cínico (la tinaja, la lámpara, «correte que me tapás el sol») son la forma en que nos llegó su filosofía.', dp=True),
         o('Luciano de Samósata', 'Diálogos de los muertos', 165, 'diálogo',
           'Menipo, el cínico, se ríe en el Hades de reyes, ricos y filósofos: la sátira cínica.', dp=True),
     ],
@@ -157,7 +157,7 @@ LITERATURA = {
     # 22 · Los estoicos griegos: lógica, física y ética
     22: [
         o('Cicerón', 'El sueño de Escipión (República VI)', -51, 'diálogo',
-          'Escipión ve la Tierra desde las estrellas, chiquita: el cosmos estoico, ordenado por el logos, y la pequeñez de la gloria.', dp=True),
+          'Escipión ve la Tierra desde las estrellas, chiquita: un cosmos ordenado, tan platónico como estoico, y la pequeñez de la gloria.', dp=True),
     ],
     # 23 · El estoicismo en Roma
     23: [
@@ -219,7 +219,7 @@ LITERATURA = {
     # 33 · La filosofía en el islam I: al-Kindi, al-Farabi y Avicena
     33: [
         o('Las mil y una noches', '(anónimo; versión de Galland)', 1704, 'cuento',
-          'El mundo de Bagdad y Córdoba donde se traducía y comentaba a Aristóteles: el marco cultural de Avicena y Averroes.', dp=True),
+          'Muchos cuentos pasan en la Bagdad de Harún al-Rashid, la ciudad donde se empezaba a traducir a Aristóteles: no hay filósofos en escena, pero es su mundo.', dp=True),
         o('Avicena', 'Hayy ibn Yaqzan (El vivo, hijo del despierto)', 1030, 'novela',
           'Una alegoría en la que un sabio guía al alma hacia el conocimiento: el intelecto agente hecho personaje.', dp=True),
     ],
@@ -316,7 +316,7 @@ LITERATURA = {
     # 49 · Spinoza I: Dios o la naturaleza
     49: [
         o('Jorge Luis Borges', '«Spinoza» y «Baruch Spinoza» (poemas)', 1964, 'poema',
-          'El pulidor de lentes que «labra a Dios» en la penumbra: un retrato del *Deus sive natura*.', arg=True),
+          'El pulidor de lentes que «labra a Dios» en la penumbra: un retrato del *Deus sive natura*. El primero es de *El otro, el mismo* (1964); el segundo, de *La moneda de hierro* (1976).', arg=True),
     ],
     # 50 · Spinoza II: los afectos, la libertad y la política
     50: [

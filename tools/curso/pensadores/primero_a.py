@@ -180,7 +180,7 @@ PENSADORES = {
         pensador("Epicteto", 50, 135, "Hierápolis, Roma y Nicópolis", GR,
                  "Fue esclavo y enseñó a separar lo que depende de vos de lo que no: ahí empieza la libertad."),
         pensador("Marco Aurelio", 121, 180, "Roma", GR,
-                 "Emperador en campaña, se escribía de noche recordatorios para no creerse más que los demás ni perder el tiempo."),
+                 "Emperador en campaña, se escribía recordatorios para no creerse más que los demás ni perder el tiempo."),
     ],
     # 24 · Los escépticos
     24: [
@@ -260,7 +260,7 @@ PENSADORES = {
                  "Sostuvo que una misma humanidad está entera en cada hombre, hasta que un alumno, Abelardo, le hizo cambiar la teoría a fuerza de objeciones."),
         pensador("Pedro Abelardo", 1079, 1142, "Bretaña y París", EU,
                  "El universal no es una cosa: es una palabra que significa, y se apoya en que Sócrates y Platón coinciden en ser hombres."),
-        pensador("Eloísa", 1100, 1164, "París y el Paracleto", EU,
+        pensador("Eloísa", 1100, 1164, "París y el Paráclito", EU,
                  "Prefería ser amante antes que esposa, porque el amor no se compra con un contrato, y sostuvo que a una acción la juzga la intención."),
     ],
     # 33 · La filosofía en el islam I

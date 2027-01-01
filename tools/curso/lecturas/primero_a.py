@@ -227,7 +227,7 @@ LEER = {
     ],
     # 34 · La filosofía en el islam II
     34: [
-        leer("Al-Ghazali", "El salvador del error", "También traducido como *El liberador del error*. Es su autobiografía intelectual, muy corta: la duda, la crisis que lo dejó sin voz y la salida por el sufismo."),
+        leer("Al-Ghazali", "El salvador del error", "Es el libro que la lección llama *El que libra del error*; también se tradujo como *El liberador del error*. Es su autobiografía intelectual, muy corta: la duda, la crisis que lo dejó sin voz y la salida por el sufismo."),
         leer("Averroes", "El tratado decisivo", "Un dictamen de juez de pocas páginas: ¿la ley permite, prohíbe o manda filosofar? Hay traducción de Rafael Ramón Guerrero (Winograd, Buenos Aires)."),
         leer("Ibn Jaldún", "Introducción a la historia universal (al-Muqaddima)", "El prólogo, sobre los errores de los historiadores, y los capítulos sobre la *asabiyya* y la vida de las dinastías. Después picoteá: habla de todo."),
         leer("Dominique Urvoy", "Averroes. Las ambiciones de un intelectual musulmán", "Una biografía que lo pone en la Córdoba almohade, con lo que se sabe y lo que se inventó."),
@@ -367,7 +367,7 @@ LEER = {
     55: [
         leer("George Berkeley", "Tres diálogos entre Hylas y Filonús", "El primero entero: es el mejor modo de entrar, porque Hylas hace todas las objeciones que se te ocurren."),
         leer("George Berkeley", "Tratado sobre los principios del conocimiento humano", "La introducción, contra las ideas abstractas, y los parágrafos 1 a 33. Son unas cuarenta páginas."),
-        leer("George Berkeley", "Ensayo de una nueva teoría de la visión", "Los primeros parágrafos: por qué la distancia no se ve, se aprende. Es la parte de su obra que más le interesó a la ciencia."),
+        leer("George Berkeley", "Ensayo sobre una nueva teoría de la visión", "Los primeros parágrafos: por qué la distancia no se ve, se aprende. Es la parte de su obra que más le interesó a la ciencia."),
         leer("J. O. Urmson", "Berkeley", "Una introducción breve que muestra que la tesis más rara de la filosofía moderna está hecha de pasos razonables."),
     ],
     # 56 · Hume I
@@ -381,7 +381,7 @@ LEER = {
     57: [
         leer("David Hume", "Diálogos sobre la religión natural", "Enteros: tres amigos discuten si el mundo tiene un autor. Las partes 2 a 8 son sobre el diseño; la 10 y la 11, sobre el mal."),
         leer("David Hume", "Tratado de la naturaleza humana 1.4.6, 2.3.3 y 3.1.1", "Tres secciones cortas: el yo, la razón y las pasiones, el es y el debe. Ahí está lo más citado de Hume."),
-        leer("David Hume", "Mi vida", "Cinco páginas escritas cuando ya sabía que se moría, con una serenidad que desconcertó a sus contemporáneos."),
+        leer("David Hume", "Mi propia vida", "Cinco páginas escritas cuando ya sabía que se moría, con una serenidad que desconcertó a sus contemporáneos."),
         leer("J. L. Mackie", "El milagro del teísmo", "El primer capítulo discute el argumento contra los milagros; el resto pasa revista a las pruebas de Dios desde el ateísmo, con honestidad."),
     ],
     # 58 · La Ilustración francesa
@@ -402,7 +402,7 @@ LEER = {
     # 60 · Rousseau II y la Ilustración escocesa
     60: [
         leer("Jean-Jacques Rousseau", "El contrato social, libros I y II", "Capítulos cortos y apretados. Anotá cada vez que aparece la voluntad general, porque no siempre dice lo mismo."),
-        leer("Jean-Jacques Rousseau", "Emilio, libro I y la «Profesión de fe del vicario saboyano» (libro IV)", "La crianza y la religión natural. Por la segunda lo quemaron en París y en Ginebra."),
+        leer("Jean-Jacques Rousseau", "Emilio, libro I y la «Profesión de fe del vicario saboyano» (libro IV)", "La crianza y la religión natural. Por la segunda quemaron el libro en París y en Ginebra."),
         leer("Adam Smith", "La teoría de los sentimientos morales", "Los primeros capítulos de la parte I, sobre la simpatía, y los de la parte III sobre la conciencia. Cambia lo que creés saber del padre de la economía."),
         leer("Isaiah Berlin", "La traición de la libertad", "El capítulo sobre Rousseau: la acusación de que «obligar a ser libre» abre la puerta al despotismo. Contestásela con el texto en la mano."),
     ],

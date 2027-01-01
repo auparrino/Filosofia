@@ -34,7 +34,7 @@ WEEK = {
                     ["Al caer la tarde vuelvo a casa, me saco la ropa de todos los días, llena de barro, me pongo ropas de corte y entro en las cortes antiguas de los hombres antiguos, donde les pregunto las razones de sus acciones.", "en resumen, la carta a Francesco Vettori del 10 de diciembre de 1513, donde anuncia *De principatibus*"],
                     ["Para conocer bien la naturaleza de los pueblos hay que ser príncipe, y para conocer bien la de los príncipes hay que ser del pueblo.", "*El príncipe*, dedicatoria: como el que dibuja paisajes se pone abajo para ver las montañas"],
                 ],
-                "warn": "*El príncipe* no es un tratado sistemático de filosofía política: es un libro corto, escrito en semanas, por alguien que busca volver a trabajar. Su obra larga y meditada son los *Discursos sobre la primera década de Tito Livio*.",
+                "warn": "*El príncipe* no es un tratado sistemático de filosofía política: es un libro corto, escrito en pocos meses, por alguien que busca volver a trabajar. Su obra larga y meditada son los *Discursos sobre la primera década de Tito Livio*.",
                 "tip": "Maquiavelo escribe en italiano, no en latín, y con ejemplos frescos (Borgia, el papa Alejandro VI, el rey de Francia) mezclados con los antiguos (Moisés, Rómulo, Ciro).",
                 "q": [
                     q("¿Qué cargo tuvo Maquiavelo hasta 1512?", "secretario de la cancillería de la república de Florencia", ["secretario de la cancillería de la república de Florencia", "consejero del papa", "duque de Urbino"]),
@@ -53,7 +53,7 @@ WEEK = {
                     ["XXV-XXVI", "la fortuna; la exhortación a liberar Italia"],
                 ]},
                 "ex": [
-                    ["«Todos los profetas armados vencieron, y los desarmados se arruinaron.»", "*El príncipe* VI: el ejemplo del desarmado es el fraile Savonarola, quemado en Florencia en 1498"],
+                    ["«Todos los profetas armados vencieron, y los desarmados se arruinaron.»", "*El príncipe* VI: el ejemplo del desarmado es el fraile Savonarola, ahorcado y quemado en Florencia en 1498"],
                 ],
                 "warn": "Maquiavelo no elogia la guerra por la guerra: dice que sin armas propias ningún Estado está seguro, y que las leyes buenas no se sostienen sin ellas.",
                 "q": [
@@ -145,7 +145,7 @@ WEEK = {
                     ["«Juzgo que puede ser verdad que la fortuna sea árbitra de la mitad de nuestras acciones, pero que también nos deje gobernar la otra mitad, o casi.»", "*El príncipe* XXV"],
                     ["«La fortuna es mujer, y es necesario, si se la quiere dominar, golpearla y empujarla.»", "*El príncipe* XXV: una metáfora de su tiempo, hoy chocante, para decir que conviene más ser impetuoso que cauto"],
                 ],
-                "warn": "*Virtù* no es «virtud» en sentido moral: Agatocles podía tener coraje y no tener virtù en el sentido pleno, y César Borgia la tenía sin ser un santo. Traducirla por «virtud» confunde; mejor dejarla en italiano.",
+                "warn": "*Virtù* no es «virtud» en sentido moral: César Borgia la tenía sin ser un santo. Con Agatocles, el propio Maquiavelo vacila: en el mismo capítulo VIII habla de su virtù «de ánimo y de cuerpo» y dice que matar ciudadanos y traicionar amigos no se puede llamar virtù. Los intérpretes todavía lo discuten. Traducirla por «virtud» confunde; mejor dejarla en italiano.",
                 "tip": "Compará con la rueda de la Fortuna de Boecio (semana 30): para Boecio hay que aprender a no depender de ella; para Maquiavelo, a pelearle la mitad.",
                 "q": [
                     q("¿Qué parte de nuestras acciones gobierna la fortuna, según Maquiavelo?", "más o menos la mitad", ["más o menos la mitad", "todas", "ninguna"]),

@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "El cosmos que se derrumba",
-                "r": "El cosmos heredado tiene dos regiones: la **sublunar**, de cuatro elementos que cambian y se corrompen, y la **celeste**, de éter, donde los astros giran en círculos perfectos. Ptolomeo (siglo II) lo hizo calculable con **epiciclos** y otros recursos geométricos. Funcionaba bastante bien para predecir: el problema no era solo empírico, sino que el sistema se había vuelto un remiendo de recursos ad hoc.",
+                "r": "El cosmos heredado tiene dos regiones: la **sublunar**, de cuatro elementos que cambian y se corrompen, y la **celeste**, de éter, donde los astros giran en círculos perfectos. Ptolomeo (siglo II) lo hizo calculable con **epiciclos** (círculos chicos montados sobre otros más grandes) y otros recursos geométricos. Funcionaba bastante bien para predecir. Copérnico se quejaba de otra cosa: las partes no armaban un conjunto, como un monstruo hecho con manos, pies y cabeza de cuerpos distintos (*Sobre las revoluciones*, dedicatoria).",
                 "table": {"head": ["", "Cosmos aristotélico-ptolemaico", "Lo que viene"], "rows": [
                     ["centro", "la Tierra, quieta", "el Sol (Copérnico); ningún centro (Bruno, Newton)"],
                     ["cielo y Tierra", "dos físicas distintas", "una sola física (Newton)"],
@@ -45,7 +45,7 @@ WEEK = {
             },
             {
                 "h": "Copérnico y el prefacio de Osiander",
-                "r": "Nicolás Copérnico (1473-1543), canónigo polaco, publica *Sobre las revoluciones de los orbes celestes* el año de su muerte, 1543: el **Sol** está cerca del centro y la Tierra gira sobre sí misma y alrededor de él. Conserva los círculos y hasta epiciclos, y no predice mucho mejor que Ptolomeo; su ventaja es la **armonía**: explica sin trucos el movimiento retrógrado y ordena los planetas por su distancia y su período. El libro salió con un prefacio sin firma, de Andreas Osiander, que lo presentaba como una mera **hipótesis** para calcular, no como una descripción verdadera.",
+                "r": "Nicolás Copérnico (1473-1543), canónigo polaco, publica *Sobre las revoluciones de los orbes celestes* el año de su muerte, 1543: el **Sol** está cerca del centro y la Tierra gira sobre sí misma y alrededor de él. Conserva los círculos y hasta epiciclos, y no predice mucho mejor que Ptolomeo; su ventaja es la **armonía**: explica sin trucos el movimiento retrógrado (que a veces un planeta parezca ir hacia atrás) y ordena los planetas por su distancia y su período. El libro salió con un prefacio sin firma, de Andreas Osiander, que lo presentaba como una mera **hipótesis** para calcular, no como una descripción verdadera.",
                 "ex": [
                     ["Estas hipótesis no tienen por qué ser verdaderas, ni siquiera probables: basta que den un cálculo acorde con las observaciones.", "prefacio «Al lector», de Osiander, en resumen: es la vieja idea de «salvar los fenómenos»"],
                     ["Aristarco de Samos (siglo III a. C.) ya había propuesto un sistema con el Sol en el centro.", "lo sabemos por Arquímedes, *El arenario*; Copérnico lo menciona en un pasaje que después tachó"],
@@ -193,7 +193,7 @@ WEEK = {
             },
             {
                 "h": "Newton: hypotheses non fingo",
-                "r": "Isaac Newton (1642-1727) publica en 1687 los *Principios matemáticos de la filosofía natural*: tres leyes del movimiento y la **gravitación universal**, que explica con la misma ley la caída de una manzana, la órbita de la Luna, las mareas y las leyes de Kepler. Pero no explica **qué es** la gravedad: en el Escolio general (segunda edición, 1713) dice que no pudo deducir de los fenómenos la razón de sus propiedades y que **no finge hipótesis**, porque lo que no se deduce de los fenómenos es hipótesis y no tiene lugar en la filosofía experimental.",
+                "r": "Isaac Newton (1642-1727) publica en 1687 los *Principios matemáticos de la filosofía natural*: tres leyes del movimiento (la inercia, la fuerza como causa del cambio de movimiento, y la acción y la reacción) y la **gravitación universal**, que explica con la misma ley la caída de una manzana, la órbita de la Luna, las mareas y las leyes de Kepler. Pero no explica **qué es** la gravedad: en el Escolio general (segunda edición, 1713) dice que no pudo deducir de los fenómenos la razón de sus propiedades y que **no finge hipótesis**, porque lo que no se deduce de los fenómenos es hipótesis y no tiene lugar en la filosofía experimental.",
                 "table": {"head": ["Regla del filosofar (*Principia*, libro III)", "En pocas palabras"], "rows": [
                     ["1", "no admitir más causas que las verdaderas y suficientes para explicar los fenómenos"],
                     ["2", "a efectos del mismo tipo, asignar las mismas causas"],

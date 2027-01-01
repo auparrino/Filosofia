@@ -30,7 +30,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "En busca del yo",
-                "r": "Descartes (semana 46) partió de un yo que piensa; Locke (semana 53) lo ató a la memoria. Hume pregunta, como siempre: **¿de qué impresión viene la idea del yo?** Tendría que ser una impresión constante, igual toda la vida. Pero cuando mira hacia adentro solo encuentra percepciones particulares (calor, frío, amor, dolor) y **nunca se atrapa a sí mismo sin una percepción**. Cuando duerme profundamente, dice, puede decirse con verdad que no existe.",
+                "r": "Descartes (semana 46) partió de un yo que piensa; Locke (semana 53) ató a la persona a la conciencia. Hume pregunta, como siempre: **¿de qué impresión viene la idea del yo?** Tendría que ser una impresión constante, igual toda la vida. Pero cuando mira hacia adentro solo encuentra percepciones particulares (calor, frío, amor, dolor) y **nunca se atrapa a sí mismo sin una percepción**. Cuando duerme profundamente, dice, puede decirse con verdad que no existe.",
                 "ex": [
                     ["«Cuando entro más íntimamente en lo que llamo *yo mismo*, siempre tropiezo con alguna percepción particular […]. Nunca puedo atraparme a mí mismo sin una percepción.»", "*Tratado* 1.4.6"],
                     ["Si alguien, después de pensarlo en serio, cree tener otra noción de sí mismo, ya no puedo razonar con él: quizá él perciba algo simple y continuo; estoy seguro de que en mí no hay tal cosa.", "*Tratado* 1.4.6, en resumen (la ironía de Hume)"],
@@ -66,7 +66,7 @@ WEEK = {
                 "r": "Un año después, en el **Apéndice** del *Tratado* (1740), Hume confiesa que, revisando la sección sobre la identidad personal, se encuentra en un **laberinto**: no sabe explicar qué principios unen las percepciones en una conciencia. No es frecuente que un filósofo diga, en su propio libro, que no sabe cómo corregir su teoría ni volverla consistente. El problema que deja (¿qué hace que unas percepciones sean *mías*?) es el de la identidad personal que vas a ver en la semana 99, con Parfit.",
                 "ex": [
                     ["Me encuentro envuelto en un laberinto tal que no sé cómo corregir mis opiniones anteriores ni cómo hacerlas consistentes.", "*Tratado*, Apéndice (1740), en resumen"],
-                    ["Una iglesia de ladrillo que reemplaza a una de piedra se considera «la misma» iglesia de la parroquia.", "*Tratado* 1.4.6, en resumen: la identidad por función y relación"],
+                    ["Una iglesia de ladrillo se viene abajo y la parroquia la reconstruye en piedra, con otra forma: se dice que es «la misma» iglesia.", "*Tratado* 1.4.6, en resumen: la identidad por función y relación"],
                 ],
                 "warn": "En la *Investigación* (1748) Hume ya no incluye la sección sobre el yo. Por eso esta teoría se lee en el *Tratado*, no en la *Investigación*.",
                 "q": [
@@ -135,7 +135,7 @@ WEEK = {
                     ["«Mirá el mundo alrededor: contemplá el todo y cada parte; vas a encontrar que no es más que una gran máquina, subdividida en un número infinito de máquinas menores.»", "Cleantes, en *Diálogos* II"],
                 ],
                 "warn": "No es la quinta vía de Tomás (semana 36), que va de la finalidad de lo que no conoce a una inteligencia que lo dirige; Cleantes razona por **analogía** con los artefactos. Y el famoso relojero de Paley es posterior (1802).",
-                "tip": "Pensá en quién habla por Hume: ¿Filón? Hume nunca lo dijo, y el narrador, Pánfilo, termina diciendo que Cleantes estuvo más cerca de la verdad.",
+                "tip": "¿Quién habla por Hume? Casi todos los lectores lo oyen en Filón. Pero en una carta de 1751 Hume dice que el héroe del diálogo es Cleantes, y el narrador, Pánfilo, termina diciendo que fue él quien estuvo más cerca de la verdad.",
                 "q": [
                     q("¿Quién defiende el argumento del diseño en los *Diálogos*?", "Cleantes", ["Cleantes", "Filón", "Demea"]),
                     q("El argumento de Cleantes es…", "una analogía: efectos parecidos, causas parecidas", ["una analogía: efectos parecidos, causas parecidas", "una deducción a priori", "un argumento por milagros"]),
@@ -177,7 +177,7 @@ WEEK = {
             },
             {
                 "h": "El vicio no está en el objeto",
-                "r": "Si la razón no mueve y la moral sí mueve (nos hace evitar unas cosas y buscar otras), **la moral no viene de la razón**. Hume lo prueba también por otro lado: tomá un asesinato premeditado y buscá en él el hecho que llamás «vicio». Vas a encontrar pasiones, motivos, voliciones, pensamientos; el vicio se te escapa mientras mires el objeto, hasta que mirás **dentro de tu pecho** y encontrás un **sentimiento de desaprobación**. Virtud y vicio son como los colores y los sonidos para la física moderna: no cualidades de las cosas, sino percepciones de la mente.",
+                "r": "Si la razón no mueve y la moral sí mueve (nos hace evitar unas cosas y buscar otras), **la moral no viene de la razón**. Hume lo prueba también por otro lado: tomá un asesinato premeditado y buscá en él el hecho que llamás «vicio». Vas a encontrar pasiones, motivos, voliciones (actos de la voluntad), pensamientos; el vicio se te escapa mientras mires el objeto, hasta que mirás **dentro de tu pecho** y encontrás un **sentimiento de desaprobación**. Virtud y vicio son como los colores y los sonidos para la física moderna: no cualidades de las cosas, sino percepciones de la mente.",
                 "ex": [
                     ["Examinalo desde todos los ángulos y fijate si encontrás el hecho que llamás vicio. […] Hay un hecho, pero es objeto del sentimiento, no de la razón.", "*Tratado* 3.1.1, en resumen"],
                     ["El gusto dora o mancha todos los objetos naturales con los colores que toma prestados del sentimiento interno.", "*Investigación sobre los principios de la moral*, Apéndice I, en resumen"],
@@ -463,7 +463,7 @@ WEEK = {
     "vocab": [
         ["teoría del haz (el yo)", "la tesis de Hume de que el yo no es una sustancia, sino un haz de percepciones en flujo", "«Un haz o colección de percepciones diferentes» (*Tratado* 1.4.6).", "No niega que haya mente: niega que haya un sujeto simple detrás."],
         ["teatro de la mente", "la imagen de Hume de la mente como lugar donde las percepciones aparecen y pasan, corregida enseguida: no hay escenario", "*Tratado* 1.4.6.", "No supone un espectador interior: es justo lo que Hume niega."],
-        ["identidad ficticia (en Hume)", "la identidad que la imaginación atribuye a algo que cambia, por la facilidad con que pasa de un estado al otro", "La iglesia de ladrillo «la misma» que la de piedra; el yo (*Tratado* 1.4.6).", "No quiere decir falsa o inútil: es una ficción natural e inevitable."],
+        ["identidad ficticia (en Hume)", "la identidad que la imaginación atribuye a algo que cambia, por la facilidad con que pasa de un estado al otro", "La iglesia de ladrillo que se reconstruye en piedra y sigue siendo «la misma»; el yo (*Tratado* 1.4.6).", "No quiere decir falsa o inútil: es una ficción natural e inevitable."],
         ["libertad de espontaneidad", "actuar según las determinaciones de la propia voluntad, sin coacción", "«Si elegimos quedarnos quietos, podemos» (*Investigación* VIII, 1).", "No es la libertad de indiferencia (actuar sin causa), que Hume rechaza."],
         ["milagro (en Hume)", "una violación de una ley de la naturaleza (por voluntad de la divinidad o de un agente invisible)", "Que un muerto resucite (*Investigación* X, 1).", "No es solo un hecho raro: el hielo para quien vive en el trópico es raro, no milagroso."],
         ["máxima de los milagros", "ningún testimonio prueba un milagro salvo que su falsedad fuera más milagrosa que el hecho", "*Investigación* X, 1.", "No dice que los milagros sean imposibles, sino que nunca hay testimonio suficiente."],

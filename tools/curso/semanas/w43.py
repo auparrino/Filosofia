@@ -136,7 +136,7 @@ WEEK = {
                 "ex": [
                     ["«Je ne sçay» («No sé»), el lema de Charron.", "lo puso en la portada de *De la sabiduría* y en la puerta de su casa: el «¿Qué sé yo?» de Montaigne se volvió respuesta"],
                 ],
-                "warn": "Charron no fue un ateo disfrazado, aunque los libertinos del siglo XVII lo leyeron así: su escepticismo pretende servir a la fe. Separar la moral de la religión, eso sí, fue lo que escandalizó.",
+                "warn": "Charron no fue un ateo disfrazado, aunque los libertinos del siglo XVII (así se llamaba a los librepensadores) lo leyeron así: su escepticismo pretende servir a la fe. Separar la moral de la religión, eso sí, fue lo que escandalizó.",
                 "tip": "Sanches, como Bacon (semana 44), propone salir de la duda por la experiencia y el juicio, no por los libros: el escepticismo renacentista también abre camino a la ciencia nueva.",
                 "q": [
                     q("¿Quién escribió *De la sabiduría* (1601)?", "Pierre Charron", ["Pierre Charron", "Francisco Sanches", "Erasmo"]),
@@ -150,7 +150,7 @@ WEEK = {
                     ["«De la costumbre, y de no cambiar fácilmente una ley recibida.»", "título de *Ensayos* I 23: duda teórica y prudencia práctica en la misma frase"],
                 ],
                 "warn": "El escéptico no es un revolucionario: como Pirrón (semana 24), Montaigne sigue las leyes y costumbres de su país porque no tiene razones mejores para cambiarlas. Por eso hay quien lo lee como un conservador.",
-                "tip": "Fijate en la tensión: la costumbre no tiene razón, pero cambiarla tampoco la tiene asegurada, y el cambio cuesta sangre (las guerras de religión empezaron por una novedad).",
+                "tip": "Fijate en la tensión: la costumbre no tiene razón, pero cambiarla tampoco la tiene asegurada, y el cambio cuesta sangre (para Montaigne, las guerras de religión empezaron por una novedad).",
                 "q": [
                     q("¿Qué hace la costumbre con el juicio, según Montaigne?", "lo adormece: hace parecer natural lo habitual", ["lo adormece: hace parecer natural lo habitual", "lo vuelve infalible", "no lo afecta"]),
                     q("¿Qué concluye Montaigne en la práctica?", "no cambiar fácilmente una ley recibida", ["no cambiar fácilmente una ley recibida", "abolir todas las leyes", "imitar las costumbres extranjeras"]),
@@ -188,7 +188,7 @@ WEEK = {
             },
             {
                 "h": "Filosofar es aprender a morir",
-                "r": "El ensayo I 20 toma el título de Cicerón, que lo toma de Platón (*Fedón* 67e): **filosofar es aprender a morir**. Como no sabemos dónde nos espera la muerte, hay que esperarla en todas partes: pensarla de antemano la quita poder, y **quien aprendió a morir desaprendió a servir**. Pero en los ensayos tardíos (III 12) Montaigne cambia de tono: los campesinos mueren bien sin haber leído a Séneca, y si no sabés morir, no te preocupes: la naturaleza te va a enseñar en el momento.",
+                "r": "El ensayo I 20 toma el título de Cicerón, que lo toma de Platón (*Fedón* 67e): **filosofar es aprender a morir**. Como no sabemos dónde nos espera la muerte, hay que esperarla en todas partes: pensarla de antemano le quita poder, y **quien aprendió a morir desaprendió a servir**. Pero en los ensayos tardíos (III 12) Montaigne cambia de tono: los campesinos mueren bien sin haber leído a Séneca, y si no sabés morir, no te preocupes: la naturaleza te va a enseñar en el momento.",
                 "ex": [
                     ["«Que filosofar es aprender a morir.»", "título de *Ensayos* I 20, tomado de Cicerón, *Tusculanas* I 30, 74"],
                     ["«Quiero que la muerte me encuentre plantando mis coles, sin que me importe ella, y menos todavía mi huerta sin terminar.»", "*Ensayos* I 20"],
@@ -395,13 +395,13 @@ WEEK = {
                   glosas=[["Carlos IX", "rey de Francia desde 1560, con diez años; en Ruan estuvo en 1562"],
                           ["calzones", "en el original *hauts-de-chausses*, los pantalones cortos de la época"]]),
         ],
-        mapa("Los pueblos del Brasil no son bárbaros salvo respecto de nuestra costumbre; juzgados por la razón, nosotros somos más bárbaros que ellos.",
+        mapa("Si llamamos bárbaros a los pueblos del Brasil porque no viven como nosotros, el error es nuestro; y si juzgamos con la razón, hay barbarie en ellos, pero más en nosotros.",
              ["Solemos tomar los usos de nuestro país como medida de la verdad y de la razón.",
               "Por eso llamamos «barbarie» a lo que no es de nuestra costumbre.",
               "En sentido propio, «salvaje» es lo natural, no alterado por el artificio, y esos pueblos conservan leyes naturales poco corrompidas.",
               "Su peor práctica (comer al enemigo muerto) es menos cruel que las nuestras (torturar vivos a vecinos por religión)."],
              "Si toda acusación de barbarie depende de la costumbre, Montaigne no puede acusar de barbarie a los europeos: su conclusión se refuta a sí misma.",
-             "Montaigne distingue dos medidas: «respecto de nosotros» (la costumbre) y «respecto de las reglas de la razón». Lo que critica es confundirlas, no la idea de que haya algo bárbaro; por eso puede juzgar la tortura peor que la antropofagia.",
+             "Montaigne distingue dos medidas: la propia costumbre y «las reglas de la razón». Lo que critica es tomar una por la otra, no la idea de que haya algo bárbaro; por eso puede juzgar la tortura peor que la antropofagia.",
              implicita="Lo natural, lo no alterado por el artificio, es mejor que lo cultivado: una valoración que el escéptico usa sin probarla."),
         "¿Se puede criticar una práctica de otra cultura sin caer en el etnocentrismo que denuncia Montaigne? Elegí un caso concreto (una práctica actual de otra sociedad, o una de la nuestra vista desde afuera) y defendé una posición con razones. Usá la distinción de Montaigne entre juzgar «respecto de nosotros» y juzgar «respecto de las reglas de la razón», y preguntate si esa segunda medida está realmente libre de costumbre. Considerá al menos una objeción: o la del relativista (no hay ninguna medida fuera de las culturas) o la del universalista (hay prácticas que son malas en cualquier parte).",
         ["Tesis: decís con claridad si se puede o no criticar esa práctica, y en qué condiciones.",
@@ -409,7 +409,7 @@ WEEK = {
          "Conceptos: usás bien la distinción entre costumbre y razón, y el problema del criterio.",
          "Espejo: mirás también alguna práctica propia con la misma vara.",
          "Objeción: considerás la objeción relativista o la universalista y le respondés."],
-        "Creo que se puede criticar una práctica ajena, pero solo si la vara con que la medimos sirve también para medirnos. Tomo el caso de la pena de muerte en algunos países. Decir «es bárbara porque acá no se hace» sería juzgar «respecto de nosotros»: lo que Montaigne denuncia. Pero puedo dar una razón que no depende de la costumbre: un Estado que mata no puede corregir un error judicial, y los errores existen en todas partes. Esa razón me obliga a mirar lo propio: nuestras cárceles superpobladas, donde la gente muere sin condena, no salen mejor paradas. El relativista dirá que mi «razón» es otra costumbre, la de los derechos humanos. Tiene algo de cierto: ninguna medida está del todo libre de historia. Pero que una razón tenga historia no la vuelve arbitraria; lo que la hace buena es que el otro pueda examinarla y aplicarla a mí. Montaigne no renuncia a juzgar: renuncia a juzgar sin espejo.",
+        "Creo que se puede criticar una práctica ajena, pero solo si la vara con que la medimos sirve también para medirnos. Tomo el caso de la pena de muerte en algunos países. Decir «es bárbara porque acá no se hace» sería tomar la propia costumbre como medida: lo que Montaigne denuncia. Pero puedo dar una razón que no depende de la costumbre: un Estado que mata no puede corregir un error judicial, y los errores existen en todas partes. Esa razón me obliga a mirar lo propio: nuestras cárceles superpobladas, donde la gente muere sin condena, no salen mejor paradas. El relativista dirá que mi «razón» es otra costumbre, la de los derechos humanos. Tiene algo de cierto: ninguna medida está del todo libre de historia. Pero que una razón tenga historia no la vuelve arbitraria; lo que la hace buena es que el otro pueda examinarla y aplicarla a mí. Montaigne no renuncia a juzgar: renuncia a juzgar sin espejo.",
         ["¿Qué querés decir cuando llamás «bárbaro» a algo? ¿Lo podrías decir sin compararlo con lo tuyo?",
          "Si «las reglas de la razón» también se aprenden en una cultura, ¿en qué se distinguen de una costumbre?",
          "¿Por qué Montaigne idealiza a un pueblo que no conoció? ¿Qué le sirve de ese ideal?",
@@ -431,7 +431,7 @@ WEEK = {
                     "¿Con qué criterio decidís qué es universal y qué es tuyo, sin entrar en la rueda del criterio?")],
             despues="¿Y si en lugar de un animal se tratara de una práctica sobre personas, por ejemplo un castigo corporal legal en ese país? ¿Tu posición se mantiene?"),
         dilema(
-            "Un amigo tuyo de 40 años dice que no quiere pensar nunca en la muerte: le parece morboso, y prefiere vivir como si no fuera a llegar. Otra amiga hace una meditación diaria sobre su propia muerte.",
+            "Un amigo tuyo de 40 años dice que no quiere pensar nunca en la muerte: le parece morboso, y prefiere vivir como si no fuera a llegar. Otra amiga hace una meditación diaria sobre su propia muerte. Cada uno cree que vive mejor que el otro.",
             "¿Quién vive mejor?",
             [opcion("La que medita: quien aprendió a morir desaprendió a servir.", "el primer Montaigne (*Ensayos* I 20) y los estoicos (semana 23)",
                     "Pensar la muerte de antemano le quita el poder de sorprendernos y nos libera del miedo.",

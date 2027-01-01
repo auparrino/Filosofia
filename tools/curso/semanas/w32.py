@@ -75,7 +75,7 @@ WEEK = {
                     ["nominalismo", "un nombre; fuera de la mente solo hay individuos", "Roscelino; después Ockham (semana 38)"],
                 ]},
                 "warn": "Las etiquetas son posteriores y gruesas: «conceptualismo» es un término moderno, y la fórmula escolástica *ante rem* (antes de la cosa), *in re* (en la cosa), *post rem* (después de la cosa) se generaliza en el siglo XIII. Sirven como mapa, no como descripción exacta de cada autor.",
-                "tip": "Una prueba rápida: preguntá qué quedaría de «perro» si desaparecieran todos los perros y todas las mentes. El realista dice «algo»; el conceptualista, «nada fuera de las mentes»; el nominalista, «ni siquiera eso: solo había perros y una palabra».",
+                "tip": "Una prueba rápida: preguntá qué quedaría de «perro» si desaparecieran todos los perros. Un platónico dice «la Idea, intacta»; un realista moderado, «en las cosas, nada: lo común estaba en los perros»; un conceptualista, «un concepto, mientras alguien lo piense»; un nominalista, «una palabra».",
                 "q": [
                     q("Para el nominalismo, fuera de la mente hay…", "solo individuos", ["solo individuos", "individuos y esencias comunes", "solo Ideas"]),
                     q("Para el realismo, los universales son…", "cosas reales", ["cosas reales", "solo palabras", "solo conceptos"]),
@@ -111,7 +111,7 @@ WEEK = {
             },
             {
                 "h": "Abelardo: el dialéctico",
-                "r": "**Pedro Abelardo** (1079-1142), nacido en Le Pallet, en Bretaña, renunció a la herencia de caballero para dedicarse a la **dialéctica**, las armas de la lógica. Fue el profesor más famoso de París. Escribió glosas a Porfirio y a Aristóteles, una *Dialéctica*, una ética (*Conócete a ti mismo*), una autobiografía, la *Historia de mis desventuras*, y el ***Sic et non*** («Sí y no»): un libro que pone, sobre 158 preguntas, citas de los Padres de la Iglesia que dicen una cosa y la contraria, para que el lector aprenda a resolverlas. Lo condenaron dos veces, en Soissons (1121) y en Sens (1141), por instigación de Bernardo de Claraval.",
+                "r": "**Pedro Abelardo** (1079-1142), nacido en Le Pallet, en Bretaña, renunció a la herencia de caballero para dedicarse a la **dialéctica**, las armas de la lógica. Fue el profesor más famoso de París. Escribió glosas a Porfirio y a Aristóteles, una *Dialéctica*, una ética (*Conócete a ti mismo*), una autobiografía, la *Historia de mis desventuras*, y el ***Sic et non*** («Sí y no»): un libro que pone, sobre 158 preguntas, citas de los Padres de la Iglesia que dicen una cosa y la contraria, para que el lector aprenda a resolverlas. Lo condenaron dos veces: en Soissons (1121), por un libro sobre la Trinidad, y en Sens (1141), a instancias de Bernardo de Claraval.",
                 "ex": [
                     ["«Dudando llegamos a la investigación; investigando percibimos la verdad.»", "Abelardo, *Sic et non*, prólogo"],
                     ["Mis alumnos pedían razones humanas y filosóficas, y decían que no se puede creer algo si antes no se lo entendió.", "Abelardo, *Historia de mis desventuras* 9 (resumido): lo contrario de *credo ut intelligam* (semana 31)"],
@@ -218,7 +218,7 @@ WEEK = {
                     ["«Pensar es olvidar diferencias, es generalizar, abstraer.»", "Borges, «Funes el memorioso», *Ficciones*"],
                     ["En 2006 la Unión Astronómica Internacional decidió que Plutón ya no es un planeta.", "¿descubrió algo sobre Plutón o cambió una convención? Es la querella, en astronomía"],
                 ],
-                "warn": "Borges no defiende el nominalismo en «Funes»: lo muestra como una forma de no poder pensar. En «De las alegorías a las novelas» (*Otras inquisiciones*) cuenta la historia al revés: el paso de la alegoría a la novela sería el paso del realismo al nominalismo.",
+                "warn": "Borges no defiende el nominalismo en «Funes»: lo muestra como una forma de no poder pensar. En «De las alegorías a las novelas» (*Otras inquisiciones*) usa la querella para contar otra historia: el paso de la alegoría, que habla de abstracciones, a la novela, que habla de individuos, sería el paso del realismo al nominalismo.",
                 "q": [
                     q("¿Por qué Funes no puede pensar, según el cuento?", "porque no puede olvidar las diferencias y generalizar", ["porque no puede olvidar las diferencias y generalizar", "porque no tiene memoria", "porque solo piensa en universales"]),
                     q("¿Qué posición sobre los universales lleva al extremo Funes?", "el nominalismo: solo hay individuos", ["el nominalismo: solo hay individuos", "el realismo platónico", "la teología negativa"]),
@@ -381,7 +381,7 @@ WEEK = {
     ],
     "seminario": seminario(
         "Porfirio y Pedro Abelardo", "Isagoge; Glosas a Porfirio (Logica «ingredientibus»)", "Isagoge 1 (las tres preguntas) y Glosas a Porfirio (selección)", "dp",
-        "Porfirio escribe la *Isagoge* hacia el año 270; Boecio la traduce al latín a comienzos del siglo VI. Ocho siglos después, hacia 1120, Abelardo la comenta en París, contra los realistas como su maestro Guillermo de Champeaux y contra el vocalismo de Roscelino. La traducción es nuestra: la de Porfirio, fiel; la de Abelardo, muy abreviada, con algunos pasajes resumidos en sus propias líneas de argumento.",
+        "Porfirio escribe la *Isagoge* hacia el año 270; Boecio la traduce al latín a comienzos del siglo VI. Más de ocho siglos después de Porfirio, hacia 1120, Abelardo la comenta en París, contra los realistas como su maestro Guillermo de Champeaux y contra el vocalismo de Roscelino. La traducción es nuestra: la de Porfirio, fiel; la de Abelardo, muy abreviada, con algunos pasajes resumidos en sus propias líneas de argumento.",
         [
             tramo("Porfirio escribe a Crisaorio: como hace falta, para entender la doctrina de las categorías de Aristóteles, saber qué es el género, qué la diferencia, qué la especie, qué el propio y qué el accidente, y como este conocimiento sirve también para dar definiciones y, en general, para lo que se refiere a la división y a la demostración, voy a intentar exponerte brevemente lo que dijeron los antiguos, absteniéndome de las cuestiones más profundas. Ahora bien, acerca de los géneros y las especies, me niego a decir si subsisten o si están puestos solo en el puro pensamiento; si, en caso de subsistir, son corpóreos o incorpóreos; y si están separados de las cosas sensibles o puestos en ellas y existen en torno a ellas. Es un asunto altísimo, y exige una investigación mayor.",
                   ["¿Por qué un libro introductorio esquiva justo la pregunta más difícil? ¿Es prudencia, cobardía o buen método?",
@@ -427,7 +427,7 @@ WEEK = {
          "Conceptos: usás con precisión al menos dos de la semana (universal, *status*, realismo, nominalismo, conceptualismo, predicar de muchos).",
          "Argumento: reconstruís o usás un argumento de Abelardo (o contra él) y no solo das tu opinión.",
          "Objeción: considerás la objeción más fuerte y le respondés."],
-        "Elijo los géneros musicales. Creo que son, en el sentido de Abelardo, palabras con fundamento: ni cosas ni inventos arbitrarios. No hay una cosa llamada «el tango» que esté entera en cada tango, como quería Guillermo de Champeaux: si la hubiera, el mismo tango estaría a la vez en un tema de Gardel y en uno de Piazzolla, que son muy distintos, y tendría a la vez propiedades contrarias. Pero tampoco es arbitrario llamar «tango» a esos temas y no a una cumbia: convienen en ser tangos, en un *status* real (un compás, una manera de frasear, una historia) que no inventamos al nombrarlos. Se puede objetar que los límites son borrosos y cambian: hay temas que unos llaman tango y otros no, y Piazzolla fue acusado de no hacer tango. Respondo que eso muestra que el concepto es «común y confuso», como decía Abelardo, no que no tenga fundamento. Los géneros no se descubren como un planeta, pero tampoco se inventan como una contraseña: se reconocen en lo que la música ya hace.",
+        "Llevo la querella a los géneros musicales: ¿qué es «el tango»? Creo que los géneros son, en el sentido de Abelardo, palabras con fundamento: ni cosas ni inventos arbitrarios. No hay una cosa llamada «el tango» que esté entera en cada tango, como quería Guillermo de Champeaux: si la hubiera, el mismo tango estaría a la vez en un tema de Gardel y en uno de Piazzolla, que son muy distintos, y tendría a la vez propiedades contrarias. Pero tampoco es arbitrario llamar «tango» a esos temas y no a una cumbia: convienen en ser tangos, en un *status* real (un compás, una manera de frasear, una historia) que no inventamos al nombrarlos. Se puede objetar que los límites son borrosos y cambian: hay temas que unos llaman tango y otros no, y Piazzolla fue acusado de no hacer tango. Respondo que eso muestra que el concepto es «común y confuso», como decía Abelardo, no que no tenga fundamento. Los géneros no se descubren como un planeta, pero tampoco se inventan como una contraseña: se reconocen en lo que la música ya hace.",
         ["Cuando decís «el perro», ¿de qué estás hablando, si no de ningún perro en particular?",
          "¿Qué tendría que pasar para que una clase que usás todos los días resultara ser una convención?",
          "Si «ser hombre» es real pero no es una cosa, ¿qué otras cosas reales no son cosas?",
@@ -451,13 +451,13 @@ WEEK = {
         dilema(
             "Un amigo, por ayudar, le da a otro un consejo financiero de buena fe; el consejo resulta malísimo y el otro pierde sus ahorros.",
             "¿Tiene culpa el amigo que aconsejó?",
-            [opcion("No: actuó con buena intención, y la culpa está en el ánimo, no en el efecto.", "Eloísa (*Carta* 2) y Abelardo (*Conócete a ti mismo*)",
+            [opcion("No culparlo: actuó con buena intención, y la culpa está en el ánimo, no en el efecto.", "Eloísa (*Carta* 2) y Abelardo (*Conócete a ti mismo*)",
                     "La justicia no pesa lo que se hace, sino con qué ánimo se hace.",
                     "Con buena intención se puede ser negligente: ¿no tenía el deber de informarse antes de aconsejar?"),
-             opcion("Sí: el daño está hecho, y es responsable de sus consecuencias.", "un consecuencialista (el utilitarismo, semana 74)",
+             opcion("Culparlo: el daño está hecho, y es responsable de sus consecuencias.", "un consecuencialista (el utilitarismo, semana 74)",
                     "Lo que importa moralmente es el resultado para los afectados, no lo que pasaba por la cabeza del que actuó.",
                     "Entonces sería culpable cualquiera por cualquier efecto imprevisible: nadie podría actuar."),
-             opcion("Depende de si actuó con la prudencia debida: la buena intención no alcanza si fue descuidado.", "Aristóteles (*phrónesis*, semana 18)",
+             opcion("Averiguar si actuó con la prudencia debida: la buena intención no alcanza si fue descuidado.", "Aristóteles (*phrónesis*, semana 18)",
                     "El que actúa bien no solo quiere el bien: delibera bien sobre los medios.",
                     "¿Cuánta prudencia es la «debida»? Sin una regla, el criterio parece depender del resultado.")],
             despues="¿Y si el consejo hubiera salido muy bien por pura suerte, aunque el amigo hubiera aconsejado con mala intención? ¿Merece elogio?"),

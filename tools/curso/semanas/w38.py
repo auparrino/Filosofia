@@ -21,7 +21,7 @@ WEEK = {
         "**Eckhart** predica el **desasimiento** y el nacimiento de Dios en el fondo del alma; **Christine de Pizan** responde a la misoginia de los clérigos en *La ciudad de las damas* (1405).",
     ],
     "lesson": {
-        "intro": "La semana 32 dejó planteada la querella de los universales; Tomás (semanas 36 y 37) la resolvió a la manera de Aristóteles: la naturaleza común existe en las cosas, individualizada por la materia. Esta semana, la última del Medioevo antes del examen, dos franciscanos británicos la reabren y, con ella, la relación entre Dios, el mundo y el lenguaje. Al final, tres figuras de los márgenes de la universidad muestran que la escolástica no era todo lo que se pensaba en el siglo XIV.",
+        "intro": "La semana 32 dejó planteada la querella de los universales; Tomás (semanas 36 y 37) la resolvió a la manera de Aristóteles: la naturaleza común existe en las cosas, individualizada por la materia. Esta semana, la última del Medioevo antes del repaso, dos franciscanos británicos la reabren y, con ella, la relación entre Dios, el mundo y el lenguaje. Al final, tres figuras de los márgenes de la universidad muestran que la escolástica no era todo lo que se pensaba en el siglo XIV.",
         "parts": [
             {"h": "Duns Escoto, el Doctor Sutil", "blocks": [0, 1, 2]},
             {"h": "Ockham: la navaja y los signos", "blocks": [3, 4, 5, 6]},
@@ -76,7 +76,7 @@ WEEK = {
                 "ex": [
                     ["Dios mandó a Abraham sacrificar a Isaac, y a los hebreos llevarse los bienes de los egipcios.", "los casos bíblicos que Escoto discute en *Ordinatio* III, d. 37 (resumido)"],
                 ],
-                "warn": "Escoto no dice que Dios pueda mandar cualquier cosa: no puede mandar odiarlo a Él, porque eso contradice la primera tabla, que es necesaria. El voluntarismo extremo (que Dios podría mandar cualquier cosa no contradictoria) se va a discutir con Ockham.",
+                "warn": "Escoto no dice que Dios pueda mandar cualquier cosa: no puede mandar odiarlo a Él, porque eso contradice la primera tabla, que es necesaria (del tercer mandamiento, el del día de descanso, duda si entra en lo necesario). El voluntarismo extremo (que Dios podría mandar cualquier cosa no contradictoria) se va a discutir con Ockham.",
                 "tip": "Recordá el dilema de Eutifrón (semana 8): ¿algo es bueno porque Dios lo quiere, o Dios lo quiere porque es bueno? Tomás se inclina a lo segundo; Escoto, para la segunda tabla, abre la puerta a lo primero.",
                 "q": [
                     q("Para Escoto, ¿cuál es la potencia más noble?", "la voluntad", ["la voluntad", "el intelecto", "la memoria"]),
@@ -112,7 +112,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["Todo universal es una cosa singular, y no es universal sino por la significación, porque es signo de muchos.", "Ockham, *Suma de lógica* I 14 (traducción nuestra, resumida)"],
-                    ["«De la rosa de antes nos queda el nombre; nos quedan nombres desnudos.»", "el verso latino con que termina *El nombre de la rosa* de Umberto Eco (1980), tomado de Bernardo de Morlaix (siglo XII)"],
+                    ["«De la rosa de antes nos queda el nombre; nos quedan nombres desnudos.»", "el verso latino con que termina *El nombre de la rosa* de Umberto Eco (1980), tomado de Bernardo de Cluny, o de Morlaix (siglo XII; semana 32)"],
                 ],
                 "warn": "El nominalismo de Ockham no dice que los universales sean «solo palabras» (*flatus vocis*, como se le atribuía a Roscelino, semana 32): los conceptos son signos **naturales**, iguales en todos, y el lenguaje mental es anterior a las lenguas. Ockham está más cerca del conceptualismo de lo que el nombre sugiere.",
                 "tip": "Pensá en la palabra «perro» y en tu idea de perro: la primera cambia con el idioma (dog, chien), la segunda no. Para Ockham, esa idea es un signo natural de todos los perros, y no hay además una «perridad» en las cosas.",
@@ -148,6 +148,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["«Oh emperador, defendeme con la espada y yo te defenderé con la palabra.»", "frase atribuida a Ockham ante Luis de Baviera; la cuentan cronistas posteriores y es probablemente apócrifa"],
+                    ["Que hay un solo Dios, tomado en sentido fuerte, no lo puede demostrar la razón: lo sostiene la fe.", "Ockham, *Quodlibetos* I 1 (en resumen). Donde Tomás veía un preámbulo de la fe (semana 36), Ockham ve un artículo de fe: la teología natural se achica, y fe y razón empiezan a separarse"],
                     ["La disputa de la pobreza entre los franciscanos y el papa es el telón de fondo de *El nombre de la rosa*, cuyo protagonista, Guillermo de Baskerville, es amigo de Ockham.", "Umberto Eco, *El nombre de la rosa* (1980)"],
                 ],
                 "warn": "La distinción entre potencia absoluta y ordenada no es invento de Ockham: ya estaba en el siglo XIII (Tomás la usa en I, q. 25, a. 5, ad 1). Lo nuevo es cuánto la usa para mostrar que el orden del mundo es **contingente**: podría ser de otro modo.",
@@ -159,7 +160,7 @@ WEEK = {
             },
             {
                 "h": "Buridán: el ímpetu y el asno",
-                "r": "**Juan Buridán** (c. 1300-c. 1360) fue maestro de artes en París toda su vida, sin pasar a la teología. En sus *Cuestiones sobre la Física* (libro VIII, cuestión 12) critica la explicación de Aristóteles del proyectil (el aire empujaría la piedra) y propone que el que lanza le imprime un **impetus**, una fuerza que dura en el cuerpo, proporcional a su velocidad y a su cantidad de materia, hasta que la resistencia del aire y la gravedad lo agotan. Llegó a sugerir que Dios pudo darles un ímpetu a los cielos al crearlos, sin necesidad de inteligencias que los muevan. Su alumno Nicolás de Oresme siguió por ese camino; Galileo lo retomará en otros términos (semana 44).",
+                "r": "**Juan Buridán** (c. 1300-c. 1360) fue maestro de artes en París toda su vida, sin pasar a la teología. En sus *Cuestiones sobre la Física* (libro VIII, cuestión 12) critica la explicación de Aristóteles del proyectil (el aire empujaría la piedra) y propone que el que lanza le imprime un **impetus**, una fuerza que dura en el cuerpo, proporcional a su velocidad y a su cantidad de materia, hasta que la resistencia del aire y la gravedad lo agotan. Llegó a sugerir que Dios pudo darles un ímpetu a los cielos al crearlos, sin necesidad de inteligencias que los muevan. Nicolás de Oresme, más joven y quizás alumno suyo, siguió por ese camino; Galileo lo retomará en otros términos (semana 44).",
                 "table": {"head": ["", "Aristóteles", "Buridán"], "rows": [
                     ["¿qué mueve a la piedra lanzada?", "el aire, que recibe el empuje y lo transmite", "un ímpetu impreso en la piedra"],
                     ["¿por qué se detiene?", "porque el aire deja de empujar", "porque la resistencia y el peso agotan el ímpetu"],
@@ -441,7 +442,7 @@ WEEK = {
          "Argumento: usás al menos un argumento de la semana (la navaja, la aniquilación, la haecceitas, la naturaleza común) y no solo un ejemplo.",
          "Conceptos: usás bien al menos dos (universal, signo, suposición, haecceitas, distinción formal, navaja).",
          "Objeción: considerás la objeción más fuerte del otro lado y la respondés."],
-        "Elijo «la argentinidad» y me pongo del lado de Ockham. Lo que hay son argentinos singulares, con costumbres, formas de hablar y recuerdos que se parecen. «Argentinidad» es un término que significa a esas personas y connota esos rasgos; tomarlo por una esencia que está en cada uno es el error que Ockham ve en la suposición simple: convertir un concepto en una cosa. La navaja ayuda: si los parecidos entre individuos alcanzan para explicar que digamos «argentino», no hace falta suponer una argentinidad además. Y la idea de una esencia nacional tiene un costo práctico: sirve para excluir al que «no la tiene». El realista objetaría que entonces la palabra sería arbitraria y no podríamos decir nada verdadero sobre los argentinos. Pero de que no haya una esencia no se sigue que no haya nada: hay semejanzas reales entre individuos, que causan el concepto, y sobre ellas se pueden hacer afirmaciones verdaderas y falsas. Lo que no hay es una cosa más, escondida detrás de las personas, que decida quién es argentino de verdad.",
+        "Pruebo la discusión con una palabra de todos los días, «la argentinidad», y me pongo del lado de Ockham. Lo que hay son argentinos singulares, con costumbres, formas de hablar y recuerdos que se parecen. «Argentinidad» es un término que significa a esas personas y connota esos rasgos; tomarlo por una esencia que está en cada uno es el error que Ockham ve en la suposición simple: convertir un concepto en una cosa. La navaja ayuda: si los parecidos entre individuos alcanzan para explicar que digamos «argentino», no hace falta suponer una argentinidad además. Y la idea de una esencia nacional tiene un costo práctico: sirve para excluir al que «no la tiene». El realista objetaría que entonces la palabra sería arbitraria y no podríamos decir nada verdadero sobre los argentinos. Pero de que no haya una esencia no se sigue que no haya nada: hay semejanzas reales entre individuos, que causan el concepto, y sobre ellas se pueden hacer afirmaciones verdaderas y falsas. Lo que no hay es una cosa más, escondida detrás de las personas, que decida quién es argentino de verdad.",
         ["Cuando decís que dos cosas «tienen algo en común», ¿qué es ese algo? ¿Dónde está?",
          "¿Podés explicar sin universales por qué el concepto «hombre» se aplica a Sócrates y no a un caballo?",
          "¿La navaja de Ockham es una regla sobre el mundo o sobre cómo pensar? ¿Qué cambia?",

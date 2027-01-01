@@ -20,7 +20,7 @@ WEEK = {
         "Adam Smith: la moral nace de la **simpatía** y se corrige con el **espectador imparcial**; la **mano invisible** es otra cosa, y aparece una sola vez en *La riqueza de las naciones*.",
     ],
     "lesson": {
-        "intro": "El *Discurso sobre la desigualdad* (semana 59) terminaba con un pacto tramposo. En 1762 Rousseau publica la otra cara: las condiciones de un pacto legítimo, y una educación para formar a quien pueda vivirlo. Mientras tanto, en Glasgow y Edimburgo, otros ilustrados, amigos de Hume (semana 57), buscan en los sentimientos lo que hace posible vivir juntos: el sentido moral, la simpatía, el espectador que llevamos adentro.",
+        "intro": "El *Discurso sobre la desigualdad* (semana 59) contaba un pacto tramposo. En 1762 Rousseau publica la otra cara: las condiciones de un pacto legítimo, y una educación para formar a quien pueda vivirlo. Mientras tanto, en Glasgow y Edimburgo, otros ilustrados, amigos de Hume (semana 57), buscan en los sentimientos lo que hace posible vivir juntos: el sentido moral, la simpatía, el espectador que llevamos adentro.",
         "parts": [
             {"h": "El contrato social", "blocks": [0, 1, 2, 3, 4, 5, 6]},
             {"h": "El Emilio: educar según la naturaleza", "blocks": [7, 8]},
@@ -36,7 +36,7 @@ WEEK = {
                     ["«Renunciar a la libertad es renunciar a la condición de hombre.»", "*El contrato social* I 4, contra Grocio y el supuesto derecho de esclavitud"],
                 ],
                 "warn": "Ceder a la fuerza es un acto de necesidad, no de voluntad: si la obediencia dura lo que dura la fuerza, la palabra «derecho» no agrega nada (I 3). Es la crítica de Rousseau al «derecho del más fuerte» de Trasímaco y Calicles (semana 7).",
-                "tip": "Mariano Moreno publicó en Buenos Aires, en 1810, una traducción del *Contrato social* para la instrucción de los ciudadanos; suprimió el capítulo sobre la religión civil porque, dice en el prólogo, el autor había «delirado» en materias religiosas.",
+                "tip": "Mariano Moreno publicó en Buenos Aires, en 1810, una traducción del *Contrato social* para la instrucción de los ciudadanos; suprimió el capítulo sobre la religión civil porque, dice en el prólogo, el autor «tuvo la desgracia de delirar en materias religiosas».",
                 "q": [
                     q("¿Qué pregunta *El contrato social* sobre las cadenas?", "qué puede hacerlas legítimas", ["qué puede hacerlas legítimas", "cómo romperlas", "quién las inventó"]),
                     q("¿Por qué la fuerza no hace derecho, según Rousseau?", "porque ceder a la fuerza es necesidad, no deber", ["porque ceder a la fuerza es necesidad, no deber", "porque el más fuerte siempre es justo", "porque Dios lo prohíbe"]),
@@ -88,7 +88,7 @@ WEEK = {
             },
             {
                 "h": "La voluntad general",
-                "r": "La **voluntad general** mira solo al interés común; la **voluntad de todos** mira al interés privado y es la suma de voluntades particulares (II 3). La general es siempre recta, pero el pueblo puede equivocarse al deliberar: uno quiere siempre su bien, pero no siempre lo ve. Para que salga bien, cada ciudadano tiene que opinar por sí mismo, sin **sociedades parciales** (facciones) que impongan su interés. Por eso, cuando gana la opinión contraria a la mía, eso solo prueba que me había equivocado sobre cuál era la voluntad general (IV 2).",
+                "r": "La **voluntad general** mira solo al interés común; la **voluntad de todos** mira al interés privado y es la suma de voluntades particulares (II 3). Si de esas voluntades se quitan los extremos que se anulan entre sí, dice, lo que queda es la general. La general es siempre recta, pero el pueblo puede equivocarse al deliberar: uno quiere siempre su bien, pero no siempre lo ve. Para que salga bien, cada ciudadano tiene que opinar por sí mismo, sin **sociedades parciales** (facciones) que impongan su interés. Por eso, cuando gana la opinión contraria a la mía, eso solo prueba que me había equivocado sobre cuál era la voluntad general (IV 2).",
                 "table": {"head": ["", "Voluntad general", "Voluntad de todos"], "rows": [
                     ["mira a", "el interés común", "el interés privado"],
                     ["es", "siempre recta", "una suma de voluntades particulares"],

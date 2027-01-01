@@ -39,7 +39,7 @@ WEEK = {
                 "ex": [
                     ["Los seis días del Génesis no son días de reloj: indican un orden.", "Filón de Alejandría, *Sobre la creación del mundo* 13, en resumen: el Génesis leído con el *Timeo*"],
                 ],
-                "warn": "No es una oposición limpia: antes de Cristo, Filón ya mezclaba las dos herencias, y los cristianos de lengua griega leían la Biblia en la traducción de Alejandría, llena de palabras filosóficas.",
+                "warn": "No es una oposición limpia: antes de que hubiera teólogos cristianos, Filón ya mezclaba las dos herencias, y los cristianos de lengua griega leían la Biblia en la traducción de Alejandría, llena de palabras filosóficas.",
                 "q": [
                     q("¿Quién leía la Torá con alegorías y con Platón, antes del cristianismo?", "Filón de Alejandría", ["Filón de Alejandría", "Plotino", "Tertuliano"]),
                     q("Para la Biblia, el mundo…", "fue creado y tiene una historia", ["fue creado y tiene una historia", "es eterno y sin comienzo", "emana de lo Uno por necesidad"]),
@@ -86,7 +86,7 @@ WEEK = {
                 "ex": [
                     ["«Los judíos piden señales y los griegos buscan sabiduría; nosotros predicamos a un Cristo crucificado, escándalo para los judíos, locura para los gentiles.»", "Pablo, *Primera carta a los corintios* 1, 22-23"],
                 ],
-                "warn": "No hay «una» postura de Pablo sobre la razón: el mismo autor desconfía de la filosofía y afirma que Dios se conoce por sus obras. Cada bando de los siglos siguientes eligió sus versículos.",
+                "warn": "No hay «una» postura de Pablo sobre la razón: las cartas que llevan su nombre desconfían de la filosofía y también afirman que Dios se conoce por sus obras (que la de los colosenses sea suya se discute). Cada bando de los siglos siguientes eligió sus versículos.",
                 "q": [
                     q("Romanos 1, 20 sirve de base a…", "la teología natural", ["la teología natural", "el rechazo de la filosofía", "la lectura alegórica"]),
                     q("Para Pablo, la cruz es, ante la sabiduría griega…", "locura", ["locura", "una alegoría", "una prueba racional"]),
@@ -122,13 +122,13 @@ WEEK = {
             },
             {
                 "h": "Tertuliano: ¿qué tiene que ver Atenas con Jerusalén?",
-                "r": "**Tertuliano** (Cartago, c. 160-c. 220), formado en retórica y derecho, es el primer gran autor cristiano en latín. En la *Prescripción contra los herejes* 7 sostiene que las herejías salen de la filosofía (Valentín había sido platónico; Marción venía de los estoicos), se burla de la dialéctica de Aristóteles y pregunta: «¿Qué tiene que ver Atenas con Jerusalén?». Después de Cristo, dice, no hace falta seguir investigando.",
+                "r": "**Tertuliano** (Cartago, c. 160-c. 220), formado en retórica, es el primer gran autor cristiano en latín. En la *Prescripción contra los herejes* 7 sostiene que las herejías salen de la filosofía (Valentín había sido platónico; Marción venía de los estoicos), se burla de la dialéctica de Aristóteles y pregunta: «¿Qué tiene que ver Atenas con Jerusalén?». Después de Cristo, dice, no hace falta seguir investigando.",
                 "ex": [
                     ["«¿Qué tiene que ver Atenas con Jerusalén? ¿Qué la Academia con la Iglesia?»", "Tertuliano, *Prescripción contra los herejes* 7 (c. 200)"],
                     ["«Después de Jesucristo no necesitamos curiosidad, ni investigación después del Evangelio.»", "Tertuliano, *Prescripción contra los herejes* 7"],
                     ["«¡Pobre Aristóteles!, que les enseñó la dialéctica, hábil para construir y para destruir.»", "Tertuliano, *Prescripción contra los herejes* 7"],
                 ],
-                "warn": "Tertuliano no deja de razonar: es un abogado brillante, que arma su libro con una figura jurídica (la *prescripción*) y que en *Sobre el alma* toma de los estoicos que el alma es corpórea. Rechaza la filosofía como **fuente** de doctrina sobre Dios, no el argumentar.",
+                "warn": "Tertuliano no deja de razonar: argumenta como un abogado brillante (no es seguro que lo fuera), arma su libro con una figura jurídica (la *prescripción*) y en *Sobre el alma* toma de los estoicos que el alma es corpórea. Rechaza la filosofía como **fuente** de doctrina sobre Dios, no el argumentar.",
                 "q": [
                     q("Para Tertuliano, las herejías…", "salen de la filosofía", ["salen de la filosofía", "salen de la Biblia mal traducida", "son inventos del emperador"]),
                     q("En «Atenas y Jerusalén», Atenas representa…", "la filosofía", ["la filosofía", "el Imperio romano", "el paganismo popular"]),
@@ -447,13 +447,13 @@ WEEK = {
         dilema(
             "Una amiga muy creyente te dice que su fe no necesita argumentos y que discutirla con razones es no haber entendido de qué se trata. Otro amigo le contesta que lo que no se puede justificar con razones no merece ser creído.",
             "¿Qué relación tiene que haber entre la fe y la razón?",
-            [opcion("Ninguna de dependencia: la fe no se apoya en la razón ni tiene que rendirle cuentas.", "Tertuliano (*Prescripción* 7); con matices, Kierkegaard (semana 71)",
+            [opcion("Darle la razón a tu amiga: la fe no se apoya en la razón ni tiene que rendirle cuentas.", "Tertuliano (*Prescripción* 7); con matices, Kierkegaard (semana 71)",
                     "Si la fe dependiera de los argumentos, sería una opinión más, siempre provisoria; la fe es una entrega, no una conclusión.",
                     "Sin ningún control de la razón, ¿cómo se distingue una fe verdadera de un fanatismo o de un engaño?"),
-             opcion("La razón prepara y acompaña: llega a parte de la verdad, y la fe la completa.", "Justino, Clemente de Alejandría; más tarde, Tomás de Aquino (semana 36)",
+             opcion("Decirles que las dos van juntas: la razón prepara y acompaña, llega a parte de la verdad, y la fe la completa.", "Justino, Clemente de Alejandría; más tarde, Tomás de Aquino (semana 36)",
                     "La verdad es una sola: lo que la razón alcanza no puede contradecir lo revelado; los filósofos tuvieron semillas de esa verdad.",
                     "¿Y si la razón llega a algo que contradice lo revelado? ¿Quién gana, y con qué criterio?"),
-             opcion("Solo hay que creer lo que se puede justificar con razones o evidencia.", "Celso (en *Contra Celso* I 9); a su modo, la Ilustración (semana 58)",
+             opcion("Darle la razón a tu amigo: solo hay que creer lo que se puede justificar con razones o evidencia.", "Celso (en *Contra Celso* I 9); a su modo, la Ilustración (semana 58)",
                     "Creer sin examen es dejar la propia mente en manos de otros; la dignidad está en no aceptar nada sin razones.",
                     "Vivimos creyendo mucho que no verificamos (el testimonio de otros, la ciencia que no hacemos): ¿esa confianza también es irracional?")],
             despues="¿Y si en vez de la fe religiosa se tratara de tu confianza en un médico, o en un científico cuyo trabajo no podés controlar? ¿Le aplicás la misma regla?"),
