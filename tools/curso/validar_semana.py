@@ -187,7 +187,7 @@ def vocab_de_todas():
     one: a file that does not load yet is skipped)."""
     import glob
     out = {}
-    for f in sorted(glob.glob(os.path.join(HERE, "semanas", "w[0-9]*.py"))):
+    for f in sorted(glob.glob(os.path.join(HERE, "semanas", "w[0-9]*.py")), key=lambda f: int(os.path.basename(f)[1:-3])):
         try:
             w = load(int(os.path.basename(f)[1:-3]))
         except Exception:  # noqa: BLE001
