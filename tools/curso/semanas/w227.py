@@ -52,13 +52,13 @@ WEEK = {
                     ["6", "3 y 5 se contradicen. Luego, 1 es falsa.", "reducción al absurdo"],
                 ]},
                 "ex": [
-                    ["Un aristotélico astuto podía escapar por un lado: ¿dos piedras atadas con un hilo son *un* cuerpo o dos? Si son dos, el paso 4 no se aplica. Galileo tiene una respuesta: que el hilo se acorte de a poco hasta que se toquen. ¿En qué momento exacto pegarían el salto de velocidad?", "la objeción más seria, y cómo se la contesta con otra vuelta de la misma idea"],
+                    ["Un aristotélico astuto podía escapar por un lado: ¿dos piedras atadas con un hilo son *un* cuerpo o dos? Si son dos, el paso 4 no se aplica. Se le puede contestar así: que el hilo se acorte de a poco hasta que se toquen. ¿En qué momento exacto pegarían el salto de velocidad?", "la objeción más seria, y cómo se la contesta con otra vuelta de la misma idea"],
                 ],
                 "warn": "Lo que queda probado es menos de lo que parece. El argumento muestra que la regla de Aristóteles se contradice; no muestra, por sí solo, que en el mundo todo caiga igual: la velocidad podría depender de otra cosa, por ejemplo del material. Galileo lo sabe, y dice que habla de cuerpos de la misma materia.",
             },
             {
                 "h": "Construir: el cubo de Newton y el ascensor de Einstein",
-                "r": "Otros casos no destruyen: abren una idea nueva. **Newton** (*Principios*, 1687, escolio sobre el espacio) cuelga un cubo con agua de una soga retorcida y lo suelta. Primero gira el cubo y el agua está quieta y plana. Después el agua gira con el cubo, a la par, y se curva hacia los bordes. Respecto del cubo, el agua está tan quieta como al principio de todo; y sin embargo se curva. ¿Respecto de *qué* gira? Del espacio mismo, dice Newton: hay un espacio absoluto. El cubo lo probó con sus manos; lo mental es la conclusión. **Einstein**, en 1907, imaginó a un hombre en una caja sin ventanas. Si la caja cae, él flota. Si alguien la acelera hacia arriba en el vacío, siente un peso. ¿Puede distinguir, desde adentro, la aceleración de la gravedad? No. De ese *no* salió la relatividad general.",
+                "r": "Otros casos no destruyen: abren una idea nueva. **Newton** (*Principios*, 1687, escolio sobre el espacio) cuelga un cubo con agua de una soga retorcida y lo suelta. Primero gira el cubo y el agua está quieta y plana. Después el agua gira con el cubo, a la par, y se curva hacia los bordes. Respecto del cubo, el agua está tan quieta como al principio de todo; y sin embargo se curva. ¿Respecto de *qué* gira? Del espacio mismo, dice Newton: hay un espacio absoluto. El cubo lo probó con sus manos; lo mental es la conclusión. **Einstein** pensó en 1907 que un hombre que cae no siente su peso, y después lo metió en una caja sin ventanas. Si la caja cae, él flota. Si alguien la acelera hacia arriba en el vacío, siente un peso. ¿Puede distinguir, desde adentro, la aceleración de la gravedad? No. De ese *no* salió la relatividad general.",
                 "table": {"head": ["", "El cubo de Newton", "La caja de Einstein"], "rows": [
                     ["qué se deja fijo", "el agua y el cubo, quietos uno respecto del otro", "lo que siente y mide el de adentro"],
                     ["qué se mueve", "que giren o no juntos", "la causa: gravedad o aceleración"],
@@ -67,7 +67,7 @@ WEEK = {
                     ["quién no la aceptó", "Leibniz (semana 51) y, dos siglos después, Mach: gira respecto de las estrellas", "hay que limitarla a una caja chica: en una grande se notarían diferencias"],
                 ]},
                 "ex": [
-                    ["Mach contestó el experimento mental con otro: ¿qué haría el agua si las paredes del cubo tuvieran varios kilómetros de espesor, o si las estrellas no estuvieran? Nadie lo sabe. Newton había dado por sentado que las estrellas no pintaban nada.", "*La mecánica en su desarrollo* (1883), cap. II, en resumen: la crítica que Einstein dijo haber leído de joven con admiración"],
+                    ["Mach contestó el experimento mental con otro: ¿qué haría el agua si las paredes del cubo tuvieran varias leguas de espesor? Nadie lo sabe. Newton había dado por sentado que las estrellas no pintaban nada.", "*La mecánica en su desarrollo* (1883), cap. II, en resumen: la crítica que Einstein dijo haber leído de joven con admiración"],
                 ],
                 "tip": "Cuando alguien concluya «no hay diferencia», preguntate *para quién* y *con qué instrumentos*. Einstein sacó una física de esa pregunta. Berkeley (semana 55), una metafísica entera.",
             },
@@ -84,7 +84,7 @@ WEEK = {
                 "ex": [
                     ["«Si alguien ve de pronto a un chico a punto de caerse en un pozo, tiene un sentimiento de alarma y compasión. No es para congraciarse con los padres del chico, ni para que lo elogien los vecinos y los amigos, ni porque le moleste el ruido del llanto.»", "*Mencio* 2A6, en traducción nuestra, abreviado"],
                 ],
-                "tip": "Mirá lo que hace Mencio después del veredicto: enumera las explicaciones rivales y las descarta una por una. «De pronto» también trabaja: no hubo tiempo de calcular. Es diseño experimental, veintitrés siglos antes de que existiera el nombre.",
+                "tip": "Mirá lo que hace Mencio después del veredicto: enumera las explicaciones rivales y las descarta una por una. «De pronto» también trabaja: no hubo tiempo de calcular. Es diseño experimental, más de dos mil años antes de que existiera el nombre.",
             },
             {
                 "h": "¿Cómo se aprende algo sin mirar?",
@@ -107,7 +107,7 @@ WEEK = {
                     ["saber a qué paso, exactamente, apunta", "a «tiene derecho a la vida; luego, tiene derecho a usar tu cuerpo»"],
                     ["conceder todo lo demás", "da por bueno que el feto sea una persona desde el comienzo"],
                     ["que la escena se entienda en diez segundos", "una cama, un enchufe, nueve meses"],
-                    ["un solo cambio importante por vez", "después varía: una hora, nueve años, toda la vida; y agrega otros casos para el embarazo que se buscó"],
+                    ["un solo cambio importante por vez", "después varía: una hora, nueve años, toda la vida; y agrega otros casos para cuando la relación fue voluntaria"],
                     ["un veredicto que el adversario también dé", "casi nadie dice que estés obligada a quedarte nueve meses"],
                     ["no sacar más de lo que dio", "ella misma dice que hay casos en que abortar sería indecente, y que no probó que siempre esté bien"],
                 ]},
@@ -139,7 +139,7 @@ WEEK = {
                     ["la velocidad", "contestar una pregunta le llevaría miles de años", "nadie diría que ese lento ordenar papeles «conversa»: la escena nos hizo imaginarlo a ritmo humano"],
                     ["el tamaño", "el libro de reglas tendría que ser más grande que una ciudad", "lo que imaginamos (un señor, un cuaderno) no es lo que se dijo"],
                     ["dónde mirar", "se pregunta por el hombre y no por el sistema entero", "una neurona tuya tampoco entiende castellano"],
-                    ["de qué está hecho", "en vez de un hombre, mil millones de neuronas siguiendo reglas", "acá hay entendimiento, y somos nosotros"],
+                    ["de qué está hecho", "en vez de un hombre, miles de millones de neuronas siguiendo reglas", "acá hay entendimiento, y somos nosotros"],
                 ]},
                 "ex": [
                     ["Searle contestó que ninguna perilla toca lo esencial: por más rápido y grande que sea, el sistema maneja signos sin saber de qué hablan, y agregarle papeles no agrega significado.", "la réplica, para que la escena no quede de un solo lado"],
@@ -173,15 +173,15 @@ WEEK = {
                 "ex": [
                     ["¿Qué muestra? Una lectura: la idea de *hacer algo a propósito*, que parecía describir la mente del que actúa, ya tiene moral adentro. Otra: la gente quiere culpar al presidente, y estira la palabra para poder hacerlo. Es la misma tabla, con dos moralejas.", "un veredicto no trae la moraleja puesta"],
                 ],
-                "warn": "En psicología, muchos resultados de esos años no se pudieron repetir. Este sí: un proyecto que rehízo estudios clásicos en muchos países lo confirmó en 2018. Que una encuesta sea sólida no la hace filosofía; que la filosofía hable de «lo que cualquiera diría» la obliga a mirar encuestas.",
+                "warn": "En psicología, muchos resultados de esos años no se pudieron repetir. Este sí: un proyecto de veinte equipos de ocho países, que en 2018 rehízo cuarenta estudios, lo confirmó. Que una encuesta sea sólida no la hace filosofía; que la filosofía hable de «lo que cualquiera diría» la obliga a mirar encuestas.",
             },
             {
                 "h": "Gettier entre culturas: una historia con moraleja",
-                "r": "En 2001, Jonathan **Weinberg**, Shaun **Nichols** y Stephen **Stich** publicaron una bomba. Les habían contado un caso Gettier (alguien cree algo verdadero, con buenas razones, y acierta de casualidad: semana 95) a estudiantes de los Estados Unidos. Los de origen europeo decían, como los filósofos, que ahí no hay conocimiento; la mayoría de los de origen asiático decía que **sí**. Si es así, medio siglo de epistemología era la encuesta de un club. El trabajo se citó cientos de veces. Después otros quisieron repetirlo, con más gente, y **no salió**. Edouard **Machery**, Stich y muchos más preguntaron en Brasil, la India, Japón y los Estados Unidos, y más tarde en veintitrés países: casi en todos lados, la mayoría niega que haya conocimiento.",
+                "r": "En 2001, Jonathan **Weinberg**, Shaun **Nichols** y Stephen **Stich** publicaron una bomba. Les habían contado un caso Gettier (alguien cree algo verdadero, con buenas razones, y acierta de casualidad: semana 95) a estudiantes de los Estados Unidos. Los de origen europeo decían, como los filósofos, que ahí no hay conocimiento; la mayoría de los de origen asiático decía que **sí**. Si es así, medio siglo de epistemología era la encuesta de un club. El trabajo se citó cientos de veces. Después otros quisieron repetirlo, con más gente, y **no salió**. Edouard **Machery**, Stich y muchos más preguntaron en Brasil, la India, Japón y los Estados Unidos, y más tarde en veintitrés países. Si se pregunta «¿lo sabe, o solo cree que lo sabe?», casi en todos lados una mayoría amplia contesta que no lo sabe; con un sí o no a secas, el acuerdo es bastante menor.",
                 "table": {"head": ["", "2001", "2015-2017"], "rows": [
-                    ["a quiénes", "unas decenas de estudiantes de una universidad", "cientos de personas en cuatro países; después, miles en veintitrés"],
+                    ["a quiénes", "unas decenas de estudiantes de una universidad", "cientos de personas en cuatro países; después, 2.838 en veintitrés"],
                     ["en qué lengua", "en inglés", "cada uno en la suya: diecisiete lenguas"],
-                    ["resultado", "los de origen asiático atribuyen conocimiento", "casi en todas partes, la mayoría no lo atribuye"],
+                    ["resultado", "los de origen asiático atribuyen conocimiento", "casi en todas partes, la mayoría no lo atribuye, según cómo se pregunte"],
                     ["moraleja apurada", "las intuiciones filosóficas son un prejuicio occidental", "hay un concepto de conocimiento que comparte toda la humanidad"],
                 ]},
                 "ex": [
@@ -295,7 +295,7 @@ WEEK = {
         ["variación (en Mach)", "el método básico de todo experimento, físico o mental: cambiar una circunstancia de a poco y ver qué cambia con ella", "La piedra que se aleja de la Tierra hasta la distancia de la Luna.", "No es la variación eidética de Husserl (semana 229), que busca lo esencial de una cosa y no de qué depende un hecho."],
         ["argumento de las piedras atadas", "la refutación de Galileo de que lo pesado cae más rápido: dos piedras unidas tendrían que caer a la vez más rápido y más despacio que la mayor", "*Discursos* (1638), jornada primera.", "No es la torre de Pisa, que es una anécdota dudosa (semana 44)."],
         ["cubo de Newton", "el experimento del agua que se curva al girar, con el que Newton defiende el espacio absoluto", "*Principios* (1687), escolio a las definiciones.", "No es solo mental: Newton dice que lo hizo. Lo que se discute es qué prueba."],
-        ["ascensor de Einstein", "la caja cerrada desde la que no se puede distinguir la gravedad de una aceleración", "La idea es de 1907.", "Vale para una caja chica: en una muy grande se notaría que dos piedras no caen exactamente en paralelo."],
+        ["ascensor de Einstein", "la caja cerrada desde la que no se puede distinguir la gravedad de una aceleración", "La idea (quien cae no siente su peso) es de 1907; la caja cerrada vino después.", "Vale para una caja chica: en una muy grande se notaría que dos piedras no caen exactamente en paralelo."],
         ["tesis de Norton", "la de que los experimentos mentales son argumentos con detalles pintorescos que se pueden quitar sin perder nada", "Norton, 1996.", "No dice que sean malos ni inútiles: dice que valen lo que valgan como argumentos."],
         ["platonismo sobre los experimentos mentales", "la tesis de Brown de que algunos nos hacen captar directamente una ley de la naturaleza", "*El laboratorio de la mente* (1991).", "No es la teoría de las Ideas de Platón, aunque toma de ella la imagen de un ver con la mente."],
         ["bomba de intuición", "en Dennett, un caso imaginado que está hecho para producir una reacción más que para dar una razón", "Lo dijo de la habitación china (1980).", "Después lo usó también para los buenos: llamarlo así no es refutarlo."],

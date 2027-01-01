@@ -226,7 +226,7 @@ WEEK = {
         ap(ch(0, "¿Qué antecedente usa Beauvoir para lo Otro?", "La conciencia descubre en sí una hostilidad hacia toda otra conciencia: el sujeto se pone oponiéndose.", "Hegel (señor y siervo)",
               ["Hegel (señor y siervo)", "Descartes (el cogito)", "Aristóteles (las categorías)"], "La dialéctica del señor y el siervo (semana 68). Beauvoir agrega que normalmente esa oposición se vuelve recíproca, y pregunta por qué con las mujeres no.")),
         ch(0, "Elegí.", "¿Dónde y cuándo se publicó la primera traducción castellana de *El segundo sexo*?", "en Buenos Aires, en 1954",
-           ["en Buenos Aires, en 1954", "en Madrid, en 1949", "en México, en 1975"], "Salió en Buenos Aires (editorial Siglo Veinte, traducción de Pablo Palant). En la España de Franco el libro estuvo prohibido."),
+           ["en Buenos Aires, en 1954", "en Madrid, en 1949", "en México, en 1975"], "Salió en Buenos Aires (editorial Psique, traducción de Pablo Palant; después la reeditó Siglo Veinte). En la España de Franco esa traducción circuló clandestina, a espaldas de la censura."),
         # parte 1 — destino, mitos, situación
         ch(1, "¿Quién lo dijo?", "«No se nace mujer: se llega a serlo.»", "Beauvoir",
            ["Beauvoir", "Virginia Woolf", "Sartre"], "Beauvoir, *El segundo sexo* II, comienzo de la primera parte («Formación», cap. «Infancia»). Woolf (la vas a leer en la semana 110) es anterior y piensa algo cercano en *Orlando*; Sartre nunca escribió la frase, aunque sale de su «la existencia precede a la esencia»."),

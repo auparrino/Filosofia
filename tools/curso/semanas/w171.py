@@ -113,7 +113,7 @@ WEEK = {
                 "h": "Las huacas vuelven: Taki Onqoy y Túpac Amaru",
                 "r": "Hacia 1564, en la zona de Ayacucho, unos predicadores anunciaron que las huacas vencidas habían resucitado, ya no en las piedras, sino en los cuerpos de la gente, que temblaba y bailaba. Lo llamaron ***Taki Onqoy***, «la enfermedad del canto». Dios había ganado una batalla, decían, y ahora le tocaba perder: el pachakuti iba a barrer a los españoles y a sus pestes. En 1780, **Túpac Amaru II** (José Gabriel Condorcanqui) y Micaela **Bastidas** levantaron el sur andino con otras palabras: los corregidores roban al rey y a Dios, y el Inca viene a hacer justicia, también para criollos, mestizos y esclavos.",
                 "ex": [
-                    ["El 16 de noviembre de 1780, Túpac Amaru firmó un bando en Tungasuca que prometía la libertad a los esclavos que dejaran a sus amos.", "se lo suele citar como la primera abolición proclamada en Hispanoamérica; era también una medida de guerra"],
+                    ["El 16 de noviembre de 1780, Túpac Amaru firmó un bando en Tungasuca que prometía la libertad a los esclavos que dejaran a sus amos y se le unieran.", "se lo suele citar como la primera abolición proclamada en Hispanoamérica, y está discutido: la promesa viene dentro de un llamado a abandonar a los españoles, y hay historiadores que dudan de su alcance y hasta de que el bando sea suyo"],
                 ],
                 "warn": "La frase «Volveré y seré millones» se le atribuye a Túpac Amaru o a Túpac Katari, el jefe aymara ejecutado en 1781. No hay documento de la época que la recoja: es **apócrifa**, aunque haya hecho su propia historia. Sobre el Taki Onqoy también hay discusión: casi todo lo que se sabe sale de los informes de Cristóbal de Albornoz, que hizo carrera persiguiéndolo.",
             },
@@ -127,7 +127,7 @@ WEEK = {
                     ["cuándo alcanza", "nunca: siempre se puede crecer más", "cuando hay lo suficiente para todos"],
                 ]},
                 "ex": [
-                    ["«La naturaleza o Pacha Mama, donde se reproduce y realiza la vida, tiene derecho a que se respete integralmente su existencia.»", "*Constitución de la República del Ecuador* (2008), art. 71"],
+                    ["«La naturaleza o Pacha Mama, donde se reproduce y realiza la vida, tiene derecho a que se respete integralmente su existencia […].»", "*Constitución de la República del Ecuador* (2008), art. 71"],
                     ["El artículo 8 de la Constitución boliviana enumera principios en quechua, aymara y guaraní: *ama qhilla, ama llulla, ama suwa* (no seas flojo, no seas mentiroso, no seas ladrón), *suma qamaña*, *ñandereko*, *ivi maraei*.", "*Constitución Política del Estado* (2009), art. 8, en resumen"],
                 ],
                 "warn": "Vivir bien, dicen sus defensores, no es vivir **mejor**, si eso significa mejor que el otro. Tampoco es la felicidad de Aristóteles (semana 18), aunque las dos hablen de una vida lograda y no de un estado de ánimo: Aristóteles pensaba en el ciudadano de una ciudad, no en un río.",

@@ -220,7 +220,7 @@ WEEK = {
                     ["naturalista", "la naturaleza nos da creencias que la razón no puede ni fundar ni quitar", "la epistemología naturalizada del siglo XX"],
                 ]},
                 "ex": [
-                    ["«El recuerdo de David Hume fue lo que, hace muchos años, interrumpió mi sueño dogmático.»", "Kant, *Prolegómenos* (1783), prefacio"],
+                    ["«Fue la advertencia de David Hume lo que, hace muchos años, interrumpió por primera vez mi sueño dogmático.»", "Kant, *Prolegómenos* (1783), prefacio"],
                     ["Borges parte de Hume y Berkeley para negar el tiempo y el yo, y termina: «El tiempo es la sustancia de que estoy hecho».", "Borges, «Nueva refutación del tiempo» (*Otras inquisiciones*, 1952)"],
                 ],
                 "warn": "Las dos lecturas no se excluyen del todo: el escepticismo es sobre la **justificación**; el naturalismo, sobre el **origen** de la creencia.",
@@ -347,7 +347,7 @@ WEEK = {
            "*Investigación* XII. Prefiere el mitigado. La duda de Descartes no es un escepticismo que quiera quedarse dudando (semana 46)."),
         ch(2, "¿Quién lo dijo?", "«Ceno, juego una partida de backgammon, converso y me divierto con mis amigos.»", "Hume",
            ["Hume", "Montaigne", "Epicuro"], "*Tratado* 1.4.7, la conclusión del libro 1, después de la «melancolía filosófica»."),
-        ch(2, "¿Quién lo dijo?", "«El recuerdo de David Hume fue lo que interrumpió mi sueño dogmático.»", "Kant",
+        ch(2, "¿Quién lo dijo?", "«La advertencia de David Hume interrumpió mi sueño dogmático.»", "Kant",
            ["Kant", "Reid", "Russell"], "Kant, *Prolegómenos* (1783), prefacio. Lo vas a ver en la semana 62."),
         ap(ch(2, "¿Qué lectura de Hume es?", "«Hume no quiere destruir nuestras creencias: muestra que la naturaleza las pone en nosotros, y que la razón no puede ni fundarlas ni quitarlas.»", "la naturalista",
            ["la naturalista", "la escéptica destructiva", "la racionalista"],

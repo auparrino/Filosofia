@@ -134,7 +134,7 @@ for wk, p in pens:
         err("pensadores", "%s (semana %d): tradición %r" % (p["nombre"], wk, p["tradicion"]))
     if p["hasta"] is not None and not 0 < p["hasta"] - p["desde"] <= 121:
         err("pensadores", "%s: vivió de %s a %s" % (p["nombre"], p["desde"], p["hasta"]))
-    f = fichas.setdefault(p["nombre"], (wk, p["desde"], p["hasta"]))
+    f = fichas.setdefault(build_course.pensadores.nombre(p), (wk, p["desde"], p["hasta"]))
     if f[1:] != (p["desde"], p["hasta"]):
         err("pensadores", "%s: %s en la semana %d y %s en la %d" % (p["nombre"], f[1:], f[0], (p["desde"], p["hasta"]), wk))
 for h in build_course.HILOS:

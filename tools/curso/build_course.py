@@ -105,7 +105,7 @@ def pensadores_json(weeks):
     prim, by = pensadores.cargar(), {}
     for w in weeks:
         for p in w.get("pensadores") or prim.get(w["week"], []):
-            x = by.setdefault(p["nombre"], dict(p, semanas=[]))
+            x = by.setdefault(pensadores.nombre(p), dict(p, nombre=pensadores.nombre(p), semanas=[]))
             if w["week"] not in x["semanas"]:
                 x["semanas"].append(w["week"])
     return sorted(by.values(), key=lambda p: (p["desde"], p["nombre"]))
@@ -118,6 +118,9 @@ def week_json(w, ed, missing):
     g = lambda key, dflt="": pick(w.get(key, dflt), ed, "%s %s" % (tag, key), missing)  # noqa: E731
     lesson = pick(w["lesson"], ed, tag + " lección", missing)
     blocks = [{k: b[k] for k in BLOCK if b.get(k)} for b in lesson["blocks"]]
+    for b in blocks:
+        if isinstance(b.get("more"), str):     # one paragraph, written without its list
+            b["more"] = [b["more"]]
     return {
         "week": n, "season": curso.season_of(n), "era": curso.era_of(n), "title": g("title"),
         "rama": w.get("rama", []), "tema": g("tema"), "focus": g("focus"), "keys": g("keys", []),

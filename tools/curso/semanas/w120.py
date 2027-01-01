@@ -16,7 +16,7 @@ WEEK = {
         "**Krishna** le da varias respuestas distintas: el alma no muere; cumplí tu deber de guerrero; actuá **sin apego al fruto**; entregame tus actos.",
         "Tres caminos: ***karma yoga*** (la acción), ***jñana yoga*** (el conocimiento) y ***bhakti yoga*** (la devoción). Qué camino manda se discute hace mil doscientos años.",
         "Se parece a **Kant** y a los **estoicos** en no mirar el resultado, pero el deber de la Gita depende del **grupo en que naciste**.",
-        "Las **leyes de Manu** fijan la jerarquía de los grupos y la dependencia de las mujeres; **Ambedkar** quemó el libro en público en 1927.",
+        "Las **leyes de Manu** fijan la jerarquía de los grupos y la dependencia de las mujeres; el movimiento de **Ambedkar** quemó el libro en público en 1927.",
         "El ***Arthashastra*** de **Kautilya** piensa el poder sin ilusiones: sin castigo, los peces grandes se comen a los chicos.",
     ],
     "lesson": {
@@ -97,7 +97,7 @@ WEEK = {
             },
             {
                 "h": "Tercera respuesta: la devoción",
-                "r": "El cochero, de a poco, dice quién es. Nace en cada época en que el dharma decae (IV 7-8). En el capítulo XI Arjuna le pide verlo como es, y ve todos los mundos y todas las bocas, a sus enemigos ya triturados entre los dientes de Dios. «Soy el tiempo, que destruye los mundos.» Aterrado, le ruega que vuelva a tener dos brazos. El camino que la *Gita* pone al alcance de todos es la ***bhakti***, el amor a un Dios personal: alcanza con una hoja, una flor, un poco de agua ofrecidas con devoción. Y al final Krishna le dice que lo piense y haga lo que quiera (XVIII 63).",
+                "r": "El cochero, de a poco, dice quién es. Nace en cada época en que el dharma decae (IV 7-8). En el capítulo XI Arjuna le pide verlo como es, y ve todos los mundos y todas las bocas, a sus enemigos ya triturados entre los dientes de Dios. «Soy el tiempo, que destruye los mundos.» Aterrado, le ruega que vuelva a la forma que él conoce. El camino que la *Gita* pone al alcance de todos es la ***bhakti***, el amor a un Dios personal: alcanza con una hoja, una flor, un poco de agua ofrecidas con devoción. Y al final Krishna le dice que lo piense y haga lo que quiera (XVIII 63).",
                 "table": {"head": ["Camino", "Qué pide", "Para quién"], "rows": [
                     ["*karma yoga*", "hacer lo debido sin apego", "el que tiene un lugar en el mundo"],
                     ["*jñana yoga*", "distinguir el sí-mismo del cuerpo y la mente", "el que puede dedicarse a conocer"],
@@ -107,7 +107,7 @@ WEEK = {
                     ["«Una hoja, una flor, una fruta, agua: lo que alguien me ofrece con amor, yo lo recibo.»", "*Bhagavad Gita* IX 26, en traducción nuestra"],
                     ["«Reflexioná sobre esto del todo, y después hacé como quieras.»", "Krishna a Arjuna, *Bhagavad Gita* XVIII 63"],
                 ],
-                "warn": "Cuál es el camino principal divide a las escuelas: Shankara pone el conocimiento (semana 127), Ramanuja la devoción (semana 128), Tilak la acción. Cada uno encuentra versos a su favor, porque el texto junta corrientes distintas. IX 32 abre la puerta a mujeres y servidores, pero en la misma línea los llama «de nacimiento bajo».",
+                "warn": "Cuál es el camino principal divide a las escuelas: Shankara pone el conocimiento (semana 127), Ramanuja la devoción (semana 128), Tilak la acción. Cada uno encuentra versos a su favor, porque el texto junta corrientes distintas. IX 32 abre la puerta a mujeres, comerciantes y servidores, pero en la misma línea habla de «los nacidos de mal vientre».",
             },
             {
                 "h": "¿Kant en sánscrito? ¿Un estoico en un carro?",
@@ -153,7 +153,7 @@ WEEK = {
                 "r": "En el siglo XIX la *Gita* pasó a ser *el* libro de los hindúes, en parte porque los europeos esperaban que tuvieran uno. Los nacionalistas la leyeron como un llamado. Bal Gangadhar **Tilak** (1856-1920), preso por los ingleses en Mandalay, escribió *Gita Rahasya* (1915): el centro del libro es la acción, y a veces la acción es violenta. **Gandhi** (semana 114) la recitaba cada día y sacó lo contrario. La batalla es una alegoría de la pelea dentro del corazón; y el que de verdad no se apega al fruto no puede usar la violencia, porque la violencia siempre quiere un resultado a cualquier precio.",
                 "ex": [
                     ["Si se vive la renuncia al fruto durante cuarenta años, escribe, se comprueba que es imposible sin no dañar y sin verdad, aunque el poema hable de guerra.", "Gandhi, prólogo a su traducción guyaratí de la *Gita* (1929), en resumen"],
-                    ["Nathuram Godse, el que mató a Gandhi en 1948, también citaba la *Gita* en su defensa.", "el mismo libro en las dos manos"],
+                    ["Nathuram Godse, el que mató a Gandhi en 1948, recordó en su defensa que Arjuna tuvo que matar a los suyos, y según su hermano fue a la horca con la *Gita* en la mano.", "el mismo libro en las dos manos"],
                 ],
                 "warn": "Leer la guerra como una alegoría tiene un costo: el texto la cuenta como una guerra real, dentro de una epopeya llena de muertos con nombre. Gandhi lo admitía; decía que un poema puede significar más de lo que su autor quiso.",
                 "tip": "Robert Oppenheimer había estudiado sánscrito y contó en 1965 que, al ver la primera explosión atómica, recordó el verso XI 32: «Me volví la Muerte, el destructor de mundos». El original dice *kāla*, que es primero **el tiempo**.",
@@ -172,7 +172,7 @@ WEEK = {
     "seminario": texto_l(
         "Anónimo (atribuido a Vyasa)",
         "Bhagavad Gita",
-        "capítulo II, versos 11-48, selección (el que habita el cuerpo no muere; la acción sin fruto)",
+        "capítulo II, versos 11-50, selección (el que habita el cuerpo no muere; la acción sin fruto)",
         "dp",
         "La tradición atribuye el *Mahabharata* al sabio Vyasa, «el compilador», que además es un personaje del poema. La *Gita* se fecha entre los siglos II a. C. y II d. C., con mucha discusión. Es el momento en que Arjuna ya dejó caer el arco, dijo «no voy a pelear» y le pidió a Krishna que lo instruya como a un alumno. Krishna, cuenta el poema, contesta «como sonriendo». La traducción es nuestra, del sánscrito, en prosa y abreviada donde hay puntos suspensivos.",
         [

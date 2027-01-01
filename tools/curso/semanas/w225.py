@@ -31,7 +31,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Entrar en la oración",
-                "r": "Para la lógica de la semana 224, «Ana ama a Beto» es una letra: *p*. Ahora se la abre. Hay **individuos**, con letras minúsculas (a, b); hay **predicados**, con mayúscula (P(a): *a es paciente*), y **relaciones** entre dos o más (Ama(a, b)). Y hay **variables** (x, y), que no nombran a nadie hasta que un cuantificador las liga: ∀x, «para todo x»; ∃x, «hay algún x». Las cosas de las que se habla forman el **dominio**, y hay que decirlo: «todos aprobaron» habla de los del curso, no de los habitantes de la Tierra. La dificultad está en que el castellano esconde los cuantificadores. Quien aprende a verlos encuentra afirmaciones universales en lugares donde nadie dijo «todos».",
+                "r": "Para la lógica de la semana 224, «Ana ama a Beto» es una letra: *p*. Ahora se la abre. Hay **individuos**, con letras minúsculas (a, b); hay **predicados**, con mayúscula (P(a): *a es paciente*), y **relaciones** entre dos o más (Ama(a, b)). Y hay **variables** (x, y), que no nombran a nadie hasta que un cuantificador las liga: ∀x se lee «para todo x»; ∃x, «hay algún x». La primera fórmula de la tabla se dice así: «para todo x, si x avisa, entonces x no es traidor». Las cosas de las que se habla forman el **dominio**, y hay que decirlo: «todos aprobaron» habla de los del curso, no de los habitantes de la Tierra. La dificultad está en que el castellano esconde los cuantificadores. Quien aprende a verlos encuentra afirmaciones universales en lugares donde nadie dijo «todos».",
                 "table": {"head": ["Castellano", "Fórmula", "La trampa"], "rows": [
                     ["El que avisa no es traidor.", "∀x (Avisa(x) → ¬Traidor(x))", "«el que» parece hablar de uno y habla de cualquiera"],
                     ["Solo los socios entran.", "∀x (Entra(x) → Socio(x))", "no dice que todos los socios entren: «solo» invierte el condicional"],
@@ -41,7 +41,7 @@ WEEK = {
                     ["El que tiene un perro lo cuida.", "∀x ∀y ((Perro(y) ∧ Tiene(x, y)) → Cuida(x, y))", "«un perro» se vuelve universal: cada perro que tenga"],
                 ]},
                 "ex": [
-                    ["Ulises le dice al cíclope que se llama Nadie. Cuando Polifemo grita «¡Nadie me mata!», los otros cíclopes entienden que no pasa nada y se vuelven a dormir.", "*Odisea* IX, 366-412, en resumen: el primer chiste lógico de la literatura, un cuantificador usado como nombre"],
+                    ["Ulises le dice al cíclope que se llama Nadie. Cuando Polifemo grita «¡Nadie me mata!», los otros cíclopes entienden que no pasa nada y se van.", "*Odisea* IX, 366-412, en resumen: el primer chiste lógico de la literatura, un cuantificador usado como nombre"],
                 ],
                 "warn": "Con ∀ va casi siempre un condicional; con ∃, una conjunción. «Algún político es honesto» es ∃x (Político(x) ∧ Honesto(x)). Si ponés una flecha en lugar de ∧, la fórmula sería verdadera con solo que exista algo que no sea político, por ejemplo una silla.",
             },
@@ -55,14 +55,14 @@ WEEK = {
                     ["∃x ∀y Ama(x, y): hay alguien que ama a todos", "falsa", "falsa", "verdadera"],
                 ]},
                 "ex": [
-                    ["«Toda acción tiende a un bien; por eso se dijo que el bien es aquello a lo que todas las cosas tienden.»", "Aristóteles, *Ética a Nicómaco* I 1, 1094a1-3, abreviado: ¿pasa de «cada una tiende a algún bien» a «hay un bien al que tienden todas»? Hace siglos que se discute si comete la falacia o si solo cita una opinión (semana 18)"],
-                    ["«Cada cosa puede dejar de existir en algún momento; luego, hubo un momento en que no existió ninguna.»", "un paso de la tercera vía de Tomás, en resumen (*Suma teológica* I, q. 2, a. 3): la crítica más repetida es que cambia el orden de los cuantificadores (semana 36)"],
+                    ["«Toda acción y toda elección parecen tender a algún bien; por eso se declaró con razón que el bien es aquello a lo que todas las cosas tienden.»", "Aristóteles, *Ética a Nicómaco* I 1, 1094a1-3, abreviado: ¿pasa de «cada una tiende a algún bien» a «hay un bien al que tienden todas»? Hace siglos que se discute si comete la falacia o si solo cita una opinión (semana 18)"],
+                    ["Si cada cosa puede no existir, cada una no existió en algún momento; luego, hubo un momento en que no existió ninguna.", "un paso de la tercera vía de Tomás, en resumen (*Suma teológica* I, q. 2, a. 3): la crítica más repetida es que cambia el orden de los cuantificadores (semana 36)"],
                 ],
                 "tip": "Prueba casera para cualquier discurso: si oís «todos queremos algo», preguntá «¿lo mismo, o cada uno lo suyo?». «Todos los argentinos quieren un país mejor» es verdadera en el sentido de la ronda y se usa como si lo fuera en el otro.",
             },
             {
                 "h": "La identidad: uno solo, al menos dos, el único",
-                "r": "Con un signo más, el **=**, se puede contar. «Al menos dos» es: hay un x y hay un y, y *no son el mismo*. «A lo sumo uno»: si x lo es e y lo es, son el mismo. «Exactamente uno» junta las dos cosas: hay uno y cualquiera que lo sea es ese. Es la receta con la que Russell desarmó «el actual rey de Francia» (semana 80). Las reglas del signo son dos: todo es igual a sí mismo, y si a = b, lo que se diga de a se puede decir de b. La segunda parece inocente y le da trabajo a la filosofía desde Frege: Lois Lane cree que Superman vuela, Superman es Clark Kent, y Lois no cree que Clark Kent vuele.",
+                "r": "Con un signo más, el **=** (y su negación, ≠, «no es el mismo que»), se puede contar. «Al menos dos» es: hay un x y hay un y, y *no son el mismo*. «A lo sumo uno»: si x lo es e y lo es, son el mismo. «Exactamente uno» junta las dos cosas: hay uno y cualquiera que lo sea es ese. Es la receta con la que Russell desarmó «el actual rey de Francia» (semana 80). Las reglas del signo son dos: todo es igual a sí mismo, y si a = b, lo que se diga de a se puede decir de b. La segunda parece inocente y le da trabajo a la filosofía desde Frege: Lois Lane cree que Superman vuela, Superman es Clark Kent, y Lois no cree que Clark Kent vuele.",
                 "table": {"head": ["Castellano", "Fórmula"], "rows": [
                     ["Hay al menos dos culpables.", "∃x ∃y ((Culpable(x) ∧ Culpable(y)) ∧ x ≠ y)"],
                     ["Hay a lo sumo un culpable.", "∀x ∀y ((Culpable(x) ∧ Culpable(y)) → x = y)"],
@@ -140,7 +140,7 @@ WEEK = {
                     ["Si alguien es feliz, todos lo son; luego, o todos son felices o nadie lo es.", "sí", "no hay"],
                 ]},
                 "ex": [
-                    ["«La nieve es blanca» es verdadera si y solo si la nieve es blanca.", "el ejemplo de Tarski, en «El concepto de verdad en los lenguajes formalizados» (1933), en resumen: parece una tontería hasta que se ve que a la izquierda se habla de una *oración* y a la derecha, de la *nieve*"],
+                    ["«La nieve es blanca» es verdadera si y solo si la nieve es blanca.", "el ejemplo que Tarski hizo famoso en «La concepción semántica de la verdad» (1944): parece una tontería hasta que se ve que a la izquierda se habla de una *oración* y a la derecha, de la *nieve*"],
                 ],
                 "warn": "Tarski no dice cómo saber si la nieve es blanca, ni qué es la verdad en el fondo. Dice qué tiene que cumplir cualquier definición de «verdadero» para un lenguaje exacto, y que un lenguaje no puede definir su propia verdad sin caer en el mentiroso (semana 102).",
                 "tip": "Un contramodelo es la forma exacta del «por ejemplo, imaginate que…». Cuando alguien te diga que de una cosa se sigue la otra, armá el mundo más chico en que la primera se cumpla y la segunda no. Suele alcanzar con dos o tres habitantes.",
@@ -148,7 +148,7 @@ WEEK = {
             {
                 "h": "Lo que ninguna máquina puede decidir",
                 "r": "Leibniz soñaba con resolver las disputas diciendo «calculemos» (semana 51), y Hilbert preguntó en 1928 si había un **procedimiento mecánico** que, dado cualquier argumento con cuantificadores, dijera si es válido. En 1936, Alonzo **Church** y Alan **Turing**, por separado, probaron que no lo hay. Turing primero tuvo que decir qué es un procedimiento mecánico, y para eso inventó, en el papel, la computadora. Después mostró que hay preguntas que ninguna puede contestar siempre: por ejemplo, si un programa va a terminar o se va a quedar dando vueltas. Y si hubiera un modo mecánico de decidir la validez, también serviría para contestar esa.",
-                "table": {"head": ["Paso", "El argumento de Turing, en resumen"], "rows": [
+                "table": {"head": ["Paso", "El argumento, en la versión que se enseña hoy (la de Turing, de 1936, daba una vuelta más larga)"], "rows": [
                     ["1", "Supongamos que hay un programa P que, dado el texto de otro programa y una entrada, dice siempre bien si aquel termina."],
                     ["2", "Con P armamos otro, D: recibe el texto de un programa, le pregunta a P si ese programa termina cuando se lo aplica a *su propio texto*, y hace lo contrario. Si P dice «termina», D se queda dando vueltas; si dice «no termina», D termina."],
                     ["3", "¿Qué hace D aplicado a su propio texto? Si termina, es porque P dijo que no terminaba. Si no termina, es porque P dijo que terminaba."],
@@ -179,7 +179,7 @@ WEEK = {
             },
             {
                 "h": "Necesario y posible: mundos y flechas",
-                "r": "La lógica modal agrega □ («necesariamente») y ◇ («posiblemente»). Saul **Kripke**, que publicó sus primeros resultados siendo un adolescente, dio en 1959-1963 los modelos que faltaban: un conjunto de **mundos** y unas **flechas** que dicen qué mundo «ve» a cuál, es decir, qué es posible *desde* cada uno. □p es verdadera en un mundo si p lo es en todos los que ese mundo ve; ◇p, si lo es en alguno. La semana 102 listó los axiomas; con las flechas se entiende de dónde salen: **cada axioma es una propiedad del dibujo**. Y el mismo dibujo sirve para otras cosas: si las flechas van al futuro, □ es «siempre»; si van a los mundos ideales, «es obligatorio»; si van a lo que alguien no puede descartar, «sabe que».",
+                "r": "La lógica modal agrega □ («necesariamente») y ◇ («posiblemente»). Saul **Kripke**, que publicó sus primeros resultados a los dieciocho años, dio entre 1959 y 1963, a la vez que otros lógicos llegaban a ideas parecidas, los modelos que faltaban: un conjunto de **mundos** y unas **flechas** que dicen qué mundo «ve» a cuál, es decir, qué es posible *desde* cada uno. □p es verdadera en un mundo si p lo es en todos los que ese mundo ve; ◇p, si lo es en alguno. La semana 102 listó los axiomas; con las flechas se entiende de dónde salen: **cada axioma es una propiedad del dibujo**. Y el mismo dibujo sirve para otras cosas: si las flechas van al futuro, □ es «siempre»; si van a los mundos ideales, «es obligatorio»; si van a lo que alguien no puede descartar, «sabe que».",
                 "table": {"head": ["Si las flechas son…", "vale la ley", "En la necesidad", "En el deber («es obligatorio que»)"], "rows": [
                     ["reflexivas: cada mundo se ve a sí mismo", "□p → p", "lo necesario es verdadero: sí", "lo obligatorio se cumple: no, ojalá"],
                     ["seriales: cada mundo ve a alguno", "□p → ◇p", "sí", "lo obligatorio está permitido: sí"],
@@ -223,7 +223,7 @@ WEEK = {
                     ["intuicionista", "¿puedo afirmar que existe sin mostrarlo?", "quita la reducción clásica (semana 224)", "se pierden pruebas muy usadas"],
                 ]},
                 "ex": [
-                    ["Los jainas (semana 124) ya habían dado siete modos de decir «en cierto sentido es, en cierto sentido no es». Algunos lógicos indios contemporáneos los leen como un antepasado de estas lógicas; otros creen que ahí no se cambia la verdad, se precisa el punto de vista.", "una comparación útil y discutida"],
+                    ["Los jainas (semana 124) ya habían dado siete modos de decir «en cierto sentido es, en cierto sentido no es». Algunos lógicos de hoy, entre ellos Graham Priest, los leen como un antepasado de estas lógicas; otros creen que ahí no se cambia la verdad, se precisa el punto de vista.", "una comparación útil y discutida"],
                 ],
                 "warn": "«Difuso» no es confuso: la lógica difusa es exactísima, tanto que maneja los frenos de algunos trenes y muchos lavarropas. Lo discutible es si la vaguedad de «calvo» se arregla poniéndole un número con dos decimales.",
             },
@@ -260,7 +260,7 @@ WEEK = {
             tramo_l("*Primero.* (1) Los bebés son ilógicos; (2) nadie que sepa manejar un cocodrilo es despreciado; (3) las personas ilógicas son despreciadas. *[Solución: los bebés no saben manejar cocodrilos.]* *Cuadragésimo cuarto.* (1) Todos los escritores que entienden la naturaleza humana son inteligentes; (2) nadie es un verdadero poeta si no puede conmover el corazón de los hombres; (3) Shakespeare escribió «Hamlet»; (4) ningún escritor que no entienda la naturaleza humana puede conmover el corazón de los hombres; (5) solo un verdadero poeta pudo haber escrito «Hamlet». *[Solución: Shakespeare era inteligente. El camino: 3, 5, 2, 4, 1.]*",
                     [["las soluciones", "entre corchetes, la conclusión y el orden en que conviene usar las premisas; el camino del 44 es nuestro"], ["nadie… si no", "«nadie es A si no es B» es ∀x (A(x) → B(x)): la trampa de «solo», del primer bloque"]]),
             tramo_l("*Cuadragésimo quinto.* (1) Desprecio todo lo que no se puede usar como puente; (2) todo lo que merece que se le escriba una oda sería para mí un regalo bienvenido; (3) un arcoíris no aguanta el peso de una carretilla; (4) todo lo que se puede usar como puente aguanta el peso de una carretilla; (5) yo no aceptaría como regalo una cosa que desprecio. *[Solución: los arcoíris no merecen que se les escriba una oda. El camino: 3, 4, 1, 5, 2.]* *Cuadragésimo sexto.* (1) Cuando resuelvo un ejemplo de lógica sin rezongar, podés estar seguro de que es uno que entiendo; (2) estos soritas no están dispuestos en un orden regular, como los ejemplos a los que estoy acostumbrado; (3) ningún ejemplo fácil me da nunca dolor de cabeza; (4) no puedo entender los ejemplos que no están dispuestos en un orden regular, como los que acostumbro; (5) nunca rezongo por un ejemplo, a menos que me dé dolor de cabeza. *[Solución: estos ejemplos son difíciles.]*",
-                    [["oda", "poema de alabanza; Wordsworth y Keats le habían escrito al arcoíris, y hasta discutieron si la ciencia de Newton lo había arruinado"], ["rezongar", "*to grumble*; el sorites 46 es una broma sobre el libro mismo"]]),
+                    [["oda", "poema de alabanza; Wordsworth le había escrito al arcoíris, y Keats, en *Lamia*, se quejó de que la ciencia lo destejía"], ["rezongar", "*to grumble*; el sorites 46 es una broma sobre el libro mismo"]]),
         ],
         mapa("La lógica es un arte que cualquiera puede aprender como un juego, porque que algo se siga no depende de lo que se sepa del mundo, sino de cómo se relacionan las proposiciones.",
              [
@@ -335,7 +335,7 @@ WEEK = {
              "Ulises, el cíclope y el nombre «Nadie»: una trampa hecha con un cuantificador, que le salva la vida a un héroe. Leelo como poesía, y después como un ejercicio de traducción.", dp=True),
         obra("Lewis Carroll", "Alicia en el país de las maravillas", 1865, "novela",
              "Alicia cree que decir lo que piensa y pensar lo que dice son la misma cosa, y el Sombrerero le contesta que entonces «veo lo que como» es lo mismo que «como lo que veo»: la conversión ilegítima, a la hora del té.", dp=True),
-        obra("Jorge Luis Borges", "«Avatares de la tortuga» (Discusión)", 1939, "ensayo literario",
+        obra("Jorge Luis Borges", "«Avatares de la tortuga» (en las ediciones posteriores de Discusión)", 1939, "ensayo literario",
              "El regreso al infinito, de Zenón a Carroll, contado como una historia de terror: «Hay un concepto que es el corruptor y el desatinador de los otros». Es el infinito.", arg=True),
         obra("Jorge Luis Borges", "«Del rigor en la ciencia» (El hacedor)", 1960, "cuento",
              "Un mapa del tamaño del imperio, que coincide con él punto por punto y que nadie usa. En un párrafo, lo que se gana y lo que se pierde al formalizar.", arg=True),

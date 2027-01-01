@@ -81,7 +81,7 @@ WEEK = {
             },
             {
                 "h": "En la Argentina",
-                "r": "La médica **Julieta Lanteri** consiguió votar en las elecciones municipales de Buenos Aires de 1911, aprovechando un vacío del padrón; **Alicia Moreau de Justo** y las socialistas pelearon décadas por el sufragio. La **Ley 13.010** (1947), impulsada por Eva Perón, dio el voto a las mujeres, que votaron por primera vez en 1951. La **Ley de cupo** (24.012, 1991) obligó a poner mujeres en las listas, y fue de las primeras del mundo; la de **paridad** (27.412) llegó en 2017. El 3 de junio de 2015, tras el femicidio de Chiara Páez, de catorce años, la consigna **Ni Una Menos** llenó las plazas del país.",
+                "r": "La médica **Julieta Lanteri** consiguió votar en las elecciones municipales de Buenos Aires de 1911, aprovechando un vacío del padrón; **Alicia Moreau de Justo** y las socialistas pelearon décadas por el sufragio. La **Ley 13.010** (1947), impulsada por Eva Perón, dio el voto a las mujeres, que votaron por primera vez en 1951. La **Ley de cupo** (24.012, 1991) obligó a poner mujeres en las listas, y fue la primera ley nacional de cupo del mundo; la de **paridad** (27.412) llegó en 2017. El 3 de junio de 2015, tras el femicidio de Chiara Páez, de catorce años, la consigna **Ni Una Menos** llenó las plazas del país.",
                 "ex": [
                     ["«Ni una menos»: la frase sale de un verso de la poeta mexicana Susana Chávez («ni una muerta más»), asesinada en Ciudad Juárez en 2011.", "el origen de la consigna, según la historia del movimiento"],
                     ["La Ley 27.610 (2020) legalizó la interrupción voluntaria del embarazo.", "la «marea verde», el movimiento que la impulsó"],

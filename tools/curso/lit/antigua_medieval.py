@@ -318,7 +318,7 @@ EXTRA = {
     ],
     # 34 · La filosofía en el islam II: al-Ghazali, Averroes e Ibn Jaldún
     34: [
-        o('Al-Ghazali', 'El liberador del error', 1100, 'testimonio',
+        o('Al-Ghazali', 'El liberador del error', 1107, 'testimonio',
           'Al-Ghazali cuenta su crisis: dudó de los sentidos y de la razón, dejó su cátedra en Bagdad y buscó la certeza en el sufismo. Una autobiografía escéptica, siglos antes de Descartes.', dp=True),
         o('Yalal al-Din Rumi', 'Masnavi', 1273, 'poema',
           'En el relato del elefante en la oscuridad, cada uno lo toca y lo describe distinto: los límites de la razón frente a lo que solo se conoce por experiencia, la posición de al-Ghazali contra los filósofos.', dp=True),

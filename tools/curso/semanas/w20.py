@@ -72,7 +72,7 @@ WEEK = {
             },
             {
                 "h": "Necesitar poco: el ratón, la tinaja y el vaso",
-                "r": "Según Teofrasto, Diógenes encontró el remedio a su pobreza mirando a un **ratón** que corría sin buscar cama, sin temer la oscuridad y sin desear lo que se tiene por placentero (DL VI 22). Doblaba el manto para dormir encima, llevaba una alforja y un bastón, vivía en una **tinaja** y en verano se revolcaba en la arena caliente y en invierno abrazaba estatuas heladas, para entrenarse (DL VI 22-23). El ideal es la **autosuficiencia** (*autárkeia*): «es propio de los dioses no necesitar nada, y de los semejantes a los dioses, necesitar poco» (DL VI 105).",
+                "r": "Según Teofrasto, Diógenes encontró el remedio a su pobreza mirando a un **ratón** que corría sin buscar cama, sin temer la oscuridad y sin desear lo que se tiene por placentero (DL VI 22). Doblaba el manto para dormir encima, llevaba una alforja y un bastón, vivía en una **tinaja** y en verano se revolcaba en la arena caliente y en invierno abrazaba estatuas heladas, para entrenarse (DL VI 22-23). El ideal es la **autosuficiencia** (*autárkeia*): «es propio de los dioses no necesitar nada, y de los semejantes a los dioses, necesitar poco» (DL VI 104).",
                 "ex": [
                     ["Al ver a un chico tomando agua con las manos, tiró su vaso: «Un chico me ganó en sencillez».", "Diógenes Laercio VI 37 (traducción nuestra)"],
                     ["Hay dos ejercicios, el del alma y el del cuerpo, y uno sin el otro está incompleto.", "la *áskesis* cínica, según DL VI 70 (resumido)"],
@@ -230,7 +230,7 @@ WEEK = {
               ["natural", "convencional"],
               "Es una necesidad del cuerpo. Lo convencional sería exigir agua importada o una copa de cristal: por eso Diógenes tiró su vaso (DL VI 37).")),
         ty(0, "Escribí la palabra.", "El ideal cínico de no depender de nada ni de nadie se llama ___ (en griego, *autárkeia*).", "autosuficiencia",
-           ["autarquía", "autarquia", "autárkeia", "autarkeia"], "«Propio de los dioses es no necesitar nada; de los semejantes a los dioses, necesitar poco» (DL VI 105)."),
+           ["autarquía", "autarquia", "autárkeia", "autarkeia"], "«Propio de los dioses es no necesitar nada; de los semejantes a los dioses, necesitar poco» (DL VI 104)."),
         ch(0, "Elegí.", "Diógenes vivía en un tonel.", "falso: era una tinaja de barro (*píthos*); los toneles de madera son más tardíos",
            ["falso: era una tinaja de barro (*píthos*); los toneles de madera son más tardíos", "verdadero: un tonel de vino", "falso: vivía en un palacio"],
            "DL VI 23 habla de la *píthos* del Metroon, el templo de la Madre de los dioses. El tonel es una imagen renacentista y moderna."),

@@ -55,7 +55,7 @@ var DAY = 86400000;
 
 function watch(page, label) {
   page.on("pageerror", function (e) { ok(false, label + ": error en la página: " + e.message); });
-  page.on("console", function (m) { if (m.type() === "error" || m.type() === "warning") ok(false, label + ": consola (" + m.type() + "): " + m.text()); });
+  page.on("console", function (m) { if ((m.type() === "error" || m.type() === "warning") && !/Service Worker registration blocked by Playwright/.test(m.text())) ok(false, label + ": consola (" + m.type() + "): " + m.text()); });
   page.on("response", function (r) { if (r.status() >= 400) ok(false, label + ": " + r.status() + " en " + r.url()); });
   page.on("requestfailed", function (r) {
     // offline, the page itself asks nothing from the network: the worker answers
@@ -68,6 +68,7 @@ async function clean(page, where) {
     return { text: document.body.innerText, sw: document.documentElement.scrollWidth, w: window.innerWidth };
   });
   ok(!/\bundefined\b|\bNaN\b|\[object /.test(info.text), where + ": no dice undefined, NaN ni [object …]");
+  ok(!/No se pudo abrir/.test(info.text), where + ": se abre: " + (/No se pudo abrir/.test(info.text) ? info.text.slice(0, 200) : ""));
   ok(info.sw <= info.w, where + ": sin scroll horizontal (" + info.sw + " > " + info.w + ")");
 }
 async function h1(page) { return (await page.locator("h1").first().textContent()).trim(); }
@@ -424,8 +425,13 @@ async function epocas(browser, base) {
   var sub = await serve("/Filosofia/"), top = await serve("/");
   var browser = await pw.chromium.launch();
   var a = "http://127.0.0.1:" + sub.address().port + "/Filosofia/", b = "http://127.0.0.1:" + top.address().port + "/";
-  var partes = [lector(browser, a), biblioteca(browser, a), epocas(browser, b)];
-  for (var i = 0; i < 4; i++) partes.push(semanas(browser, a, Math.floor(NW * i / 4) + 1, Math.floor(NW * (i + 1) / 4)));
+  // node smoke.js lector biblioteca epocas semanas 190-205: only those parts
+  var pide = process.argv.slice(2), todo = !pide.length, partes = [], r = /(\d+)-(\d+)/.exec(pide.join(" "));
+  if (todo || pide.indexOf("lector") >= 0) partes.push(lector(browser, a));
+  if (todo || pide.indexOf("biblioteca") >= 0) partes.push(biblioteca(browser, a));
+  if (todo || pide.indexOf("epocas") >= 0) partes.push(epocas(browser, b));
+  if (r) partes.push(semanas(browser, a, +r[1], +r[2]));
+  else if (todo || pide.indexOf("semanas") >= 0) for (var i = 0; i < 4; i++) partes.push(semanas(browser, a, Math.floor(NW * i / 4) + 1, Math.floor(NW * (i + 1) / 4)));
   // side by side: each part has its own browser context
   (await Promise.allSettled(partes)).forEach(function (r) { if (r.status === "rejected") ok(false, "se cortó: " + (r.reason.stack || r.reason)); });
   await browser.close();

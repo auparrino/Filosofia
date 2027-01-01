@@ -111,7 +111,7 @@ WEEK = {
                     ["3", "persuasiva, no contradicha y examinada", "la toco con un palo: no se mueve; era una soga"],
                 ]},
                 "ex": [
-                    ["Un día defendió la justicia ante los romanos; al otro, la refutó.", "Lactancio, *Instituciones divinas* V 14, que resume a Cicerón, *Sobre la república* III"],
+                    ["Un día defendió la justicia ante los romanos; al otro, la refutó.", "Lactancio, *Instituciones divinas* V 14 (V 15 en algunas ediciones), que resume a Cicerón, *Sobre la república* III"],
                     ["Catón quiso que la embajada se fuera cuanto antes, para que los jóvenes volvieran a escuchar a las leyes y a los magistrados.", "Plutarco, *Catón el Viejo* 22 (resumen)"],
                 ],
                 "warn": "Lo probable de Carnéades no es la probabilidad matemática (eso llega con Pascal, semana 48): es lo que convence, lo que resiste el examen. Y no se sabe bien si Carnéades lo sostenía o solo lo usaba contra los estoicos (ya sus discípulos discutían eso).",

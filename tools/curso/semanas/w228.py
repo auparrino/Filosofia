@@ -272,7 +272,7 @@ WEEK = {
         leer("Gilles Deleuze y Félix Guattari", "¿Qué es la filosofía? (1991)", "La introducción y el capítulo 1: qué es un concepto y por qué responde a un problema. Difícil, y discute con casi todo lo que leíste esta semana."),
     ],
     "pensadores": [
-        pensador("Platón", -427, -347, "Atenas", "Grecia y Roma", "Los diálogos de definición enseñan a buscar lo que tienen en común los casos, y a soportar no encontrarlo."),
+        pensador("Platón", -428, -348, "Atenas", "Grecia y Roma", "Los diálogos de definición enseñan a buscar lo que tienen en común los casos, y a soportar no encontrarlo."),
         pensador("Agustín de Hipona", 354, 430, "Norte de África", "Teología cristiana", "Miente quien tiene una cosa en el ánimo y enuncia otra."),
         pensador("Rudolf Carnap", 1891, 1970, "Alemania, Austria y Estados Unidos", "Europa", "Explicar un concepto es reemplazarlo por uno más exacto y más fértil."),
         pensador("W. B. Gallie", 1912, 1998, "Reino Unido", "Europa", "Hay conceptos cuya disputa es parte de su uso: democracia, arte, justicia."),

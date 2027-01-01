@@ -7,7 +7,7 @@ WEEK = {
     "title": "Fanon, de cerca",
     "level": "Nivel 13",
     "rama": ["pensamiento africano", "filosofía política", "filosofía de la mente"],
-    "focus": "Un psiquiatra de 27 años describe qué le pasa a un cuerpo cuando un chico lo señala en un tren. Nueve años después, enfermo y en plena guerra de Argelia, describe qué le pasa a un país cuando el colono se va y deja su silla. Entre los dos libros hay una sola pregunta: cómo se deja de ser lo que otro hizo de uno.",
+    "focus": "Un psiquiatra que todavía no cumplió treinta años describe qué le pasa a un cuerpo cuando un chico lo señala en un tren. Nueve años después, enfermo y en plena guerra de Argelia, describe qué le pasa a un país cuando el colono se va y deja su silla. Entre los dos libros hay una sola pregunta: cómo se deja de ser lo que otro hizo de uno.",
     "tema": "El esquema epidérmico, la lengua, la crítica a Hegel y a Sartre, la psiquiatría colonial, la violencia y la burguesía nacional",
     "keys": [
         "Fanon piensa como **médico**: la alienación del colonizado es un síntoma, y la causa está en la sociedad. Curar al paciente y dejar intacto el mundo que lo enfermó no alcanza.",

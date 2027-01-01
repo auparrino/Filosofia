@@ -368,7 +368,7 @@ WEEK = {
            "Desde caminos distintos, los dos fundan la filosofía del siglo XX sobre la misma base antipsicologista: de Frege sale la filosofía analítica; de Husserl, la continental.")),
     ],
     "seminario": seminario(
-        "Edmund Husserl", "Meditaciones cartesianas", "§ 8 y § 14", "dp",
+        "Edmund Husserl", "Meditaciones cartesianas", "§§ 7, 8, 14 y 15 (selección)", "dp",
         "París, febrero de 1929. Husserl, de 69 años y ya jubilado en Friburgo, da en la Sorbona dos conferencias sobre la «introducción a la fenomenología trascendental»; las reescribe como *Meditaciones cartesianas*, que salen en francés en 1931, traducidas por Gabrielle Peiffer y Emmanuel Levinas. Quiere rehacer el camino de Descartes, pero llegar a otro lugar. Husserl murió en 1938 y el texto es de dominio público; lo damos en una versión nuestra, muy abreviada y en partes resumida.",
         [
             tramo("Sigamos a Descartes y hagamos un nuevo comienzo. ¿Es evidente, sin más, que el mundo existe? Vivimos en él, y en la vida de todos los días su existencia se da por supuesta: está ahí, se nos presenta en la experiencia sensible, sin que nadie se pregunte por ella. Pero esa evidencia, la de la experiencia del mundo, no es apodíctica. Lo que veo puede revelarse como una ilusión de los sentidos; una experiencia coherente y continua puede resultar un sueño. Que puedo dudar del mundo no quiere decir que de hecho dude; quiere decir que su existencia no puede ser el punto de partida de una ciencia radical. No podemos, entonces, aceptar ingenuamente la existencia del mundo; tenemos que tomarla solo como lo que pretende ser: una pretensión de existencia.",

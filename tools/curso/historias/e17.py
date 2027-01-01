@@ -78,7 +78,7 @@ HISTORIA = {
             "r": (
                 "El 4 de agosto de 1943 les mandó a los padres una carta larga y divertida. Les cuenta de un postre inglés que se llama *fruit fool* y de una chica que limpia. Y como *fool* quiere decir también loco o bufón, pasa a Shakespeare.\n"
                 "Había visto *El rey Lear* en Londres, y se preguntaba cómo nadie se daba cuenta de lo trágicos que son los bufones. Son los únicos que dicen la verdad, y nadie los escucha, porque son bufones. A los demás, que podrían ser oídos, les conviene suavizarla. «¿Sentís la afinidad», le pregunta a la madre, «entre esos locos y yo?». La elogiaban mucho por inteligente. Ella sospechaba que el elogio servía para no hacerse la única pregunta que importaba, si lo que decía era cierto o no.\n"
-                "Los padres no entendieron por qué lo escribía desde tan lejos. No sabían que estaba en un hospital.\n"
+                "La carta no dice desde dónde escribe. Los padres no sabían que estaba en un hospital.\n"
                 "Dos semanas más tarde la trasladaron a un sanatorio en Ashford, en el campo. Murió el 24 de agosto. Tenía treinta y cuatro años. El médico forense dictaminó que la difunta «se mató a sí misma al negarse a comer mientras el equilibrio de su mente estaba perturbado». Un diario de la zona tituló que una profesora francesa había muerto de hambre en un curioso sacrificio.\n"
                 "Simone Pétrement, que había sido su amiga y escribió su biografía, no lo aceptó. Juntó cartas del personal del sanatorio: Weil había pedido comida más de una vez, y unos días antes de morir había comido algo. Según Pétrement, la mató la enfermedad.\n"
                 "Al entierro fueron unas siete personas. Schumann estaba.\n"

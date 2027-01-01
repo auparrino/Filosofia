@@ -119,7 +119,7 @@ WEEK = {
                 "ex": [
                     ["La justicia es cómo se ve el amor en público, suele decir West.", "frase que repite en discursos y entrevistas, en traducción nuestra"],
                 ],
-                "warn": "West les reprocha a los pragmatistas clásicos que hablaran tanto de experiencia y tan poco del racismo de su propio país, y que les faltara el sentido de lo trágico. A él le reprochan mezclar el púlpito con la cátedra. Contesta que Sócrates tampoco tenía cátedra.",
+                "warn": "West les reprocha a los pragmatistas clásicos que hablaran tanto de experiencia y casi nada de los linchamientos y el racismo de su propio país. A él le reprochan mezclar el púlpito con la cátedra. Contesta que Sócrates tampoco tenía cátedra.",
             },
             {
                 "h": "Rorty: sin espejo",

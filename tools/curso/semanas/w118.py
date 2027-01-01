@@ -59,7 +59,7 @@ WEEK = {
             },
             {
                 "h": "De Brucker a Meiners: la lista se achica",
-                "r": "La primera gran historia moderna de la filosofía, la *Historia critica philosophiae* de Johann Jakob **Brucker** (1742-1744), todavía dedicaba una parte larga a la «filosofía bárbara»: hebreos, caldeos, persas, indios, egipcios. Brucker creía que esos pueblos habían transmitido su saber más de lo que lo habían demostrado, pero les daba lugar. En los años ochenta de ese siglo, el profesor de Gotinga Christoph **Meiners** empezó la filosofía en los griegos y negó que hubiera habido ciencia en Egipto o en la India. El mismo Meiners publicó una historia de la humanidad que dividía a los seres humanos en razas lindas y feas, y les daba a las primeras la inteligencia. Dietrich **Tiedemann** (1791) también arrancó con Tales, y Wilhelm Gottlieb **Tennemann** (desde 1798) lo hizo con las categorías de Kant.",
+                "r": "La primera gran historia moderna de la filosofía, la *Historia critica philosophiae* de Johann Jakob **Brucker** (1742-1744), todavía dedicaba una parte larga a la «filosofía bárbara»: hebreos, caldeos, persas, indios, egipcios. Brucker creía que esos pueblos habían transmitido su saber más de lo que lo habían demostrado, pero les daba lugar. En los años ochenta de ese siglo, el profesor de Gotinga Christoph **Meiners** contó la historia de las ciencias empezando por los griegos, y Park lo señala como el primero que se propuso dejar afuera a Asia y a África. El mismo Meiners publicó una historia de la humanidad que dividía a los seres humanos en razas lindas y feas, y les daba a las primeras la inteligencia. Dietrich **Tiedemann** (1791) también arrancó con Tales, y Wilhelm Gottlieb **Tennemann** (desde 1798) lo hizo con las categorías de Kant.",
                 "table": {"head": ["Historia", "Fecha", "Dónde empieza"], "rows": [
                     ["Diógenes Laercio, *Vidas*", "siglo III", "en Grecia, pero discute a los que dicen que no"],
                     ["Brucker, *Historia critica philosophiae*", "1742-1744", "en los pueblos «bárbaros», antes de Grecia"],
@@ -105,7 +105,7 @@ WEEK = {
                 "h": "Otras palabras para lo que hacemos",
                 "r": "¿Cómo llaman las otras tradiciones a lo suyo? En la India hay dos palabras cercanas. ***Darśana***, «visión» (semana 5), nombra cada escuela: una manera de ver el todo que lleva a la liberación. ***Ānvīkṣikī***, «examen», «mirada que vuelve a mirar», aparece en el *Arthashastra*, un tratado político antiguo (semana 120), como la investigación con razones que ilumina a los demás saberes. En árabe, *falsafa* es la palabra griega misma, y en el islam se la distinguió del *kalam*, la teología argumentada (semana 33). En japonés, **Nishi Amane** probó varias traducciones y fijó *tetsugaku*, «estudio de la sabiduría», impresa en 1874; los mismos caracteres pasaron al chino como *zhexue*.",
                 "table": {"head": ["Palabra", "Lengua", "Qué dice", "Qué no cubre"], "rows": [
-                    ["*philosophía*", "griego", "amor a la sabiduría", "la meta de liberarse del renacimiento"],
+                    ["*philosophía*", "griego", "amor a la sabiduría", "el trabajo de comentar un texto sagrado, que en la India también es hacer filosofía"],
                     ["*darśana*", "sánscrito", "visión, escuela", "a un pensador suelto sin escuela"],
                     ["*ānvīkṣikī*", "sánscrito", "examen con razones", "la meditación y la devoción"],
                     ["*falsafa*", "árabe", "la filosofía de raíz griega", "buena parte del pensamiento islámico"],
@@ -119,7 +119,7 @@ WEEK = {
             },
             {
                 "h": "Said: el Oriente como invento",
-                "r": "El palestino Edward **Said** (1935-2003), profesor de literatura en Nueva York, publicó *Orientalismo* en 1978. Su tesis: el «Oriente» de los eruditos, los novelistas y los administradores europeos es menos un lugar que un discurso, en el sentido de Foucault (semana 109), un modo de hablar que produce aquello de lo que habla. Ese Oriente es siempre lo contrario de Europa: sensual, quieto, despótico, místico. Y el saber sobre él creció junto con los imperios: William Jones, que anunció en 1786 el parentesco del sánscrito con el griego y el latín, era juez de la Compañía Británica en Calcuta.",
+                "r": "El palestino Edward **Said** (1935-2003), profesor de literatura en Nueva York, publicó *Orientalismo* en 1978. Su tesis: el «Oriente» de los eruditos, los novelistas y los administradores europeos es menos un lugar que un discurso, en el sentido de Foucault (semana 109), un modo de hablar que produce aquello de lo que habla. Ese Oriente es siempre lo contrario de Europa: sensual, quieto, despótico, místico. Y el saber sobre él creció junto con los imperios: William Jones, que anunció en 1786 el parentesco del sánscrito con el griego y el latín, era juez de la Corte Suprema que los ingleses habían instalado en Calcuta, la capital de la Compañía de las Indias.",
                 "ex": [
                     ["El orientalismo es un estilo occidental de dominar a Oriente, de reestructurarlo y de tener autoridad sobre él.", "Said, *Orientalismo* (1978), introducción, en resumen"],
                     ["La publicidad de un spa porteño con un Buda, bambú y «sabiduría milenaria».", "un orientalismo amable, que también vacía lo que nombra"],
@@ -141,7 +141,7 @@ WEEK = {
             },
             {
                 "h": "La discusión de hoy: ampliar, renombrar o definir",
-                "r": "En mayo de 2016 los profesores Jay **Garfield** y Bryan **Van Norden** publicaron en el *New York Times* una provocación: si los departamentos de filosofía van a enseñar solo autores europeos y norteamericanos, que lo pongan en la puerta, «Departamento de Filosofía Europea y Americana». Las respuestas fueron muchas. Unas decían que la palabra «filosofía» nombra una tradición concreta que empieza en Grecia, y que el pensamiento chino o indio es valioso y es otra cosa. Otras, que la filosofía es una actividad (preguntar y dar razones) que se hizo en muchos lugares. Quince años antes Jacques Derrida había dicho en Shanghái que la China no tenía filosofía, aunque sí pensamiento. Parece que lo decía como un elogio, porque para él «filosofía» nombraba una herencia griega con sus límites; a muchos lectores chinos no les sonó así.",
+                "r": "En mayo de 2016 los profesores Jay **Garfield** y Bryan **Van Norden** publicaron en el *New York Times* una provocación: si los departamentos de filosofía van a enseñar solo autores europeos y norteamericanos, que lo pongan en la puerta, «Departamento de Filosofía Europea y Americana». Las respuestas fueron muchas. Unas decían que la palabra «filosofía» nombra una tradición concreta que empieza en Grecia, y que el pensamiento chino o indio es valioso y es otra cosa. Otras, que la filosofía es una actividad (preguntar y dar razones) que se hizo en muchos lugares. Quince años antes Jacques Derrida había dicho en Shanghái que la China no tenía filosofía, aunque sí pensamiento (fue en la charla de un almuerzo, y la frase circula en varias versiones). Parece que lo decía como un elogio, porque para él «filosofía» nombraba una herencia griega con sus límites; a muchos lectores chinos no les sonó así.",
                 "table": {"head": ["Posición", "Su mejor razón", "Su punto débil"], "rows": [
                     ["la filosofía es una tradición, la griega", "la palabra tiene una historia y no hay que estirarla", "la misma tradición incluye textos muy distintos entre sí y olvida que pasó por el árabe"],
                     ["la filosofía es una actividad", "hay argumentos, réplicas y tratados en sánscrito y en chino", "hay que decir qué actividad, y la definición puede volver a excluir"],
@@ -163,7 +163,7 @@ WEEK = {
     "seminario": texto_l(
         "Diógenes Laercio y G. W. F. Hegel",
         "Vidas de los filósofos ilustres y Lecciones sobre la historia de la filosofía",
-        "Vidas I 1-6 y 11-12 (el proemio), y Lecciones, introducción (la separación de Oriente) y sección «Filosofía oriental», selección",
+        "Vidas I 1-6 y 10-12 (el proemio), y Lecciones, introducción (la separación de Oriente) y sección «Filosofía oriental», selección",
         "dp",
         "Dos textos separados por unos mil seiscientos años que contestan la misma pregunta: ¿la filosofía empezó en Grecia? De Diógenes Laercio casi no se sabe nada; escribió en griego, probablemente en la primera mitad del siglo III, y su libro es la fuente de la mitad de las anécdotas que conocés. Hegel dio su curso de historia de la filosofía varias veces, sobre todo en Berlín, hasta su muerte en 1831; lo que leemos lo armaron sus alumnos con los papeles y los apuntes, y se publicó desde 1833. La traducción de los dos es nuestra, del griego y del alemán, abreviada donde hay puntos suspensivos.",
         [
@@ -260,7 +260,7 @@ WEEK = {
         leer("G. W. F. Hegel", "Lecciones sobre la historia de la filosofía", "La sección «Filosofía oriental», al comienzo del curso. Leela con lápiz: marcá qué sabe, qué supone y dónde reconoce que encontró algo que no esperaba."),
         leer("Edward Said", "Orientalismo (1978)", "La introducción. Después, si te interesa la polémica, el epílogo de 1994, donde contesta a sus críticos."),
         leer("Bryan W. Van Norden", "Taking Back Philosophy (2017, en inglés)", "El primer capítulo, que retoma el artículo de 2016 y las respuestas que recibió. Es combativo y se lee en una tarde."),
-        leer("Fernando Tola y Carmen Dragonetti", "Filosofía de la India (Kairós, 2008)", "La primera parte, sobre «el mito de la oposición» entre pensamiento indio y filosofía occidental: la respuesta a Hegel de dos especialistas que trabajaron en la Argentina."),
+        leer("Fernando Tola y Carmen Dragonetti", "Filosofía de la India (Kairós, 2008)", "La primera parte, «El origen del mito», de unas cincuenta páginas: la respuesta a Hegel de dos especialistas que trabajaron en la Argentina."),
     ],
     "pensadores": [
         pensador("Al-Biruni", 973, 1050, "Corasmia y Gazni (Asia central)", "Islam", "Aprendió sánscrito para contar qué pensaban los hindúes antes de juzgarlos; murió hacia 1050."),

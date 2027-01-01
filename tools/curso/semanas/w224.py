@@ -15,14 +15,14 @@ WEEK = {
         "Una **demostración** es una lista de fórmulas donde cada una es una premisa, una suposición o sale de las anteriores por una regla nombrada.",
         "Cada conectiva tiene dos reglas: una para **meterla** (introducción) y otra para **usarla** (eliminación). Con eso alcanza.",
         "Para probar un condicional, **suponés** el antecedente, llegás al consecuente y cerrás la caja. De una caja cerrada no se saca nada suelto.",
-        "**Reducción al absurdo**: suponer algo, llegar a ⊥ y negarlo. La versión clásica, que supone la *negación* y concluye la afirmación, es la que el intuicionista rechaza.",
+        "**Reducción al absurdo**: suponer algo, llegar a una contradicción (que se escribe ⊥) y negarlo. La versión clásica, que supone la *negación* y concluye la afirmación, es la que el intuicionista rechaza.",
         "**De Morgan**: no (p o q) equivale a no p y no q; no (p y q), a no p o no q.",
         "El **árbol de refutación** busca un contraejemplo: si todas las ramas se cierran, el argumento es válido.",
         "**Corrección**: todo lo demostrable es válido. **Completitud**: todo lo válido es demostrable. Son dos teoremas distintos.",
         "**Gentzen**: las reglas de introducción son como las *definiciones* de los signos; las de eliminación, sus consecuencias.",
     ],
     "lesson": {
-        "intro": "Ya tenés la validez y el contraejemplo (semana 4), el silogismo (semana 17) y las tablas de verdad (semana 79). Una tabla te dice *que* un argumento es válido; una demostración te muestra *por qué*, en pasos que cualquiera puede controlar. Los signos son los de siempre: ¬ (no), ∧ (y), ∨ (o), → (si… entonces) y uno nuevo, ⊥, que se lee «absurdo» o «contradicción» y nunca es verdadero. Leé las demostraciones con el dedo: la columna de la derecha dice de dónde sale cada línea.",
+        "intro": "Ya tenés la validez y el contraejemplo (semana 4), el silogismo (semana 17) y las tablas de verdad (semana 79). Una tabla te dice *que* un argumento es válido; una demostración te muestra *por qué*, en pasos que cualquiera puede controlar. Los signos son pocos y se leen en voz alta. Las letras *p*, *q*, *r* están en lugar de oraciones enteras: «llueve», «hace frío». Entre ellas van las **conectivas**: ¬p se lee «no p»; p ∧ q, «p y q»; p ∨ q, «p o q» (una, otra o las dos); p → q, «si p, entonces q», donde p es el *antecedente* y q, el *consecuente*. Hay uno nuevo, ⊥, que se lee «absurdo» o «contradicción» y nunca es verdadero. Los paréntesis agrupan, como en una cuenta: ¬(p ∨ q) niega todo lo que está adentro; ¬p ∨ q niega solamente la p. Cualquier combinación bien armada de letras y signos es una **fórmula**. Leé las demostraciones con el dedo y diciéndolas: la columna de la derecha dice de dónde sale cada línea.",
         "parts": [
             {"h": "Las reglas y las cajas", "blocks": [0, 1, 2, 3]},
             {"h": "Cinco demostraciones explicadas", "blocks": [4, 5, 6, 7, 8]},
@@ -42,7 +42,7 @@ WEEK = {
             },
             {
                 "h": "Cómo se lee una demostración",
-                "r": "Tres columnas: el **número** de la línea, la **fórmula** y la **justificación**, que nombra la regla y las líneas de las que sale. Una línea sin justificación no vale, por evidente que parezca: esa es toda la disciplina. Las primeras líneas son las **premisas**. En el ejemplo, las premisas son «llueve y hace frío» (*p ∧ q*) y «si llueve, se suspende» (*p → r*), y queremos llegar a «se suspende y hace frío» (*r ∧ q*). El plan se piensa de atrás para adelante: para tener *r ∧ q* necesito *r* por un lado y *q* por el otro. *q* está adentro de la línea 1; *r* sale de la línea 2, si consigo *p*, que también está en la 1.",
+                "r": "Tres columnas: el **número** de la línea, la **fórmula** y la **justificación**, que nombra la regla y las líneas de las que sale. Una línea sin justificación no vale, por evidente que parezca: esa es toda la disciplina. Las reglas se abrevian con una letra y el signo del que se ocupan: **E**, de *eliminación*, cuando se usa una fórmula que tiene ese signo; **I**, de *introducción*, cuando se consigue una. «E∧ 1» se lee «eliminación de la *y*, en la línea 1»; «I∧ 4, 5», «introducción de la *y*, con las líneas 4 y 5». El bloque que sigue las trae todas. Las primeras líneas son las **premisas**. En el ejemplo, las premisas son «llueve y hace frío» (*p ∧ q*) y «si llueve, se suspende» (*p → r*), y queremos llegar a «se suspende y hace frío» (*r ∧ q*). El plan se piensa de atrás para adelante: para tener *r ∧ q* necesito *r* por un lado y *q* por el otro. *q* está adentro de la línea 1; *r* sale de la línea 2, si consigo *p*, que también está en la 1.",
                 "table": {"head": DEM, "rows": [
                     ["1", "p ∧ q", "premisa"],
                     ["2", "p → r", "premisa"],
@@ -54,11 +54,11 @@ WEEK = {
                 "ex": [
                     ["Línea 3: si las dos son verdaderas, lo es la primera. Línea 4: tengo «si p, r» y tengo p; luego, r (el *modus ponens* de la semana 4). Línea 5: saco la otra mitad de la 1. Línea 6: tengo las dos cosas, las junto.", "la misma prueba en castellano"],
                 ],
-                "warn": "La demostración no dice que se suspende. Dice que se suspende *si* las premisas son verdaderas. Se escribe p ∧ q, p → r ⊢ r ∧ q, y el signo ⊢ se lee «de esto se demuestra aquello».",
+                "warn": "La demostración no dice que se suspende. Dice que se suspende *si* las premisas son verdaderas. Eso se escribe p ∧ q, p → r ⊢ r ∧ q, y se lee: «de *p y q* y de *si p, entonces r* se demuestra *r y q*». El signo ⊢ es ese «se demuestra».",
             },
             {
                 "h": "Las reglas, todas juntas",
-                "r": "Cada signo tiene una regla de **introducción** (I), que dice cuándo tenés derecho a escribirlo, y una de **eliminación** (E), que dice qué podés sacar de él una vez que lo tenés. Mirá la tabla como el reglamento de un juego: no hace falta aprenderla, hay que saber volver. Dos reglas quedan fuera de esa simetría. La **E⊥** dice que de un absurdo sale cualquier cosa (el principio de explosión, semana 102). Y **RAA**, la reducción al absurdo clásica, permite pasar de «suponer que no p lleva al absurdo» a «p». Con esta lista se demuestra todo lo que es válido con conectivas, y nada más que eso.",
+                "r": "Cada signo tiene una regla de **introducción** (I), que dice cuándo tenés derecho a escribirlo, y una de **eliminación** (E), que dice qué podés sacar de él una vez que lo tenés. Las mayúsculas A, B y C están en lugar de cualquier fórmula, corta o larga. Mirá la tabla como el reglamento de un juego: no hace falta aprenderla, hay que saber volver. Dos reglas quedan fuera de esa simetría. La **E⊥** dice que de un absurdo sale cualquier cosa (el principio de explosión, semana 102). Y **RAA**, la reducción al absurdo clásica, permite pasar de «suponer que no p lleva al absurdo» a «p». Con esta lista se demuestra todo lo que es válido con conectivas, y nada más que eso.",
                 "table": {"head": ["Signo", "Introducción: cómo lo consigo", "Eliminación: para qué me sirve"], "rows": [
                     ["∧ (y)", "**I∧**: si tengo A y tengo B, escribo A ∧ B", "**E∧**: de A ∧ B saco A, o saco B"],
                     ["→ (si… entonces)", "**I→**: supongo A, llego a B, cierro la caja y escribo A → B", "**E→**: de A → B y A saco B"],
@@ -74,7 +74,7 @@ WEEK = {
             },
             {
                 "h": "Suponer y cerrar la caja",
-                "r": "¿Cómo se prueba un *si… entonces*? Como en la vida: «Supongamos que ganamos. Entonces nos toca jugar de visitantes. Y si jugamos de visitantes, viajamos el jueves. **Así que, si ganamos, viajamos el jueves**». La suposición abrió un paréntesis; adentro se razona como si fuera verdad; al cerrar, lo único que queda afuera es el condicional entero. En la tabla, el paréntesis se marca con una barra │: es la **caja**. La demostración prueba que los condicionales se encadenan: de p → q y q → r se sigue p → r, algo que ya usaban los estoicos y los peripatéticos.",
+                "r": "¿Cómo se prueba un *si… entonces*? Como en la vida: «Supongamos que ganamos. Entonces nos toca jugar de visitantes. Y si jugamos de visitantes, viajamos el jueves. **Así que, si ganamos, viajamos el jueves**». La suposición abrió un paréntesis; adentro se razona como si fuera verdad; al cerrar, lo único que queda afuera es el condicional entero. En la tabla, el paréntesis se marca con una barra │ adelante de cada línea: es la **caja**. Dos barras quieren decir una caja adentro de otra. La demostración prueba que los condicionales se encadenan: de p → q y q → r se sigue p → r, algo que ya había estudiado Teofrasto, el discípulo de Aristóteles.",
                 "table": {"head": DEM, "rows": [
                     ["1", "p → q", "premisa"],
                     ["2", "q → r", "premisa"],
@@ -151,7 +151,7 @@ WEEK = {
             },
             {
                 "h": "El tercero excluido, demostrado",
-                "r": "«Llueve o no llueve.» ¿Se puede probar, sin mirar por la ventana y **sin ninguna premisa**? Sí, y la prueba es una pequeña joya. Supongamos que no: que ni llueve ni no llueve (línea 1). Supongamos ahora, adentro, que llueve (2). Entonces «llueve o no llueve» es verdad (3), y chocamos con la 1. Luego no llueve (5). ¡Pero entonces también «llueve o no llueve» es verdad (6)! Otro choque. Como la suposición de la línea 1 lleva al absurdo de cualquier modo, es falsa, y queda probado p ∨ ¬p. Lo demostrado sin premisas se llama **teorema** o verdad lógica: vale diga lo que diga *p*.",
+                "r": "«Llueve o no llueve.» ¿Se puede probar, sin mirar por la ventana y **sin ninguna premisa**? Sí, y la prueba es una pequeña joya. Supongamos que no: que «llueve o no llueve» es falso (línea 1). Supongamos ahora, adentro, que llueve (2). Entonces «llueve o no llueve» es verdad (3), y chocamos con la 1. Luego no llueve (5). ¡Pero entonces también «llueve o no llueve» es verdad (6)! Otro choque. Como la suposición de la línea 1 lleva al absurdo de cualquier modo, es falsa, y queda probado p ∨ ¬p. Lo demostrado sin premisas se llama **teorema** o verdad lógica: vale diga lo que diga *p*.",
                 "table": {"head": DEM, "rows": [
                     ["1", "│ ¬(p ∨ ¬p)", "suposición"],
                     ["2", "│ │ p", "suposición"],
@@ -169,13 +169,13 @@ WEEK = {
             },
             {
                 "h": "De la prosa a la prueba: el problema del mal",
-                "r": "Un argumento entero, del castellano a la última línea. Es el problema lógico del mal (semana 101): *si Dios existe, es omnipotente y bueno; si hay alguien omnipotente y bueno, no hay mal; pero hay mal; luego, Dios no existe*. **Primero, el diccionario**: d, «Dios existe»; o, «hay un ser omnipotente»; b, «ese ser es bueno»; m, «hay mal». **Después, las premisas**, cuidando dónde van los paréntesis. **Por último, el plan**: la conclusión es una negación, así que se supone d y se busca el choque. Lo que gana la filosofía no es el resultado, que se veía venir. Es la lista: ahora se sabe con precisión qué tiene que negar quien no esté de acuerdo.",
+                "r": "Un argumento entero, del castellano a la última línea. Es el problema lógico del mal (semana 101): *si Dios existe, es todopoderoso y bueno; si hay alguien todopoderoso y bueno, no hay mal; pero hay mal; luego, Dios no existe*. **Primero, el diccionario**: d, «Dios existe»; t, «hay un ser todopoderoso»; b, «ese ser es bueno»; m, «hay mal». **Después, las premisas**, cuidando dónde van los paréntesis. **Por último, el plan**: la conclusión es una negación, así que se supone d y se busca el choque. Lo que gana la filosofía no es el resultado, que se veía venir. Es la lista: ahora se sabe con precisión qué tiene que negar quien no esté de acuerdo.",
                 "table": {"head": DEM, "rows": [
-                    ["1", "d → (o ∧ b)", "premisa"],
-                    ["2", "(o ∧ b) → ¬m", "premisa"],
+                    ["1", "d → (t ∧ b)", "premisa"],
+                    ["2", "(t ∧ b) → ¬m", "premisa"],
                     ["3", "m", "premisa"],
                     ["4", "│ d", "suposición"],
-                    ["5", "│ o ∧ b", "E→ 1, 4"],
+                    ["5", "│ t ∧ b", "E→ 1, 4"],
                     ["6", "│ ¬m", "E→ 2, 5"],
                     ["7", "│ ⊥", "E¬ 3, 6"],
                     ["8", "¬d", "I¬ 4-7"],
@@ -183,11 +183,11 @@ WEEK = {
                 "ex": [
                     ["Los pasos 4 a 8 son intocables. Quedan tres puertas. La 1: Dios no es omnipotente en ese sentido (Whitehead y la teología del proceso, semana 201). La 2: un ser bueno puede permitir un mal si es la condición de un bien mayor, como la libertad (Plantinga, semana 101). La 3: el mal es solo una falta de bien, no una cosa (Agustín, semana 28).", "para qué sirve formalizar: ordena la discusión"],
                 ],
-                "warn": "Traducir es interpretar. «o» y «b» esconden palabras enormes: si «omnipotente» se entiende de otra manera, la premisa 2 cambia de verdad sin que cambie un solo signo. La lógica garantiza el camino, no los puntos de partida.",
+                "warn": "Traducir es interpretar. Las letras t y b esconden palabras enormes: si «todopoderoso» se entiende de otra manera, la premisa 2 cambia de verdad sin que cambie un solo signo. La lógica garantiza el camino, no los puntos de partida.",
             },
             {
                 "h": "Cómo se encuentra el camino",
-                "r": "Leer una prueba es fácil; encontrarla, no. La regla de oro es trabajar **desde el final**: el signo principal de lo que querés probar te dice qué hacer. ¿Es un condicional? Suponé el antecedente. ¿Una negación? Suponé lo que niega y buscá ⊥. ¿Una conjunción? Son dos trabajos. ¿Una disyunción? Probá con una de las partes; y si no sabés cuál, y no hay otra salida, suponé que es falsa y buscá el absurdo. Con ese último recurso se prueba la ley de De Morgan que faltaba: de ¬(p ∧ q) a ¬p ∨ ¬q. Nadie sabe cuál de las dos es, así que se supone que ninguna, y el absurdo hace el resto.",
+                "r": "Leer una prueba es fácil; encontrarla, no. La regla de oro es trabajar **desde el final**: el signo principal de lo que querés probar te dice qué hacer. ¿Es un condicional? Suponé el antecedente. ¿Una negación? Suponé lo que niega y buscá ⊥. ¿Una conjunción? Son dos trabajos. ¿Una disyunción? Probá con una de las partes; y si no sabés cuál, y no hay otra salida, suponé que la disyunción entera es falsa y buscá el absurdo. Con ese último recurso se prueba la ley de De Morgan que faltaba: de ¬(p ∧ q) a ¬p ∨ ¬q. Nadie sabe cuál de las dos es, así que se supone que ninguna, y el absurdo hace el resto.",
                 "table": {"head": DEM, "rows": [
                     ["1", "¬(p ∧ q)", "premisa"],
                     ["2", "│ ¬(¬p ∨ ¬q)", "suposición"],
@@ -211,7 +211,7 @@ WEEK = {
             },
             {
                 "h": "Árboles: buscar el contraejemplo",
-                "r": "Hay un método que hace lo contrario de demostrar: supone que el argumento **falla** y busca cómo. Se escriben las premisas y la *negación* de la conclusión, y se abre cada fórmula en lo que haría falta para que fuera verdadera. Un «y» agrega dos líneas; un «o» **abre dos ramas**; un condicional también, porque p → q es verdadero si p es falso o si q es verdadero. Una rama con una fórmula y su negación se cierra (✗). Si se cierran todas, no hay contraejemplo posible y el argumento es válido. Los inventó Evert Beth en 1955 (*tablas semánticas*), y Raymond Smullyan y Richard Jeffrey les dieron la forma simple de hoy. Este es el de p → q, q → r ⊢ p → r.",
+                "r": "Hay un método que hace lo contrario de demostrar: supone que el argumento **falla** y busca cómo. Se escriben las premisas y la *negación* de la conclusión, y se abre cada fórmula en lo que haría falta para que fuera verdadera. Un «y» agrega dos líneas; un «o» **abre dos ramas**; un condicional también, porque p → q es verdadero si p es falso o si q es verdadero (la tabla de la semana 79). Una rama con una fórmula y su negación se cierra (✗). Si se cierran todas, no hay contraejemplo posible y el argumento es válido. Los inventó Evert Beth en 1955 (*tablas semánticas*), y Raymond Smullyan y Richard Jeffrey les dieron la forma simple de hoy. Este es el de p → q, q → r ⊢ p → r.",
                 "table": {"head": ["Paso", "Rama izquierda", "Rama derecha", "De dónde sale"], "rows": [
                     ["1", "p → q", "", "premisa"],
                     ["2", "q → r", "", "premisa"],
@@ -228,7 +228,7 @@ WEEK = {
             },
             {
                 "h": "Corrección y completitud",
-                "r": "Hay dos nociones que parecen una. **⊢** habla de papeles: hay una demostración con las reglas. **⊨** habla de verdad: no hay ningún caso con las premisas verdaderas y la conclusión falsa. ¿Coinciden? Que lo demostrable sea válido (**corrección**) se prueba mirando las reglas una por una: ninguna lleva de lo verdadero a lo falso. Que lo válido sea demostrable (**completitud**) es mucho más sorprendente: quiere decir que no nos olvidamos ninguna regla, que ese puñado alcanza para infinitos argumentos. Para las conectivas lo probaron Paul Bernays (1918) y Emil Post (1921); para «todos» y «algunos», Kurt Gödel en 1929, a los veintitrés años.",
+                "r": "Hay dos nociones que parecen una. **⊢** habla de papeles: hay una demostración con las reglas. **⊨**, que se lee «se sigue» o «es consecuencia», habla de verdad: no hay ningún caso con las premisas verdaderas y la conclusión falsa. ¿Coinciden? Que lo demostrable sea válido (**corrección**) se prueba mirando las reglas una por una: ninguna lleva de lo verdadero a lo falso. Que lo válido sea demostrable (**completitud**) es mucho más sorprendente: quiere decir que no nos olvidamos ninguna regla, que ese puñado alcanza para infinitos argumentos. Para las conectivas lo probaron Paul Bernays (1918) y Emil Post (1921); para «todos» y «algunos», Kurt Gödel en 1929, a los veintitrés años.",
                 "table": {"head": ["", "⊢ (se demuestra)", "⊨ (se sigue de verdad)"], "rows": [
                     ["de qué habla", "de filas de signos y reglas", "de lo que sería verdadero en cada caso"],
                     ["cómo se muestra", "escribiendo la prueba", "revisando los casos, o con un argumento general"],
@@ -253,8 +253,8 @@ WEEK = {
                     ["probar que existe", "alcanza con que sea absurdo que no exista", "hay que poder mostrar uno"],
                 ]},
                 "ex": [
-                    ["¿Hay dos irracionales a y b tales que a elevado a la b sea racional? Mirá √2 elevado a √2. Si es racional, listo. Si es irracional, elevalo otra vez a √2: da √2 elevado a 2, que es 2. En cualquiera de los dos casos, existen. ¿Cuáles son? La prueba no lo dice.", "una prueba clásica impecable que al intuicionista no le alcanza"],
-                    ["¿Alcanza con dar reglas para que un signo signifique algo? Arthur Prior (1960) inventó *tonk*: se introduce como el «o» (de A, «A tonk B») y se elimina como el «y» (de «A tonk B», B). Con él, de cualquier cosa se prueba cualquier otra.", "«El pasaje del que se escapa»: las reglas de entrada y de salida tienen que estar en armonía"],
+                    ["¿Hay dos irracionales a y b tales que a elevado a la b sea racional? Mirá √2 elevado a √2. Si es racional, listo. Si es irracional, elevalo otra vez a √2: da √2 elevado a 2, que es 2. En cualquiera de los dos casos, existen. ¿Cuáles son? La prueba no lo dice (otra, más difícil, mostró después que √2 elevado a √2 es irracional).", "una prueba clásica impecable que al intuicionista no le alcanza"],
+                    ["¿Alcanza con dar reglas para que un signo signifique algo? Arthur Prior (1960) inventó *tonk*: se introduce como el «o» (de A, «A tonk B») y se elimina como el «y» (de «A tonk B», B). Con él, de cualquier cosa se prueba cualquier otra.", "«The Runabout Inference-Ticket», algo así como «el pase libre de las inferencias»: las reglas de entrada y de salida tienen que estar en armonía"],
                 ],
                 "warn": "Rechazar el tercero excluido no es afirmar que haya un tercer valor, ni que algo pueda ser verdadero y falso. El intuicionista nunca va a decir «ni p ni no p»: eso, como viste, lleva al absurdo también para él.",
                 "tip": "Cada prueba intuicionista de «hay un número tal que…» esconde una receta para calcularlo. Por eso esta lógica, que en 1930 parecía un capricho, hoy vive adentro de los programas que verifican otros programas.",
@@ -266,7 +266,7 @@ WEEK = {
         "Investigaciones sobre el razonamiento lógico",
         "panorama inicial, §§ 1 y 2 de la sección II y § 5.1-5.3 (selección), en *Mathematische Zeitschrift* 39 (1935), pp. 176-190",
         "dp",
-        "Gerhard Gentzen (1909-1945) presentó este trabajo como tesis en Gotinga en 1933, a los veintitrés años. Su maestro, Paul Bernays, que era judío, acababa de ser echado de la universidad por las leyes nazis. Gentzen, que siguió escribiéndose con él, entró ese mismo año en las SA y más tarde en el partido, según sus biógrafos para poder trabajar; murió de hambre en un campo de detención de Praga, en agosto de 1945. El artículo discute con Frege, Russell y Hilbert, cuyos sistemas parten de axiomas. Lo tradujimos del original alemán, con sus letras (X, Y, Z) y los signos que usa esta semana en lugar de los suyos.",
+        "Gerhard Gentzen (1909-1945) presentó este trabajo como tesis en Gotinga en 1933, a los veintitrés años. Su maestro, Paul Bernays, que era judío, acababa de ser echado de la universidad por las leyes nazis. Gentzen, que siguió escribiéndose con él, entró ese mismo año en las SA, sin que nadie lo obligara, y más tarde en el partido nazi; murió de hambre en un campo de detención de Praga, en agosto de 1945. El artículo discute con Frege, Russell y Hilbert, cuyos sistemas parten de axiomas. Lo tradujimos del original alemán, con sus letras (X, Y, Z) y los signos que usa esta semana en lugar de los suyos.",
         [
             tramo_l("Mi primer punto de vista fue el siguiente. La formalización del razonamiento lógico, tal como la desarrollaron en especial Frege, Russell y Hilbert, se aleja bastante de la manera de razonar que se practica en realidad en las demostraciones matemáticas. A cambio de eso se consiguen ventajas formales considerables. Yo quise, ante todo, armar por una vez un formalismo que se acercara lo más posible al razonamiento real. Así salió un «cálculo del razonamiento natural» («NJ» para la lógica de predicados intuicionista, «NK» para la clásica). Se vio después que el cálculo tiene ciertas propiedades particulares, y que, en relación con ellas, el «principio del tercero excluido», que los intuicionistas rechazan, ocupa un lugar especial. […] Un examen más detenido de las propiedades particulares del cálculo natural me llevó finalmente a un teorema muy general, al que en lo que sigue voy a llamar «teorema principal». El teorema principal dice que toda demostración puramente lógica se puede llevar a una determinada forma normal, que por lo demás no es única. Las propiedades más esenciales de una demostración normal así se pueden expresar más o menos de este modo: *no da rodeos*. No se introducen en ella conceptos que no estén contenidos en su resultado final y que, por lo tanto, no haya que usar necesariamente para obtenerlo.",
                     [["razonamiento natural", "*natürliches Schließen*: lo que hoy se traduce «deducción natural»"], ["teorema principal", "*Hauptsatz*; se lo conoce también como teorema de eliminación del corte"], ["no da rodeos", "en el original, *Er macht keine Umwege*: la frase más citada del artículo"]]),
@@ -316,7 +316,7 @@ WEEK = {
                [
                    opcion("Sí: cada paso está justificado.",
                           "la idea de la semana: una prueba es una lista donde cada línea sale de las anteriores por una regla",
-                          "Que un humano se canse no hace menos válido el paso número un millón. En 2005 se verificó la prueba con un programa hecho para controlar demostraciones.",
+                          "Que un humano se canse no hace menos válido el paso número un millón. En 2005 se verificó una versión de la prueba con un programa hecho para controlar demostraciones.",
                           "Lo que sabemos es que un programa dijo que sí. Eso es confiar en un informe, y se parece más a un experimento que a una prueba."),
                    opcion("No: una demostración tiene que hacer entender.",
                           "la tradición que va de Descartes, que pedía recorrer la cadena con una sola mirada (semana 46), a los matemáticos que buscan la prueba «linda»",
@@ -351,7 +351,7 @@ WEEK = {
         obra("Arthur Conan Doyle", "El signo de los cuatro", 1890, "novela",
              "«Cuando eliminaste lo imposible, lo que queda, por improbable que sea, tiene que ser la verdad»: Holmes razona por casos y por el absurdo. Leelo preguntándote, en cada deducción, si de veras contó todos los casos.", dp=True),
         obra("Rodolfo Walsh", "Variaciones en rojo", 1953, "cuento",
-             "Tres relatos policiales en los que un corrector de pruebas, Daniel Hernández, demuestra quién fue como quien corrige un texto: línea por línea. Antes del final, Walsh avisa que ya tenés todo para resolverlo.", arg=True),
+             "Tres relatos policiales en los que un corrector de pruebas, Daniel Hernández, demuestra quién fue como quien corrige un texto: línea por línea. Las pistas están a la vista, así que se puede parar antes del final y tratar de ganarle.", arg=True),
         obra("David Auburn", "La prueba", 2000, "teatro",
              "Una hija, un padre matemático que enloqueció y un cuaderno con una demostración extraordinaria: ¿quién la escribió? La prueba de un teorema y la prueba de que alguien dice la verdad son cosas distintas."),
         obra("Edna St. Vincent Millay", "«Solo Euclides ha mirado la Belleza desnuda»", 1923, "poema",
@@ -360,7 +360,7 @@ WEEK = {
              "Un edificio de París, cuarto por cuarto, recorrido con el salto del caballo de ajedrez y un sistema de reglas escondido. Qué puede salir de unas pocas reglas cuando se las cumple hasta el final."),
     ],
     "leer": [
-        leer("Gerhard Gentzen", "Investigaciones sobre el razonamiento lógico (1935)", "El panorama inicial y la sección II, unas quince páginas. Los tres ejemplos del § 1 están en prosa y se entienden sin saber ningún símbolo; después los vuelve a hacer en el cálculo."),
+        leer("Gerhard Gentzen", "Investigaciones sobre el razonamiento lógico (1935)", "El panorama inicial y la sección II, unas quince páginas. Los tres ejemplos del § 1 están razonados en prosa, y con lo de esta semana se siguen sin problema; después los vuelve a hacer en el cálculo."),
         leer("Manuel Garrido", "Lógica simbólica", "Los capítulos de deducción natural para las conectivas. Es el manual con el que aprendió medio mundo de habla hispana, y trae muchas pruebas resueltas para comparar con las de acá."),
         leer("L. T. F. Gamut", "Introducción a la lógica", "Los primeros capítulos, por las traducciones del lenguaje corriente a las fórmulas y por la discusión de lo que se pierde. Gamut no existe: es la firma de cinco lógicos holandeses."),
         leer("Raymond Smullyan", "¿Cómo se llama este libro? (1978)", "Los acertijos de caballeros, que siempre dicen la verdad, y escuderos, que siempre mienten. Cada uno se resuelve por casos o por el absurdo, y el último capítulo llega hasta Gödel."),
@@ -368,7 +368,7 @@ WEEK = {
     "pensadores": [
         pensador("Augustus De Morgan", 1806, 1871, "India e Inglaterra", "Europa", "Cómo se niega un «y» y cómo se niega un «o»: las leyes que llevan su nombre."),
         pensador("Jan Łukasiewicz", 1878, 1956, "Leópolis, Varsovia y Dublín", "Europa", "Preguntó cómo razonan de verdad los matemáticos, y de su seminario salió la deducción natural."),
-        pensador("Paul Bernays", 1888, 1977, "Gotinga y Zúrich", "Europa", "Probó que las reglas de las conectivas alcanzan, y defendió la lógica cuando lo echaron por judío."),
+        pensador("Paul Bernays", 1888, 1977, "Gotinga y Zúrich", "Europa", "Probó que un sistema de pocas reglas alcanza para las conectivas. Lo echaron de Gotinga por judío y siguió trabajando en Zúrich."),
         pensador("Stanisław Jaśkowski", 1906, 1965, "Varsovia y Toruń", "Europa", "Suponer, sacar consecuencias y cerrar la caja: la lógica de las suposiciones."),
         pensador("Gerhard Gentzen", 1909, 1945, "Gotinga y Praga", "Europa", "Las reglas que introducen un signo lógico son su definición; las que lo eliminan, sus consecuencias."),
         pensador("Arthur Prior", 1914, 1969, "Nueva Zelanda e Inglaterra", "Europa", "Inventó una conectiva imposible para probar que no cualquier regla da significado, y la lógica del tiempo."),

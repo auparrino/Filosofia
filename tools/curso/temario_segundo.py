@@ -114,7 +114,7 @@ SEGUNDO = [
       "Zeami, Fushikaden (la flor), y Kenko, Tsurezuregusa 7, 137 (selección)"),
     s(142, "Asia oriental moderna: revoluciones, nuevos confucianos y la Escuela de Kioto", [AS, "filosofía política", "metafísica"],
       "Fukuzawa y Nishi Amane; Kang Youwei y la Gran unidad; Tan Sitong; He-Yin Zhen y el anarcofeminismo; Hu Shi y el Cuatro de Mayo; Liang Shuming; Feng Youlan; Mao, Sobre la contradicción; Mou Zongsan y Tang Junyi (el Manifiesto de 1958); Tu Weiming; Zhao Tingyang y tianxia; la Escuela de Kioto después de Nishida (Tanabe, Nishitani) y su problema con la guerra; Maruyama; Karatani; Byung-Chul Han. La semana 114 trató a Nishida y Watsuji.",
-      "He-Yin Zhen, Sobre la venganza de las mujeres (1907), selección"),
+      "He-Yin Zhen, Declaración de las mujeres (1907)"),
     ex(143, "Repaso: China, Corea, el Tíbet y Japón"),
     # ---------------------------------------------- 12 · Islam, Persia y pensamiento judío (144-156)
     s(144, "El kalam: justicia, atributos y átomos", [IJ, TE, "metafísica"],

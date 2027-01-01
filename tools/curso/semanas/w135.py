@@ -45,7 +45,7 @@ WEEK = {
                     ["El huracán voltea montañas y está siempre quieto; los ríos corren y no fluyen.", "Sengzhao, *Tratados*, «Las cosas no se desplazan», en resumen"],
                 ],
                 "warn": "No es Zenón (semana 3), que demuestra que el movimiento es imposible. Sengzhao acepta que hablamos de cambio y que el Buda enseñó la impermanencia; lo que niega es que haya un *algo* que atraviese el tiempo cambiando de ropa. Si cada momento es entero, no hay viajero.",
-                "tip": "Comparalo con el eternalismo de la semana 100, donde todos los tiempos existen, y con el uji de Dogen, que lo leyó con atención (semana 140).",
+                "tip": "Comparalo con el eternalismo de la semana 100, donde todos los tiempos existen, y con el uji de Dogen (semana 140), para quien cada momento también está entero en su lugar.",
             },
             {
                 "h": "Jizang: subir la escalera de las dos verdades",
@@ -65,7 +65,7 @@ WEEK = {
                 "h": "¿Quién puede ser un buda?",
                 "r": "Un *sutra* traducido en el 418 parecía decir que algunos seres, los *icchantika*, son incapaces de despertar. **Daosheng** sostuvo que no podía ser: todos los que viven tienen **naturaleza de buda**. Lo expulsaron de la comunidad por contradecir la escritura. Poco después llegó una versión más larga del mismo texto y le daba la razón. Desde ahí la pregunta fue cuánto abarca «todos». Un tratado del siglo VI, el *Despertar de la fe*, describe una sola mente con dos puertas, la despierta y la confundida. Y en el siglo VIII **Zhanran**, de la escuela Tiantai, da el paso que falta: si la naturaleza de buda no tiene bordes, ¿cómo se va a detener delante de un muro, una teja, una piedra?",
                 "ex": [
-                    ["El que cree que el espacio está en su casa y no en la del vecino no entendió qué es el espacio.", "el argumento de Zhanran en *El bisturí de diamante*, en resumen"],
+                    ["El *Sutra del nirvana* compara la naturaleza de buda con el espacio, que no está adentro ni afuera. Y el espacio, pregunta Zhanran, ¿qué cosa deja sin abarcar? Entonces tampoco se puede decir que la tengan solo los seres que sienten.", "Zhanran, *El bisturí de diamante*, en resumen"],
                     ["Un río de tu provincia, ¿puede ser dañado, y no solo usado mal?", "la pregunta de Zhanran, hoy"],
                 ],
                 "warn": "«Naturaleza de buda» no es un alma escondida. Quien la entiende así choca con la enseñanza del no-yo (semana 125). Para la mayoría de sus defensores es el hecho de que nada tiene una esencia que le impida despertar. Si alcanza esa explicación, se sigue discutiendo.",

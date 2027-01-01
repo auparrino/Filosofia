@@ -256,7 +256,7 @@ WEEK = {
              "Mozi camina hasta Chu con unos panes en el bolso para parar una guerra, contado con humor y ternura. Lu Xun lo escribe con Japón ya instalado en Manchuria.", dp=True),
         obra("Bertolt Brecht", "Me-ti. Libro de los cambios", 1965, "ensayo literario",
              "Me-ti es Mozi: Brecht le presta su nombre y su estilo de sentencias para discutir la política y la moral de los años treinta. Quedó inconcluso y salió después de su muerte."),
-        obra("Jacob Cheung", "Batalla de ingenios (Mo gong)", 2006, "cine",
+        obra("Jacob Cheung", "Mo gong (A Battle of Wits)", 2006, "cine",
              "Un moísta llega solo a una ciudad chica para defenderla de un ejército enorme. Qué pasa cuando el cuidado imparcial tiene que convivir con las flechas y con un rey miserable."),
         obra("Qu Yuan (atribuido)", "Preguntas al Cielo (Tian wen)", -300, "poema",
              "Más de ciento setenta preguntas sin respuesta sobre el origen del mundo, los astros y los reyes: «¿quién transmitió lo del comienzo?». El Cielo interrogado en la misma época en que Xunzi lo deja mudo.", dp=True),

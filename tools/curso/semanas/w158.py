@@ -116,7 +116,7 @@ WEEK = {
                 "h": "Tombuctú: la ciudad de los manuscritos",
                 "r": "En el borde del Sahara, donde el oro y la sal cambiaban de manos, **Tombuctú** fue desde el siglo XV una ciudad de estudio: maestros que enseñaban en su casa o en la mezquita de Sankoré, copistas pagos, libros traídos de El Cairo que costaban más que otras mercancías. Se estudiaba el Corán, el derecho malikí, la gramática, la lógica y la astronomía. En 1591 el sultán de Marruecos conquistó el imperio songhay, y poco después deportó a sus sabios. Decenas de miles de manuscritos quedaron en casas de familia. En 2012, cuando grupos yihadistas ocuparon la ciudad, los bibliotecarios los sacaron a escondidas, en baúles, hasta Bamako.",
                 "ex": [
-                    ["Ahmad Baba contaba que su biblioteca, de mil seiscientos volúmenes, era de las más chicas de su familia, y que los soldados se la llevaron.", "según la tradición biográfica marroquí, en resumen"],
+                    ["Ahmad Baba contaba que su biblioteca era la más chica de su familia, y que los soldados marroquíes le sacaron mil seiscientos volúmenes.", "según la tradición biográfica marroquí, en resumen"],
                 ],
                 "warn": "«La universidad de Sankoré con veinticinco mil estudiantes» es una cifra moderna sin buena prueba, y la palabra «universidad» confunde: no había edificio, rector ni título común. Había algo mejor documentado, una red de maestros que daban licencia (*ijaza*) para enseñar un libro.",
             },

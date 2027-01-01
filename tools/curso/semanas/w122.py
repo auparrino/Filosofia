@@ -20,7 +20,7 @@ WEEK = {
         "El **yoga de posturas** que se practica hoy tomó su forma en buena parte en el siglo XX, con gimnasia incluida.",
     ],
     "lesson": {
-        "intro": "Si preguntás en la calle qué es el yoga, te van a hablar de una colchoneta. Si le preguntabas a Patanjali, hacia el año 400, te hablaba de cómo funciona la mente y de por qué te creés lo que no sos. Detrás del yoga hay una de las metafísicas más raras y más coherentes que se hayan pensado, el samkhya, que parte el mundo en dos por un lugar donde nadie en Europa lo partió. Primero vas a ver ese mapa: qué hay, de qué está hecho y cómo se despliega. Después, el problema que lo hace interesante, que es cómo se relacionan dos cosas que no se tocan. Al final, la práctica, la antigua y la que se vende hoy.",
+        "intro": "Si preguntás en la calle qué es el yoga, te van a hablar de una colchoneta. Si le preguntabas a Patanjali, hacia el año 400, te hablaba de cómo funciona la mente y de por qué te creés lo que no sos. Detrás del yoga hay una de las metafísicas más raras y más coherentes que se hayan pensado, el samkhya, que parte el mundo en dos por un lugar donde casi nadie en Europa lo partió. Primero vas a ver ese mapa: qué hay, de qué está hecho y cómo se despliega. Después, el problema que lo hace interesante, que es cómo se relacionan dos cosas que no se tocan. Al final, la práctica, la antigua y la que se vende hoy.",
         "parts": [
             {"h": "Un mapa con dos principios", "blocks": [0, 1, 2, 3, 4]},
             {"h": "El que mira y la que baila", "blocks": [5, 6, 7]},
@@ -99,7 +99,7 @@ WEEK = {
                 "r": "Si la naturaleza hace todo, ¿para qué postular un espectador? Ishvarakrishna da varias razones. Lo compuesto existe para otro: una cama, con sus patas y su colchón, está para que alguien duerma, y la naturaleza es un compuesto. Lo que se experimenta supone alguien que experimenta. Y la gente busca liberarse, lo que no tendría sentido si no hubiera qué liberar. Además son **muchos**: si hubiera uno solo, al nacer uno nacerían todos y cuando uno se quedara ciego nadie vería.",
                 "ex": [
                     ["«Porque el nacer, el morir y los órganos están repartidos uno a uno, porque no todos actúan a la vez y porque las hebras varían, está probado que los *puruṣa* son muchos.»", "*Samkhya-karika* 18, en traducción nuestra"],
-                    ["«Aunque no haga nada, parece que hiciera.»", "*Samkhya-karika* 20, en resumen: el que mira se cree el autor, y la inteligencia, iluminada por él, parece consciente"],
+                    ["Aunque no haga nada, parece que hiciera.", "*Samkhya-karika* 20, en resumen: el que mira se cree el autor, y la inteligencia, iluminada por él, parece consciente"],
                 ],
                 "warn": "La prueba de que son muchos tiene una grieta que el vedanta (semana 127) va a aprovechar. Nacer, morir y quedarse ciego les pasa a los *cuerpos*, que son naturaleza. Si los que miran no tienen ninguna cualidad, ¿qué distingue a uno de otro?",
             },
@@ -127,7 +127,7 @@ WEEK = {
             },
             {
                 "h": "Patanjali: el cese de los movimientos",
-                "r": "El yoga acepta el mapa y se ocupa del trabajo. Los *Yoga-sutra* son ciento noventa y cinco o ciento noventa y seis aforismos, según la edición, reunidos hacia el año 400 por **Patanjali**. Philipp Maas y otros sostienen que él mismo escribió también el comentario, que la tradición le atribuye a Vyasa. La definición es el segundo aforismo: el yoga es el cese (*nirodha*) de los movimientos (*vṛtti*) de la mente (*citta*). Cuando cesan, el que mira queda en su propia forma. Cuando no, toma la forma de lo que se mueve: estás tan enojado que *sos* el enojo.",
+                "r": "El yoga acepta el mapa y se ocupa del trabajo. Los *Yoga-sutra* son ciento noventa y cinco o ciento noventa y seis aforismos, según la edición, reunidos hacia el año 400 por **Patanjali**. Philipp Maas y otros sostienen que él mismo escribió también el comentario, que la tradición le atribuye a Vyasa; otros, como Edwin Bryant, discuten esa fecha y creen que los aforismos pueden ser más viejos. La definición es el segundo aforismo: el yoga es el cese (*nirodha*) de los movimientos (*vṛtti*) de la mente (*citta*). Cuando cesan, el que mira queda en su propia forma. Cuando no, toma la forma de lo que se mueve: estás tan enojado que *sos* el enojo.",
                 "table": {"head": ["Los cinco movimientos", "Qué es", "Por qué también hay que aquietarlo"], "rows": [
                     ["conocimiento válido", "percepción, inferencia, tradición", "hasta la verdad es un movimiento"],
                     ["error", "tomar una cosa por otra", "es el más obvio"],
@@ -303,6 +303,6 @@ WEEK = {
         pensador("Vijñanabhikshu", 1525, 1600, "Norte de la India", "India", "Quiso conciliar samkhya, yoga y vedanta en un solo sistema. Fecha aproximada."),
         pensador("Vivekananda", 1863, 1902, "Calcuta", "India", "Presentó a Patanjali en Occidente como una ciencia de la mente (*Raja Yoga*, 1896)."),
         pensador("Tirumalai Krishnamacharya", 1888, 1989, "Mysore y Madrás", "India", "Maestro de los maestros del yoga de posturas que se practica hoy."),
-        pensador("Mircea Eliade", 1907, 1986, "Bucarest, Calcuta y Chicago", "Europa", "Historiador de las religiones: llevó el yoga a la universidad europea; su militancia de juventud en la extrema derecha rumana sigue en discusión."),
+        pensador("Mircea Eliade", 1907, 1986, "Bucarest, Calcuta y Chicago", "Europa", "Historiador de las religiones: llevó el yoga a la universidad europea; en 1937 y 1938 apoyó por escrito a la extrema derecha rumana, y se discute cuánto pesa eso en su obra."),
     ],
 }

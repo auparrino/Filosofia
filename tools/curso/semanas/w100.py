@@ -32,7 +32,7 @@ WEEK = {
                 "r": "El **determinismo** causal es la tesis de que el estado completo del mundo en un instante, junto con las leyes de la naturaleza, **fija** de manera única todos los estados siguientes. Laplace lo dijo con una imagen: una inteligencia que conociera todas las fuerzas y posiciones en un instante vería el futuro como ve el pasado. ¿Y la física cuántica, que parece indeterminista? No resuelve el problema de la libertad: si mi decisión depende de un salto azaroso de un electrón, no es *más mía* que si la fijara el pasado. **Azar no es libertad**. Por eso el problema se plantea hoy como un dilema: o mis actos están determinados, o son en parte azarosos, y en ninguno de los dos casos parece que dependan de mí.",
                 "ex": [
                     ["«Una inteligencia que, en un instante dado, conociera todas las fuerzas que animan la naturaleza y la situación respectiva de los seres que la componen […], nada sería incierto para ella, y el futuro, como el pasado, estaría presente ante sus ojos.»", "Laplace, *Ensayo filosófico sobre las probabilidades* (1814), introducción; traducción nuestra"],
-                    ["«El hombre puede hacer lo que quiere, pero no puede querer lo que quiere.»", "Schopenhauer, *Sobre la libertad de la voluntad* (1839), en resumen; Einstein la cita y por eso se le atribuye a él"],
+                    ["«El hombre puede hacer lo que quiere, pero no puede querer lo que quiere.»", "así resume Einstein (*Mi visión del mundo*) una idea de Schopenhauer, y por eso la frase se le atribuye a él; Schopenhauer dice que podés hacer lo que querés, pero que en cada momento de tu vida solo podés querer una cosa determinada (*Sobre la libertad de la voluntad*, 1839)"],
                 ],
                 "warn": "Determinismo no es **fatalismo**. El fatalista dice que pase lo que pase, ocurrirá lo mismo (el argumento perezoso, semana 22); el determinista dice que lo que ocurre depende de lo anterior, incluidas tus decisiones. Si no estudiás, no aprobás: tu esfuerzo es parte de la cadena.",
                 "q": [
@@ -236,7 +236,7 @@ WEEK = {
               "Es la base del dilema: determinismo o azar, y en ninguno de los dos casos parece haber lugar para el control del agente.")),
         ch(0, "¿Apócrifa?", "«El hombre puede hacer lo que quiere, pero no puede querer lo que quiere.» ¿De quién es?", "de Schopenhauer; Einstein la cita",
            ["de Schopenhauer; Einstein la cita", "de Einstein", "de Spinoza"],
-           "Schopenhauer, *Sobre la libertad de la voluntad* (1839). Einstein la cita en *Mi visión del mundo* como una frase que lo consolaba, y por eso suele atribuírsele."),
+           "La idea es de Schopenhauer, *Sobre la libertad de la voluntad* (1839); con estas palabras la cita Einstein en *Mi visión del mundo*, como una frase que lo consolaba, y por eso suele atribuírsele."),
         ap(ch(0, "¿Qué posición es?", "«Somos libres, y justamente por eso sé que el determinismo no puede ser verdadero para nuestras decisiones.»", "libertarismo",
               ["libertarismo", "compatibilismo", "determinismo duro"],
               "Incompatibilista que acepta la libertad. Reid, Chisholm, Kane y van Inwagen están en este casillero.")),

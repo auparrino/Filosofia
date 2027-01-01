@@ -287,7 +287,10 @@ function terms(k) { var out = []; for (var i = 0; i < k; i++) out.push("concepto
       var blocks = [].concat.apply([], parts.map(function (p) { return p.blocks; }));
       if (parts.length !== 3 || blocks.length < 9) bad(w, "la lección: 3 partes y 9 bloques");
       if (!w.lesson.intro) bad(w, "la lección sin intro");
-      blocks.forEach(function (b) { if (!b.h || !b.r) bad(w, "un bloque sin h o r"); if (b.q) bad(w, "un bloque con chequeo"); });
+      blocks.forEach(function (b) { if (!b.h || !b.r) bad(w, "un bloque sin h o r"); if (b.q) bad(w, "un bloque con chequeo");
+        ["more", "ex"].forEach(function (k) { if (b[k] && !Array.isArray(b[k])) bad(w, "«" + b.h + "»: " + k + " tiene que ser una lista"); });
+        if (b.table && !(Array.isArray(b.table.rows) && b.table.rows.every(function (r) { return Array.isArray(r) && (!b.table.head || r.length === b.table.head.length); }))) bad(w, "«" + b.h + "»: la tabla no cierra");
+        ["h", "r", "warn", "tip"].forEach(function (k) { if (b[k] && typeof b[k] !== "string") bad(w, "«" + b.h + "»: " + k + " tiene que ser texto"); }); });
       var sm = w.seminario || {};
       if (!(sm.autor && sm.obra && sm.pasaje && sm.contexto && sm.derechos)) bad(w, "el texto: autor, obra, pasaje, contexto, derechos");
       if (!(sm.tramos && sm.tramos.length >= 3 && sm.tramos.every(function (t) { return t.texto && Array.isArray(t.glosas); }))) bad(w, "los tramos");

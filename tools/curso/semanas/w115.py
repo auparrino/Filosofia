@@ -425,7 +425,7 @@ WEEK = {
     ),
     "dilemas": [
         dilema(
-            "Ahorraste durante un año para un viaje a Europa que soñás desde chico: 3.000 dólares. Una organización seria te muestra que esa plata alcanza para prevenir la malaria en cientos de chicos, y que, según sus estimaciones, eso equivale más o menos a salvar una vida.",
+            "Ahorraste durante un año para un viaje a Europa que soñás desde chico: 5.000 dólares. Una organización seria te muestra que esa plata alcanza para prevenir la malaria en cientos de chicos, y que, según sus estimaciones, eso equivale más o menos a salvar una vida.",
             "¿Hacés el viaje?",
             [opcion("No: dono la plata. Es el chico del estanque, aunque no lo vea.", "Peter Singer (y el altruismo eficaz)",
                     "Un viaje no tiene importancia moral comparable a una vida; la distancia no cambia nada.",

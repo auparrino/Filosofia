@@ -19,6 +19,18 @@ TRADICIONES = [
 ]
 
 
+# One person, one name: the other ways the weeks write it.
+ALIAS = {
+    "Abraham J. Heschel": "Abraham Joshua Heschel", "Al-Ghazali": "al-Ghazali", "Charles S. Peirce": "Charles Sanders Peirce",
+    "Dogen": "Dōgen", "Buda": "Buda (Siddhartha Gautama)", "Hui Shi": "Huizi (Hui Shi)", "G. E. M. Anscombe": "Elizabeth Anscombe", "Flora Tristan": "Flora Tristán",
+    "Harriet Taylor": "Harriet Taylor Mill", "Peter Strawson": "P. F. Strawson", "Vine Deloria": "Vine Deloria Jr.",
+}
+
+
+def nombre(p):
+    return ALIAS.get(p["nombre"], p["nombre"])
+
+
 def cargar():
     """{week: [pensador]} of the first cycle."""
     out = {}

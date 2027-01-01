@@ -287,7 +287,7 @@ WEEK = {
         leer("Walpola Rahula", "Lo que el Buda enseñó (1959)", "Un monje de Sri Lanka explica el budismo theravada con el rigor de un profesor. Es la mejor introducción breve, y también un documento de cómo el siglo XX quiso presentar un Buda racional."),
     ],
     "pensadores": [
-        pensador("Buda", -480, -400, "Valle del Ganges", "India", "Enseñó la cura y dejó sin contestar lo que no curaba. Fechas discutidas: otros dan 563-483 a. C."),
+        pensador("Buda (Siddhartha Gautama)", -563, -483, "Valle del Ganges", "India", "Enseñó la cura y dejó sin contestar lo que no curaba. Las fechas son las tradicionales; muchos estudiosos dan hoy 480-400 a. C."),
         pensador("Vajira", -470, -400, "Savatthi", "India", "Una monja que le explicó a Mara que «un ser» es como «un carro»: un nombre para las partes. Fechas aproximadas."),
         pensador("Dhammadinna", -470, -400, "Rajagaha", "India", "Respondió las preguntas más difíciles de su exmarido, y Buda dijo que no agregaría nada. Fechas aproximadas."),
         pensador("Ashoka", -304, -232, "Pataliputra", "India", "Emperador que grabó en piedra su remordimiento y pidió honrar a las escuelas ajenas."),

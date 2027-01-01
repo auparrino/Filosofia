@@ -33,7 +33,7 @@ WEEK = {
                     ["Una maestra que sabe toda la teoría del buen trato y a la que los chicos le tienen miedo: Spener diría que no sabe.", "un ejemplo nuestro para su tesis de que la fe consiste en la práctica"],
                     ["**Rebecca Protten** (1718-1780), hija de una esclava, liberta, recorrió de noche las plantaciones de Saint Thomas predicando con los moravos.", "la hicieron diaconisa en 1746: una de las primeras mujeres negras con un ministerio reconocido en una iglesia protestante"],
                 ],
-                "warn": "«Pietista» y «puritano» no son lo mismo que mojigato. Tuvieron su rigor (en Halle estaban mal vistos el teatro y los naipes), y también le deben a esa gente la autobiografía moderna, la escuela popular y mucho de lo que después se llamó interioridad.",
+                "warn": "«Pietista» y «puritano» no son lo mismo que mojigato. Tuvieron su rigor (para la gente de Halle el teatro y el baile eran pecado), y también le deben a esa gente la autobiografía moderna, la escuela popular y mucho de lo que después se llamó interioridad.",
                 "tip": "El método deja huella en gente que perdió la fe: revisar cada día el propio corazón y escribirlo. Kant salió de esa escuela con horror a la devoción fingida; Schleiermacher (semana 196) dijo que era un moravo «de un orden superior».",
             },
             {

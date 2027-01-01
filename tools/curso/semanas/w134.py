@@ -114,7 +114,7 @@ WEEK = {
                     ["«La familia que acumula bien va a tener alegría de sobra… Que un ministro mate a su príncipe no es cosa de una mañana y una noche: venía de lejos.»", "*Yijing*, comentario al hexagrama 2, abreviado"],
                     ["Leibniz recibió de un jesuita en Pekín el orden de los hexagramas y vio en ellos su aritmética de ceros y unos.", "Leibniz, «Explicación de la aritmética binaria» (1703), en resumen (semana 51)"],
                 ],
-                "warn": "La versión que casi todos tienen en casa es la de Richard Wilhelm (1923), con el prólogo de Jung sobre la «sincronicidad». Es una gran traducción que sigue los comentarios neoconfucianos: Wilhelm la trabajó con el letrado Lao Naixuan. Lo que diga de los tiempos arcaicos hay que tomarlo con pinzas.",
+                "warn": "La versión que casi todos tienen en casa es la de Richard Wilhelm (1923), con un prólogo sobre la «sincronicidad» que Jung escribió un cuarto de siglo después, para la edición en inglés. Es una gran traducción que sigue los comentarios neoconfucianos: Wilhelm la trabajó con el letrado Lao Naixuan. Lo que diga de los tiempos arcaicos hay que tomarlo con pinzas.",
             },
             {
                 "h": "El Gran comentario: una filosofía del cambio",
@@ -247,7 +247,7 @@ WEEK = {
         obra("Jorge Luis Borges", "«Para una versión del I King» (La moneda de hierro)", 1976, "poema",
              "«El porvenir es tan irrevocable / como el rígido ayer»: Borges lee el *Yijing* como un libro del destino, y al final le encuentra una grieta. El *Gran comentario* le discutiría lo de irrevocable.", arg=True),
         obra("Alberto Laiseca", "La mujer en la muralla", 1990, "novela",
-             "Un argentino delirante se mete en la corte del Primer Emperador y en la obra de la Gran Muralla: el Estado de Shang Yang llevado al grotesco, con ternura y espanto.", arg=True),
+             "Laiseca, el más delirante de los novelistas argentinos, cuenta la corte del Primer Emperador y la obra de la Gran Muralla: el Estado de Shang Yang llevado al grotesco, con ternura y espanto.", arg=True),
         obra("Zhang Yimou", "Héroe", 2002, "cine",
              "Un asesino está a diez pasos del rey de Qin. ¿Vale la unidad los muertos que costó? La película parece contestar que sí, y esa respuesta fue muy discutida."),
         obra("Philip K. Dick", "El hombre en el castillo", 1962, "novela",
@@ -258,7 +258,7 @@ WEEK = {
     "leer": [
         leer("Han Feizi", "Han Feizi", "Los capítulos 7 (las dos manijas), 12 (lo difícil de aconsejar a un rey), 40 y 49. El 12 es una obra maestra sobre cómo decirle a un poderoso lo que no quiere oír. Hay selecciones en castellano; en inglés, la de Burton Watson."),
         leer("Sunzi", "El arte de la guerra", "Entero: son trece capítulos y se lee en una tarde. Prestale atención al 2, al 12 y al 13, que son los que no aparecen en los libros de negocios."),
-        leer("Anónimo", "Yijing, el libro de los cambios", "El *Gran comentario* completo y los hexagramas 1, 2, 11 y 12. La versión de Richard Wilhelm la pasó al castellano David J. Vogelmann (Sudamericana), con el poema de Borges al frente."),
+        leer("Anónimo", "Yijing, el libro de los cambios", "El *Gran comentario* completo y los hexagramas 1, 2, 11 y 12. La versión de Richard Wilhelm la pasó al castellano David J. Vogelmann; el poema de Borges se escribió para esa edición."),
         leer("Sima Qian", "Memorias históricas (Shiji)", "La biografía de Boyi y Shuqi (capítulo 61), la del señor Shang (68) y la carta a Ren An. Treinta páginas que valen por un tratado sobre la justicia."),
     ],
     "pensadores": [

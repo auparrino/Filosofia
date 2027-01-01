@@ -2,7 +2,7 @@
 """Los pies de las láminas de la estación 16, segunda parte (semanas 202-207)."""
 
 PIES = {
-    202: "Una cruz de madera pintada con casitas, pájaros y maíz, como las que hacen los artesanos de La Palma, en El Salvador. Donde iría el cuerpo de Jesús está la vida del pueblo. Ellacuría y Sobrino pensaron esa cruz al revés: un pueblo crucificado, al que hay que bajar.",
+    202: "Una cruz pintada con casitas, pájaros y maíz, como las de los artesanos de El Salvador. Donde iría el cuerpo de Jesús está la vida del pueblo. Ellacuría hablaba de un pueblo crucificado, y la tarea era bajarlo de ahí.",
     203: "Una casita roja con velas y banderas al costado de la ruta: un santuario del Gauchito Gil. Ningún obispo lo declaró santo, y la gente frena igual a saludarlo. La teología del pueblo se pregunta qué sabe de Dios esa gente.",
     204: "Un árbol seco contra un sol enorme, y sus ramas forman una cruz. James Cone puso juntas las dos cosas: la cruz de Jesús y el árbol donde linchaban a los negros en los Estados Unidos (*La cruz y el árbol del linchamiento*, 2011).",
     205: "Una mujer vuelca su frasco de perfume sobre la cabeza de Jesús. Él dice que se la va a recordar en todo el mundo (Marcos 14, 9), y nadie anotó cómo se llamaba. Schüssler Fiorenza empieza por ese olvido.",

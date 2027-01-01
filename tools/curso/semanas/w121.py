@@ -115,7 +115,7 @@ WEEK = {
                 "ex": [
                     ["«La disputa y la refutación sirven para proteger la certeza de la verdad, como un cerco de ramas espinosas protege la semilla que brota.»", "Gautama, *Nyaya-sutra* IV 2, 50, en traducción nuestra"],
                 ],
-                "warn": "La trampa contra el puro refutador apunta a los budistas de Nagarjuna (semana 114), que decían no tener tesis. Ellos contestaron que mostrar que el otro se contradice, con sus propias premisas, no obliga a poner una nueva. La discusión se parece a la que los estoicos tuvieron con los escépticos (semana 24).",
+                "warn": "La trampa contra el puro refutador suele leerse como un ataque a los budistas de Nagarjuna (semana 114), que decían no tener tesis. Ellos contestaron que mostrar que el otro se contradice, con sus propias premisas, no obliga a poner una nueva. La discusión se parece a la que los estoicos tuvieron con los escépticos (semana 24).",
             },
             {
                 "h": "Razones que parecen razones",
@@ -167,7 +167,7 @@ WEEK = {
                     ["«Lo que vi con el ojo, eso mismo lo toco con la mano; y lo que toqué con la mano, eso lo veo con el ojo.»", "Vatsyayana, *Comentario a los Nyaya-sutra* III 1, 1, en traducción nuestra"],
                 ],
                 "tip": "El argumento se parece al de Kant, que pide una conciencia que una las representaciones (semana 62). La diferencia: Kant se niega a concluir que haya una sustancia, y los nyaya concluyen exactamente eso.",
-                "warn": "El sí-mismo nyaya liberado no siente nada, ni placer ni dolor, y tampoco conoce: conocer necesita cuerpo y mente. Sus rivales se burlaron: preferían ser un chacal en el bosque antes que esa liberación. La escuela contestó que nadie llora por no sentir dolor de muelas.",
+                "warn": "El sí-mismo nyaya liberado no siente nada, ni placer ni dolor, y tampoco conoce: conocer necesita cuerpo y mente. Sus rivales se burlaron: preferían ser un chacal en el bosque antes que esa liberación. Vatsyayana ya había contestado que el placer viene siempre pegado al dolor, como una comida con miel y veneno: nadie sensato la extraña (*Comentario* I 1, 2).",
             },
             {
                 "h": "El alfarero del mundo",
@@ -189,7 +189,7 @@ WEEK = {
                     ["En lugar de «no hay una olla en el piso»: el piso está cualificado por una ausencia cuya contraparte es una olla, delimitada por el hecho de ser olla.", "el estilo de la escuela, en resumen; parece pedante hasta que hay que distinguir qué ausencia es"],
                 ],
                 "tip": "Bimal Krishna **Matilal** (1935-1991), nacido en Bengala y profesor en Oxford, formado en la nueva lógica con maestros tradicionales y en Harvard con Quine, fue quien la puso a discutir con la filosofía analítica. Es una buena puerta de entrada.",
-                "warn": "«Nueva» quiere decir del siglo XIV. Se enseñó en academias de Bengala hasta entrado el siglo XX, con miles de manuscritos que nadie editó todavía. No es una reliquia: es una tradición que perdió a sus alumnos cuando la universidad inglesa se volvió el único camino al empleo.",
+                "warn": "«Nueva» quiere decir del siglo XIV. Se siguió enseñando durante siglos en las academias de Mithila y de Bengala, de maestro a alumno, mientras en Europa pasaban Descartes, Kant y Frege. Buena parte de esos textos todavía no se tradujo.",
             },
         ],
     },
@@ -295,7 +295,7 @@ WEEK = {
         leer("Gautama, con Vatsyayana", "Nyaya-sutra, libro I", "Los dos capítulos del primer libro: las definiciones, el argumento de cinco pasos, los debates y las falacias. Es corto, y conviene leerlo con un papel al lado, probando cada definición con un ejemplo tuyo."),
         leer("Bimal Krishna Matilal", "The Character of Logic in India (1998, en inglés)", "Los primeros capítulos, sobre los manuales de debate y las apariencias de razón: cuenta de dónde salió la lógica india y la hace discutir con la nuestra. Es póstumo y claro."),
         leer("Jonardon Ganeri", "Philosophy in Classical India: The Proper Work of Reason (2001, en inglés)", "El capítulo sobre los nyaya y la razón: por qué una escuela de lógicos creía que razonar tiene que ver con dejar de sufrir."),
-        leer("Fernando Tola y Carmen Dragonetti", "Filosofía de la India (Kairós, 2008)", "Las páginas sobre inferencia y categorías, para tener en castellano el vocabulario técnico explicado por quienes leyeron los originales."),
+        leer("Stephen Phillips", "«Epistemology in Classical Indian Philosophy» (Stanford Encyclopedia of Philosophy, en inglés)", "Un artículo largo y gratuito en internet. Sirve para ver a los nyaya en medio de sus rivales: quién acepta qué medio de conocimiento, y con qué razones."),
     ],
     "pensadores": [
         pensador("Kanada", -100, -30, "India", "India", "El inventario del mundo: seis categorías y átomos eternos. Fechas muy inseguras."),

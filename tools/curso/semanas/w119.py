@@ -52,7 +52,7 @@ WEEK = {
             },
             {
                 "h": "El himno que duda",
-                "r": "El himno X 129 del *Rig Veda*, que vas a leer entero, cuenta el comienzo de una manera rara. No había «lo que es» ni «lo que no es». Había «eso uno», que respiraba sin viento. Después vino el ardor (*tapas*), después el deseo. Y cuando ya esperás que aparezca un dios creador, el poeta frena: ¿quién lo sabe? Los dioses no, porque son posteriores. Quizás lo sepa el que vigila desde el cielo más alto. «O quizás no lo sabe.» Es el último verso. En el original le falta un pedazo de métrica, como si el poema se quedara sin terreno.",
+                "r": "El himno X 129 del *Rig Veda*, que vas a leer entero, cuenta el comienzo de una manera rara. No había «lo que es» ni «lo que no es». Había «eso uno», que respiraba sin viento. Después vino el ardor (*tapas*), después el deseo. Y cuando ya esperás que aparezca un dios creador, el poeta frena: ¿quién lo sabe? Los dioses no, porque son posteriores. Quizás lo sepa el que vigila desde el cielo más alto. «O quizás no lo sabe.» Así termina. Un poco antes, en la misma estrofa, al verso «si alguien la fundó o si no la fundó» le faltan dos sílabas en el original; Joel Brereton cree que es a propósito, como si el poema se quedara sin terreno.",
                 "table": {"head": ["Estrofas", "Qué hace el poema"], "rows": [
                     ["1-2", "niega todo lo que se puede nombrar, hasta la muerte y el día"],
                     ["3-4", "arriesga un relato: tiniebla, ardor, deseo, pensamiento"],
@@ -131,7 +131,7 @@ WEEK = {
                 ],
                 "table": {"head": ["", "El carro de la Katha", "El carro de Platón (*Fedro* 246a)"], "rows": [
                     ["quién maneja", "la inteligencia (*buddhi*)", "la razón"],
-                    ["los caballos", "los cinco sentidos", "el ánimo y el deseo"],
+                    ["los caballos", "los sentidos", "el ánimo y el deseo"],
                     ["quién más va", "el sí-mismo, un pasajero que no maneja", "nadie: el auriga es la parte mejor del alma"],
                 ]},
                 "warn": "La diferencia de la última fila es enorme. En Platón el alma es la que conduce y pelea. En la *Katha* el yo verdadero va sentado atrás: no actúa. El samkhya (semana 122) va a sacar todas las consecuencias.",

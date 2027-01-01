@@ -153,7 +153,7 @@ WEEK = {
                 "r": "En *Física* II 8 Aristóteles se plantea la objeción más fuerte a su tesis: tal vez la naturaleza actúa por necesidad y no por un fin. Zeus no llueve para que crezca el trigo: el vapor sube, se enfría, cae, y **resulta** que el trigo crece. Así también los dientes: los de adelante salen filosos y las muelas anchas, y los animales que por casualidad salieron bien armados sobrevivieron (como dice Empédocles de los «bueyes con cara de hombre»). Aristóteles responde: lo que se produce por azar no se produce **siempre o la mayoría de las veces**, y los dientes sí; luego no son por azar, sino por un fin.",
                 "ex": [
                     ["La lluvia no cae para que crezca el trigo, sino por necesidad; si arruina el trigo en la era, tampoco cayó para eso.", "la objeción, *Física* II 8, 198b16-23 (en resumen)"],
-                    ["En el pasaje de los dientes vemos esbozado el principio de la selección natural; pero lo poco que Aristóteles lo entendía se ve en su respuesta.", "Darwin, nota al «Bosquejo histórico» de *El origen de las especies* (en las ediciones posteriores a la primera), en resumen"],
+                    ["En el pasaje de los dientes vemos esbozado el principio de la selección natural; pero lo poco que Aristóteles lo entendía se ve en su respuesta.", "Darwin, nota al «Bosquejo histórico» de *El origen de las especies* (agregada en la cuarta edición, de 1866), en resumen"],
                 ],
                 "warn": "El argumento depende de una disyunción: o por azar o por un fin. Darwin (semana 75) mostrará una tercera opción: un proceso que no es azar (es regular) y tampoco es un propósito. Revisá en la semana 17 qué es un falso dilema.",
                 "q": [

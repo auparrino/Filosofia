@@ -60,7 +60,7 @@ LITERATURA = {
         o('Ursula K. Le Guin', 'La rueda celeste', 1971, 'novela',
           'Un hombre cuyos sueños cambian la realidad, y un psiquiatra que quiere usarlos para mejorar el mundo: el wu wei taoísta contra la voluntad de controlar (los epígrafes son de Zhuangzi).'),
         o('Bertolt Brecht', '«Leyenda del origen del libro Tao Te King durante el camino de Laozi a la emigración»', 1938, 'poema',
-          'Laozi se va del país y un aduanero le pide que deje escrita su sabiduría: «lo blando vence a lo duro».'),
+          'Laozi se va del país y un aduanero le pide que deje escrita su sabiduría, que un chico le resume así: el agua blanda, en movimiento, con el tiempo vence a la piedra.'),
     ],
     # 7 · Los sofistas
     7: [

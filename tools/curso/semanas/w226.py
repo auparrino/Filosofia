@@ -48,7 +48,7 @@ WEEK = {
                     ["Dos seises seguidos.", "1/6 × 1/6 (las tiradas son independientes)", "1/36, un 3 %"],
                     ["Al menos un seis en dos tiradas.", "1 − 5/6 × 5/6 = 1 − 25/36", "11/36, un 31 % (y no 2/6)"],
                     ["Sacar un seis, sabiendo que salió par.", "de los tres pares (2, 4, 6), uno", "1/3: saber algo achicó el mundo"],
-                    ["Que de 23 personas dos cumplan años el mismo día.", "1 menos la de que sean todos distintos", "un 51 %"],
+                    ["Que, de 23 personas, al menos dos cumplan años el mismo día.", "1 menos la de que sean todos distintos", "un 51 %"],
                 ]},
                 "ex": [
                     ["Cinco veces seguidas salió negro en la ruleta. «Ahora toca rojo.» No toca nada: la bolita no se acuerda. La próxima tirada tiene la misma probabilidad de siempre, y creer lo contrario es la *falacia del jugador*.", "independencia: el error más caro de la historia del casino"],
@@ -101,14 +101,14 @@ WEEK = {
             },
             {
                 "h": "Tres trampas famosas",
-                "r": "Desde los años setenta, Amos **Tversky** y Daniel **Kahneman** estudiaron cómo razonamos con lo incierto, y encontraron errores que no son de burros: los cometen también los especialistas. Dos salieron ya: olvidar la **tasa base** y ver patrones en el azar. El más famoso es el de **Linda**. *Tiene 31 años, es soltera, inteligente y franca; estudió filosofía y de estudiante militó contra la discriminación.* ¿Qué es más probable: (a) que sea cajera de banco, o (b) que sea cajera de banco y feminista? Más del 80 % eligió la segunda. No puede ser: todas las cajeras feministas son cajeras. Agregar un detalle hace la historia más creíble y la vuelve **menos** probable.",
+                "r": "Desde los años setenta, Amos **Tversky** y Daniel **Kahneman** estudiaron cómo razonamos con lo incierto, y encontraron errores que no son de burros: los cometen también los especialistas. Dos salieron ya: olvidar la **tasa base** y ver patrones en el azar. El más famoso es el de **Linda**. *Tiene 31 años, es soltera, inteligente y franca; estudió filosofía, y de estudiante le preocupaba la discriminación e iba a marchas contra las armas nucleares.* ¿Qué es más probable: (a) que sea cajera de banco, o (b) que sea cajera de banco y feminista? El 85 % de los estudiantes eligió la segunda. No puede ser: todas las cajeras feministas son cajeras. Agregar un detalle hace la historia más creíble y la vuelve **menos** probable.",
                 "table": {"head": ["Trampa", "El caso", "Dónde está el error"], "rows": [
                     ["la tasa base", "Un testigo que acierta el 80 % de las veces dice que el taxi que chocó era azul. En la ciudad, el 15 % de los taxis son azules y el 85 %, verdes.", "la probabilidad de que fuera azul es del 41 %: hay tantos verdes que sus errores pesan más (0,15 × 0,8 = 0,12, contra 0,85 × 0,2 = 0,17)"],
                     ["la conjunción (Linda)", "«cajera y feminista» parece más probable que «cajera»", "«A y B» nunca puede ser más probable que «A»"],
                     ["la falacia del fiscal", "«La coincidencia es de una en un millón; luego, hay una en un millón de que sea inocente.»", "en un país de 46 millones hay unos 46 que coinciden: con ese dato solo, la chance de que sea este es de una en 46"],
                 ]},
                 "ex": [
-                    ["En 1999, en Inglaterra, Sally Clark fue condenada por matar a sus dos bebés. Un pediatra declaró que dos muertes súbitas en la misma familia eran una en 73 millones: había multiplicado 8.543 por 8.543, como si fueran independientes, y nadie preguntó cuántas madres matan a dos hijos, que es todavía más raro. Salió libre en 2003 y murió cuatro años después.", "lo que cuesta una multiplicación mal hecha"],
+                    ["En 1999, en Inglaterra, Sally Clark fue condenada por matar a sus dos bebés. Un pediatra declaró que dos muertes súbitas en la misma familia eran una en 73 millones: había multiplicado 8.543 por 8.543, como si fueran independientes, y casi nadie preguntó cuántas madres matan a dos hijos, que también es rarísimo. Salió libre en 2003 y murió cuatro años después.", "lo que cuesta una multiplicación mal hecha"],
                 ],
                 "warn": "Hay quienes discuten el diagnóstico. Gigerenzer dice que en el caso de Linda la gente entiende «cajera» como «cajera y no feminista», que es lo que sugiere la conversación (Grice, semana 88), y que con otra pregunta el error baja mucho. Que nos equivoquemos en un laboratorio no prueba que seamos irracionales en la vida.",
             },
@@ -128,7 +128,7 @@ WEEK = {
             },
             {
                 "h": "Simpson: los números no dicen qué causa qué",
-                "r": "Un estudio inglés de 1986 comparó dos tratamientos para los cálculos en el riñón. Mirá la tabla. Con cálculos chicos, el A cura más. Con cálculos grandes, el A cura más. Y en el total… cura más el **B**. No hay error de cuentas: se llama **paradoja de Simpson**. Pasa que a los casos difíciles, los grandes, los médicos les daban casi siempre el A, y eso le bajó el promedio. ¿Cuál es mejor? El A. Pero *eso no está en los números*: hay que saber que el tamaño del cálculo influía en la elección del tratamiento y en la cura. Sin una historia de qué causa qué, la misma tabla se puede leer al revés.",
+                "r": "Un estudio inglés de 1986 comparó dos tratamientos para los cálculos en el riñón. Mirá la tabla. Con cálculos chicos, el A cura más. Con cálculos grandes, el A cura más. Y en el total… cura más el **B**. No hay error de cuentas: se llama **paradoja de Simpson**. Pasa que a los casos difíciles, los grandes, los médicos les daban mucho más a menudo el A, y eso le bajó el promedio. ¿Cuál es mejor? El A. Pero *eso no está en los números*: hay que saber que el tamaño del cálculo influía en la elección del tratamiento y en la cura. Sin una historia de qué causa qué, la misma tabla se puede leer al revés.",
                 "table": {"head": ["Curados", "Tratamiento A", "Tratamiento B", "Gana"], "rows": [
                     ["cálculos chicos", "81 de 87 (93 %)", "234 de 270 (87 %)", "A"],
                     ["cálculos grandes", "192 de 263 (73 %)", "55 de 80 (69 %)", "A"],
@@ -142,7 +142,7 @@ WEEK = {
             },
             {
                 "h": "Los cuervos y el verdul",
-                "r": "¿Qué cuenta como un dato a favor? Dos rompecabezas mostraron que no es obvio. Carl **Hempel** (1945): ver un cuervo negro confirma «todos los cuervos son negros». Pero esa frase equivale a «todo lo que no es negro no es cuervo» (la contraposición, semana 224). Entonces un zapato blanco, que no es negro ni es cuervo, también la confirma: se podría estudiar pájaros sin salir de la zapatería. Nelson **Goodman** (1955) hizo algo peor. Llamá *verdul* a lo que es verde si se lo examinó antes del año 2100, y azul si no. Todas las esmeraldas vistas hasta hoy son verdes… y son verdules. Los mismos datos apoyan igual que las próximas serán verdes y que serán azules.",
+                "r": "¿Qué cuenta como un dato a favor? Dos rompecabezas mostraron que no es obvio. Carl **Hempel** (1945): ver un cuervo negro confirma «todos los cuervos son negros». Pero esa frase equivale a «todo lo que no es negro no es cuervo» (la contraposición, semana 224). Entonces un zapato blanco, que no es negro ni es cuervo, también la confirma: se podría estudiar pájaros sin salir de la zapatería. Nelson **Goodman** (1955) hizo algo peor. Llamá *verdul* a lo que es verde si se lo examinó antes del año 2100, y azul si no. Todas las esmeraldas vistas hasta hoy son verdes… y son verdules. Los mismos datos apoyan igual dos pronósticos opuestos sobre las que recién se examinen después de 2100: que serán verdes, y que serán azules.",
                 "table": {"head": ["", "Los cuervos de Hempel", "El verdul de Goodman"], "rows": [
                     ["qué muestra", "que «un caso a favor confirma» lleva a cosas ridículas", "que la forma de una generalización no alcanza: importan las palabras"],
                     ["la respuesta bayesiana", "el zapato confirma, pero una miseria: hay millones de cosas no negras y poquísimos cuervos", "partimos creyendo mucho más en *verde* que en *verdul*; pero ¿por qué?"],
@@ -160,10 +160,10 @@ WEEK = {
                 "table": {"head": ["", "Llueve (30 %)", "No llueve (70 %)", "Utilidad esperada"], "rows": [
                     ["llevo paraguas", "seco, pero cargado: 6", "cargado al cuete: 7", "0,3 × 6 + 0,7 × 7 = **6,7**"],
                     ["no lo llevo", "empapado: 0", "libre: 10", "0,3 × 0 + 0,7 × 10 = **7**"],
-                    ["si la lluvia sube a 40 %", "con paraguas: 6,6", "sin paraguas: 6", "ahora conviene llevarlo"],
+                    ["si la lluvia sube al 40 %", "", "", "con paraguas, 0,4 × 6 + 0,6 × 7 = **6,6**; sin él, 0,4 × 0 + 0,6 × 10 = **6**: ahora conviene llevarlo"],
                 ]},
                 "ex": [
-                    ["Bernoulli contestó a San Petersburgo que la plata no es el valor: el peso número mil te importa menos que el primero. Si duplicar lo que tenés suma siempre la misma satisfacción, el juego vale tanto como recibir 4 pesos seguros.", "la utilidad *marginal decreciente*; la cuenta: 1/2 × 1 + 1/4 × 2 + 1/8 × 3 + … = 2, y 2 es la satisfacción de 4 pesos"],
+                    ["Bernoulli contestó a San Petersburgo que la plata no es el valor: el peso número mil te importa menos que el primero. Si duplicar lo que tenés suma siempre la misma satisfacción, el juego vale tanto como recibir 4 pesos seguros (contando solo la plata del juego, y no la que ya tenías).", "la utilidad *marginal decreciente*; la cuenta: 1/2 × 1 + 1/4 × 2 + 1/8 × 3 + … = 2, y 2 es la satisfacción de 4 pesos"],
                     ["La apuesta de Pascal es la misma regla con un premio infinito: cualquier probabilidad, por chica que sea, multiplicada por infinito, da infinito.", "semana 48; y de ahí sale el problema del *fanatismo*: quien prometa lo bastante, aunque sea inverosímil, siempre gana"],
                 ],
                 "warn": "La regla no dice qué te tiene que importar. No es egoísta ni calculadora: si lo que más te importa es que tu hermana esté bien, eso es lo que va en la tabla. Lo que exige es que seas coherente con lo que decís que te importa.",
@@ -174,7 +174,7 @@ WEEK = {
                 "table": {"head": ["Allais", "Opción 1", "Opción 2", "Lo que elige la mayoría"], "rows": [
                     ["primera elección", "1 millón seguro", "89 %: 1 millón; 10 %: 5 millones; 1 %: nada", "la 1"],
                     ["segunda elección", "11 %: 1 millón", "10 %: 5 millones", "la 2"],
-                    ["por qué no cierra", "preferir la 1 en la primera es decir que un 11 % de 1 millón vale más que un 10 % de 5", "preferir la 2 en la segunda es decir lo contrario", "la regla prohíbe esa combinación"],
+                    ["por qué no cierra", "las dos opciones tienen en común un 89 % de 1 millón; si se lo saca, preferir la 1 es decir que un 11 % de 1 millón vale más que un 10 % de 5", "preferir la 2 es decir lo contrario, con los mismos números", "la regla prohíbe esa combinación"],
                 ]},
                 "ex": [
                     ["En la primera elección, quien pierde se va a decir toda la vida «tenía un millón seguro». ¿Es irracional que eso pese? Allais, que ganó el Nobel de Economía, decía que lo equivocado era la teoría.", "lo que discuten: si el arrepentimiento y la seguridad son errores o son valores"],

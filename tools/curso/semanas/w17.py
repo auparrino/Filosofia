@@ -166,7 +166,7 @@ WEEK = {
                 "table": {"head": ["Falacia", "Grupo", "Ejemplo"], "rows": [
                     ["homonimia (equívoco)", "del lenguaje", "el fin de algo es su perfección; la muerte es el fin de la vida; luego…"],
                     ["composición", "del lenguaje", "cada jugador es bueno, luego el equipo es bueno"],
-                    ["en sentido absoluto lo que es en un respecto", "fuera del lenguaje", "el etíope es negro, luego no tiene dientes blancos (cap. 5, 167a11-14)"],
+                    ["en sentido absoluto lo que es en un respecto", "fuera del lenguaje", "el etíope es negro; tiene los dientes blancos; luego es negro y no es negro (cap. 5, 167a11-14)"],
                     ["muchas preguntas", "fuera del lenguaje", "¿ya dejaste de copiarte en los exámenes?"],
                 ]},
                 "ex": [

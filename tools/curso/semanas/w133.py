@@ -248,7 +248,7 @@ WEEK = {
         obra("Juan L. Ortiz", "«Fui al río» (El ángel inclinado)", 1938, "poema",
              "«Me atravesaba un río, me atravesaba un río»: un entrerriano que en 1957 viajó a China y que ya antes escribía como si el que mira y lo mirado no tuvieran borde.", arg=True),
         obra("Jorge Luis Borges, Adolfo Bioy Casares y Silvina Ocampo", "Antología de la literatura fantástica", 1940, "cuento",
-             "Incluye la mariposa de Zhuangzi y «El ciervo escondido» del *Liezi*: tres argentinos leyendo filosofía daoísta como literatura fantástica, que es una buena manera de leerla.", arg=True),
+             "La mariposa de Zhuangzi ya está en la primera edición, y «El ciervo escondido» del *Liezi* figura en la de 1965: tres argentinos leyendo filosofía daoísta como literatura fantástica, que es una buena manera de leerla.", arg=True),
         obra("Jim Jarmusch", "Paterson", 2016, "cine",
              "Un colectivero que escribe poemas y repite el mismo recorrido. Una semana de acción sin forzar: el oficio, la atención y una caja de fósforos."),
     ],
@@ -259,7 +259,7 @@ WEEK = {
         leer("Edward Slingerland", "Trying Not to Try (2014, en inglés)", "Un especialista en estos textos explica la paradoja de no esforzarse con psicología de hoy. Fácil y con humor; leelo después de los originales."),
     ],
     "pensadores": [
-        pensador("Laozi", -571, -480, "Chu, China", "China", "Figura probablemente legendaria (las fechas son tradicionales): el dao no se deja decir, y lo blando dura."),
+        pensador("Laozi", -571, -471, "Chu, China", "China", "Figura probablemente legendaria (las fechas son tradicionales): el dao no se deja decir, y lo blando dura."),
         pensador("Zhuangzi", -369, -286, "Song, China", "China", "Cada punto de vista es una orilla: se piensa mejor con historias, con oficio y sin apuro por tener razón."),
         pensador("Wang Bi", 226, 249, "Wei, China", "China", "Todo lo que hay se apoya en lo que no tiene forma; murió a los veintitrés y todavía leemos el Laozi por su edición."),
         pensador("Ji Kang", 223, 262, "Wei, China", "China", "Uno de los Siete sabios del bosque de bambú: la naturalidad contra las convenciones; lo ejecutaron por insolente."),

@@ -209,8 +209,8 @@ WEEK = {
                 "h": "El Dios escondido y los tres órdenes",
                 "r": "Si Dios fuera evidente, no haría falta apostar; si no hubiera ningún rastro, no habría nada que buscar. Pascal habla de un **Dios escondido** (*Deus absconditus*, Isaías 45, 15): hay luz suficiente para los que quieren ver y oscuridad suficiente para los que no. Y distingue **tres órdenes** que no se miden entre sí (B 793, L 308): el de los **cuerpos** (la fuerza, la riqueza), el de los **espíritus** (la inteligencia: Arquímedes) y el de la **caridad** (la santidad). La distancia infinita de los cuerpos a los espíritus figura la distancia infinitamente más infinita de los espíritus a la caridad.",
                 "ex": [
-                    ["No puedo perdonarle a Descartes: hubiera querido prescindir de Dios en toda su filosofía, pero no pudo evitar hacerle dar un empujoncito para poner el mundo en movimiento; después de eso, ya no le sirve para nada.", "*Pensamientos* B 77, en resumen"],
-                    ["«Descartes, inútil e incierto.»", "*Pensamientos* B 78"],
+                    ["No puedo perdonarle a Descartes: hubiera querido prescindir de Dios en toda su filosofía, pero no pudo evitar hacerle dar un empujoncito para poner el mundo en movimiento; después de eso, ya no le sirve para nada.", "*Pensamientos* B 77, L 1001, en resumen"],
+                    ["«Descartes, inútil e incierto.»", "*Pensamientos* B 78, L 887"],
                 ],
                 "warn": "El Dios de Pascal no es el de las pruebas: el Memorial lo opone al «Dios de los filósofos y los sabios». Kierkegaard (semana 71) va a retomar esa oposición entre la fe y el sistema.",
                 "q": [

@@ -180,7 +180,7 @@ WEEK = {
                 "r": "**Hipatia** (nacida entre c. 355 y 370; murió en 415) era hija del matemático **Teón** de Alejandría. Enseñó matemática, astronomía y la filosofía de la tradición de Platón y de Plotino a alumnos paganos y cristianos, como **Sinesio de Cirene**, después obispo, cuyas cartas la muestran ayudando a construir un astrolabio y un hidroscopio. Según fuentes antiguas, comentó a Diofanto, a Apolonio y a Ptolomeo; nada de eso se conserva con seguridad. En marzo de 415, en medio del conflicto entre el obispo **Cirilo** y el prefecto **Orestes**, una turba de cristianos la asesinó.",
                 "ex": [
                     ["Superó a todos los filósofos de su tiempo y recibió la escuela platónica que venía de Plotino.", "Sócrates Escolástico, *Historia eclesiástica* VII 15 (resumen), que cuenta también su asesinato"],
-                    ["«Defendé tu derecho a pensar, porque incluso pensar de manera errónea es mejor que no pensar.»", "apócrifa: la inventó Elbert Hubbard en *Little Journeys* (1908) y circula atribuida a Hipatia"],
+                    ["«Defendé tu derecho a pensar, porque incluso pensar de manera errónea es mejor que no pensar.»", "apócrifa: la inventó Elbert Hubbard en *Little Journeys* (1908), donde es un consejo que Teón le da a su hija Hipatia; hoy circula como si fuera de ella"],
                 ],
                 "warn": "La película *Ágora* (Amenábar, 2009) es ficción: no hay fuentes de que Hipatia se acercara a las órbitas elípticas, y la gran Biblioteca de Alejandría ya había decaído mucho antes (el Serapeo fue destruido en 391).",
                 "tip": "Esta app se llama Ágora por la plaza griega donde se discutía, no por la película; pero Hipatia, que enseñaba en público, encaja bien.",
@@ -445,9 +445,9 @@ WEEK = {
              opcion("No: le falta la vida, la forma que hacía bella esa cara.", "Plotino (*Enéadas* I 6, 1 y VI 7, 22)",
                     "La belleza es la forma que atraviesa la materia; las medidas son su huella, no su causa.",
                     "¿Qué es esa «forma» además de las medidas? Puede sonar a palabra vacía para no admitir que es gusto."),
-             opcion("Ni una ni otra: lo bello depende de quién mira, y para vos es más bella la original.", "Hume, «Sobre la norma del gusto» (1757; Hume llega en las semanas 56 y 57)",
+             opcion("Ni una ni otra: lo bello depende de quién mira, y para vos es más bella la original.", "una opinión que Hume expone en «Sobre la norma del gusto» (1757) y que después corrige (Hume llega en las semanas 56 y 57)",
                     "«La belleza no es una cualidad de las cosas mismas: existe solo en la mente que las contempla.»",
-                    "Entonces no habría error posible en el gusto, y sin embargo decimos que alguien aprendió a ver, o que se equivocaba.")],
+                    "Entonces no habría error posible en el gusto, y sin embargo decimos que alguien aprendió a ver, o que se equivocaba. Es lo que le preocupa al propio Hume, que en ese ensayo busca una norma: el veredicto de los jueces con práctica y sin prejuicios.")],
             despues="¿Y si la persona misma prefiere la foto corregida? ¿Quién tiene razón sobre la belleza de su cara?"),
         dilema(
             "En un ensayo clínico, un voluntario toma una dosis de psilocibina y vive algo que describe como una unión con todo, sin distancia entre él y el mundo, la experiencia más importante de su vida. Un monje que meditó treinta años describe lo mismo con las mismas palabras.",

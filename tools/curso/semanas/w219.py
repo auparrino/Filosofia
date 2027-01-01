@@ -261,7 +261,7 @@ WEEK = {
         pensador("Bernard Stiegler", 1952, 2020, "Francia", "Europa", "La técnica es remedio y veneno; hoy nos quita la atención."),
         pensador("Judith Butler", 1956, None, "Estados Unidos", "Estados Unidos y Canadá", "Una vida que nadie va a llorar ya no contaba antes de perderse."),
         pensador("Catherine Malabou", 1959, None, "Argelia y Francia", "Europa", "Somos plásticos: tomamos forma, la damos y podemos estallar."),
-        pensador("Byung-Chul Han", 1959, None, "Corea y Alemania", "Europa", "Del «no debés» al «podés»: el capataz se mudó adentro."),
+        pensador("Byung-Chul Han", 1959, None, "Corea y Alemania", "Corea", "Del «no debés» al «podés»: el capataz se mudó adentro."),
         pensador("Paul B. Preciado", 1970, None, "España y Francia", "Europa", "El sexo se fabrica con moléculas e imágenes, y se puede fabricar de otro modo."),
     ],
 }

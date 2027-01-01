@@ -124,7 +124,7 @@ WEEK = {
                 "ex": [
                     ["Un hombre así, en cuanto tal, es semejante a una planta.", "*Metafísica* IV 4, 1006a14-15"],
                 ],
-                "warn": "Circula una frase: «al que niega el principio de no contradicción hay que pegarle y quemarlo hasta que admita que no es lo mismo ser quemado que no serlo». No está en Aristóteles: es de Avicena (semana 33), en su *Metafísica* (*al-Shifāʾ*).",
+                "warn": "Circula una frase: «al que niega el principio de no contradicción hay que pegarle y quemarlo hasta que admita que no es lo mismo ser quemado que no serlo». No está en Aristóteles: es de Avicena (semana 33), en la *Metafísica* de *La curación* (*al-Shifāʾ*) I 8, y acá va en resumen.",
                 "q": [
                     q("¿Qué le pide Aristóteles al que niega el principio?", "solo que diga algo con sentido", ["solo que diga algo con sentido", "que lo demuestre", "que acepte la conclusión"]),
                     q("¿A qué compara Aristóteles al que no dice nada?", "a una planta", ["a una planta", "a un esclavo", "a un niño"]),

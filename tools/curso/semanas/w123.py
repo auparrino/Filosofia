@@ -75,7 +75,7 @@ WEEK = {
                     ["Kumarila Bhatta", "siglo VII", "la rama Bhatta: polemiza con los budistas"],
                     ["Prabhakara", "siglo VII", "la otra rama, más radical con la orden"],
                 ]},
-                "warn": "Algunos jueces de la India citan todavía reglas de la Mimamsa para interpretar textos: qué pasa si una norma general choca con una especial, cuándo una frase es una orden y cuándo un adorno. Fue una teoría del ritual y terminó siendo una teoría de cómo leer una ley.",
+                "warn": "Algunos jueces de la India citan todavía reglas de la Mimamsa para interpretar textos (Markandey Katju lo hizo en la Corte Suprema en 2007): qué pasa si una norma general choca con una especial, cuándo una frase es una orden y cuándo un adorno. Fue una teoría del ritual y terminó siendo una teoría de cómo leer una ley.",
             },
             {
                 "h": "La palabra eterna y el libro sin autor",
@@ -102,7 +102,7 @@ WEEK = {
                     ["viene con el conocimiento; se pierde si algo lo desmiente", "Kumarila"],
                     ["hay que ganarla: se confirma por la acción que resulta", "los nyaya (semana 121)"],
                     ["dudo de todo hasta hallar algo indudable", "Descartes (semana 46)"],
-                    ["es razonable confiar mientras no haya un motivo en contra", "Reid (semana 60) y parte de la epistemología actual (semana 95)"],
+                    ["es razonable confiar mientras no haya un motivo en contra", "Reid (semana 96) y parte de la epistemología actual (semana 95)"],
                 ]},
                 "warn": "La tesis no dice que todo lo que creés sea verdad. Dice quién carga con la prueba. Los budistas le contestaron que el hábito de confiar también explica las supersticiones, y que al que no revisa sus fuentes lo salva la suerte.",
             },
@@ -115,7 +115,7 @@ WEEK = {
                     ["a quién se parece", "al imperativo hipotético de Kant (semana 64)", "al categórico, pero sin razón autónoma: manda un texto"],
                 ]},
                 "ex": [
-                    ["El Veda dice «no dañes a ningún ser» y también describe el rito del halcón (*śyena*) para el que quiera matar a un enemigo. ¿Se contradice? Prabhakara: no; el segundo le habla solo al que ya decidió violar la primera regla.", "la discusión clásica, en resumen; un equipo de lógicos de Viena la formalizó en 2015-2022 con lógica de las obligaciones"],
+                    ["El Veda dice «no dañes a ningún ser» y también describe el rito del halcón (*śyena*) para el que quiera matar a un enemigo. ¿Se contradice? Prabhakara: no; el segundo le habla solo al que ya decidió violar la primera regla.", "la discusión clásica, en resumen; un equipo de lógicos de Viena la formalizó desde 2015 con lógica de las obligaciones"],
                 ],
                 "tip": "La diferencia se ve en una casa. «Si querés postre, comé la sopa» es Kumarila. «Se come la sopa» es Prabhakara. Los chicos entienden enseguida que son dos juegos distintos.",
             },
@@ -153,7 +153,7 @@ WEEK = {
                     ["muchos", "una"],
                 ]},
                 "ex": [
-                    ["El reflejo de la luna tiembla en el agua; la que tiembla es el agua.", "Bhartrihari, *Vakyapadiya* I 50, en resumen: así atribuimos a la palabra la prisa o la lentitud de la voz"],
+                    ["Un reflejo tiembla en el agua; la que tiembla es el agua.", "Bhartrihari, *Vakyapadiya* I 50, en resumen: así atribuimos a la palabra la prisa o la lentitud de la voz"],
                 ],
                 "warn": "La Mimamsa rechazó el *sphoṭa*: para Kumarila alcanza con los fonemas y sus huellas en la memoria, y postular una entidad más es gastar de sobra. Los budistas también lo negaron. En Occidente se lo suele comparar con el signo de Saussure; se parece en que es una unidad mental, y se aleja en que Saussure no la cree eterna ni la confunde con el fondo del mundo.",
             },
@@ -198,7 +198,7 @@ WEEK = {
         "Vakyapadiya (Sobre la frase y la palabra)",
         "libro I, 1-4, 44-50, 74, 84-87 y 129-135, y libro II, 143-150, selección",
         "dp",
-        "Bhartrihari vivió probablemente en el siglo V: el budista Dignaga, de comienzos del VI, ya lo cita. Escribe en estrofas de dos versos, muy apretadas, que un comentario antiguo (quizás suyo) desarrolla. Discute con los mimamsa, que ponen el lenguaje en los fonemas, y con los que creen que se puede razonar sin tradición. La numeración de las estrofas cambia según la edición: seguimos la de Subramania Iyer, y las que acá son I 129-135 figuran en otras como I 121-127. La traducción es nuestra, del sánscrito, en prosa.",
+        "Bhartrihari vivió probablemente en el siglo V: el budista Dignaga, de comienzos del VI, ya lo cita. Escribe en estrofas de dos versos, muy apretadas, que un comentario antiguo (quizás suyo) desarrolla. Discute con los mimamsa, que ponen el lenguaje en los fonemas, y con los que creen que se puede razonar sin tradición. La numeración de las estrofas cambia según la edición: seguimos la del texto digital de GRETIL, y las que acá son I 129-135 figuran en la traducción de Subramania Iyer como I 121-127. La traducción es nuestra, del sánscrito, en prosa.",
         [
             tramo_l("El *brahman* sin comienzo ni fin, la esencia de la palabra, lo imperecedero, que se despliega en forma de las cosas y del que procede el mundo; ese al que la tradición enseña como uno solo, y que, por apoyarse en poderes distintos, sin separarse de esos poderes, parece dividido; en cuyo poder, el tiempo, al que se le atribuyen partes, se sostienen los seis cambios, el nacer y los otros, que son el origen de las diferencias de lo que es; ese uno, semilla de todo, del que es este estado múltiple: como el que experimenta, como lo experimentado y como la experiencia.",
                     [["se despliega", "*vivartate*: en el vedanta posterior la palabra va a querer decir «aparecer sin cambiar de verdad»; en Bhartrihari no está claro que ya signifique eso"], ["los seis cambios", "nacer, existir, transformarse, crecer, decaer y perecer"], ["el tiempo", "es el poder que reparte: por él las cosas no pasan todas juntas"]]),
@@ -273,7 +273,7 @@ WEEK = {
         ["anvitābhidhāna", "la teoría de Prabhakara: cada palabra expresa su significado ya conectado con el de las otras de la frase", "El chico aprende «vaca» dentro de «traé la vaca».", "Se parece al principio de contexto de Frege (semana 79), pero el modelo de frase es una orden."],
         ["śabdabrahman", "el fondo de todo entendido como palabra, que se despliega en las cosas", "Bhartrihari, *Vakyapadiya* I 1.", "No es un dios que habla: es la palabra misma como principio."],
         ["sphoṭa", "la palabra o la frase como unidad sin partes ni orden, que los sonidos revelan de a poco", "Con el último sonido se capta entera.", "No es el sonido (*dhvani*) ni tampoco el significado: es lo que porta el significado."],
-        ["dhvani", "el sonido audible que manifiesta la palabra, con su orden, su duración y su tono", "La misma palabra dicha rápido o lento.", "En la poética posterior *dhvani* es otra cosa: la sugerencia, lo que un poema dice sin decirlo (semana 128)."],
+        ["dhvani", "el sonido audible que manifiesta la palabra, con su orden, su duración y su tono", "La misma palabra dicha rápido o lento.", "En la poética posterior *dhvani* es otra cosa: la sugerencia, lo que un poema dice sin decirlo."],
         ["pratibhā", "en Bhartrihari, el destello por el que se entiende una frase de una vez, comparable al instinto de los animales", "*Vakyapadiya* II 143-150.", "No es una revelación mística ni la suma de los significados."],
         ["potencia de la palabra (śabdabhāvanā)", "la capacidad de articular, anterior a cualquier idioma, que todo ser trae y que da forma a su conocimiento", "El bebé que acomoda la boca, *Vakyapadiya* I 129-130.", "No es hablar por dentro en una lengua determinada."],
     ],
@@ -286,7 +286,7 @@ WEEK = {
              "Una lingüista aprende la escritura de unos visitantes: frases sin orden, dadas de una sola vez. Aprenderla le cambia el tiempo. Es la mejor introducción al sphota que se haya escrito sin nombrarlo."),
         obra("Arthur C. Clarke", "«Los nueve mil millones de nombres de Dios»", 1953, "cuento",
              "Unos monjes alquilan una computadora para escribir todas las combinaciones posibles de letras: reglas, afijos y una consecuencia. Ocho páginas."),
-        obra("Alejandra Pizarnik", "«En esta noche, en este mundo»", 1972, "poema",
+        obra("Alejandra Pizarnik", "«En esta noche, en este mundo»", 1971, "poema",
              "Todo lo que Bhartrihari espera de la palabra, ella lo busca y no lo encuentra: si digo agua, ¿beberé? La otra cara del mundo dicho.", arg=True),
     ],
     "leer": [

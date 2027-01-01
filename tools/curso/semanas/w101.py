@@ -132,7 +132,7 @@ WEEK = {
                     ["3. tiene una causa", "se sigue (modus ponens)", "una causa no es todavía Dios: hace falta otro argumento"],
                 ]},
                 "ex": [
-                    ["El **hotel de Hilbert**: un hotel con infinitas habitaciones, todas ocupadas, puede alojar a un huésped más corriendo a cada uno a la habitación siguiente.", "la imagen se atribuye a una conferencia de David Hilbert (1924); Craig la usa para decir que el infinito actual es absurdo"],
+                    ["El **hotel de Hilbert**: un hotel con infinitas habitaciones, todas ocupadas, puede alojar a un huésped más corriendo a cada uno a la habitación siguiente.", "David Hilbert la contó en una clase de 1924 que no publicó, y la hizo famosa George Gamow en un libro de 1947; Craig la usa para decir que el infinito actual es absurdo"],
                     ["A diferencia de las cinco vías de Tomás (semana 36), el kalam necesita que el mundo **haya empezado**; Tomás pensaba que la razón sola no podía probar eso.", "Tomás, *Suma teológica* I, q. 46, a. 2"],
                 ],
                 "warn": "La premisa 1 dice «todo lo que **empieza a existir**», no «todo lo que existe». Por eso la pregunta «¿y quién causó a Dios?» no la refuta: Dios, por definición, no empezó. La objeción seria es otra: ¿por qué aceptar que el universo empezó?",

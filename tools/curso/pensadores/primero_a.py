@@ -227,7 +227,7 @@ PENSADORES = {
     # 28 · Agustín I
     28: [
         AGUSTIN,
-        pensador("Pelagio", 354, 418, "Britania, Roma y el Mediterráneo", TE,
+        pensador("Pelagio", 354, 420, "Britania, Roma y el Mediterráneo", TE,
                  "Si Dios manda ser bueno, es que podemos serlo: su confianza en la voluntad obligó a Agustín a pensar la gracia. Fechas aproximadas."),
     ],
     # 29 · Agustín II
