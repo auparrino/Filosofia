@@ -371,7 +371,7 @@ SEGUNDO = [
       "Husserl, La idea de la fenomenología o Ideas I §§ 27-32 (la actitud natural y su suspensión), selección (Husserl murió en 1938)"),
     s(230, "Leer a los muertos y a los lejanos: historia y comparación", ["método", "filosofía de la historia", AS],
       "Para qué se hace historia de la filosofía: anticuarios y contemporáneos; Rorty y los géneros; Skinner: el contexto y los mitos; el anacronismo útil y el inútil; fuentes, autenticidad, transmisión, traducción; el archivo y los borrados; comparar tradiciones: qué se compara con qué, los falsos equivalentes, el tercero de la comparación; Zilberman, Masson-Oursel, Panikkar (hermenéutica diatópica), Mall, Wimmer (el polílogo), Fornet-Betancourt, Jullien y sus críticos; un caso trabajado: el yo en Hume y en el budismo (¿los conoció? Gopnik).",
-      "Masson-Oursel, La filosofía comparada (1923), selección (murió en 1956: en resumen y citas breves), con un caso trabajado"),
+      "Masson-Oursel, La filosofía comparada (1923), selección, con un caso trabajado"),
     s(231, "Escribir filosofía", ["método", "estética"],
       "Tener una tesis (y no un tema); el plan; la primera página; explicar antes de criticar; una objeción buena vale más que tres malas; la réplica; ejemplos; el estilo: claridad, honestidad, primera persona; los géneros: ensayo, tratado, diálogo, carta, aforismo, meditación, poema; revisar: la prueba del lector enemigo; citar y no plagiar; escribir con y sin IA; un ensayo corto completo escrito y comentado párrafo por párrafo; el cuaderno de filósofo; cómo seguir: congresos, revistas, talleres.",
       "Montaigne, Ensayos I 50 o III 2, y Schopenhauer, Sobre la escritura y el estilo, selección"),

@@ -276,7 +276,7 @@ TEMARIO = [
       "Heidegger, Ser y tiempo §§ 15-16 (el martillo), en resumen y citas breves"),
     s(85, "Bergson y la antropología filosófica", ["antropología filosófica", "metafísica"],
       "Bergson: la duración contra el tiempo de los relojes, la intuición, el élan vital, la risa; la antropología filosófica: Scheler (el puesto del hombre en el cosmos), Plessner (posicionalidad excéntrica), Gehlen (el ser carente); Ortega y Gasset: yo soy yo y mi circunstancia.",
-      "Ortega y Gasset, Meditaciones del Quijote (1914): «yo soy yo y mi circunstancia», en resumen y citas breves"),
+      "Ortega y Gasset, Meditaciones del Quijote (1914): «yo soy yo y mi circunstancia»"),
     s(86, "El existencialismo: Sartre, Camus y Merleau-Ponty", ["ética", "antropología filosófica", "metafísica"],
       "Sartre: la existencia precede a la esencia, la libertad y la angustia, la mala fe (el mozo de café), el alumno que no sabe si irse a la guerra; Camus: el absurdo, Sísifo, la rebelión; Merleau-Ponty: el cuerpo vivido.",
       "Sartre, El existencialismo es un humanismo (1946), en resumen y citas breves"),
