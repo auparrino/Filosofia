@@ -100,7 +100,7 @@ WEEK = {
                 "ex": [
                     ["En la Argentina, según un estudio de Pew con datos de 2024, un 24 % se declara sin religión. Buena parte de los «sin religión» cree en Dios o en algo parecido: dejó una institución, no toda creencia.", "un caso del efecto nova; hay más datos en la semana 207"],
                 ],
-                "warn": "Sus críticos dicen que Taylor cuenta la historia de Occidente (él lo aclara desde el título del primer capítulo) y que deja afuera las colonias, donde se fabricó buena parte de ese Occidente. Talal Asad mostró que las categorías mismas de «religión» y «secular» se armaron gobernando a otros. Y un ateo le reprocha la melancolía: no todos los que no creen sienten que les falte algo.",
+                "warn": "Sus críticos dicen que Taylor cuenta la historia de Occidente (él lo aclara desde la primera página) y que deja afuera las colonias, donde se fabricó buena parte de ese Occidente. Talal Asad mostró que las categorías mismas de «religión» y «secular» se armaron gobernando a otros. Y un ateo le reprocha la melancolía: no todos los que no creen sienten que les falte algo.",
             },
             {
                 "h": "Habermas y Ratzinger: dos alemanes en Múnich",
@@ -112,9 +112,9 @@ WEEK = {
             },
             {
                 "h": "La teología política: Schmitt, Taubes, Agamben",
-                "r": "Carl **Schmitt** (1888-1985), jurista brillante y nazi convencido, escribió en 1922 que todos los conceptos importantes de la teoría moderna del Estado son conceptos teológicos **secularizados**: el soberano que decide la excepción ocupa el lugar del Dios que hace milagros. Decía que la política necesita un enemigo y que el Estado es el *katéjon* de Pablo (*2 Tesalonicenses* 2), el que **frena** al Anticristo. El rabino y filósofo Jacob **Taubes** (1923-1987), judío y de izquierda, fue a visitarlo ya viejo para discutir la *Carta a los romanos*, y leyó en Pablo lo contrario: una declaración de guerra al César. Giorgio **Agamben** siguió esa pista (semana 219): el tiempo mesiánico es el que nos queda, este, vivido como si las leyes ya no tuvieran la última palabra.",
+                "r": "Carl **Schmitt** (1888-1985), jurista brillante y nazi convencido, escribió en 1922 que todos los conceptos importantes de la teoría moderna del Estado son conceptos teológicos **secularizados**: el soberano que decide la excepción ocupa el lugar del Dios que hace milagros. Decía que lo propio de la política es distinguir al amigo del enemigo, y vio en el imperio cristiano de la Edad Media al *katéjon* de Pablo (*2 Tesalonicenses* 2), el que **frena** la llegada del Anticristo. El rabino y filósofo Jacob **Taubes** (1923-1987), judío y de izquierda, fue a visitarlo ya viejo para discutir la *Carta a los romanos*, y leyó en Pablo lo contrario: una declaración de guerra al César. Giorgio **Agamben** siguió esa pista (semana 219): el tiempo mesiánico es el que nos queda, este, vivido como si las leyes ya no tuvieran la última palabra.",
                 "ex": [
-                    ["En marzo de 2026 el multimillonario Peter Thiel dio en Roma unas conferencias privadas sobre el Anticristo, al que identificaba con quienes quieren frenar la técnica. El diario de los obispos italianos y el teólogo Paolo Benanti lo criticaron en público.", "la teología política dejó de ser un tema de seminario"],
+                    ["Un gobierno declara el estado de sitio y suspende por un tiempo las garantías, con el argumento de salvar la Constitución. El que puede parar la ley sin salirse de ella hace, para Schmitt, lo que hacía Dios con las leyes de la naturaleza en un milagro.", "la comparación de Schmitt, en un ejemplo nuestro"],
                 ],
                 "warn": "La frase de Schmitt describe un parecido de forma, y no prueba que el Estado sea una religión. El historiador Hans Blumenberg le contestó que la modernidad tomó palabras viejas para problemas nuevos, y que «secularizado» suena a robado. Quien use a Schmitt tiene que decir para qué lo usaba él.",
             },
@@ -169,7 +169,7 @@ WEEK = {
                           "La neutralidad protege sobre todo a las minorías, que nunca van a tener una imagen en el pasillo.",
                           "Milbank diría que una pared blanca tampoco es neutral: enseña que ante la muerte no hay nada que decir."),
                    opcion("Dejarla: la pusieron los que sufren y no el Estado.",
-                          "una laicidad abierta (Taylor, que presidió en Quebec una comisión sobre este problema) y la piedad popular (semana 203)",
+                          "una laicidad abierta (Taylor, que copresidió en Quebec una comisión sobre este problema) y la piedad popular (semana 203)",
                           "No es un crucifijo puesto por un decreto. Quitarles a las familias lo que las sostiene sería usar la neutralidad contra los más débiles.",
                           "«Tradición» es la palabra con que las mayorías llaman a sus privilegios."),
                    opcion("Hacer un espacio para todos los que quieran, y para el silencio.",
@@ -227,7 +227,7 @@ WEEK = {
         obra("Cormac McCarthy", "La carretera", 2006, "novela",
              "Un padre y un hijo caminan por un mundo quemado, sin calendario ni iglesias, y «llevan el fuego». Qué se puede llamar sagrado cuando no queda nada que lo sostenga."),
         obra("Ingmar Bergman", "Los comulgantes", 1963, "cine",
-             "Un pastor que perdió la fe da misa para cinco personas, y un feligrés aterrado le pide una razón para vivir. El silencio de Dios del que hablaba Hamilton, en un domingo de invierno."),
+             "Un pastor luterano que perdió la fe celebra el oficio para un puñado de personas, y un feligrés aterrado le pide una razón para vivir. El silencio de Dios del que hablaba Hamilton, en un domingo de invierno."),
     ],
     "leer": [
         leer("Charles Taylor", "Una era secular (2007)", "La introducción y el capítulo 1. Son novecientas páginas en total y nadie te pide que las leas seguidas; con ese comienzo ya tenés la pregunta. Si te atrapa, saltá al capítulo 15, sobre el marco inmanente."),

@@ -97,12 +97,12 @@ WEEK = {
                     ["muchos mundos (Hugh Everett, 1957)", "no hay *un* resultado: ocurren todos, en ramas", "un mundo inmenso, y no se entiende bien qué significa «probable»"],
                     ["Copenhague (Bohr) y sus herederas", "a que la función describa el mundo en sí", "¿dónde termina lo cuántico y empieza el aparato?"],
                 ]},
-                "tip": "Bohm publicó su teoría en São Paulo. Lo habían dejado sin trabajo en Princeton por negarse a delatar comunistas, y el Brasil lo recibió entre 1951 y 1955. Mario Bunge (semana 112) discutió con él en esos años.",
-                "warn": "«El observador crea la realidad» no es un resultado de la física. Ninguna interpretación seria necesita una conciencia humana, y las que hablan de observador se refieren a un aparato que deja registro. Cuando alguien venda sanación «cuántica», ya sabés qué preguntar.",
+                "tip": "Cuando salió su teoría, en 1952, Bohm vivía en São Paulo. Lo habían dejado sin trabajo en Princeton por negarse a contestar ante la comisión del Congreso que perseguía comunistas, y el Brasil lo recibió entre 1951 y 1955. Mario Bunge (semana 112) discutió con él en esos años.",
+                "warn": "«El observador crea la realidad» no es un resultado de la física. Hubo físicos serios, como Eugene Wigner en los años sesenta, que pensaron que la conciencia producía el colapso; él mismo dejó la idea, y hoy la defienden muy pocos. Las interpretaciones de la tabla no la necesitan: cuando hablan de observador, alcanza con un aparato que deje registro. Cuando alguien venda sanación «cuántica», ya sabés qué preguntar.",
             },
             {
-                "h": "Bell: el mundo no es local",
-                "r": "En 1935 Einstein, Podolsky y Rosen pensaron en dos partículas que salieron juntas y se separaron: al medir una se sabe algo de la otra. Eso no asombra a nadie. Si ponés un guante en cada caja y las mandás a Salta y a Ushuaia, quien abre una sabe qué hay en la otra, porque ya *estaba* ahí. Einstein creía que acá pasaba lo mismo. El irlandés John **Bell** (1928-1990) demostró en 1964 que, si fuera así, las coincidencias no podrían superar cierto límite, y que la teoría cuántica dice que lo superan. Desde 1972 se midió muchas veces: lo superan. El premio Nobel de 2022 fue por esos experimentos.",
+                "h": "Bell: ¿es local el mundo?",
+                "r": "En 1935 Einstein, Podolsky y Rosen pensaron en dos partículas que salieron juntas y se separaron: al medir una se sabe algo de la otra. Eso no asombra a nadie. Si ponés un guante en cada caja y las mandás a Salta y a Ushuaia, quien abre una sabe qué hay en la otra, porque ya *estaba* ahí. Einstein creía que acá pasaba lo mismo. El norirlandés John **Bell** (1928-1990) demostró en 1964 que, si fuera así, las coincidencias no podrían superar cierto límite, y que la teoría cuántica dice que lo superan. Desde 1972 se midió muchas veces: lo superan. El premio Nobel de 2022 fue por esos experimentos.",
                 "ex": [
                     ["Los guantes de Einstein no alcanzan: ninguna lista de propiedades fijadas al salir, por ingeniosa que sea, reproduce los números.", "el teorema de Bell, dicho sin fórmulas"],
                 ],
@@ -112,9 +112,9 @@ WEEK = {
                 "h": "¿Qué es una especie?",
                 "r": "Para Aristóteles una especie tenía una forma, y los individuos la repetían. Darwin (semana 75) disolvió eso: no hay un tigre ideal, hay una población que cambia. Ernst **Mayr** (1904-2005) dio la definición más enseñada: son de la misma especie los que pueden cruzarse entre sí y tener descendencia fértil, y no con otros. Sirve para perros y falla para las bacterias, que no se cruzan, y para los fósiles. Por eso David Hull y Michael Ghiselin propusieron algo raro y potente: una especie no es una *clase* de cosas, sino un **individuo** repartido en el tiempo, como una familia. Nace, se ramifica y muere.",
                 "ex": [
-                    ["Dos gaviotas vecinas se cruzan, y cada población con la siguiente, hasta dar una vuelta; en las puntas, las aves ya no se cruzan. ¿Una especie o dos?", "el caso de las «especies en anillo», en versión simplificada"],
+                    ["Dos gaviotas vecinas se cruzan, y cada población con la siguiente, hasta dar una vuelta; en las puntas, las aves ya no se cruzan. ¿Una especie o dos?", "el caso de las «especies en anillo», como lo cuentan los manuales; los estudios genéticos de 2004 mostraron que las gaviotas reales no forman un anillo tan prolijo, y el problema queda igual"],
                 ],
-                "warn": "Que no haya esencias no quiere decir que clasificar sea un capricho. John Dupré habla de un **realismo promiscuo**: hay muchas maneras correctas de cortar el mundo vivo, según qué se investigue, y también muchas incorrectas. Un delfín no es un pez con ningún criterio que sirva para algo.",
+                "warn": "Que no haya esencias no quiere decir que clasificar sea un capricho. John Dupré habla de un **realismo promiscuo**: hay muchas maneras correctas de cortar el mundo vivo, según qué se investigue, y también muchas incorrectas. Una vez defendió que las ballenas podían contarse como peces, porque «pez» es una palabra de pescadores antes que de zoólogos; después lo dudó. A las ballenas con los helechos, en cambio, no las junta ningún criterio que sirva para algo.",
             },
             {
                 "h": "Las enjutas de San Marcos",
@@ -133,7 +133,7 @@ WEEK = {
                     ["La vida no tomó el planeta por combate, sino tejiendo redes.", "Margulis y Dorion Sagan, *Microcosmos* (1986), en resumen"],
                     ["El «gen de» la depresión o de la inteligencia: casi siempre quiere decir una diferencia estadística chica, en una población y un ambiente dados.", "la advertencia que se sigue de Lewontin"],
                 ],
-                "warn": "La tesis de las mitocondrias está hoy en todos los manuales. Otras de Margulis, como que casi toda especie nueva nace por simbiosis, no convencieron a la mayoría. Y al final de su vida defendió ideas sin apoyo sobre el sida: haber tenido razón una vez contra todos no da crédito para siempre.",
+                "warn": "La tesis de las mitocondrias está hoy en todos los manuales. Otras de Margulis, como que casi toda especie nueva nace por simbiosis, no convencieron a la mayoría. Y en sus últimos años puso en duda, contra toda la evidencia, que el sida lo causara el VIH: haber tenido razón una vez contra todos no da crédito para siempre.",
             },
             {
                 "h": "¿Cuándo algo está vivo?",
@@ -254,7 +254,7 @@ WEEK = {
         pensador("Hans Reichenbach", 1891, 1953, "Alemania y Estados Unidos", "Europa", "Antes de medir el espacio hay que acordar algo: qué cuenta como una regla que no cambia."),
         pensador("Carl Hempel", 1905, 1997, "Alemania y Estados Unidos", "Estados Unidos y Canadá", "Explicar es deducir de leyes: el modelo que todos citan para corregirlo."),
         pensador("David Bohm", 1917, 1992, "Estados Unidos, Brasil e Inglaterra", "Estados Unidos y Canadá", "Partículas de verdad, guiadas por una onda: la cuántica se podía contar de otra manera."),
-        pensador("John Bell", 1928, 1990, "Irlanda del Norte y Suiza", "Europa", "Convirtió una discusión filosófica en una desigualdad que se mide: el mundo no es local."),
+        pensador("John Bell", 1928, 1990, "Irlanda del Norte y Suiza", "Europa", "Convirtió una discusión filosófica en una desigualdad que se mide: los guantes de Einstein no alcanzan."),
         pensador("Richard Lewontin", 1929, 2021, "Estados Unidos", "Estados Unidos y Canadá", "El organismo no es la salida de un programa: genes y ambiente se hacen entre sí."),
         pensador("Ian Hacking", 1936, 2023, "Canadá", "Estados Unidos y Canadá", "Si lo podés usar para hacer otra cosa, es real."),
         pensador("Lynn Margulis", 1938, 2011, "Estados Unidos", "Estados Unidos y Canadá", "Tus células nacieron de una convivencia entre bacterias."),

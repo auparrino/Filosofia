@@ -66,12 +66,12 @@ WEEK = {
                 "ex": [
                     ["Los cārvāka también admiten la inferencia conocida en la vida corriente; niegan la que algunos construyen pasando por encima de lo mundano.", "Purandara, citado por el budista Kamalashila en su comentario al *Tattvasaṃgraha* (siglo VIII), en resumen"],
                 ],
-                "warn": "El verso más famoso, «mientras viva, que viva feliz; que tome *ghee* aunque se endeude», está en Madhava y aparece deformado. El estudioso Ramkrishna Bhattacharya reunió las versiones más antiguas: dicen «mientras viva, que viva feliz: nada escapa a la muerte». Lo del *ghee* a crédito parece un chiste de los adversarios que terminó pasando por doctrina.",
+                "warn": "El verso más famoso, «mientras viva, que viva feliz; que tome *ghee* aunque se endeude», aparece al final del capítulo de Madhava. Al comienzo, el mismo capítulo trae otra versión: «nada queda fuera del alcance de la muerte». El estudioso Ramkrishna Bhattacharya sostiene que esa es la original y que la del *ghee* a crédito la deforma: un chiste de los adversarios habría terminado pasando por doctrina.",
                 "tip": "Es el mismo problema de los sofistas contados por Platón. Una regla útil para leer historia: cuando de una escuela solo quedan las palabras de sus críticos, buscá quién ganaba si parecían tontos.",
             },
             {
                 "h": "Pescado con espinas: el placer y los curas",
-                "r": "Si no hay otra vida, el fin es el **placer** en esta. Los rivales dicen que el placer siempre viene mezclado con dolor y que por eso hay que renunciar a él. El cārvāka contesta con la cocina: quien quiere pescado lo compra con escamas y espinas, se queda con lo que sirve y tira el resto; nadie deja de sembrar arroz porque haya animales que se lo coman. La otra mitad de la doctrina es crítica social. Los sacrificios, las ofrendas a los muertos y las diferencias entre castas son el **sustento** de quienes los administran. Si el animal sacrificado va directo al cielo, pregunta uno de los versos, ¿por qué el oficiante no sacrifica a su padre?",
+                "r": "Si no hay otra vida, el fin es el **placer** en esta. Los rivales dicen que el placer siempre viene mezclado con dolor y que por eso hay que renunciar a él. El cārvāka contesta con la cocina: quien quiere pescado lo compra con escamas y espinas, se queda con lo que sirve y tira el resto; nadie deja de sembrar arroz porque haya animales que se lo coman. La otra mitad de la doctrina es crítica social. Los sacrificios y las ofrendas a los muertos no dan ningún fruto, y los deberes de cada casta tampoco: son el **sustento** de quienes los administran. Si el animal sacrificado va directo al cielo, pregunta uno de los versos, ¿por qué el oficiante no sacrifica a su padre?",
                 "ex": [
                     ["«Si la ofrenda satisface a los muertos, entonces es inútil darles provisiones a los que salen de viaje.»", "verso atribuido a Brihaspati, en *Sarvadarśanasaṃgraha* 1, traducción nuestra"],
                     ["El único infierno es el dolor de este mundo, como el de una espina; el único Señor, el rey que todos ven; la única liberación, que el cuerpo se deshaga.", "*Sarvadarśanasaṃgraha* 1, en resumen"],
@@ -85,7 +85,7 @@ WEEK = {
                     ["«Los elementos como la tierra son conocidos por todo el mundo. Pero, si se los examina, tampoco ellos se sostienen; ¿qué decir de los otros?»", "Jayarashi, *Tattvopaplavasiṃha*, introducción, traducción nuestra"],
                     ["«En el trato con el mundo, el niño y el sabio son iguales.»", "verso que cita Jayarashi al comienzo del *Tattvopaplavasiṃha*, traducción nuestra"],
                 ],
-                "warn": "Se discute si Jayarashi es un cārvāka. Quienes lo aceptan (como Eli Franco) señalan que se apoya en Brihaspati; quienes no, que un materialista tiene que creer al menos en la materia. La introducción de la *Stanford Encyclopedia* lo presenta como un escéptico vagamente ligado a la escuela.",
+                "warn": "Se discute si Jayarashi es un cārvāka. Quienes lo aceptan (como Eli Franco) señalan que se apoya en Brihaspati; quienes no, que un materialista tiene que creer al menos en la materia. Piotr Balcerowicz, en la *Stanford Encyclopedia*, propone un punto medio: un escéptico formado en la escuela, de la que sería una rama nada ortodoxa.",
                 "tip": "Compará con Sexto Empírico (semana 24). Los dos atacan el criterio de verdad y los dos dicen que se puede vivir siguiendo las costumbres. Sexto busca la tranquilidad; Jayarashi no promete ningún premio. Y con Nagarjuna (semana 114): los dos demuelen sin poner tesis propias, pero Nagarjuna lo hace para abrir el camino de Buda.",
             },
             {
@@ -239,8 +239,8 @@ WEEK = {
     ],
     "literatura": [
         obra("Anónimo (en el Mahābhārata)", "Mahābhārata, libro XII: el asceta Chārvāka en la coronación de Yudhishthira", 300, "poema",
-             "Un falso asceta llamado Chārvāka le grita al rey vencedor que es un asesino de sus parientes, y los brahmanes lo queman con la mirada. La épica lo presenta como un demonio; hoy cuesta no darle algo de razón.", dp=True),
-        obra("John Godfrey Saxe", "«Los ciegos y el elefante»", 1872, "poema",
+             "Un falso asceta llamado Chārvāka le grita al rey vencedor que es un asesino de sus parientes, y los brahmanes lo fulminan con un sonido sagrado. La épica lo presenta como un demonio; hoy cuesta no darle algo de razón.", dp=True),
+        obra("John Godfrey Saxe", "«Los ciegos y el elefante»", 1865, "poema",
              "El poema estadounidense que hizo famosa la fábula en inglés: seis hombres del Indostán, y la moraleja puesta contra los teólogos que discuten sobre un elefante que ninguno vio.", dp=True),
         obra("U. R. Ananthamurthy", "Samskara", 1965, "novela",
              "En un pueblo de brahmanes muere uno que comía carne y se reía de los ritos, y nadie se atreve a cremarlo. El hedonista muerto pone a prueba a los vivos: la crítica cārvāka hecha novela, escrita en kannada."),

@@ -173,7 +173,7 @@ WEEK = {
                 "h": "Las objeciones a la apuesta",
                 "r": "La apuesta tiene objeciones serias. Pascal anticipa una: «no puedo creer a voluntad»; responde que se puede empezar por los hábitos (tomar agua bendita, hacer decir misas), y que eso disminuye las pasiones que impiden creer. Las demás llegaron después.",
                 "table": {"head": ["Objeción", "Quién", "Qué ataca"], "rows": [
-                    ["hay muchos dioses posibles: un imán podría razonar igual", "Diderot, *Pensamientos filosóficos* (1746)", "que las opciones sean solo dos"],
+                    ["hay muchos dioses posibles: «un imán puede decir lo mismo que Pascal»", "Diderot, *Adición a los pensamientos filosóficos* (1770) § 59", "que las opciones sean solo dos"],
                     ["la creencia no se elige", "el libertino del propio texto", "que se pueda «apostar» por una creencia"],
                     ["un Dios justo no premiaría una fe por interés", "William James (semana 82), entre otros", "que la apuesta lleve a la fe que salva"],
                     ["con infinitos en juego, cualquier cosa se justifica", "la «extorsión de Pascal» (Bostrom, 2009)", "el uso de valores infinitos en una decisión"],

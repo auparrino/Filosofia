@@ -49,10 +49,10 @@ WEEK = {
                     ["la norma (*hukm*)", "la bebida de dátiles también está prohibida"],
                 ]},
                 "ex": [
-                    ["Decir «me parece bien» sin apoyarse en una fuente es darse a uno mismo el lugar de legislador.", "la crítica de al-Shafii a la preferencia personal del jurista (*istihsan*), en la *Risala*, en resumen"],
+                    ["Decir «me parece bien» sin apoyarse en una fuente es darse a uno mismo el lugar de legislador.", "la crítica de al-Shafii a la preferencia personal del jurista (*istihsan*), en resumen"],
                 ],
                 "warn": "La lista cerrada de cuatro fuentes es la de los manuales posteriores. Al-Shafii las trata a todas, pero Wael Hallaq mostró que durante casi un siglo la *Risala* tuvo poca influencia: el «padre de la teoría del derecho» lo es, en buena parte, por lo que hicieron después con él.",
-                "more": "Lo difícil es encontrar la *illa*. ¿El vino está prohibido porque emborracha, porque es rojo o porque se hace con uva? Los juristas armaron pruebas para eliminar candidatos: ¿sigue la norma cuando falta el rasgo?, ¿aparece el rasgo sin la norma? Se parecen mucho a los métodos que Mill va a proponer para encontrar causas (semana 74).",
+                "more": "Lo difícil es encontrar la *illa*. ¿El vino está prohibido porque emborracha, porque es rojo o porque se hace con uva? Los juristas armaron pruebas para eliminar candidatos: ¿sigue la norma cuando falta el rasgo?, ¿aparece el rasgo sin la norma? Se parecen mucho a los métodos que Mill va a proponer para encontrar causas (semana 75).",
             },
             {
                 "h": "Ijtihad y taqlid: ¿se cerró la puerta?",
@@ -67,7 +67,7 @@ WEEK = {
                 "h": "Averroes jurista: por qué no se ponen de acuerdo",
                 "r": "El Averroes de los latinos comentaba a Aristóteles. El de Córdoba escribió también un manual de derecho, *Comienzo para el que se esfuerza y meta del que se conforma* (*Bidayat al-mujtahid*), y lo hizo de un modo raro: en cada tema expone qué dijeron las escuelas y después explica **la causa del desacuerdo**. Una palabra ambigua, dos hadices que chocan, una analogía que unos aceptan y otros no. El lector aprende a razonar, no una lista de soluciones.",
                 "ex": [
-                    ["Muchos creen que el mejor jurista es el que se sabe más casos. Es como creer que el zapatero es el que tiene muchos zapatos, y no el que sabe hacerlos: un día va a llegar alguien con un pie en el que no entra ninguno.", "Averroes, *Bidayat al-mujtahid*, en la parte sobre el cambio de moneda, en resumen"],
+                    ["Muchos creen que el mejor jurista es el que se sabe más casos. Es como creer que el zapatero es el que tiene muchos zapatos, y no el que sabe hacerlos: un día va a llegar alguien con un pie en el que no entra ninguno, y habrá que ir a buscar al que los hace.", "Averroes, *Bidayat al-mujtahid*, en la parte sobre el cambio de moneda, en resumen"],
                     ["Dos médicos que discrepan pueden tener los dos buenas razones: uno le cree más a un estudio, el otro a otro.", "un paralelo nuestro para la «causa del desacuerdo»"],
                 ],
                 "tip": "Es la misma persona que en el *Tratado decisivo* (semana 34) dice que la ley manda filosofar. Para él son dos usos del mismo talento: entender por qué una razón convence.",
@@ -116,7 +116,7 @@ WEEK = {
             },
             {
                 "h": "Contra la definición",
-                "r": "Los lógicos dicen: un concepto se alcanza definiendo, y un juicio se prueba con un silogismo. Ibn Taymiyya ataca las dos cosas en la *Refutación de los lógicos*. Si oís «el hombre es un animal racional», pasa una de dos: ya sabías qué era un hombre, y entonces la definición no te enseñó nada, o no lo sabías, y entonces solo tenés la palabra de alguien que no dio pruebas. La definición hace lo que hace un nombre: **separa** una cosa de otras, no entrega su esencia. Los agricultores, los médicos y los gramáticos trabajaron siempre sin definiciones de género y diferencia.",
+                "r": "Los lógicos dicen: un concepto se alcanza definiendo, y un juicio se prueba con un silogismo. Ibn Taymiyya ataca las dos cosas en la *Refutación de los lógicos*. Si oís «el hombre es un animal racional», pasa una de dos: ya sabías qué era un hombre, y entonces la definición no te enseñó nada, o no lo sabías, y entonces solo tenés la palabra de alguien que no dio pruebas. La definición hace lo que hace un nombre: **separa** una cosa de otras, no entrega su esencia. Los juristas, los gramáticos, los médicos y los artesanos trabajaron siempre sin definiciones de género y diferencia.",
                 "ex": [
                     ["Si el que define conoció la cosa sin definición, se cae la tesis de que solo se conoce por definición; y si la conoció por otra, hay que preguntar lo mismo de esa, sin fin.", "Ibn Taymiyya, en *Compendio de fetuas* IX, p. 44, en resumen"],
                 ],
@@ -125,7 +125,7 @@ WEEK = {
             },
             {
                 "h": "Contra el silogismo",
-                "r": "«Todo lo que emborracha está prohibido; esto emborracha; luego, esto está prohibido.» ¿De dónde sacaste el «todo»? De haber visto casos y pasar de unos a otros por su semejanza, es decir, por **analogía**, el método que los lógicos despreciaban porque «solo da opinión». Entonces el silogismo no puede ser más seguro que la analogía que lo alimenta: son el mismo razonamiento vestido de dos maneras. Y además los universales están en la mente. En el mundo hay esta botella y aquella, y a eso no llega ninguna premisa universal si no miramos.",
+                "r": "«Todo fuego quema; esto es fuego; luego, esto quema.» ¿De dónde sacaste el «todo»? De haber visto casos y pasar de unos a otros por su semejanza, es decir, por **analogía**, el método que los lógicos despreciaban porque «solo da opinión». Entonces el silogismo no puede ser más seguro que la analogía que lo alimenta: son el mismo razonamiento vestido de dos maneras. Y además los universales están en la mente. En el mundo hay este fuego y aquel, y a eso no llega ninguna premisa universal si no miramos.",
                 "table": {"head": ["", "Los lógicos", "Ibn Taymiyya"], "rows": [
                     ["qué da certeza", "el silogismo", "la fuerza de la materia: qué tan bien conocemos el vínculo entre las dos cosas"],
                     ["la analogía", "da solo opinión", "da lo mismo que el silogismo, según el caso"],
@@ -135,8 +135,8 @@ WEEK = {
                 "ex": [
                     ["Quien ya sabe que este uno es la mitad de estos dos no necesitó deducirlo de «todo uno es la mitad de todo dos».", "el ejemplo de Ibn Taymiyya, *Compendio de fetuas* IX, p. 107, en resumen"],
                 ],
-                "warn": "Hay una respuesta fuerte. Que el «todo» se haya aprendido de casos no quita que, una vez que lo tenemos, la conclusión se siga con necesidad: una cosa es cómo se descubre una premisa y otra si el argumento es válido (semana 4).",
-                "more": "Los escépticos griegos ya habían dicho que el silogismo gira en círculo (semana 24), y Mill lo va a repetir en el siglo XIX (semana 74). Que solo existan individuos es también la tesis de Ockham (semana 38), casi contemporáneo de Ibn Taymiyya. No hay ningún indicio de que se hayan leído.",
+                "warn": "La crítica vale para lo que se sabe por la razón y la experiencia. Con «todo lo que emborracha está prohibido» es distinto, aclara: ese «todo» lo dijo el Profeta, y ahí la premisa universal sí hace falta. Y hay una respuesta fuerte de los lógicos. Que el «todo» se haya aprendido de casos no quita que, una vez que lo tenemos, la conclusión se siga con necesidad: una cosa es cómo se descubre una premisa y otra si el argumento es válido (semana 4).",
+                "more": "Sexto Empírico, el escéptico de la semana 24, ya había dicho que el silogismo gira en círculo (*Esbozos pirrónicos* II 195-196), y Mill lo va a repetir en el siglo XIX (semana 75). Que solo existan individuos es también la tesis de Ockham (semana 38), casi contemporáneo de Ibn Taymiyya. No hay ningún indicio de que se hayan leído.",
             },
             {
                 "h": "Para qué sirve la ley: de al-Juwayni a al-Ghazali",
@@ -159,7 +159,7 @@ WEEK = {
             },
             {
                 "h": "¿Y si el fin contradice la letra?",
-                "r": "**Al-Tufi**, un hanbalí de la generación de Ibn Taymiyya, comentó un hadiz brevísimo, «ni daño ni daño por daño», y sacó una conclusión que asustó a todos: en los asuntos entre personas (no en el culto), si el interés de la gente choca con un texto, **prevalece el interés**. Al-Shatibi no llega ahí: los intereses que cuentan son los que ordena la ley, no los deseos. En la Delhi del siglo XVIII, **Shah Waliullah** suma historia: las normas tomaron la forma de las costumbres de un pueblo, y hay que distinguir el fin de esa forma. En el siglo XX el tunecino Ibn Ashur agrega a la lista la libertad y la igualdad.",
+                "r": "**Al-Tufi**, un hanbalí de la generación de Ibn Taymiyya, comentó un hadiz brevísimo, «ni daño ni daño por daño», y sacó una conclusión que todavía se discute: en los asuntos entre personas (no en el culto), si el interés de la gente choca con un texto, **prevalece el interés**. Al-Shatibi no llega ahí: los intereses que cuentan son los que ordena la ley, no los deseos. En la Delhi del siglo XVIII, **Shah Waliullah** suma historia: las normas tomaron la forma de las costumbres de un pueblo, y hay que distinguir el fin de esa forma. En el siglo XX el tunecino Ibn Ashur agrega a la lista la libertad y la igualdad.",
                 "ex": [
                     ["Un banco «islámico» que evita la palabra interés y cobra lo mismo con otro nombre: cumple la letra. ¿Cumple el fin de la prohibición?", "un ejemplo nuestro, de una discusión real en las finanzas de hoy"],
                 ],
@@ -201,7 +201,7 @@ WEEK = {
         "Me convence la mitad. Cuando mi tía, que vendía verdura en el Mercado Central, tocaba un tomate y decía «este no llega a mañana», no aplicaba ninguna premisa universal: había tocado muchos tomates. Si le pedías la regla, la inventaba en el momento, y era peor que su mano. Ibn Taymiyya describe bien ese saber: va de caso en caso y no le debe nada al género y la diferencia. Pero hay una cosa que mi tía no podía hacer con su mano, y es discutir con alguien que no estaba de acuerdo. Para eso hay que decir la regla en voz alta, y ahí la lógica sirve, no porque descubra nada, sino porque deja a la vista dónde se separan dos personas. Al-Shatibi hace justo eso con la ley: junta cientos de casos y se anima a decir el principio, para que otro pueda contestarle. Lo que me queda pendiente es su confianza en que el principio sale limpio de los casos. En sus ejemplos hay mujeres y esclavos en lugares que hoy nos parecen injustos, y él los vio como buenos modales. La inducción junta también los prejuicios del que junta.",
     ),
     "dilemas": [
-        dilema("Un ejército va a tomar una ciudad y hace marchar adelante a doscientos vecinos secuestrados. Si los defensores disparan, matan a sus propios vecinos. Si no disparan, la ciudad cae y, por lo que ya pasó en otras, van a morir muchos miles, incluidos los doscientos.",
+        dilema("Un ejército invade un país chico y hace marchar adelante a doscientos vecinos secuestrados. Si los defensores disparan, matan a su propia gente. Si no disparan, el país cae y, por lo que ese ejército ya hizo en otros, van a morir casi todos, incluidos los doscientos.",
                "¿Se puede disparar?",
                [
                    opcion("Sí, porque el peligro es de todos, es seguro y no hay otra salida.",
@@ -210,14 +210,14 @@ WEEK = {
                           "Las tres condiciones casi nunca se saben antes. El que quiere disparar siempre va a decir que el peligro era seguro."),
                    opcion("No: matar a un inocente está prohibido aunque el resultado sea peor.",
                           "los juristas que se atienen al texto, y una ética del deber (Kant, semana 64)",
-                          "El que mata a los miles es el otro ejército; el que mataría a los vecinos serías vos.",
-                          "Es difícil decirles eso a los miles. Y los doscientos mueren de todos modos."),
+                          "El que mata a los demás es el otro ejército; el que mataría a los vecinos serías vos.",
+                          "Es difícil decirles eso a los que van a morir. Y los doscientos mueren de todos modos."),
                    opcion("Sí, porque se salvan más vidas de las que se pierden.",
                           "el utilitarismo (semana 74)",
-                          "Todas las vidas pesan igual, y miles son más que doscientos.",
+                          "Todas las vidas pesan igual, y un país entero es más que doscientos.",
                           "Al-Ghazali rechaza justo esto con su ejemplo del barco: si contar alcanzara, cualquiera podría tirar a otro al agua."),
                ],
-               "Ahora los doscientos son vecinos de otra ciudad, no de la tuya, y los defensores dicen que eso «simplifica las cosas». ¿Qué fin de la ley estarían preservando?"),
+               "Ahora los doscientos son de un país vecino, no del tuyo, y los defensores dicen que eso «simplifica las cosas». ¿Qué fin de la ley estarían preservando?"),
         dilema("Son las tres de la mañana en un pueblo de La Pampa. A la farmacia de turno llega un hombre a buscar insulina para su hijo. La receta venció hace dos días y el hospital más cercano está a cien kilómetros. La norma dice, sin excepciones, que con receta vencida no se vende.",
                "¿Qué debería hacer la farmacéutica?",
                [

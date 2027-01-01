@@ -53,22 +53,22 @@ WEEK = {
             },
             {
                 "h": "La querella de las mujeres: Fonte y Marinella",
-                "r": "Christine de Pizan abrió en 1401 una discusión que duró cuatro siglos, la *querelle des femmes*, la **querella de las mujeres**: ¿son inferiores por naturaleza? En Venecia, en 1600, salieron dos respuestas a la vez. ***El mérito de las mujeres***, de **Moderata Fonte** (seudónimo de Modesta Pozzo, muerta en un parto en 1592), es un diálogo entre siete mujeres en un jardín, sin varones: una soltera, una viuda y varias casadas discuten si conviene casarse y por qué los hombres mandan. ***La nobleza y la excelencia de las mujeres***, de **Lucrezia Marinella**, contesta al panfleto de Giuseppe Passi sobre los defectos femeninos, y lo hace como en la universidad: toma los argumentos de Aristóteles y los da vuelta con sus propias premisas.",
+                "r": "Christine de Pizan abrió en 1401 una discusión que duró cuatro siglos, la *querelle des femmes*, la **querella de las mujeres**: ¿son inferiores por naturaleza? En Venecia, en 1600, salieron dos respuestas a la vez. ***El mérito de las mujeres***, de **Moderata Fonte** (seudónimo de Modesta Pozzo, muerta en un parto en 1592), es un diálogo entre siete mujeres en un jardín, sin varones: solteras, viudas y casadas discuten si conviene casarse y por qué los hombres mandan. ***La nobleza y la excelencia de las mujeres***, de **Lucrezia Marinella**, contesta al panfleto de Giuseppe Passi sobre los defectos femeninos, y lo hace como en la universidad: toma los argumentos de Aristóteles y los da vuelta con sus propias premisas.",
                 "table": {"head": ["", "Moderata Fonte", "Lucrezia Marinella"], "rows": [
                     ["la forma", "diálogo entre amigas", "tratado con autoridades y silogismos"],
                     ["el argumento", "la sujeción es un abuso hecho costumbre, no un orden natural", "si el cuerpo refleja el alma, como dicen los filósofos, el de las mujeres prueba un alma más noble"],
                     ["la tesis", "las mujeres valen y pueden vivir solas", "las mujeres son superiores"],
                 ]},
                 "ex": [
-                    ["Corinna, la soltera, prefiere estudiar y no depender de nadie; la viuda del grupo dice que enviudar le devolvió la libertad.", "Moderata Fonte, *El mérito de las mujeres* (1600), primera jornada, en resumen"],
+                    ["Corinna, la soltera, prefiere estudiar y no depender de nadie; una de las viudas dice que enviudar le devolvió la libertad.", "Moderata Fonte, *El mérito de las mujeres* (1600), primera jornada, en resumen"],
                 ],
                 "warn": "Marinella argumenta la superioridad, y suena a exageración. Leelo como lo que es en una disputa: si las premisas de Aristóteles sirven para probar lo contrario de lo que él concluía, el problema está en las premisas.",
             },
             {
                 "h": "Gournay, van Schurman y Poulain: la igualdad",
-                "r": "**Marie de Gournay**, la editora de Montaigne (semana 43), cambió la pregunta. En *Igualdad de los hombres y las mujeres* (1622) dice que no va a defender ninguna superioridad: se conforma con la **igualdad**. El ser humano, razona, no es ni varón ni mujer en lo que lo hace humano, que es el alma racional; el sexo solo sirve para la reproducción. Si las mujeres llegan menos lejos es porque no se las educa. La holandesa **Anna Maria van Schurman** (1607-1678) argumentó en latín, en forma silogística, que el estudio conviene a una mujer cristiana. Y **François Poulain de la Barre**, un cura cartesiano, dio la fórmula en 1673: «la mente no tiene sexo». Si el alma es una cosa que piensa (semana 47), no hay almas de varón y de mujer.",
+                "r": "**Marie de Gournay**, la editora de Montaigne (semana 43), cambió la pregunta. En *Igualdad de los hombres y las mujeres* (1622) dice que no va a defender ninguna superioridad: se conforma con la **igualdad**. El ser humano, razona, no es ni varón ni mujer en lo que lo hace humano, que es el alma racional; el sexo solo sirve para la reproducción. Si las mujeres llegan menos lejos es porque no se las educa. La holandesa **Anna Maria van Schurman** (1607-1678) argumentó en latín, en forma silogística, que el estudio conviene a una mujer cristiana. Y **François Poulain de la Barre**, un cartesiano que después fue cura y terminó calvinista en Ginebra, dio la fórmula en 1673: «la mente no tiene sexo». Si el alma es una cosa que piensa (semana 47), no hay almas de varón y de mujer.",
                 "ex": [
-                    ["Nada se parece más a un gato en una ventana que una gata.", "Marie de Gournay, *Igualdad de los hombres y las mujeres* (1622), en resumen de su broma"],
+                    ["«No hay nada más parecido al gato en una ventana que la gata.»", "Marie de Gournay, *Igualdad de los hombres y las mujeres* (1622), en traducción nuestra: ella avisa que es una broma, y le sirve de argumento"],
                     ["«La mente no tiene sexo.»", "Poulain de la Barre, *De la igualdad de los dos sexos* (1673), en traducción nuestra"],
                 ],
                 "warn": "El dualismo de Descartes tiene mala prensa en el feminismo del siglo XX, porque desprecia el cuerpo. En el XVII fue un arma: si lo que cuenta es la mente, y la mente no tiene sexo, el argumento de la naturaleza débil se cae.",
@@ -117,7 +117,7 @@ WEEK = {
             },
             {
                 "h": "Astell: la tiranía en casa",
-                "r": "**Mary Astell** (1666-1731), hija de un comerciante de carbón, soltera, cartesiana, anglicana y conservadora, propuso en 1694 un retiro donde las mujeres pudieran estudiar sin casarse. Sus *Reflexiones sobre el matrimonio* (1700) parten de un divorcio escandaloso y preguntan qué firma una mujer al casarse: elige a un amo y no puede echarlo. En el prólogo de 1706 toma el vocabulario de los liberales, que en 1688 habían destituido a un rey por gobernar sin ley, y lo aplica al marido. Si el poder arbitrario es malo en el Estado, ¿por qué es bueno en la familia? El argumento tiene una trampa que se suele pasar por alto: Astell no creía en el derecho a rebelarse contra el rey. Les dice a los liberales que sean coherentes, y que elijan.",
+                "r": "**Mary Astell** (1666-1731), hija de un comerciante de carbón, soltera, cartesiana, anglicana y conservadora, propuso en 1694 un retiro donde las mujeres pudieran estudiar sin casarse. Sus *Reflexiones sobre el matrimonio* (1700) parten de una separación escandalosa, la de los duques de Mazarin, y preguntan qué firma una mujer al casarse: elige a un amo y no puede echarlo. En el prólogo de 1706 toma el vocabulario de los liberales, que en 1688 habían destituido a un rey por gobernar sin ley, y lo aplica al marido. Si el poder arbitrario es malo en el Estado, ¿por qué es bueno en la familia? El argumento tiene una trampa que se suele pasar por alto: Astell no creía en el derecho a rebelarse contra el rey. Les dice a los liberales que sean coherentes, y que elijan.",
                 "ex": [
                     ["«Si todos los hombres nacen libres, ¿cómo es que todas las mujeres nacen esclavas?»", "Astell, *Reflexiones sobre el matrimonio*, prólogo de 1706, en traducción nuestra"],
                     ["Las palabras «voluntad inconstante, incierta, desconocida y arbitraria» de otro son las que usa Locke para definir la servidumbre.", "Locke, *Segundo tratado* § 22 (semana 54); Astell las pone en cursiva"],
@@ -127,11 +127,11 @@ WEEK = {
             },
             {
                 "h": "Du Châtelet: en defensa de las hipótesis",
-                "r": "En la semana 58 viste a **Émilie du Châtelet** (1706-1749) unir a Leibniz con Newton. Hay un capítulo de las *Instituciones de física* (1740) que se adelanta a la filosofía de la ciencia: el 4, sobre las **hipótesis**. Los newtonianos repetían el «no invento hipótesis» de su maestro. Du Châtelet contesta que sin hipótesis no hay ciencia: son como el andamio de una casa, que se saca cuando la casa está hecha. Copérnico empezó con una. La regla es otra: que no contradigan lo que ya se sabe, que se sigan de ellas consecuencias observables y que se abandonen apenas una falla. Un solo experimento no alcanza para admitir una hipótesis, resume, pero uno solo en contra alcanza para rechazarla.",
+                "r": "En la semana 58 viste a **Émilie du Châtelet** (1706-1749) unir a Leibniz con Newton. Hay un capítulo de las *Instituciones de física* (1740) que se adelanta a la filosofía de la ciencia: el 4, sobre las **hipótesis**. Los newtonianos repetían el «no invento hipótesis» de su maestro. Du Châtelet contesta que sin hipótesis no habría, por ejemplo, astronomía: Copérnico y Kepler empezaron con una, y a fuerza de corregirlas se llegó a lo que hoy se sabe. Suponer algo, además, hace que a uno se le ocurran experimentos que sin eso no habría pensado. La regla es otra: que no contradigan lo que ya se sabe, que se sigan de ellas consecuencias observables y que no se las haga pasar por verdades. Un solo experimento a favor no alcanza para admitir una hipótesis; uno solo en contra alcanza para rechazarla, al menos en la parte que falló.",
                 "ex": [
                     ["Un astrónomo que se prohibiera suponer nada antes de tener la prueba no sabría siquiera adónde apuntar el telescopio.", "la idea del capítulo, con un ejemplo nuestro"],
                 ],
-                "warn": "Que baste un caso en contra para rechazar una hipótesis recuerda a Popper (semana 92). El parecido tiene un límite: du Châtelet cree que una hipótesis bien confirmada puede volverse verdad establecida, y Popper lo niega.",
+                "warn": "Que baste un caso en contra para rechazar una hipótesis recuerda a Popper (semana 92). El parecido tiene un límite: du Châtelet cree que una hipótesis muy confirmada llega a ser tan probable que se la puede dar por cierta, y Popper lo niega.",
             },
             {
                 "h": "Shepherd contra Hume",
@@ -154,7 +154,7 @@ WEEK = {
                     ["Si en la historia del racionalismo ponés a Conway y a Cavendish, el siglo XVII deja de ser el triunfo de la materia muerta: había una alternativa publicada, y perdió.", "un ejemplo de cómo cambia el relato, y no solo la lista"],
                 ],
                 "warn": "También se puede recuperar mal: elogiar sin discutir, buscar en 1666 a una feminista de hoy, o citar a Conway solo cuando se habla de mujeres. Tratar a alguien como filósofa es objetarle.",
-                "tip": "El borrado no es solo europeo. Sor Juana te espera en la semana 173 y las filósofas africanas en la 166, con el mismo problema del archivo y otros propios.",
+                "tip": "El borrado no es solo europeo. Lo viste con las filósofas africanas (semana 166) y con Sor Juana (semana 173): el mismo problema del archivo, y otros propios.",
             },
         ],
     },
@@ -238,7 +238,7 @@ WEEK = {
         ["límite del mal (Conway)", "la idea de que ninguna criatura puede empeorar hasta el infinito, y de que por eso todo castigo termina y todo vuelve al bien", "«El mal tiene límites, y el bien no tiene ninguno» (*Principios* VII, § 1).", "Es una forma de la restauración universal que ya defendió Orígenes, no un optimismo sobre este mundo."],
         ["amor a las criaturas (Masham)", "la tesis de que el amor a personas y cosas es condición para poder amar a Dios, contra quienes lo reservaban solo para él", "*Discurso sobre el amor de Dios* (1696), contra Norris y Astell.", "No opone lo humano a lo divino: dice que uno es la escuela del otro."],
         ["dominio arbitrario (en Astell)", "el poder sin ley ni remedio de una persona sobre otra; Astell muestra que el del marido lo es tanto como el del tirano", "«Cien mil tiranos son peores que uno» (prólogo de 1706).", "No es una llamada a la rebelión: Astell acepta la obediencia de la casada y niega que se deba a una inferioridad natural."],
-        ["hipótesis (en du Châtelet)", "la suposición provisoria que guía la investigación, permitida si no contradice lo sabido, si tiene consecuencias observables y si se abandona cuando falla", "*Instituciones de física* (1740), cap. 4: el andamio de la casa.", "Contra el «no invento hipótesis» de los newtonianos; y no son simples conjeturas sin control."],
+        ["hipótesis (en du Châtelet)", "la suposición provisoria que guía la investigación, permitida si no contradice lo sabido, si tiene consecuencias observables y si se abandona cuando falla", "*Instituciones de física* (1740), cap. 4: sin hipótesis no habría astronomía.", "Contra el «no invento hipótesis» de los newtonianos; y no son simples conjeturas sin control."],
         ["causa y efecto sincrónicos (Shepherd)", "la tesis de que la causa es la unión de varios objetos y el efecto, las cualidades nuevas de esa unión, en el mismo instante", "*Ensayo sobre la relación de causa y efecto* (1824): el fuego y la leña juntos son la leña que arde.", "No es la sucesión regular de Hume (semana 56), donde la causa va antes."],
         ["recuperación (de autoras)", "el trabajo de editar, traducir y volver a discutir a las filósofas olvidadas, y de revisar la historia con ellas adentro", "Las ediciones de Conway, Cavendish y Shepherd desde fines del siglo XX.", "No es sumar nombres a la lista ni elogiarlas sin objeción."],
     ],
@@ -261,7 +261,7 @@ WEEK = {
         leer("Mary Astell", "Reflexiones sobre el matrimonio (1700), con el prólogo de 1706", "El prólogo entero, por la ironía: contá cuántas veces llama «amos» a sus críticos y mirá qué hace con San Pablo."),
         leer("Margaret Cavendish", "El mundo resplandeciente (1666)", "Entera: es corta. Prestá atención a las preguntas de la emperatriz sobre el telescopio, que son las mismas de sus *Observaciones*."),
         leer("Eileen O'Neill", "«Disappearing Ink» (1998, en inglés)", "El artículo que ordenó el problema. Leelo por la segunda mitad, donde discute las causas del borrado, y fijate cuáles siguen funcionando hoy."),
-        leer("Mary Shepherd", "Ensayo sobre la relación de causa y efecto (1824, en inglés)", "El capítulo 2, contra Hume. Tené al lado la semana 56 e intentá defender a Hume antes de seguir."),
+        leer("Mary Shepherd", "Ensayo sobre la relación de causa y efecto (1824, en inglés)", "Los primeros capítulos, contra Hume. Tené al lado la semana 56 e intentá defender a Hume antes de seguir."),
     ],
     "pensadores": [
         pensador("Moderata Fonte", 1555, 1592, "Venecia", "Europa", "Siete amigas en un jardín discuten por qué mandan los hombres, y no encuentran ninguna razón."),
@@ -274,7 +274,7 @@ WEEK = {
         pensador("Damaris Masham", 1659, 1708, "Inglaterra", "Europa", "Sin amar a las personas no sabríamos qué es amar a Dios."),
         pensador("Mary Astell", 1666, 1731, "Newcastle y Londres", "Europa", "Si el poder arbitrario es malo en el Estado, también lo es en la casa."),
         pensador("Catharine Trotter Cockburn", 1679, 1749, "Inglaterra y Escocia", "Europa", "Defendió a Locke: la moral se apoya en la naturaleza humana, sin ideas innatas."),
-        pensador("Émilie du Châtelet", 1706, 1749, "Francia", "Europa", "Las hipótesis son el andamio de la ciencia: se ponen, se prueban y se sacan."),
+        pensador("Émilie du Châtelet", 1706, 1749, "Francia", "Europa", "Sin hipótesis no hay ciencia: se proponen, se prueban y se corrigen."),
         pensador("Mary Shepherd", 1777, 1847, "Escocia e Inglaterra", "Europa", "Contra Hume: nada empieza solo, y la causa ya es el efecto."),
         pensador("Harriet Taylor", 1807, 1858, "Inglaterra", "Europa", "Pidió para las casadas trabajo y dinero propios, y pensó con Mill lo que firmó Mill."),
     ],

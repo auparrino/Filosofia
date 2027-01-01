@@ -20,7 +20,7 @@ WEEK = {
         "**Abou El Fadl**: tener autoridad no es ser autoritario. **Kuçuradi**: los derechos humanos son principios éticos que exigen conocer el valor de cada persona.",
     ],
     "lesson": {
-        "intro": "Junio de 1967: en seis días, Israel derrota a tres ejércitos árabes y ocupa lo que quedaba de Palestina. Para una generación de intelectuales se terminó la época de los discursos. Había que preguntar qué andaba mal en la propia manera de pensar, y también qué andaba mal en la manera en que los pensaban los otros. Esta semana recorrés las dos preguntas. Casi todos estos autores murieron en los últimos años o siguen escribiendo; varios vivieron con custodia, en el exilio o sin trabajo por lo que vas a leer. Trabajan con las herramientas de las semanas 90 y 109, y con las de la 150.",
+        "intro": "Junio de 1967: en seis días, Israel derrota a tres ejércitos árabes y ocupa lo que quedaba de Palestina. Para una generación de intelectuales se terminó la época de los discursos. Había que preguntar qué andaba mal en la propia manera de pensar, y también qué andaba mal en la manera en que los pensaban los otros. Esta semana recorrés las dos preguntas. La mayoría de estos autores murió en este siglo o sigue escribiendo; varios vivieron con custodia, en el exilio o sin trabajo por lo que vas a leer. Trabajan con las herramientas de las semanas 90 y 109, y con las de la 150.",
         "parts": [
             {"h": "Oriente, visto desde afuera", "blocks": [0, 1]},
             {"h": "La tradición, leída desde adentro", "blocks": [2, 3, 4, 5, 6, 7, 8]},
@@ -37,7 +37,7 @@ WEEK = {
                     ["callado", "la que habla por él"],
                 ]},
                 "ex": [
-                    ["«Sabemos la civilización de Egipto mejor que la de cualquier otro país», y por eso podemos gobernarlo.", "el discurso del ministro Arthur Balfour en el parlamento inglés (1910), que Said analiza en *Orientalismo*, cap. 1, en resumen"],
+                    ["Conocemos la civilización de Egipto mejor que la de cualquier otro país: por eso nos toca gobernarlo.", "el discurso de Arthur Balfour, ex primer ministro y jefe de la oposición, en el parlamento inglés (junio de 1910), que Said analiza en *Orientalismo*, cap. 1, en resumen"],
                 ],
                 "warn": "Said no dice que los orientalistas mintieran ni que no supieran árabe. Muchos eran extraordinarios. Dice que su saber se hacía desde un lugar de fuerza y que ese lugar entraba en lo que veían sin que lo notaran.",
                 "tip": "En la Argentina hubo un orientalismo propio. Sarmiento, que todavía no había viajado a África, explica al gaucho con beduinos, tártaros y caravanas. Buscalo en el primer capítulo del *Facundo*.",
@@ -131,7 +131,7 @@ WEEK = {
             },
             {
                 "h": "Mernissi, Wadud y Barlas: leer sin permiso",
-                "r": "Un almacenero de Rabat le citó un hadiz a la socióloga **Fatema Mernissi**: «No prosperará el pueblo que confía sus asuntos a una mujer». Ella fue a los archivos. En *El harén político* (1987) muestra que quien lo transmite lo recordó unos veinticinco años después, cuando le convenía, y que según las reglas de los propios juristas era un testigo dudoso. La estadounidense **Amina Wadud** (*El Corán y la mujer*, 1992) hace una lectura entera desde el ***tawhid***: si solo Dios es superior, ponerse por encima de otra persona es una forma de idolatría. La pakistaní **Asma Barlas** agrega que el patriarcado estaba en los lectores, no en Dios, que no es padre ni varón.",
+                "r": "Un almacenero de Rabat le citó un hadiz a la socióloga **Fatema Mernissi**: «No prosperará el pueblo que confía sus asuntos a una mujer». Ella fue a los libros de hadices y a sus comentaristas. En *El harén político* (1987) muestra que quien lo transmite lo recordó unos veinticinco años después, cuando le convenía, y que según las reglas de los propios juristas era un testigo dudoso. La estadounidense **Amina Wadud** (*El Corán y la mujer*, 1992) hace una lectura entera desde el ***tawhid***: si solo Dios es superior, ponerse por encima de otra persona es una forma de idolatría. La pakistaní **Asma Barlas** agrega que el patriarcado estaba en los lectores, no en Dios, que no es padre ni varón.",
                 "table": {"head": ["Quién", "Dónde trabaja", "Qué muestra"], "rows": [
                     ["Mernissi", "los hadices", "cómo se fabricó una autoridad"],
                     ["Wadud", "el Corán como un todo", "que la igualdad sale de la unicidad de Dios"],
@@ -285,7 +285,7 @@ WEEK = {
         pensador("Edward Said", 1935, 2003, "Jerusalén, El Cairo y Nueva York", "Estados Unidos y Canadá", "«Oriente» era casi una invención europea, y servía para gobernarlo."),
         pensador("Mohammed Abed al-Jabri", 1935, 2010, "Marruecos", "Islam", "Hay tres maneras de razonar en la cultura árabe; la que falta retomar es la de Averroes."),
         pensador("Ioanna Kuçuradi", 1936, 2026, "Estambul y Ankara", "Europa", "Valorar es conocer: los derechos humanos no son la costumbre de nadie."),
-        pensador("Fatema Mernissi", 1940, 2015, "Fez y Rabat", "Islam", "Fue a los archivos a ver quién había dicho que las mujeres no podían gobernar, y cuándo se acordó."),
+        pensador("Fatema Mernissi", 1940, 2015, "Fez y Rabat", "Islam", "Fue a las fuentes a ver quién había dicho que las mujeres no podían gobernar, y cuándo se acordó."),
         pensador("Nasr Hamid Abu Zayd", 1943, 2010, "Egipto y Leiden", "Islam", "Dios habló en una lengua humana, y una lengua humana se interpreta."),
         pensador("Taha Abdurrahman", 1944, None, "Marruecos", "Islam", "La modernidad tiene un espíritu y muchas aplicaciones; lo que nos hace humanos es la ética."),
         pensador("Abdolkarim Soroush", 1945, None, "Teherán y Estados Unidos", "Islam", "La religión puede ser de Dios; lo que sabemos de ella es nuestro, y cambia."),

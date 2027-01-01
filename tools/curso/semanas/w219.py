@@ -46,7 +46,7 @@ WEEK = {
                     ["la ciencia", "una axiomática nueva", "demostrar lo que se sigue"],
                     ["el arte", "una forma que nadie había visto", "las obras que la exploran"],
                 ]},
-                "warn": "La objeción es seria: ¿cómo se distingue un acontecimiento de un engaño? Los nazis también hablaron de una irrupción. Badiou contesta que lo suyo era un simulacro, porque se dirigía a un pueblo y no a cualquiera; la verdad vale para todos. Sus propias fidelidades no lo ayudan. Fue maoísta mucho tiempo, y en 1979 publicó en *Le Monde* una defensa del régimen de los Jemeres Rojos.",
+                "warn": "La objeción es seria: ¿cómo se distingue un acontecimiento de un engaño? Los nazis también hablaron de una irrupción. Badiou contesta que lo suyo era un simulacro, porque se dirigía a un pueblo y no a cualquiera; la verdad vale para todos. Sus propias fidelidades no lo ayudan. Fue maoísta mucho tiempo, y el 17 de enero de 1979 publicó en *Le Monde* «¡Kampuchea vencerá!», una defensa de los Jemeres Rojos frente a la invasión vietnamita, cuando ya se conocían las matanzas. Más de treinta años después dijo que lamentaba haberla escrito.",
             },
             {
                 "h": "Rancière: la parte de los que no tienen parte",
@@ -79,7 +79,7 @@ WEEK = {
                 "r": "Giorgio **Agamben** (1942) encontró en el derecho romano arcaico una figura oscura, el *homo sacer*: alguien a quien cualquiera puede matar sin cometer homicidio y a quien no se puede sacrificar a los dioses. Está fuera de la ley humana y de la divina, y es la ley la que lo pone ahí. En *Homo sacer* (1995) lo llama **vida desnuda** (*nuda vita*), y sostiene que producirla es el acto original del poder soberano. Retoma a Schmitt (semana 215): el soberano suspende la norma. El **estado de excepción**, que era para emergencias, se volvió la manera normal de gobernar, y el campo de concentración, el lugar donde eso se ve sin disfraz.",
                 "ex": [
                     ["Guantánamo, después de 2001: presos que no eran prisioneros de guerra ni acusados de un delito. Un lugar elegido para que ninguna ley alcanzara.", "el caso que Agamben discute en *Estado de excepción* (2003), en resumen"],
-                    ["El desaparecido «no tiene entidad, no está ni muerto ni vivo, está desaparecido».", "Videla en una conferencia de prensa de diciembre de 1979, según la filmación: el dictador, sin saberlo, define la vida desnuda"],
+                    ["El desaparecido «no tiene entidad, no está, ni muerto ni vivo, está desaparecido».", "Videla en una conferencia de prensa de diciembre de 1979, según la filmación: el dictador, sin saberlo, define la vida desnuda"],
                 ],
                 "warn": "Las críticas: la separación griega entre *zoe* (la vida a secas) y *bios* (la forma de vida), sobre la que se apoya, no era tan limpia, como mostraron helenistas y también Derrida. Y si el campo es el modelo secreto de todo, se borra la diferencia entre una dictadura y una democracia con abusos, que es justo la que más importa a quien vive en una.",
             },
@@ -94,9 +94,9 @@ WEEK = {
             },
             {
                 "h": "Imperio, multitud y brujas",
-                "r": "Antonio **Negri** (1933-2023) venía del obrerismo italiano y pasó años preso y exiliado: la acusación de dirigir las Brigadas Rojas se cayó, y lo condenaron por otros cargos de asociación subversiva. Con el estadounidense Michael **Hardt** publicó *Imperio* (2000): el poder ya no tiene capital, es una red. Enfrente no hay un pueblo ni una clase obrera de fábrica; hay una **multitud**, idea que toman de Spinoza (semana 50), muchos que cooperan sin volverse uno. Hoy se trabaja con el lenguaje y los afectos, como señaló Paolo **Virno** (1952-2025). Silvia **Federici** (1942) les marcó lo que no veían: ese trabajo sin horario existía, y lo hacían las mujeres, gratis.",
+                "r": "Antonio **Negri** (1933-2023) venía del obrerismo italiano y pasó años preso y exiliado. La acusación de dirigir las Brigadas Rojas se cayó; lo condenaron por asociación subversiva y por complicidad «moral» en un asalto en el que mataron a un carabinero, y él siempre se declaró inocente. Con el estadounidense Michael **Hardt** publicó *Imperio* (2000): el poder ya no tiene capital, es una red. Enfrente no hay un pueblo ni una clase obrera de fábrica; hay una **multitud**, idea que toman de Spinoza (semana 50), muchos que cooperan sin volverse uno. Hoy se trabaja con el lenguaje y los afectos, como señaló Paolo **Virno** (1952-2025). Silvia **Federici** (1942) les marcó lo que no veían: ese trabajo sin horario existía, y lo hacían las mujeres, gratis.",
                 "ex": [
-                    ["«Eso que llaman amor es trabajo no pago»: la frase circula en carteles de todo el mundo.", "resume a Federici, *Salario contra el trabajo doméstico* (1975); el texto original es más largo y menos redondo"],
+                    ["«Dicen que es amor. Nosotras decimos que es trabajo no pago.»", "las primeras líneas de Federici, *Salario contra el trabajo doméstico* (1975), en traducción nuestra; en los carteles se volvió «eso que llaman amor es trabajo no pago»"],
                 ],
                 "warn": "En *Calibán y la bruja* (2004) Federici sostiene que la caza de brujas ayudó a crear el capitalismo, al quitarles a las mujeres el control de su cuerpo. El libro abrió una pregunta enorme y tiene problemas de historia: exagera las cifras y ordena hechos de siglos y países distintos en un solo plan. Se lo puede usar sabiendo las dos cosas.",
             },

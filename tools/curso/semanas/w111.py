@@ -123,7 +123,7 @@ WEEK = {
             },
             {
                 "h": "Zea: filosofía sin más",
-                "r": "El mexicano Leopoldo **Zea** (1910-2004), discípulo del español exiliado José Gaos (que traía el *yo soy yo y mi circunstancia* de Ortega, semana 85), le contestó en 1969: toda filosofía nace de una circunstancia, también la europea, que tomó la suya por universal. No hay que esperar a ser libres para pensar: hay que hacer filosofía **sin más**, sobre el ser humano, desde nuestra situación. La pregunta por la filosofía propia ya es una pregunta filosófica auténtica.",
+                "r": "El mexicano Leopoldo **Zea** (1912-2004), discípulo del español exiliado José Gaos (que traía el *yo soy yo y mi circunstancia* de Ortega, semana 85), le contestó en 1969: toda filosofía nace de una circunstancia, también la europea, que tomó la suya por universal. No hay que esperar a ser libres para pensar: hay que hacer filosofía **sin más**, sobre el ser humano, desde nuestra situación. La pregunta por la filosofía propia ya es una pregunta filosófica auténtica.",
                 "ex": [
                     ["La filosofía europea también partió de sus problemas concretos, y los presentó como los del hombre en general.", "Zea, *La filosofía americana como filosofía sin más* (1969), en resumen"],
                     ["La **normalidad filosófica**: que filosofar llegue a ser una función ordinaria de la cultura, con cátedras, revistas y discusión.", "la fórmula del argentino Francisco Romero (hacia 1940), el contexto de la polémica"],

@@ -101,7 +101,7 @@ WEEK = {
             },
             {
                 "h": "Sati: qué hizo el mindfulness con la atención",
-                "r": "El *Discurso sobre los fundamentos de la atención* (*Satipaṭṭhāna*, *Majjhima Nikāya* 10) propone observar cuatro cosas: el **cuerpo**, empezando por la respiración; las **sensaciones**; la **mente**, con avidez o sin ella; y los **fenómenos** según la enseñanza. *Sati* viene de una raíz que quiere decir «recordar»: es tener presente. En 1979 Jon **Kabat-Zinn** armó en un hospital de Massachusetts un programa de ocho semanas contra el dolor crónico y el estrés, sin vocabulario religioso, y de ahí salió casi todo lo que hoy se llama *mindfulness*. Ayudó a mucha gente. Sus críticos preguntan qué quedó en el camino.",
+                "r": "El *Discurso sobre los fundamentos de la atención* (*Satipaṭṭhāna*, *Majjhima Nikāya* 10) propone observar cuatro cosas: el **cuerpo**, empezando por la respiración; las **sensaciones**; la **mente**, con avidez o sin ella; y los **fenómenos** según la enseñanza. *Sati* viene de una raíz que quiere decir «recordar»: es tener presente. En 1979 Jon **Kabat-Zinn** armó en un hospital de Massachusetts un programa contra el dolor crónico y el estrés (al principio de diez semanas, hoy de ocho), sin vocabulario religioso, y de ahí salió casi todo lo que hoy se llama *mindfulness*. Ayudó a mucha gente. Sus críticos preguntan qué quedó en el camino.",
                 "table": {"head": ["", "*Satipaṭṭhāna*", "Mindfulness clínico"], "rows": [
                     ["para qué", "terminar con la sed", "bajar el estrés, vivir mejor con el dolor"],
                     ["con qué va", "conducta, estudio, comunidad", "un curso, una aplicación"],
@@ -221,7 +221,7 @@ WEEK = {
                           "Estás vendando la herida que la empresa sigue abriendo, y con la factura pagada por ella."),
                    opcion("No darlas: así se convierte el sufrimiento en un problema de cada uno.",
                           "la crítica del «McMindfulness» (Purser) y la Escuela de Frankfurt (semana 89)",
-                          "El segundo eslabón del análisis es la causa. Si la causa es el cronómetro del baño, enseñar a respirar es negarse a mirarla.",
+                          "La segunda noble verdad pregunta por la causa. Si la causa es el cronómetro del baño, enseñar a respirar es negarse a mirarla.",
                           "Les sacás a los empleados algo que ellos dicen que les sirve, para darle la razón a una teoría."),
                    opcion("Darlas completas: con la parte de la atención correcta, la palabra correcta y el modo de vida correcto.",
                           "el camino entero (semana 5) y los maestros budistas comprometidos con lo social",
@@ -271,7 +271,7 @@ WEEK = {
         obra("Ashvaghosha", "Buddhacarita (La vida de Buda)", 100, "poema",
              "La vida de Buda como epopeya en sánscrito. En el canto IV, las mujeres del palacio tratan de seducir al príncipe que acaba de descubrir la vejez, y él se pregunta cómo pueden reírse.", dp=True),
         obra("T. S. Eliot", "La tierra baldía", 1922, "poema",
-             "La tercera parte se llama «El sermón del fuego» y termina con «ardiendo, ardiendo, ardiendo»: el discurso de esta semana puesto junto a Agustín en un Londres sin deseo que valga la pena."),
+             "La tercera parte se llama «El sermón del fuego» y se cierra con una sola palabra, «ardiendo»: el discurso de esta semana puesto junto a Agustín en un Londres sin deseo que valga la pena."),
         obra("Michio Takeyama", "El arpa birmana", 1948, "novela",
              "Un soldado japonés se queda en Birmania al terminar la guerra, vestido de monje, para enterrar a los muertos que nadie enterró. La compasión del bodhisattva sin una palabra de teoría; Kon Ichikawa la filmó en 1956."),
         obra("Jorge Luis Borges y Alicia Jurado", "Qué es el budismo", 1976, "ensayo literario",

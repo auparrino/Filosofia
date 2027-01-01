@@ -123,7 +123,7 @@ EXTRA = {
         o("George Eliot", "Middlemarch", 1871, "novela",
           "Eliot tradujo la Ética al inglés: en la novela, Dorothea pasa de ilusiones sobre sí misma a comprender las causas que la atan. La libertad como comprensión, en la vida de un pueblo inglés.", dp=True),
         o("Clarice Lispector", "Cerca del corazón salvaje", 1943, "novela",
-          "La primera novela de Lispector, cuya protagonista Joana copia y piensa pasajes de Spinoza: la vida como fuerza impersonal que persiste en su ser, el conatus visto desde adentro.", arg=True),
+          "La primera novela de Lispector. Otávio, el marido de Joana, trabaja con un libro de Spinoza y encuentra entre las páginas una nota de ella: «la belleza de las palabras: naturaleza abstracta de Dios». Él lo estudia; ella parece vivirlo, como una fuerza que persiste en su ser.", arg=True),
     ],
     # 51 · Leibniz
     51: [

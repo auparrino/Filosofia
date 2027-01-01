@@ -39,7 +39,7 @@ WEEK = {
                 "ex": [
                     ["Cada pueblo es «el creador de su cultura y el protagonista de su historia».", "Francisco, *Evangelii gaudium* (2013), 122: la idea de Gera, cuarenta años después"],
                 ],
-                "warn": "Muchos la consideran una rama de la teología de la liberación, y Gutiérrez mismo la reconoció como tal. Otros la presentan como una alternativa «sana» a la liberación marxista. Las dos lecturas tienen textos a favor; Gera estuvo en Medellín y firmó con los que hablaban de liberación.",
+                "warn": "Muchos la consideran una rama de la teología de la liberación, y Gutiérrez mismo la reconoció como tal. Otros la presentan como una alternativa «sana» a la liberación marxista. Las dos lecturas tienen textos a favor; la comisión de Gera trabajó en la preparación de Medellín, y él también hablaba de liberación.",
             },
             {
                 "h": "¿Qué es un pueblo? Una palabra en disputa",
@@ -70,7 +70,7 @@ WEEK = {
             },
             {
                 "h": "Sacerdotes para el Tercer Mundo",
-                "r": "En 1967, dieciocho obispos de Asia, África y América Latina publicaron un mensaje a favor de los pueblos del Tercer Mundo. Cientos de curas argentinos lo firmaron y formaron un **movimiento**: vivían en barrios obreros, apoyaban huelgas, discutían el celibato y el socialismo. Muchos se acercaron al peronismo, porque ahí estaba la gente. Carlos **Mugica** (1930-1974), hijo de una familia rica, puso su capilla en la villa de Retiro. Defendía a los villeros y era amigo de varios jóvenes que después fundaron Montoneros, pero rompió con ellos cuando siguieron con las armas en democracia. El 11 de mayo de 1974 lo mataron a tiros a la salida de misa. La Justicia atribuyó el crimen, en 2012, a la Triple A.",
+                "r": "En 1967, dieciocho obispos de Asia, África y América Latina publicaron un mensaje a favor de los pueblos del Tercer Mundo. Cientos de curas argentinos lo firmaron y formaron un **movimiento**: vivían en barrios obreros, apoyaban huelgas, discutían el celibato y el socialismo. Muchos se acercaron al peronismo, porque ahí estaba la gente. Carlos **Mugica** (1930-1974), hijo de una familia rica, puso su capilla en la villa de Retiro. Defendía a los villeros y era amigo de varios jóvenes que después fundaron Montoneros, pero rompió con ellos cuando siguieron con las armas en democracia. El 11 de mayo de 1974 lo mataron a tiros a la salida de misa. La Justicia atribuyó el crimen, en 2012, a la Triple A; una parte de su familia siempre sospechó de Montoneros, que lo negó.",
                 "ex": [
                     ["Señor, perdoname por haberme acostumbrado a ver chicos que parecen de ocho años y tienen trece.", "Mugica, «Meditación en la villa», en resumen"],
                 ],
@@ -91,12 +91,12 @@ WEEK = {
                 "table": {"head": ["Lo que se discute", "Una posición", "La otra"], "rows": [
                     ["el silencio público", "fue complicidad: hablar habría salvado vidas", "fue una táctica equivocada: creían que en privado conseguían más"],
                     ["el pedido de perdón (1996, 2000, 2012)", "llegó tarde y fue vago", "fue sincero y abrió los archivos"],
-                    ["el caso Yorio y Jalics", "Bergoglio, su superior, los dejó sin protección", "no los denunció y gestionó su libertad"],
+                    ["el caso Yorio y Jalics", "Bergoglio, su superior, los dejó sin protección (Yorio, Mignone, Verbitsky)", "les avisó del peligro, no los denunció y pidió por ellos (Bergoglio; sobre la denuncia, también Jalics)"],
                 ]},
                 "ex": [
-                    ["Los jesuitas Orlando Yorio y Franz Jalics fueron secuestrados en el Bajo Flores en mayo de 1976 y estuvieron cinco meses cautivos.", "Yorio murió en 2000 convencido de que Bergoglio no los había cuidado; Jalics declaró en 2013: «Orlando Yorio y yo no fuimos denunciados por Bergoglio»"],
+                    ["Los jesuitas Orlando Yorio y Franz Jalics fueron secuestrados en el Bajo Flores en mayo de 1976 y estuvieron cinco meses cautivos.", "Yorio murió en 2000 convencido de que Bergoglio los había dejado expuestos y no había hecho nada por liberarlos. Jalics contó que durante años creyó en una denuncia y que después la descartó; en 2013 declaró: «Orlando Yorio y yo no fuimos denunciados por Bergoglio»"],
                 ],
-                "warn": "La acusación contra Bergoglio la impulsó el periodista Horacio Verbitsky; él la negó, y en 2010 declaró como testigo ante la Justicia, que nunca lo imputó. También hay testimonios de personas a las que ayudó a esconderse o a salir del país. El lector tiene derecho a conocer las dos cosas.",
+                "warn": "El primero en acusar a Bergoglio por escrito fue Mignone, en 1986; después lo hizo el periodista Horacio Verbitsky, en *El silencio* (2005). Poco antes del secuestro la orden había disuelto la comunidad de los dos curas, y ellos se habían quedado sin licencia para ejercer (si se la quitó Bergoglio o el arzobispo Aramburu, las fuentes no coinciden); según la acusación, los militares lo leyeron como un permiso. Él lo negó: en 2010 declaró como testigo que les había ofrecido vivir con él en la curia y que se había reunido dos veces con Videla y dos con Massera para pedir por ellos. Una denuncia penal de 2005 fue desestimada, nunca lo imputaron, y uno de los jueces de la causa ESMA dijo en 2013 que era falso que los hubiera entregado. El hermano de Yorio no creyó esas gestiones y siguió hablando de omisión. También hay testimonios de personas a las que Bergoglio ayudó a esconderse o a salir del país.",
             },
             {
                 "h": "Francisco: cuatro principios para un pueblo",
@@ -132,7 +132,7 @@ WEEK = {
             },
             {
                 "h": "Luján, el Gauchito y un papa de visita",
-                "r": "Según el relato, en 1630 una carreta que llevaba una imagen de la Virgen se plantó a orillas del río Luján y no quiso seguir; la cuidó durante décadas un esclavo africano, el **negro Manuel**. Al costado de las rutas hay otra devoción, sin permiso de nadie: el **Gauchito Gil**, desertor degollado en Corrientes que perdonó a su verdugo, y la **Difunta Correa**, que murió de sed en San Juan y siguió amamantando a su hijo. La Iglesia no los reconoce como santos, aunque algunos curas acompañan las fiestas. El 11 de noviembre de 2026 **León XIV** (Robert Prevost, nacido en Chicago y obispo en Chiclayo, Perú) celebró misa en Luján ante una multitud. Citó la *Zamba del perdón* y recordó a Francisco, muerto el 21 de abril de 2025, que nunca había vuelto a su país como papa.",
+                "r": "Según el relato, en 1630 una carreta que llevaba una imagen de la Virgen se plantó a orillas del río Luján y no quiso seguir; la cuidó durante décadas un esclavo africano, el **negro Manuel**. Al costado de las rutas hay otra devoción, sin permiso de nadie: el **Gauchito Gil**, desertor degollado en Corrientes que, según la leyenda, prometió curar al hijo de su verdugo, y la **Difunta Correa**, que murió de sed en San Juan y siguió amamantando a su hijo. La Iglesia no los reconoce como santos, aunque algunos curas acompañan las fiestas. El 11 de noviembre de 2026 **León XIV** (Robert Prevost, nacido en Chicago y obispo en Chiclayo, Perú) celebró misa en Luján ante una multitud. Citó la *Zamba del perdón* y recordó a Francisco, muerto el 21 de abril de 2025, que nunca había vuelto a su país como papa.",
                 "ex": [
                     ["«Necesitamos reconciliarnos también con nuestra historia y con nuestro presente.»", "León XIV, *Homilía en Luján*, 11 de noviembre de 2026"],
                 ],

@@ -67,14 +67,14 @@ WEEK = {
                 "h": "Desobedecer",
                 "r": "En julio de 1846 Thoreau fue al pueblo a buscar un zapato y lo metieron preso: hacía años que no pagaba un impuesto personal, porque ese Estado sostenía la esclavitud y había invadido México. Alguien pagó por él y salió a la mañana. De esa noche salió una conferencia, publicada en 1849, que después se llamó ***Desobediencia civil***. El argumento es corto. Un gobierno es un recurso, una herramienta que la gente se da. La mayoría gobierna porque es más fuerte, y ser más no es tener razón. Hay injusticias que son el roce de cualquier máquina, y se aguantan. Pero si la máquina te pide que seas vos el que hace el daño, no obedezcas. No alcanza con opinar ni con votar, que es «una especie de juego». El voto expresa un deseo; negarse cuesta algo, y por eso cuenta.",
                 "ex": [
-                    ["Gandhi lo leyó en Sudáfrica (semana 114) y Martin Luther King en la universidad: los dos dijeron que les había servido.", "según la *Autobiografía* de cada uno, en resumen"],
+                    ["Gandhi publicó extractos en su diario de Sudáfrica en 1907 (semana 114), y Martin Luther King lo leyó de estudiante. Gandhi aclaró después que su resistencia ya estaba en marcha cuando lo descubrió: el ensayo le dio compañía y un nombre.", "según cartas de Gandhi y la *Autobiografía* de King, en resumen"],
                 ],
-                "warn": "«El mejor gobierno es el que menos gobierna» **no es** de Thoreau: abre el texto entre comillas, y venía de una revista política de la época. Tampoco es de Jefferson, como se repite. Y Thoreau no era un pacifista puro: en 1859 defendió en público a John Brown, que había tomado un arsenal para armar a los esclavos.",
+                "warn": "«El mejor gobierno es el que menos gobierna» **no es** de Thoreau: abre el texto como un lema ajeno, y venía de una revista política, la *Democratic Review*, que lo imprimió en 1837. Tampoco es de Jefferson, como se repite. Y Thoreau no era un pacifista puro: en 1859 defendió en público a John Brown, que había tomado un arsenal para armar a los esclavos.",
                 "tip": "Arendt (semana 108) separa al objetor, que cuida su conciencia, de los que se organizan para cambiar la ley. Thoreau está en el borde: habla de su conciencia y sueña con mil personas que hagan lo mismo.",
             },
             {
                 "h": "Royce y Santayana: dos vecinos de James",
-                "r": "En Harvard, mientras James enseñaba que la verdad funciona (semana 82), dos colegas no le creían. **Josiah Royce** (1855-1916), nacido en un campamento minero de California, preguntaba qué hace que haya errores. Si puedo equivocarme, hay algo que mi pensamiento quiso decir y no alcanzó. En *La filosofía de la lealtad* (1908) busca lo que le da unidad a una vida: entregarse a una causa que me excede. ¿Y si las causas chocan? Hay que ser **leal a la lealtad**, elegir la causa que haga posible la entrega de los demás. **George Santayana** (1863-1952), madrileño, ateo que amaba los ritos católicos, renunció a la cátedra apenas pudo y se fue a Roma. No hay prueba contra el escéptico, dice, y no importa: creemos en el mundo por **fe animal**, como el gato que salta hacia el pájaro.",
+                "r": "En Harvard, mientras James enseñaba que la verdad funciona (semana 82), dos colegas no le creían. **Josiah Royce** (1855-1916), nacido en un campamento minero de California, preguntaba qué hace que haya errores. Si puedo equivocarme, hay algo que mi pensamiento quiso decir y no alcanzó. En *La filosofía de la lealtad* (1908) busca lo que le da unidad a una vida: entregarse a una causa que me excede. ¿Y si las causas chocan? Hay que ser **leal a la lealtad**, elegir la causa que haga posible la entrega de los demás. **George Santayana** (1863-1952), madrileño, ateo que amaba los ritos católicos, renunció a la cátedra apenas pudo, volvió a Europa y terminó en Roma. No hay prueba contra el escéptico, dice, y no importa: creemos en el mundo por **fe animal**, como el gato que salta hacia el pájaro.",
                 "ex": [
                     ["«Los que no pueden recordar el pasado están condenados a repetirlo.»", "Santayana, *La vida de la razón*, vol. I (1905), en traducción nuestra"],
                     ["La «comunidad amada», una expresión de Royce, llegó hasta los discursos de Martin Luther King.", "*El problema del cristianismo* (1913)"],
@@ -119,7 +119,7 @@ WEEK = {
                 "ex": [
                     ["La justicia es cómo se ve el amor en público, suele decir West.", "frase que repite en discursos y entrevistas, en traducción nuestra"],
                 ],
-                "warn": "West les reprocha a Emerson y a Dewey que hablaran tanto de experiencia y tan poco de los linchamientos que publicaban los diarios. A él le reprochan mezclar el púlpito con la cátedra. Contesta que Sócrates tampoco tenía cátedra.",
+                "warn": "West les reprocha a los pragmatistas clásicos que hablaran tanto de experiencia y tan poco del racismo de su propio país, y que les faltara el sentido de lo trágico. A él le reprochan mezclar el púlpito con la cátedra. Contesta que Sócrates tampoco tenía cátedra.",
             },
             {
                 "h": "Rorty: sin espejo",
@@ -130,7 +130,7 @@ WEEK = {
                     ["contra la crueldad", "un argumento sobre la naturaleza humana", "*La cabaña del tío Tom*, un documental, una novela"],
                 ]},
                 "ex": [
-                    ["En 1998 escribió que los trabajadores abandonados por las élites cultas iban a buscar algún día a un hombre fuerte que les prometiera vengarlos. La página circuló por todo el mundo en noviembre de 2016.", "Rorty, *Forjar nuestro país*, en resumen"],
+                    ["En 1998 escribió que los trabajadores abandonados por las élites cultas iban a buscar algún día a un hombre fuerte, alguien que les asegurara que con él dejarían de mandar los burócratas, los abogados y los profesores. La página circuló por todo el mundo en noviembre de 2016.", "Rorty, *Forjar nuestro país*, en resumen"],
                 ],
                 "warn": "Rorty no dice que cada uno tiene su verdad, ni que la mesa exista porque la nombramos. Dice que «porque es así» no agrega nada a las razones que ya diste. La objeción más seria: si a un torturador no puedo decirle que se equivoca, y solo que no es de los nuestros, ¿no me quedé sin lo principal? Él contestaba que el torturador tampoco iba a escuchar lo otro.",
             },
@@ -243,7 +243,7 @@ WEEK = {
     ],
     "literatura": [
         obra("Walt Whitman", "Hojas de hierba («Canto a mí mismo»)", 1855, "poema",
-             "«Me celebro y me canto a mí mismo»: el yo de Emerson convertido en multitud. Emerson lo saludó por carta y Whitman la imprimió sin pedirle permiso.", dp=True),
+             "«Me celebro y me canto a mí mismo», dice en su versión definitiva: el yo de Emerson convertido en multitud. Emerson lo saludó por carta y Whitman la imprimió sin pedirle permiso.", dp=True),
         obra("Herman Melville", "Bartleby, el escribiente", 1853, "cuento",
              "Un copista de Wall Street contesta a cada orden «preferiría no hacerlo». La desobediencia sin causa ni discurso, cuatro años después de Thoreau; Borges lo tradujo.", dp=True),
         obra("N. Scott Momaday", "La casa hecha de alba", 1968, "novela",

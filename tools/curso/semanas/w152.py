@@ -43,7 +43,7 @@ WEEK = {
             },
             {
                 "h": "Salomón Maimón: el mendigo que entendió a Kant",
-                "r": "**Salomón Maimón** nació en 1753 en un pueblo de Lituania, lo casaron a los once años y se escapó a buscar ciencia. Eligió su apellido por Maimónides. Mendigó por Alemania, escandalizó a los ilustrados de Berlín y en 1789 le hizo llegar a Kant una crítica de la *Crítica*. Kant contestó que ninguno de sus adversarios lo había entendido tan bien. La pregunta de Maimón: si los conceptos vienen del entendimiento y lo sensible viene de afuera, ¿con qué derecho decimos que encajan? Quizá solo un entendimiento infinito, del que el nuestro es una versión limitada, produce lo que conoce.",
+                "r": "**Salomón Maimón** nació en 1753 en un pueblo de Lituania, lo casaron a los once años y se escapó a buscar ciencia. Eligió su apellido por Maimónides. Mendigó por Alemania, escandalizó a los ilustrados de Berlín y en 1789 le hizo llegar a Kant una crítica de la *Crítica*. Kant le escribió al amigo común, Marcus Herz, que ninguno de sus adversarios lo había entendido tan bien. La pregunta de Maimón: si los conceptos vienen del entendimiento y lo sensible viene de afuera, ¿con qué derecho decimos que encajan? Quizá solo un entendimiento infinito, del que el nuestro es una versión limitada, produce lo que conoce.",
                 "ex": [
                     ["Kant mostró que si tenemos experiencia objetiva hay causas necesarias. Pero ¿la tenemos, o solo creemos tenerla por costumbre, como decía Hume?", "la duda de Maimón, *Ensayo sobre la filosofía trascendental* (1790), en resumen"],
                 ],
@@ -122,7 +122,7 @@ WEEK = {
                 "ex": [
                     ["En los diálogos de Platón el pensador ya sabe qué le van a contestar. En una conversación de verdad algo ocurre: yo no sé antes lo que el otro me va a decir, ni siquiera sé qué voy a decir yo.", "Rosenzweig, «El nuevo pensamiento» (1925), en resumen"],
                 ],
-                "tip": "Scholem le dijo a Buber que esa traducción era un regalo de despedida, la lápida de una relación que había terminado de una manera espantosa. Lo dijo en Jerusalén, en 1961.",
+                "tip": "Cuando Buber la terminó, sus amigos se juntaron en su casa de Jerusalén, en 1961. Scholem dijo que había empezado como el regalo de un huésped agradecido a sus anfitriones y que terminaba como una lápida, la de una relación que se había apagado en el horror.",
             },
             {
                 "h": "Buber: dos palabras fundamentales",
@@ -137,7 +137,7 @@ WEEK = {
             {
                 "h": "Buber en Jerusalén: dos pueblos",
                 "r": "Buber fue sionista desde joven y emigró a Palestina en 1938. Con un grupo chico, primero Brit Shalom y después Ihud, defendió un Estado **binacional**, con judíos y árabes en igualdad política. Discutió con Gandhi, que en 1938 les había aconsejado a los judíos alemanes la resistencia no violenta y había escrito que Palestina era de los árabes. Buber le contestó que un campo de concentración no es la India, donde hay testigos; y que ahí había **dos reclamos** legítimos sobre la misma tierra, que había que intentar conciliar en vez de decidir quién borraba a quién.",
-                "warn": "El programa binacional casi no tuvo apoyo, ni entre los judíos ni entre los árabes. Unos lo consideran la oportunidad perdida; otros, una ilusión que ninguna de las dos partes quiso; Edward Said contaba haber oído que Buber vivió un tiempo, después de 1948, en la casa de Jerusalén que había sido de la familia Said, y lo ponía como ejemplo de lo que las buenas ideas no veían. La discusión de fondo sigue en el presente, y no la cierra un filósofo.",
+                "warn": "El programa binacional casi no tuvo apoyo, ni entre los judíos ni entre los árabes. Unos lo consideran la oportunidad perdida; otros, una ilusión que ninguna de las dos partes quiso. La discusión de fondo sigue en el presente, y no la cierra un filósofo.",
                 "tip": "Hannah Arendt (semana 108) estuvo cerca de ese grupo en los años cuarenta. Edward Said, a quien vas a leer en la semana 155, defendió al final de su vida un solo Estado para los dos pueblos.",
             },
             {
@@ -160,7 +160,7 @@ WEEK = {
                     ["En una sociedad libre algunos son culpables, pero todos son responsables.", "Heschel, una idea que repite en *Los profetas* (1962) y en sus discursos contra la guerra de Vietnam, en resumen"],
                     ["Dijo que al marchar con Martin Luther King en Selma, en 1965, sintió que rezaba con las piernas.", "según lo contó él mismo después de la marcha y lo transmitió su hija Susannah"],
                 ],
-                "warn": "En toda esta historia casi no hay mujeres, y no porque no pensaran. Bertha **Pappenheim**, que tradujo a Mary Wollstonecraft y fundó la Liga de Mujeres Judías, quedó en los manuales como la «Anna O.» de Freud (semana 210). Regina **Jonas** escribió en 1930 la prueba de que una mujer podía ser rabina, fue ordenada en Berlín en 1935 y asesinada en Auschwitz en 1944. Su archivo apareció en los años noventa.",
+                "warn": "En toda esta historia casi no hay mujeres, y no porque no pensaran. Bertha **Pappenheim**, que tradujo a Mary Wollstonecraft y fundó la Liga de Mujeres Judías, quedó en los manuales como la «Anna O.» de Breuer y Freud (semana 210). Regina **Jonas** escribió en 1930 la prueba de que una mujer podía ser rabina, fue ordenada en Offenbach en 1935, trabajó en Berlín y fue asesinada en Auschwitz en 1944. Su archivo apareció en los años noventa.",
             },
         ],
     },

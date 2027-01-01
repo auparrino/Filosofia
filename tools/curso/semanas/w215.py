@@ -77,7 +77,7 @@ WEEK = {
                     ["el asaltante", "sí", "sí"],
                 ]},
                 "ex": [
-                    ["Nora, en *Casa de muñecas* de Ibsen: su marido la mima y le concede casi todo, y ella descubre que nunca decidió nada.", "el ejemplo que usa Pettit en *Just Freedom* (2014), en resumen"],
+                    ["Nora, en *Casa de muñecas* de Ibsen: su marido la mima y le concede casi todo, y ella descubre que nunca decidió nada.", "el ejemplo con que Pettit presenta la idea en *Just Freedom* (2014) y en sus charlas, en resumen"],
                     ["Una sociedad pasa la prueba si cada uno puede mirar a los otros a los ojos, sin miedo y sin servilismo.", "la «prueba de la mirada» de Pettit, en resumen"],
                 ],
                 "warn": "El liberal contesta que esto exagera: si el amo de verdad nunca va a interferir, la diferencia es de seguridad, no de libertad. Pettit responde que el cambio se ve en la conducta: el que depende del humor de otro se cuida la lengua *hoy*, y eso ya es perder algo.",
@@ -90,7 +90,7 @@ WEEK = {
                     ["Decir «justicia social» de un mercado es como decir que una piedra es inmoral: nadie repartió esos resultados, salieron de millones de decisiones.", "Hayek, *Derecho, legislación y libertad*, vol. 2 (1976), en resumen"],
                     ["No soy conservador: el conservador teme el cambio y confía en la autoridad.", "Hayek, epílogo de *Los fundamentos de la libertad* (1960), en resumen"],
                 ],
-                "warn": "*Camino de servidumbre* no pide un Estado que no haga nada: acepta un ingreso mínimo, normas sanitarias y límites a la jornada, si valen para todos. Sus críticos le señalan otra cosa: en 1981, en una entrevista con *El Mercurio* de Chile, dijo que prefería un dictador liberal a una democracia sin liberalismo, y lo dijo en plena dictadura de Pinochet.",
+                "warn": "*Camino de servidumbre* no pide un Estado que no haga nada: acepta un ingreso mínimo, normas sanitarias y límites a la jornada, si valen para todos. Sus críticos le señalan otra cosa: en abril de 1981, en una entrevista con *El Mercurio* de Chile, dijo que prefería un dictador liberal a una democracia sin liberalismo. Aclaró que hablaba de un régimen de transición; lo dijo en plena dictadura de Pinochet.",
                 "tip": "Su argumento sobre el conocimiento disperso, el más original, lo vas a ver con calma en la semana 218.",
             },
             {
@@ -113,7 +113,7 @@ WEEK = {
             },
             {
                 "h": "Carl Schmitt: el amigo y el enemigo",
-                "r": "Para el jurista alemán Carl **Schmitt** (1888-1985) el liberalismo esconde lo que la política es. En *El concepto de lo político* (1927; ampliado en 1932) da un criterio: así como la moral distingue bien y mal, lo político distingue **amigo y enemigo**, y su posibilidad extrema es la guerra. El liberal quiere cambiar esa decisión por comercio y debate, y no puede. En *Teología política* (1922) había aplicado la idea al derecho: las normas valen en situaciones normales, y alguien tiene que decidir cuándo hay una emergencia. Ese es el soberano, diga lo que diga la Constitución.",
+                "r": "Para el jurista alemán Carl **Schmitt** (1888-1985) el liberalismo esconde lo que la política es. En *El concepto de lo político* (1927; ampliado en 1932) da un criterio: así como la moral distingue bien y mal, lo político distingue **amigo y enemigo**, y su posibilidad extrema es la guerra. El liberal quiere cambiar esa decisión por comercio y debate, y no puede. En *Teología política* (1922) ya había buscado el caso extremo en el derecho: las normas valen en situaciones normales, y alguien tiene que decidir cuándo hay una emergencia. Ese es el soberano, diga lo que diga la Constitución.",
                 "ex": [
                     ["«Soberano es quien decide sobre el estado de excepción.»", "Schmitt, *Teología política* (1922), primera línea, en traducción nuestra"],
                     ["El que invoca a la humanidad quiere engañar: al que pelea contra ella ya no se lo trata como enemigo, sino como monstruo.", "Schmitt, *El concepto de lo político*, § 6, en resumen, con una idea que toma de Proudhon"],
@@ -161,7 +161,7 @@ WEEK = {
             },
             {
                 "h": "¿Por qué no gobiernan los que saben?",
-                "r": "Platón (semana 11) sigue sin ser refutado del todo. David **Estlund** (1958) le puso nombre a la propuesta, **epistocracia**, en *La autoridad democrática* (2008), para atacarla. Quizás sepas más que yo; pero de «sabe más» no se sigue «puede mandarme», y cualquier lista de expertos podría ser rechazada por personas razonables. Jason **Brennan** (1979) contesta en *Contra la democracia* (2016): cuando votás, ayudás a imponerles algo a otros, y ellos tienen derecho a que el poder se ejerza con competencia, como tienen derecho a un cirujano que haya estudiado.",
+                "r": "Platón (semana 11) sigue sin ser refutado del todo. David **Estlund** (1958) le puso nombre a la propuesta, **epistocracia**, y la ataca en *La autoridad democrática* (2008). Quizás sepas más que yo; pero de «sabe más» no se sigue «puede mandarme», y cualquier lista de expertos podría ser rechazada por personas razonables. Jason **Brennan** (1979) contesta en *Contra la democracia* (2016): cuando votás, ayudás a imponerles algo a otros, y ellos tienen derecho a que el poder se ejerza con competencia, como tienen derecho a un cirujano que haya estudiado.",
                 "ex": [
                     ["*Hobbits* a los que no les importa, *hooligans* que alientan a su equipo, y unos pocos *vulcanos* que razonan: así describe a los votantes.", "Brennan, *Contra la democracia*, cap. 1, en resumen"],
                     ["Los analfabetos no pudieron votar en Chile hasta 1970, en el Perú hasta la Constitución de 1979 y en Brasil hasta 1985: el requisito de saber dejaba afuera, sobre todo, a indígenas y a negros.", "un dato para pesar la propuesta"],
@@ -207,7 +207,7 @@ WEEK = {
                "¿Rosa es libre en ese trabajo?",
                [
                    opcion("Sí: nadie le impide nada, y puede irse cuando quiera.",
-                          "la libertad negativa, en la versión de Hayek",
+                          "la libertad negativa, y Hayek: donde nadie coacciona a nadie, no falta libertad",
                           "No hay amenaza ni coacción; es un acuerdo que las dos prefieren. Obligar a Rosa a formalizarlo es una interferencia, y con buena intención puede dejarla sin trabajo.",
                           "Lo que Rosa se calla («le conviene no preguntar mucho») ¿no muestra ya que la bondad de la otra tiene un precio?"),
                    opcion("No: vive del permiso de otra persona, aunque esa persona sea buena.",

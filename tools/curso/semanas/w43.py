@@ -134,7 +134,7 @@ WEEK = {
                 "h": "Charron y Sanches",
                 "r": "**Pierre Charron** (1541-1603), sacerdote y amigo de Montaigne, ordenó sus ideas en *De la sabiduría* (1601): el escepticismo sirve para vaciar la mente de opiniones y prepararla para la fe, y la moral se apoya en una **probidad** natural (*prud'homie*) que no depende de la religión. **Francisco Sanches** (c. 1550-1623), médico nacido en Galicia o en Portugal (se discute) y profesor en Toulouse, publicó en 1581 *Que nada se sabe*: contra Aristóteles, la ciencia verdadera sería conocer perfectamente una cosa, y eso no lo logramos.",
                 "ex": [
-                    ["«Je ne sais» («No sé»), el lema de Charron.", "según la tradición, frente al «¿Qué sé yo?» de Montaigne: la pregunta se volvió respuesta"],
+                    ["«Je ne sçay» («No sé»), el lema de Charron.", "lo puso en la portada de *De la sabiduría* y en la puerta de su casa: el «¿Qué sé yo?» de Montaigne se volvió respuesta"],
                 ],
                 "warn": "Charron no fue un ateo disfrazado, aunque los libertinos del siglo XVII lo leyeron así: su escepticismo pretende servir a la fe. Separar la moral de la religión, eso sí, fue lo que escandalizó.",
                 "tip": "Sanches, como Bacon (semana 44), propone salir de la duda por la experiencia y el juicio, no por los libros: el escepticismo renacentista también abre camino a la ciencia nueva.",

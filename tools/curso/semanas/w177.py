@@ -16,7 +16,7 @@ WEEK = {
         "**Portilla** describe el **relajo**: la suspensión, entre varios, de la seriedad frente a un valor. Parece libertad y deja sin comunidad.",
         "**Paz** (*El laberinto de la soledad*, 1950): máscaras, Malinche y soledad; al final, la soledad resulta ser la de todos.",
         "**O'Gorman**: América no fue descubierta, fue **inventada**: 1492 es una idea europea sobre lo que pasó en 1492.",
-        "**Castellanos** (1950) mostró que el «hombre» de estas teorías era un varón, y preguntó dónde quedaba la mujer en la cultura.",
+        "**Castellanos** (1950) preguntó, en una tesis de filosofía, por qué la cultura se contaba como cosa de varones y dónde quedaban las mujeres.",
         "**Oswald de Andrade** (1928): no imitar ni rechazar a Europa, sino comérsela. «Tupi, or not tupi that is the question.»",
     ],
     "lesson": {
@@ -29,7 +29,7 @@ WEEK = {
         "blocks": [
             {
                 "h": "Francisco Romero: que filosofar sea normal",
-                "r": "Francisco **Romero** (1891-1962), nacido en Sevilla y criado en la Argentina, fue militar hasta 1931, cuando dejó el ejército para ocupar la cátedra de su maestro Korn. En 1934 empezó a hablar de **normalidad filosófica** (semana 111): la filosofía dejaría de ser la ocurrencia de un genio aislado y pasaría a ser una función común de la cultura, como la medicina. Para eso hizo algo poco vistoso: escribió cientos de cartas a colegas de todo el continente y dirigió la Biblioteca Filosófica de la editorial Losada, que puso en castellano barato a autores que antes había que leer en alemán. La idea tiene un costado discutible: supone que ser filósofo normal es trabajar como se trabaja en Europa.",
+                "r": "Francisco **Romero** (1891-1962), nacido en Sevilla y criado en la Argentina, era militar de carrera; enseñaba filosofía desde 1928 y terminó por dejar el ejército y suceder en la cátedra a su maestro Korn. En 1934 empezó a hablar de **normalidad filosófica** (semana 111): la filosofía dejaría de ser la ocurrencia de un genio aislado y pasaría a ser una función común de la cultura, como la medicina. Para eso hizo algo poco vistoso: escribió cientos de cartas a colegas de todo el continente y dirigió la Biblioteca Filosófica de la editorial Losada, que puso en castellano barato a autores que antes había que leer en alemán. La idea tiene un costado discutible: supone que ser filósofo normal es trabajar como se trabaja en Europa.",
                 "ex": [
                     ["Un profesor de Tucumán que lee el mismo libro que uno de Lima y le escribe para discutirlo.", "la normalidad, en una imagen nuestra"],
                 ],
@@ -46,7 +46,7 @@ WEEK = {
             },
             {
                 "h": "Los transterrados: Gaos y la discusión con Nicol",
-                "r": "En 1939 México recibió a miles de republicanos españoles. Entre ellos venían José **Gaos**, Eduardo **Nicol**, Juan David García Bacca (que siguió a Venezuela) y María Zambrano, que vas a leer en la semana 212. Gaos (1900-1969), discípulo de Ortega y traductor de *Ser y tiempo* (1951), inventó una palabra: no era un desterrado sino un **transterrado**, alguien que cambió de tierra sin salir del todo de la suya. Enseñó a sus alumnos a tomar el pensamiento mexicano como objeto de estudio serio: si toda filosofía responde a una circunstancia, un cura ilustrado de Puebla merece la misma lectura atenta que Descartes. Nicol (1907-1990) desconfiaba: una filosofía que se la pasa buscando su nacionalidad deja de ocuparse de las cosas.",
+                "r": "Al terminar la guerra civil, México recibió a miles de republicanos españoles. Entre 1938 y 1939 llegaron José **Gaos**, Eduardo **Nicol** y María Zambrano, que vas a leer en la semana 212; en 1942, desde Ecuador, Juan David García Bacca, que siguió a Venezuela. Gaos (1900-1969), discípulo de Ortega y traductor de *Ser y tiempo* (1951), inventó una palabra: no era un desterrado sino un **transterrado**, alguien que cambió de tierra sin salir del todo de la suya. Enseñó a sus alumnos a tomar el pensamiento mexicano como objeto de estudio serio: si toda filosofía responde a una circunstancia, un cura ilustrado de la Nueva España merece la misma lectura atenta que Descartes. Nicol (1907-1990) desconfiaba: una filosofía que se la pasa buscando su nacionalidad deja de ocuparse de las cosas.",
                 "table": {"head": ["", "Gaos", "Nicol"], "rows": [
                     ["qué es la filosofía", "la confesión de alguien en su circunstancia", "una ciencia que busca una verdad común"],
                     ["la filosofía mexicana", "existe y hay que estudiarla y seguirla", "habrá filosofía hecha en México; el adjetivo no agrega nada"],
@@ -67,7 +67,7 @@ WEEK = {
             },
             {
                 "h": "Portilla: fenomenología del relajo",
-                "r": "Jorge **Portilla** (c. 1918-1963) dejó un ensayo inconcluso, *Fenomenología del relajo* (publicado en 1966), que es quizás lo mejor del grupo porque describe una situación en lugar de un carácter. El **relajo** es la jarana que interrumpe algo serio: un acto escolar, un velorio, una clase. No es un chiste, que hace reír y termina; es una acción repetida y entre varios que **suspende la seriedad** frente a un valor que se le propone al grupo. Nadie lo ataca ni lo discute: se le quita el piso. Parece libertad, y Portilla lo creyó de joven. Después vio que no deja nada: quien no toma nada en serio no puede proponerse nada con otros. Su reverso es el **apretado**, que se cree él mismo el valor y vive solemne. Los dos impiden la comunidad.",
+                "r": "Jorge **Portilla** (c. 1918-1963) dejó un ensayo inconcluso, *Fenomenología del relajo* (publicado en 1966), que es quizás lo mejor del grupo porque describe una situación en lugar de un carácter. El **relajo** es la jarana que interrumpe algo serio: un acto escolar, un velorio, una clase. No es un chiste, que hace reír y termina; es una acción repetida y entre varios que **suspende la seriedad** frente a un valor que se le propone al grupo. Nadie lo ataca ni lo discute: se le quita el piso. Parece libertad, y Portilla cuenta que muchos de su generación se gastaron la juventud en eso. No deja nada: quien no toma nada en serio no puede proponerse nada con otros. Su reverso es el **apretado**, que se cree él mismo el valor y vive solemne. Los dos impiden la comunidad.",
                 "table": {"head": ["", "Qué hace con el valor", "Qué deja"], "rows": [
                     ["el relajo", "lo suspende, en grupo y a los gritos", "nada: un grupo sin propósito"],
                     ["la ironía (Sócrates, semana 8)", "muestra que alguien no está a su altura", "la búsqueda del valor verdadero"],
@@ -140,7 +140,7 @@ WEEK = {
                 "ex": [
                     ["«Solo me interesa lo que no es mío. Ley del hombre. Ley del antropófago.»", "Oswald de Andrade, *Manifesto antropófago* (1928), en traducción nuestra"],
                 ],
-                "warn": "El tupí del manifiesto es una figura literaria. Oswald era hijo de una familia rica del café, y ningún indígena real habla en su texto. Artistas indígenas de hoy, como Denilson Baniwa, le devolvieron la jugada con el nombre de *reantropofagia*: ahora son ellos los que comen modernismo.",
+                "warn": "El tupí del manifiesto es una figura literaria. Oswald venía de una familia rica de San Pablo, y ningún indígena real habla en su texto. Artistas indígenas de hoy, como Denilson Baniwa, le devolvieron la jugada con el nombre de *reantropofagia*: ahora son ellos los que comen modernismo.",
             },
             {
                 "h": "La pampa y el todavía",

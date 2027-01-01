@@ -92,7 +92,7 @@ WEEK = {
             },
             {
                 "h": "El anarquismo del Río de la Plata",
-                "r": "Entre 1890 y 1920 Buenos Aires y Rosario fueron de las ciudades más anarquistas del mundo. Lo trajeron inmigrantes italianos y españoles (Errico Malatesta vivió acá entre 1885 y 1889) y se arraigó en los gremios. La Federación Obrera nacida en 1901, que tomó el nombre de **FORA**, recomendó en su quinto congreso, en 1905, enseñar a los trabajadores los principios del **comunismo anárquico**. «Regional» quería decir algo: la Argentina era una región del mundo, no una patria. Tenían diarios, bibliotecas, teatros y escuelas. En enero de 1896 salió ***La Voz de la Mujer***, escrito por obreras, con el lema **«Ni dios, ni patrón, ni marido»**: se burlaban de los compañeros que predicaban la libertad y en su casa mandaban como patrones. En 1907 las mujeres encabezaron, escoba en mano, la huelga de inquilinos. El Estado contestó con la Ley de Residencia (1902), que permitía expulsar extranjeros, y con fusiles, en la Semana Trágica de 1919 y en la Patagonia en 1921.",
+                "r": "Entre 1890 y 1920 Buenos Aires y Rosario fueron de las ciudades más anarquistas del mundo. Lo trajeron inmigrantes italianos y españoles (Errico Malatesta vivió acá entre 1885 y 1889) y se arraigó en los gremios. La Federación Obrera nacida en 1901, que tomó el nombre de **FORA**, recomendó en su quinto congreso, en 1905, enseñar a los trabajadores los principios del **comunismo anárquico**. «Regional» quería decir algo: la Argentina era una región del mundo, no una patria. Tenían diarios, bibliotecas, teatros y escuelas. En enero de 1896 salió ***La Voz de la Mujer***, escrito por mujeres anarquistas, con el lema **«Ni dios, ni patrón, ni marido»**: se burlaban de los compañeros que predicaban la libertad y en su casa mandaban como patrones. En 1907 las mujeres encabezaron, escoba en mano, la huelga de inquilinos. El Estado contestó con la Ley de Residencia (1902), que permitía expulsar extranjeros, y con fusiles, en la Semana Trágica de 1919 y en la Patagonia en 1921.",
                 "ex": [
                     ["«Ni dios, ni patrón, ni marido.»", "el lema atribuido a *La Voz de la Mujer* (Buenos Aires, nueve números entre 1896 y 1897)"],
                     ["El primer número provocó tal enojo entre los varones anarquistas que las redactoras les contestaron en el siguiente, con más filo.", "según los números conservados de *La Voz de la Mujer*"],
@@ -144,7 +144,7 @@ WEEK = {
                     ["El vecino que dice «son todos iguales» de los políticos y organiza la colecta del club con una honestidad impecable: dos concepciones del mundo, una dicha y otra hecha.", "un ejemplo nuestro de la conciencia contradictoria (cuaderno 11, § 12)"],
                 ],
                 "warn": "No es el sentido común de Moore, un punto de partida confiable (semana 80), ni el de Aristóteles, que junta los sentidos. Para Gramsci es un producto histórico, y tiene fecha aunque la haya olvidado.",
-                "tip": "En la Argentina, José Aricó y Juan Carlos Portantiero lo tradujeron y lo leyeron desde los años cincuenta y sesenta para pensar el peronismo: por qué los obreros reales no eran los del libro (semana 176).",
+                "tip": "En la Argentina, José Aricó lo tradujo desde fines de los años cincuenta y, con Juan Carlos Portantiero y la revista *Pasado y Presente*, lo leyó para pensar el peronismo: por qué los obreros reales no eran los del libro (semana 176).",
             },
             {
                 "h": "Sorel y Debord: el mito y el espectáculo",
@@ -208,7 +208,7 @@ WEEK = {
                    opcion("Aceptar con gerente y empleados: primero hay que sobrevivir.",
                           "un realismo que Luxemburgo describió sin aplaudir",
                           "En un mercado, la cooperativa compite o cierra. No va a cambiar el capitalismo desde una fábrica de pastas, y hay familias que comen de ella.",
-                          "Es exactamente lo que Luxemburgo anunciaba en *Reforma o revolución*: una cooperativa sola termina explotándose a sí misma o volviéndose una empresa como cualquiera."),
+                          "Es exactamente lo que Luxemburgo anunciaba en *Reforma o revolución*: una cooperativa sola tiene que hacer de patrón de sí misma, y termina volviéndose una empresa como cualquiera o disolviéndose."),
                    opcion("Rechazar el contrato y federarse con otras cooperativas para repartirlo.",
                           "Kropotkin, la FORA y Bookchin",
                           "El problema no es el tamaño, es estar solos. Diez cooperativas chicas pueden cumplir lo que una no puede sin dejar de ser lo que es.",

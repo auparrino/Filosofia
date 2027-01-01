@@ -42,7 +42,7 @@ WEEK = {
             },
             {
                 "h": "Miró Quesada: el nombre y la razón",
-                "r": "El nombre lo puso el peruano Francisco **Miró Quesada** Cantuarias (1918-2019) en 1976, a pedido del propio da Costa, que no sabía cómo llamar a su criatura. *Para* quiere decir «al lado de»: una lógica junto a la consistencia, sin negarla. Miró Quesada fue más que un padrino. Estudió la **razón** como algo que tiene historia. Las lógicas cambian, principios que parecían evidentes dejan de serlo, y sin embargo cada cambio se hizo dando **razones**. La razón se corrige con sus propios medios. Sacó de ahí una ética: ser racional es ser **no arbitrario**, es decir, no imponerle a nadie algo que uno no pueda justificar ante él. En política la llamó humanismo, fue ministro y diplomático, y se peleó con el marxismo y con la derecha por el mismo motivo: los dos creían tener una teoría que los eximía de dar razones a la persona que tenían enfrente.",
+                "r": "El nombre lo puso el peruano Francisco **Miró Quesada** Cantuarias (1918-2019). Da Costa no sabía cómo llamar a su criatura; en 1975 su amigo le propuso tres nombres por carta, y el que ganó se hizo público en un congreso de 1976. *Para* quiere decir «al lado de»: una lógica junto a la consistencia, sin negarla. Miró Quesada fue más que un padrino. Estudió la **razón** como algo que tiene historia. Las lógicas cambian, principios que parecían evidentes dejan de serlo, y sin embargo cada cambio se hizo dando **razones**. La razón se corrige con sus propios medios. Sacó de ahí una ética: ser racional es ser **no arbitrario**, es decir, no imponerle a nadie algo que uno no pueda justificar ante él. En política la llamó humanismo, fue ministro y diplomático, y se peleó con el marxismo y con la derecha por el mismo motivo: los dos creían tener una teoría que los eximía de dar razones a la persona que tenían enfrente.",
                 "ex": [
                     ["Un «porque lo digo yo» no es un argumento malo: es negarse a argumentar.", "la no arbitrariedad en una frase nuestra"],
                 ],
@@ -60,7 +60,7 @@ WEEK = {
                 "ex": [
                     ["El ejemplo que recorre el libro sale del Código Civil argentino: qué pasa con una casa vendida por quien no era su dueño, según la buena o mala fe de cada uno.", "Alchourrón y Bulygin, *Normative Systems*, en resumen; la tabla es nuestra"],
                 ],
-                "warn": "El análisis no le dice al juez qué hacer. Le muestra cuándo está aplicando la ley y cuándo está creándola, que es más incómodo. Dworkin (semana 216) discutirá que haya de verdad lagunas.",
+                "warn": "El análisis no le dice al juez qué hacer. Le muestra cuándo está aplicando la ley y cuándo está creándola, que es más incómodo. Dworkin (semana 216) les discutiría que haya casos sin respuesta: donde faltan reglas, dice, quedan los principios.",
             },
             {
                 "h": "AGM: cómo cambiar de opinión",
@@ -126,13 +126,13 @@ WEEK = {
                 "h": "Nino: los derechos que ya aceptaste",
                 "r": "Carlos Santiago **Nino** (1943-1993) es conocido por el juicio a las Juntas, que vas a ver en la semana 216. Acá interesa el argumento que lo sostenía. *Ética y derechos humanos* (1984) no parte de Dios ni de la naturaleza. Parte de algo que hacemos: **discutir** sobre lo que está bien. El que discute, en lugar de pegar, trata al otro como alguien que puede aceptar o rechazar razones. En esa práctica ya están supuestos tres principios. La **autonomía**: cada uno elige su plan de vida, y el Estado no le impone uno mejor. La **inviolabilidad**: no se sacrifica a una persona para el beneficio de otras. La **dignidad**: a cada uno se lo trata según sus decisiones, no según lo que es. Quien los niega argumentando usa lo que niega. De ahí también su defensa de la democracia: discutir entre todos los afectados es el método menos malo para acercarse a la respuesta correcta.",
                 "ex": [
-                    ["Una ley que castiga por tener marihuana para fumar en casa impone un modelo de vida virtuosa: viola la autonomía.", "el argumento de Nino, que influyó en el fallo *Bazterrica* de la Corte Suprema argentina (1986), en resumen"],
+                    ["Una ley que castiga por tener marihuana para fumar en casa impone un modelo de vida virtuosa: viola la autonomía.", "el argumento de Nino, en resumen; la Corte Suprema argentina llegó a una conclusión parecida en el fallo *Bazterrica* (1986)"],
                 ],
                 "warn": "Se parece al argumento de Apel y Habermas (semana 89) y tiene el mismo flanco débil: el que nunca quiso discutir no se contradice. Nino contestaba que a ese no hay que convencerlo, hay que ponerle límites, y que los límites sí hay que justificárselos a los demás.",
             },
             {
                 "h": "Carrió, Rabossi y Garzón Valdés: palabras, hechos y un coto",
-                "r": "Tres compañeros de ruta. Genaro **Carrió** (1922-1990) mostró en *Notas sobre derecho y lenguaje* (1965) que muchas peleas de abogados son sobre palabras: no hay un «verdadero sentido» de *vehículo*, hay casos claros y una **zona de penumbra**. Presidió después la Corte Suprema de la democracia. Eduardo **Rabossi** (1930-2005), subsecretario de Derechos Humanos con Alfonsín, sostuvo algo que influyó en Rorty: después de 1948 los derechos humanos son un **hecho** del mundo, una cultura con tratados y tribunales, y es inútil buscarles un fundamento por debajo. Ernesto **Garzón Valdés** (1927-2023), diplomático cordobés cesanteado y exiliado en Alemania, trazó una línea alrededor de los derechos básicos y la llamó **coto vedado**: ahí no se caza, tampoco con mayoría. Distinguía además las *catástrofes*, que nos caen encima, de las **calamidades**, que hacemos nosotros.",
+                "r": "Tres compañeros de ruta. Genaro **Carrió** (1922-1997) mostró en *Notas sobre derecho y lenguaje* (1965) que muchas peleas de abogados son sobre palabras: no hay un «verdadero sentido» de *vehículo*, hay casos claros y una **zona de penumbra**. Presidió después la Corte Suprema de la democracia. Eduardo **Rabossi** (1930-2005), subsecretario de Derechos Humanos con Alfonsín, sostuvo algo que influyó en Rorty: después de 1948 los derechos humanos son un **hecho** del mundo, una cultura con tratados y tribunales, y es inútil buscarles un fundamento por debajo. Ernesto **Garzón Valdés** (1927-2023), diplomático cordobés cesanteado y exiliado en Alemania, trazó una línea alrededor de los derechos básicos y la llamó **coto vedado**: ahí no se caza, tampoco con mayoría. Distinguía además las *catástrofes*, que nos caen encima, de las **calamidades**, que hacemos nosotros.",
                 "table": {"head": ["¿Por qué valen los derechos humanos?", "Respuesta"], "rows": [
                     ["Nino", "porque quien discute ya los aceptó"],
                     ["Rabossi", "porque existen como práctica mundial; no busques más abajo"],
@@ -141,11 +141,11 @@ WEEK = {
                 "ex": [
                     ["Una inundación es una catástrofe. Que se inunde siempre el mismo barrio es una calamidad.", "la distinción de Garzón Valdés (*Calamidades*, 2004), con un ejemplo nuestro"],
                 ],
-                "warn": "El coto vedado tiene un problema que él mismo discutió: alguien tiene que decidir qué entra. Si lo decide la mayoría, no está vedado; si lo decide un tribunal, hay que explicar por qué once jueces pesan más que un país.",
+                "warn": "El coto vedado tiene un problema que él mismo discutió: alguien tiene que decidir qué entra. Si lo decide la mayoría, no está vedado; si lo decide un tribunal, hay que explicar por qué un puñado de jueces pesa más que un país.",
             },
             {
                 "h": "Unger y el balance: imaginar instituciones",
-                "r": "El brasileño Roberto **Mangabeira Unger** (n. 1947), profesor en Harvard desde muy joven y dos veces ministro, critica por igual a la izquierda que espera la revolución y a la que administra. Las dos creen que el mercado y la democracia son cosas de una sola forma. Llama a eso **necesidad falsa**. Hay muchos mercados posibles y muchas democracias, y se puede experimentar por partes: otra herencia, otra propiedad, otra escuela. ¿Y la tradición de esta semana, qué tiene de latinoamericana? Quizás una lección modesta. Nadie le pidió permiso a una esencia para hacer una lógica. Pero los problemas venían de acá: un código remendado, una dictadura, un laboratorio sin plata. Y las fronteras se cruzan. María **Lugones**, la del género colonial (semana 179), empezó como filósofa analítica, con trabajos sobre moral y acción.",
+                "r": "El brasileño Roberto **Mangabeira Unger** (n. 1947), profesor en Harvard desde muy joven y dos veces ministro, critica por igual a la izquierda que espera la revolución y a la que administra. Las dos creen que el mercado y la democracia son cosas de una sola forma. Llama a eso **necesidad falsa**. Hay muchos mercados posibles y muchas democracias, y se puede experimentar por partes: otra herencia, otra propiedad, otra escuela. ¿Y la tradición de esta semana, qué tiene de latinoamericana? Quizás una lección modesta. Nadie le pidió permiso a una esencia para hacer una lógica. Pero los problemas venían de acá: un código remendado, una dictadura, un laboratorio sin plata. Y las fronteras se cruzan. María **Lugones**, la del género colonial (semana 179), se doctoró en Wisconsin en 1978 con una tesis de ética de lo más académica, sobre la moral y las relaciones personales, con Aristóteles en la mano.",
                 "ex": [
                     ["Si la herencia es un accidente de nacimiento, ¿por qué no darle a cada persona, al cumplir dieciocho, una dote social para estudiar o empezar algo?", "una propuesta en la línea de Unger, en resumen"],
                 ],
@@ -241,7 +241,7 @@ WEEK = {
     ],
     "literatura": [
         obra("Joaquim Maria Machado de Assis", "El alienista", 1882, "cuento",
-             "El doctor Simão Bacamarte abre un manicomio y, siguiendo su teoría con rigor, termina encerrando a casi todo el pueblo. Es la mejor sátira del cientificismo escrita en América, ochenta años antes de Varsavsky.", dp=True),
+             "El doctor Simão Bacamarte abre un manicomio y, siguiendo su teoría con rigor, termina encerrando a casi todo el pueblo. Es la mejor sátira del cientificismo escrita en América, casi noventa años antes de Varsavsky.", dp=True),
         obra("Nicanor Parra", "Poemas y antipoemas", 1954, "poema",
              "Un profesor de física chileno que le saca la solemnidad a la poesía. «Soliloquio del individuo» recorre la historia humana en frases cortas: el observador que también es parte de lo observado."),
         obra("Ernesto Sabato", "Uno y el universo", 1945, "ensayo literario",

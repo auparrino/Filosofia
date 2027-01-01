@@ -19,7 +19,7 @@ WEEK = {
         "La objeción **marxista**: el giro cambia la explotación por el discurso. La **universalista**: que una idea haya nacido en Europa no dice si es verdadera.",
     ],
     "lesson": {
-        "intro": "La semana 111 te presentó a Quijano y la 110, a Lugones. De esas dos ideas creció una corriente enorme. La palabra «decolonial» está hoy en museos, planes de estudio, documentos de gobierno y paquetes de yerba. Eso obliga a leer con cuidado, para no repetirla como un santo y seña ni descartarla por moda. Primero la vas a ver por dentro, con sus mejores argumentos. Después, sus discusiones sobre el género y la violencia. Al final, las críticas, que en su mayoría vinieron de América Latina y de gente que también quiere descolonizar.",
+        "intro": "La semana 111 te presentó a Quijano y la 110, a Lugones. De esas dos ideas creció una corriente enorme. La palabra «decolonial» está hoy en museos, planes de estudio y documentos de gobierno. Eso obliga a leer con cuidado, para no repetirla como un santo y seña ni descartarla por moda. Primero la vas a ver por dentro, con sus mejores argumentos. Después, sus discusiones sobre el género y la violencia. Al final, las críticas, que en su mayoría vinieron de América Latina y de gente que también quiere descolonizar.",
         "parts": [
             {"h": "El programa", "blocks": [0, 1, 2, 3, 4]},
             {"h": "Género, crueldad y saberes del Sur", "blocks": [5, 6, 7]},
@@ -55,7 +55,7 @@ WEEK = {
                     ["El mapa del virreinato no trae la mano que lo dibujó ni a los que guiaron la expedición.", "una imagen nuestra del punto cero"],
                 ],
                 "warn": "La tesis no dice que la botánica de esos criollos fuera falsa. Haraway llamó «truco divino» a algo parecido (semana 110) y sacó una conclusión que sirve acá: el conocimiento **situado** puede ser más objetivo, porque declara desde dónde mira.",
-                "tip": "Fijate en el Hume de «parece natural» o en el informe que dice «se observa que». ¿Quién observa?",
+                "tip": "Fijate en el manual que dice «es sabido que» o en el informe que dice «se observa que». ¿Quién observa?",
             },
             {
                 "h": "Maldonado-Torres: dudar de que el otro sea humano",
@@ -68,7 +68,7 @@ WEEK = {
             },
             {
                 "h": "Escobar: el desarrollo como invento",
-                "r": "El antropólogo colombiano Arturo **Escobar** (n. 1951) miró una palabra que nadie discute. En 1949 el presidente Truman anunció un programa para las «áreas subdesarrolladas», y de un día para el otro dos tercios del planeta se enteraron de que les faltaba algo. *La invención del Tercer Mundo* (1995) describe, con herramientas de Foucault (semana 109), cómo expertos, bancos e informes produjeron un objeto, «el subdesarrollado», definido por lo que no tiene. En sus libros siguientes sube la apuesta. Las comunidades negras del Pacífico colombiano que defienden el río no protegen un *recurso*: para ellas el río es parte de quiénes son. Hay conflictos entre intereses y hay conflictos entre **mundos**. A la idea de un solo mundo con varias opiniones le opone el **pluriverso**, «un mundo donde quepan muchos mundos», como dicen los zapatistas.",
+                "r": "El antropólogo colombiano Arturo **Escobar** (n. 1951) miró una palabra que nadie discute. En 1949 el presidente Truman anunció un programa para las «áreas subdesarrolladas», y de un día para el otro dos tercios del planeta se enteraron de que les faltaba algo. *La invención del Tercer Mundo* (publicado en inglés en 1995) describe, con herramientas de Foucault (semana 109), cómo expertos, bancos e informes produjeron un objeto, «el subdesarrollado», definido por lo que no tiene. En sus libros siguientes sube la apuesta. Las comunidades negras del Pacífico colombiano que defienden el río no protegen un *recurso*: para ellas el río es parte de quiénes son. Hay conflictos entre intereses y hay conflictos entre **mundos**. A la idea de un solo mundo con varias opiniones le opone el **pluriverso**, «un mundo donde quepan muchos mundos», como dicen los zapatistas.",
                 "table": {"head": ["Ante una represa", "Conflicto de intereses", "Conflicto de mundos"], "rows": [
                     ["qué es el río", "un recurso con varios usos", "para unos, energía; para otros, un pariente"],
                     ["cómo se resuelve", "compensando a los perjudicados", "ninguna plata compensa a un pariente"],
@@ -103,15 +103,16 @@ WEEK = {
             },
             {
                 "h": "Santos: las epistemologías del Sur, y un caso incómodo",
-                "r": "El sociólogo portugués Boaventura de Sousa **Santos** (n. 1940) popularizó otra versión. El pensamiento occidental traza una **línea abismal**: de este lado discuten la ciencia, la filosofía y la teología; del otro hay «creencias». Destruir esos otros saberes es un **epistemicidio**. Contra eso propone una *ecología de saberes*, en la que el médico y la partera se necesitan. En abril de 2023, tres investigadoras de su centro, en Coimbra, describieron en un libro académico un ambiente de abuso; él se reconoció en el texto y lo negó. Otras mujeres, entre ellas la escritora mapuche Moira Millán, lo acusaron de acoso y de extractivismo intelectual. Fue suspendido por su centro y por CLACSO. En marzo de 2024 una comisión independiente informó que había indicios de abuso de poder y acoso en la institución, sin acusar formalmente a personas. Él rechaza las denuncias e inició acciones judiciales.",
+                "r": "El sociólogo portugués Boaventura de Sousa **Santos** (n. 1940) popularizó otra versión. El pensamiento occidental traza una **línea abismal**: de este lado discuten la ciencia, la filosofía y la teología; del otro hay «creencias». Destruir esos otros saberes es un **epistemicidio**. Contra eso propone una *ecología de saberes*, en la que el médico y la partera se necesitan. En 2023, tres investigadoras que habían pasado por su centro, en Coimbra, describieron en un libro académico un ambiente de abuso, sin dar nombres; él se reconoció en el texto y lo negó. Otras mujeres, entre ellas la escritora mapuche Moira Millán, lo acusaron de acoso y de extractivismo intelectual. Su centro y CLACSO lo suspendieron. En marzo de 2024 una comisión independiente informó que había indicios de abuso de poder y acoso por parte de gente con cargos altos en el centro, otra vez sin nombrarla. Él rechaza todo, y en noviembre de 2024 renunció.",
                 "ex": [
                     ["No hay justicia social global sin justicia cognitiva global.", "la fórmula más citada de Santos, en resumen (*Epistemologías del Sur*, 2009, y otros)"],
                 ],
-                "warn": "Hay dos preguntas distintas. Una es si las ideas son buenas, y se contesta leyéndolas. Otra es qué dice el caso de una teoría sobre el poder de los que saben cuando sale de una institución que, según sus denunciantes, lo ejercía así. La segunda no refuta los libros, pero les da un trabajo que hacer.",
+                "warn": "Hay dos preguntas distintas. Una es si las ideas son buenas, y se contesta leyéndolas. Otra es qué dice el caso de una teoría sobre el poder de los que saben cuando sale de una institución que, según quienes la denunciaron, lo ejercía así. La segunda no refuta los libros, pero les da un trabajo que hacer.",
+                "tip": "En qué quedó la parte judicial, hasta donde pudimos ver en 2026: ningún tribunal resolvió si los hechos ocurrieron. Santos desistió de sus demandas civiles contra las trece mujeres que lo acusaban, y la fiscalía archivó las querellas penales que les había hecho. También archivó la investigación por acoso, porque ninguna de ellas había hecho la denuncia dentro de los seis meses que pide la ley portuguesa; según su abogada, otra parte sigue abierta. Santos dice que nunca fue acusado ante la justicia. Un archivo por plazos no prueba ni lo uno ni lo otro.",
             },
             {
                 "h": "Rivera Cusicanqui: el imperio dentro del imperio",
-                "r": "Silvia **Rivera Cusicanqui** (n. 1949), socióloga de La Paz, participó en los años setenta y ochenta del movimiento aymara katarista y del Taller de Historia Oral Andina. Cuando leyó a los decoloniales encontró ideas conocidas y nombres que no le decían nada. *Colonialismo interno*, el concepto que ella usaba, lo había formulado el mexicano Pablo González Casanova en los años sesenta, y antes Fausto **Reinaga** había escrito sobre lo mismo desde el indianismo. Al publicar en una revista en inglés le pidieron que citara a Quijano. Su diagnóstico es de clase: las ideas salen del Sur como materia prima y vuelven elaboradas, con marca y con becas. Por eso prefiere una **economía política del conocimiento** a la «geopolítica» de Mignolo. Hay que mirar los sueldos, las invitaciones y quién cita a quién.",
+                "r": "Silvia **Rivera Cusicanqui** (n. 1949), socióloga de La Paz, participó en los años setenta y ochenta del movimiento aymara katarista y del Taller de Historia Oral Andina. Cuando leyó a los decoloniales encontró ideas conocidas y nombres que no le decían nada. *Colonialismo interno*, el concepto que ella usaba, lo había formulado el mexicano Pablo González Casanova en los años sesenta, y en esa misma década, recuerda ella, Fausto **Reinaga** ya andaba cerca desde el indianismo. Al publicar en una revista en inglés le pidieron que citara a Quijano. Su diagnóstico es de clase: las ideas salen del Sur como materia prima y vuelven elaboradas, con marca y con becas. Por eso prefiere una **economía política del conocimiento** a la «geopolítica» de Mignolo. Hay que mirar los sueldos, las invitaciones y quién cita a quién.",
                 "ex": [
                     ["«Las palabras no designan, sino encubren.»", "Rivera Cusicanqui, *Ch'ixinakax utxiwa* (2010), p. 19, sobre la función de las palabras en el colonialismo"],
                     ["«Los Mignolo y compañía han construído un pequeño imperio dentro del imperio.»", "Rivera Cusicanqui, *Ch'ixinakax utxiwa* (2010), p. 58"],
@@ -134,7 +135,7 @@ WEEK = {
             },
             {
                 "h": "La crítica marxista: ¿y la explotación?",
-                "r": "En 2020 salió en México un libro con título de parodia: *Piel blanca, máscaras negras. Crítica de la razón decolonial*, coordinado por Gaya **Makaran** y Pierre **Gaussens**. Reúne objeciones que venían circulando. La primera: el giro explica el racismo por un «patrón» que nació en 1492 y dura intacto quinientos años, como si no hubiera habido independencias, revoluciones ni reformas agrarias. La segunda: habla mucho de epistemes y poco de salarios, y la raza termina explicando lo que explica la propiedad. La tercera: trata a «Occidente» como un bloque, y borra a los herejes, los campesinos y los obreros europeos, y a la propia tradición crítica, de la que tomó casi todo. El indio Vivek **Chibber** hizo una crítica parecida a los poscoloniales: el capital y la resistencia al capital son universales en serio.",
+                "r": "En 2020 salió en México un libro con título de parodia: *Piel blanca, máscaras negras. Crítica de la razón decolonial*, coordinado por Gaya **Makaran** y Pierre **Gaussens**. Reúne objeciones que venían circulando. La primera: el giro explica el racismo por un «patrón» que nació en 1492 y dura intacto quinientos años, como si no hubiera habido independencias, revoluciones ni reformas agrarias. La segunda: habla mucho de epistemes y poco de salarios, y la raza termina explicando lo que explica la propiedad. La tercera: trata a «Occidente» como un bloque, y borra a los herejes, los campesinos y los obreros europeos, y a la propia tradición crítica, de la que tomó casi todo. El sociólogo Vivek **Chibber**, nacido en la India, hizo una crítica parecida a los poscoloniales: el capital y la resistencia al capital son universales en serio.",
                 "ex": [
                     ["Un grupo económico con dueños de apellido indígena paga lo mismo que uno de apellido vasco. ¿Se descolonizó algo?", "una pregunta nuestra para probar la objeción"],
                 ],
@@ -243,7 +244,7 @@ WEEK = {
     ],
     "literatura": [
         obra("Sara Gallardo", "Eisejuaz", 1971, "novela",
-             "Un wichí de Salta, trabajador de aserradero y elegido por un dios que le habla, cuenta su historia en un castellano torcido e inolvidable. Una voz ch'ixi veinte años antes de que existiera el concepto.", arg=True),
+             "Un wichí de Salta, trabajador de aserradero y elegido por un dios que le habla, cuenta su historia en un castellano torcido e inolvidable. Una voz ch'ixi, mucho antes de que Rivera usara el concepto.", arg=True),
         obra("Libertad Demitrópulos", "Río de las congojas", 1981, "novela",
              "La fundación de Santa Fe, en el siglo XVI, contada por los mestizos que la hicieron y que los libros no nombran, con María Muratore al frente. Cambia quién habla y cambia la historia.", arg=True),
         obra("Gamaliel Churata", "El pez de oro", 1957, "poema",
@@ -251,7 +252,7 @@ WEEK = {
         obra("Jean Rhys", "Ancho mar de los Sargazos", 1966, "novela",
              "La loca del altillo de Jane Eyre tenía un nombre y una isla. Rhys, nacida en Dominica, cuenta la historia desde ella: cómo un inglés le cambia el nombre a una caribeña hasta dejarla sin ser."),
         obra("Ciro Guerra", "El abrazo de la serpiente", 2015, "cine",
-             "Un chamán amazónico guía a dos científicos blancos, con cuarenta años de diferencia. ¿Quién investiga a quién? Muestra el saber que se pierde y el que se roba sin hacer del chamán un santo."),
+             "Un chamán amazónico guía a dos científicos blancos, con unos treinta años de diferencia. ¿Quién investiga a quién? Muestra el saber que se pierde y el que se roba sin hacer del chamán un santo."),
     ],
     "leer": [
         leer("Silvia Rivera Cusicanqui", "Ch'ixinakax utxiwa (2010)", "Entero: son ochenta páginas de bolsillo, en libre acceso en el sitio de la editorial. Antes del ensayo que leímos hay otro sobre los dibujos de Guamán Poma, que muestra su método con imágenes."),
@@ -261,16 +262,16 @@ WEEK = {
         leer("Gaya Makaran y Pierre Gaussens (coords.)", "Piel blanca, máscaras negras. Crítica de la razón decolonial (2020)", "La introducción y un capítulo a elección. Es un libro enojado: usalo para encontrar la mejor objeción y también para ver dónde exagera."),
     ],
     "pensadores": [
-        pensador("Aníbal Quijano", 1928, 2018, "Perú", "América Latina y el Caribe", "La colonia terminó, la clasificación racial del trabajo no."),
+        pensador("Aníbal Quijano", 1928, 2018, "Perú", "América Latina y el Caribe", "La colonia terminó, la clasificación racial del trabajo no (otras fuentes dan 1930 como año de nacimiento)."),
         pensador("Pablo González Casanova", 1922, 2023, "México", "América Latina y el Caribe", "Un país independiente puede tener colonias adentro."),
         pensador("Walter Mignolo", 1941, None, "Argentina y Estados Unidos", "América Latina y el Caribe", "Todo pensamiento habla desde un lugar, también el que dice no tenerlo."),
         pensador("Silvia Rivera Cusicanqui", 1949, None, "Bolivia", "Abya Yala", "Sin práctica descolonizadora, el discurso encubre. Lo ch'ixi: dos herencias sin fundir."),
         pensador("Rita Segato", 1951, None, "Argentina", "América Latina y el Caribe", "La crueldad se enseña; también se puede enseñar lo contrario."),
         pensador("María Lugones", 1944, 2020, "Argentina y Estados Unidos", "América Latina y el Caribe", "El género moderno también fue una imposición colonial."),
-        pensador("Arturo Escobar", 1951, None, "Colombia", "América Latina y el Caribe", "El desarrollo inventó el subdesarrollo; hay muchos mundos en el mundo."),
+        pensador("Arturo Escobar", 1951, None, "Colombia", "América Latina y el Caribe", "El desarrollo inventó el subdesarrollo; hay muchos mundos en el mundo (nació en 1951 o 1952, según la fuente)."),
         pensador("Santiago Castro-Gómez", 1958, None, "Colombia", "América Latina y el Caribe", "El punto cero es la desmesura de mirar desde ningún lugar."),
         pensador("Nelson Maldonado-Torres", 1971, None, "Puerto Rico", "América Latina y el Caribe", "La duda colonial recae sobre la humanidad del otro."),
-        pensador("Boaventura de Sousa Santos", 1940, None, "Portugal", "Europa", "Las epistemologías del Sur; denunciado por acoso en 2023, lo que él niega."),
+        pensador("Boaventura de Sousa Santos", 1940, None, "Portugal", "Europa", "Las epistemologías del Sur. Varias mujeres lo acusaron de acoso en 2023; él lo niega."),
         pensador("Fausto Reinaga", 1906, 1994, "Bolivia", "Abya Yala", "El indianismo: el indio como sujeto político propio, sin tutores de izquierda ni de derecha."),
     ],
 }

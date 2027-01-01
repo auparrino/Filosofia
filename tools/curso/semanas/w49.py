@@ -156,7 +156,7 @@ WEEK = {
                 "r": "La fórmula *Deus sive natura* («Dios, o sea, la naturaleza») aparece en la parte IV (prefacio y demostración de la prop. 4), pero resume la parte I. Este Dios no tiene entendimiento ni voluntad como los nuestros: si se los atribuimos, se parecen a los nuestros solo de nombre, como el Perro, la constelación, se parece al perro que ladra (E1P17, escolio). No juzga, no premia, no se enoja, no tiene planes.",
                 "ex": [
                     ["El entendimiento y la voluntad de Dios no se parecen a los nuestros más que el Perro, signo celeste, al perro, animal que ladra.", "*Ética* I, prop. 17, escolio, en resumen"],
-                    ["«Creo en el Dios de Spinoza, que se revela en la armonía de todo lo que existe, no en un Dios que se ocupa del destino y de los actos de los hombres.»", "atribuido a Einstein: telegrama de 1929 al rabino Goldstein, citado en varias versiones"],
+                    ["«Creo en el Dios de Spinoza, que se revela en la armonía de todo lo que existe, no en un Dios que se ocupa del destino y de los actos de los hombres.»", "Einstein, telegrama al rabino Herbert Goldstein, abril de 1929 (lo escribió en alemán)"],
                 ],
                 "warn": "Spinoza no dice «Dios es la naturaleza» en el sentido de «Dios es el paisaje» ni de «Dios es la suma de los árboles y las piedras»: la naturaleza es, ante todo, la *naturans*, la potencia infinita que produce.",
                 "tip": "Borges lo pinta en el soneto «Spinoza»: un hombre que, libre de la metáfora y del mito, labra un cristal que es el mapa del infinito. Leelo pensando en esta definición de Dios.",
@@ -319,7 +319,7 @@ WEEK = {
            "John Toland acuñó *pantheist* en 1705. Y si a Spinoza le cabe es discutido: los modos son en Dios, pero Dios no es la suma de los modos.")),
         ch(1, "Elegí.", "¿Quién llamó a Spinoza «el hombre ebrio de Dios»?", "Novalis, según la tradición",
            ["Novalis, según la tradición", "Pierre Bayle", "Leibniz"],
-           "*Gottrunkener Mensch*, atribuido a Novalis (c. 1800). Pierre Bayle, en cambio, lo presentó en su *Diccionario* (1697) como un ateo «de sistema»."),
+           "*Ein gotttrunkener Mensch*: está en los fragmentos póstumos de Novalis (c. 1800). Pierre Bayle, en cambio, lo presentó en su *Diccionario* (1697) como un ateo «de sistema»."),
         ch(1, "Elegí.", "¿Qué dijo Einstein sobre Spinoza, según el telegrama de 1929?", "que creía en el Dios de Spinoza, no en uno que se ocupa de los actos humanos",
            ["que creía en el Dios de Spinoza, no en uno que se ocupa de los actos humanos", "que Spinoza había anticipado la relatividad", "que Dios no juega a los dados, como enseñaba Spinoza"],
            "Respuesta al rabino Goldstein (1929), citada en varias versiones. «Dios no juega a los dados» es de una carta de Einstein a Born (1926) y trata de la física cuántica."),

@@ -36,7 +36,7 @@ WEEK = {
                     ["el Requerimiento", "se les ofreció la paz y la rechazaron", "Las Casas: nadie entendía lo que se leía"],
                 ]},
                 "ex": [
-                    ["Las Casas cuenta que, leyendo el Requerimiento, no sabía si reír por lo absurdo o llorar por lo injusto.", "en resumen, Las Casas, *Historia de las Indias* III"],
+                    ["«Cosa es de reír, o de llorar, por mejor decir, que creyesen los del Consejo del Rey que estas gentes fuesen más obligadas a recibir al Rey por señor que por Dios y Criador a Cristo.»", "Las Casas, *Historia de las Indias* III 58: si a nadie se lo puede forzar a creer, menos a obedecer a un rey que no conoce"],
                 ],
                 "warn": "El Requerimiento se leía a veces de noche, desde los barcos o ante pueblos vacíos, y en una lengua que nadie entendía: es el ejemplo clásico de un procedimiento que cumple la forma del derecho y vacía su sentido.",
                 "q": [
@@ -453,7 +453,7 @@ WEEK = {
             despues="¿Aplicarías la misma respuesta a un monumento de un prócer argentino que hizo campañas militares contra pueblos indígenas en el siglo XIX?"),
     ],
     "vocab": [
-        ["Requerimiento", "el texto que desde 1513 los conquistadores leían a los indígenas para exigirles sumisión a la Iglesia y al rey, so pena de guerra", "Las Casas no sabía si reír o llorar al leerlo (*Historia de las Indias* III).", "No es un tratado: no había negociación ni comprensión posible."],
+        ["Requerimiento", "el texto que desde 1513 los conquistadores leían a los indígenas para exigirles sumisión a la Iglesia y al rey, so pena de guerra", "«Cosa es de reír, o de llorar, por mejor decir» (Las Casas, *Historia de las Indias* III 58).", "No es un tratado: no había negociación ni comprensión posible."],
         ["encomienda", "el sistema que asignaba a un colono un grupo de indígenas para que trabajaran para él, a cambio de cristianizarlos y protegerlos", "Las Casas fue encomendero en Cuba hasta 1514.", "No es formalmente esclavitud: los indios eran vasallos libres del rey, pero en la práctica el trabajo era forzado."],
         ["verdaderos dueños (veri domini)", "en Vitoria, que los indios tenían dominio legítimo, público y privado, sobre sus bienes, tierras y gobiernos", "«Eran tan verdaderos dueños como los cristianos.» (*Relección sobre los indios* I, en resumen)", "No depende de la fe ni de la gracia: se funda en la naturaleza racional."],
         ["justos títulos", "las razones que harían legítimo el dominio español en América, que Vitoria examina: siete ilegítimas y ocho legítimas o dudosas", "El descubrimiento: ilegítimo; la defensa de inocentes: legítima.", "No es lo mismo que justificar la conquista tal como ocurrió: Vitoria rechaza los títulos que se usaban."],

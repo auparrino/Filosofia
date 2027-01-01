@@ -82,7 +82,7 @@ WEEK = {
                 "ex": [
                     ["En septiembre de 1982, después de la matanza de refugiados palestinos en Sabra y Shatila, le preguntaron por radio si el palestino no era justamente el otro del israelí. Respondió que el otro es el prójimo, que si alguien ataca a mi prójimo puede aparecer en él un enemigo, y habló de una responsabilidad de todos.", "la entrevista con Shlomo Malka y Alain Finkielkraut del 28 de septiembre de 1982, en resumen"],
                 ],
-                "warn": "Esa respuesta es de las páginas más discutidas de su obra. Para algunos (Howard Caygill, Judith Butler) es el punto donde su ética se detiene ante el propio Estado. Otros contestan que ahí mismo rechazó que el Holocausto diera derecho a no escuchar, y que hablar del tercero es reconocer un conflicto real. Su filosofía da herramientas para las dos lecturas.",
+                "warn": "Esa respuesta es de las páginas más discutidas de su obra. Judith Butler la toma como el punto donde su ética se detiene ante el propio Estado. Howard Caygill sostiene que no fue un desliz: la idea del otro como enemigo posible ya estaba en su obra, aunque incomode. Quienes lo defienden contestan que ahí mismo se negó a usar el Holocausto como excusa, y que hablar del tercero es reconocer un conflicto real. Su filosofía da herramientas para las dos lecturas.",
             },
             {
                 "h": "La vieja pregunta, con otra escala",
@@ -121,7 +121,7 @@ WEEK = {
                     ["bueno y comprensible", "no es todopoderoso (la salida de Jonas)"],
                 ]},
                 "ex": [
-                    ["Una mujer de veintiocho años, Etty Hillesum, escribe en Ámsterdam, antes de que la deporten, que si Dios no puede ayudarnos, habrá que ayudarlo a él y cuidar el pedacito que tiene en nosotros.", "el diario de Etty Hillesum (julio de 1942), que Jonas cita al reelaborar su conferencia, en resumen"],
+                    ["Una mujer de veintiocho años, Etty Hillesum, escribe en Ámsterdam, antes de que la deporten, que si Dios no puede ayudarnos, habrá que ayudarlo a él y cuidar el pedacito que tiene en nosotros.", "el diario de Etty Hillesum (julio de 1942), que Jonas leyó después de su conferencia y citó al volver sobre el tema, en resumen"],
                 ],
                 "warn": "Es la tríada de Mackie (semana 101), pero no el mismo ejercicio: Mackie busca una contradicción lógica, y Jonas busca qué puede decir todavía de Dios alguien que no quiere dejar de hablar de él. Le objetaron que un Dios sin poder no es digno de rezo y que Luria nunca dijo que Dios se retirara del todo.",
             },
@@ -144,7 +144,7 @@ WEEK = {
             },
             {
                 "h": "Adorno y Kofman: educar, contar",
-                "r": "«La exigencia de que Auschwitz no se repita es la primera de todas en la educación», dijo **Adorno** por radio en 1966, y agregó que no entendía cómo se podía discutir otra cosa antes. No le tenía confianza a los valores eternos: también los guardias habían aprendido poemas. Proponía educar para la **autonomía**, para no plegarse, para sospechar de la dureza que se festeja en los varones. **Sarah Kofman**, filósofa, contó lo que casi no se podía contar. A su padre, un rabino de París, lo mataron en Auschwitz, según un testigo, por negarse a trabajar un sábado y rezar. A ella la escondió una vecina cristiana, a la que quiso más que a su madre.",
+                "r": "«La exigencia de que Auschwitz no se repita es la primera de todas en la educación», dijo **Adorno** por radio en 1966, y agregó que no hacía falta justificarla y que no entendía cómo se le había prestado tan poca atención. No confiaba en apelar a los valores eternos: los capaces de hacer algo así, decía, se encogerían de hombros. Proponía educar para la **autonomía**, para no plegarse, para sospechar de la dureza que se festeja en los varones. **Sarah Kofman**, filósofa, contó lo que casi no se podía contar. A su padre, un rabino de París, lo mató un kapo en Auschwitz, según contaron testigos, por negarse a trabajar un sábado. A ella la escondió una vecina cristiana, a la que quiso más que a su madre.",
                 "ex": [
                     ["Hablar es necesario y es imposible: las palabras se atragantan, y hay que decirlas sin que suenen a dominio.", "Kofman, *Palabras sofocadas* (1987), en resumen"],
                 ],

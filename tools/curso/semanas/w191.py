@@ -91,7 +91,7 @@ WEEK = {
                 "r": "En tres libros de 1520 sacó las consecuencias. *A la nobleza cristiana* dice que no hay dos clases de cristianos: por el bautismo **todos son sacerdotes**, y el cura es alguien a quien la comunidad le encarga un oficio, como al zapatero el suyo. *La cautividad babilónica de la Iglesia* baja los sacramentos de siete a dos, bautismo y cena, los que tienen una promesa de Cristo y un signo. *La libertad del cristiano* es el tercero. De ahí sale una idea nueva del trabajo: la **vocación**, *Beruf*, una palabra que se usaba para los monjes, pasa a nombrar lo que hace cualquiera. La mujer que cambia un pañal con fe sirve a Dios tanto como el cartujo que reza de madrugada.",
                 "ex": [
                     ["Si el padre lava los pañales y otros se le ríen, Dios, con todos los ángeles, se sonríe: no por los pañales, sino porque lo hace con fe.", "Lutero, *La vida matrimonial* (1522), en resumen"],
-                    ["Seis años después de escribir contra los votos se casó con **Katharina von Bora** (1499-1552), una monja que había escapado del convento, según se cuenta, en un carro de barriles de pescado. Manejaba la casa, la huerta, la cervecería y una pensión de estudiantes; él la llamaba «mi señor Käthe».", "el matrimonio de 1525, modelo de la casa pastoral protestante"],
+                    ["Cuatro años después de escribir contra los votos monásticos (1521) se casó con **Katharina von Bora** (1499-1552), una monja que había escapado del convento, según se cuenta, en un carro de barriles de pescado. Manejaba la casa, la huerta, la cervecería y una pensión de estudiantes; él la llamaba «mi señor Käthe».", "el matrimonio de 1525, modelo de la casa pastoral protestante"],
                 ],
                 "warn": "El sacerdocio de todos no llegó a los púlpitos: Lutero no aceptó que las mujeres predicaran, salvo emergencia. Y al cerrar los conventos la Reforma también cerró el lugar donde una mujer podía estudiar y mandar. La ganancia y la pérdida se discuten.",
             },
@@ -111,7 +111,7 @@ WEEK = {
                     ["«Conocer a Cristo es conocer sus beneficios», y no investigar sus naturalezas.", "Melanchthon, *Lugares comunes* (1521), introducción, en traducción nuestra"],
                     ["Tradujo Romanos 3, 28 «solo por la fe», y le reprocharon que «solo» no está en el griego. Contestó que no está en el griego y que el alemán lo pide.", "Lutero, *Carta sobre el arte de traducir* (1530), en resumen"],
                 ],
-                "warn": "La Biblia alemana de Lutero no fue la primera: antes hubo unas dieciocho impresas. Fue la primera hecha del griego y del hebreo que la gente entendió y quiso. La primera entera en castellano hecha así es la de Casiodoro de Reina, un monje sevillano fugitivo (Basilea, 1569): llegó a América de contrabando.",
+                "warn": "La Biblia alemana de Lutero no fue la primera: antes hubo unas dieciocho impresas. Fue la primera hecha del griego y del hebreo que la gente entendió y quiso. La primera entera en castellano hecha con esa idea es la de Casiodoro de Reina, un monje fugitivo de un convento de Sevilla (Basilea, 1569); la Inquisición la persiguió.",
             },
             {
                 "h": "Erasmo y Lutero: ¿la voluntad puede algo?",
@@ -145,7 +145,7 @@ WEEK = {
                     ["Lutero les contestó que ese artículo hace carnal la libertad cristiana, y que un siervo puede ser cristiano y libre en el espíritu, como lo puede ser un preso.", "*Exhortación a la paz* (1525), en resumen"],
                 ],
                 "warn": "«Todo es de todos» (*omnia sunt communia*) lo dijo Müntzer bajo tortura, y lo escribieron los que lo torturaban. Engels lo hizo precursor del comunismo (1850), y Alemania Oriental lo puso en los billetes. Él se veía como un profeta del fin de los tiempos.",
-                "tip": "Es el problema de la «libertad interior», que ya apareció con el esclavo Epicteto (semana 23). ¿Es la libertad que nadie puede sacarte, o la que le conviene al amo que tengas? Los teólogos de la liberación van a retomar la discusión donde la dejó Müntzer (semana 202).",
+                "tip": "Es el problema de la «libertad interior», que ya apareció con el esclavo Epicteto (semana 23). ¿Es la libertad que nadie puede sacarte, o la que le conviene al amo que tengas? La teología de la liberación va a volver sobre la misma pregunta (semana 202).",
             },
             {
                 "h": "Contra los judíos",
@@ -163,7 +163,7 @@ WEEK = {
         "La libertad del cristiano y Sobre el libre albedrío",
         "Lutero, §§ 1-3, 12, 21-23 y 26-27 (selección); Erasmo, prefacio, I b 10, II a y IV (selección)",
         "dp",
-        "Lutero escribió *La libertad del cristiano* en el otoño de 1520, en dos versiones, una en alemán para todos y otra en latín para el papa, con una carta que fingía creer que León X era un buen hombre rodeado de lobos. Ya estaba amenazado de excomunión. Erasmo publicó *De libero arbitrio* en septiembre de 1524, presionado desde varios lados para que tomara partido contra Lutero; le puso de subtítulo *diatribé*, «conversación». Las traducciones son nuestras, abreviadas: la de Lutero, del alemán modernizado; la de Erasmo, del latín.",
+        "Lutero escribió *La libertad del cristiano* en el otoño de 1520, en dos versiones, una en alemán para todos y otra en latín para el papa, con una carta que trataba a León X de buen hombre rodeado de lobos. Ya estaba amenazado de excomunión. Erasmo publicó *De libero arbitrio* en septiembre de 1524, presionado desde varios lados para que tomara partido contra Lutero; le puso de subtítulo *diatribé*, «conversación». Las traducciones son nuestras, abreviadas: la de Lutero, de una edición con el alemán modernizado; la de Erasmo, del latín.",
         [
             tramo_l("Para que entendamos a fondo qué es un cristiano y qué es la libertad que Cristo le ganó y le dio, voy a poner estas dos tesis. **Un cristiano es un señor libre sobre todas las cosas y no está sometido a nadie. Un cristiano es un siervo de todas las cosas y está sometido a todos.** […] Para entender estas dos frases que se contradicen, tenemos que pensar que todo cristiano es de dos naturalezas, espiritual y corporal. Según el alma se lo llama hombre espiritual, nuevo, interior; según la carne y la sangre, hombre corporal, viejo y exterior. […] Miremos primero al hombre interior y qué hace falta para que sea un cristiano piadoso y libre. Está claro que ninguna cosa exterior puede hacerlo libre ni piadoso, porque su piedad y su libertad no son corporales ni exteriores, y tampoco su maldad y su cárcel. ¿De qué le sirve al alma que el cuerpo esté libre, fresco y sano, que coma, beba y viva como quiera? Y al revés, ¿qué daño le hace al alma que el cuerpo esté preso, enfermo y cansado, y que pase hambre, sed y dolor, como no querría? **Ninguna de estas cosas llega hasta el alma.**",
                     [["piadoso", "*fromm*, que en el alemán de Lutero quiere decir «justo, recto, como se debe ser», más que devoto"], ["siervo", "*dienstbarer Knecht*; Lutero cita 1 Corintios 9, 19"]]),

@@ -7,7 +7,7 @@ WEEK = {
     "title": "La India moderna: de Rammohan Roy a Ambedkar y Spivak",
     "level": "Nivel 10",
     "rama": ["pensamiento asiático", "filosofía política", "ética"],
-    "focus": "¿Qué se hace con una tradición de tres mil años cuando te gobierna otro país y la mitad de tu propio pueblo no puede tocar el agua que tomás? Entre 1800 y hoy, los pensadores de la India contestaron de maneras que no se llevan bien: volver a las fuentes, traducirlas, corregirlas, quemarlas. En el centro está Ambedkar, que hizo la pregunta desde abajo.",
+    "focus": "¿Qué se hace con una tradición de tres mil años cuando te gobierna otro país y a millones de los tuyos no se les permite tocar el agua que tomás? Entre 1800 y hoy, los pensadores de la India contestaron de maneras que no se llevan bien: volver a las fuentes, traducirlas, corregirlas, quemarlas. En el centro está Ambedkar, que hizo la pregunta desde abajo.",
     "tema": "Rammohan Roy, Vivekananda, los Phule y Ramabai, Tagore y Gandhi, Aurobindo, el svaraj en las ideas, Ambedkar, los estudios subalternos, Spivak, Matilal",
     "keys": [
         "**Rammohan Roy** usó las Upanishads y la razón contra la idolatría y contra la quema de viudas: la primera reforma moderna se hizo *citando*.",
@@ -68,7 +68,7 @@ WEEK = {
                 "h": "Aurobindo, Radhakrishnan y el svaraj en las ideas",
                 "r": "**Aurobindo Ghose** (1872-1950) estudió en Cambridge, conspiró contra los ingleses, estuvo preso y terminó en Pondicherry escribiendo *La vida divina*: el espíritu bajó a la materia y vuelve a subir por la vida y la mente hacia algo que todavía no somos. El mundo no es una ilusión, es un trabajo en curso. **Radhakrishnan** (1888-1975), profesor en Oxford y presidente de la India, le explicó a Occidente un hinduismo tolerante, hecho de experiencia. El más incisivo de su generación publicó poco. **K. C. Bhattacharyya** (1875-1949) dijo en una conferencia que hay una sujeción peor que la política: la **cultural**, cuando uno adopta ideas ajenas sin haberlas comparado nunca con las propias y ni siquiera se da cuenta.",
                 "ex": [
-                    ["Hay sujeción cultural cuando las ideas y los sentimientos tradicionales de uno son reemplazados sin comparación ni competencia por un molde nuevo, que representa una cultura extraña y que lo posee como un fantasma.", "K. C. Bhattacharyya, «Svaraj in Ideas» (conferencia de alrededor de 1930, publicada en 1954), en resumen"],
+                    ["Hay sujeción cultural cuando las ideas y los sentimientos tradicionales de uno son reemplazados sin comparación ni competencia por un molde nuevo, que representa una cultura extraña y que lo posee como un fantasma.", "K. C. Bhattacharyya, «Svaraj in Ideas» (conferencia de alrededor de 1930, publicada después de su muerte), en resumen"],
                 ],
                 "warn": "Bhattacharyya no pide rechazar a Kant, que era su autor de cabecera. Pide que se lo juzgue desde algún lado. Tampoco dice que la solución sea volver a lo antiguo: un universalismo apurado y un regreso apurado le parecen dos maneras de no pensar.",
                 "tip": "Compará con la descolonización conceptual de Wiredu (semana 113), con Kusch (semana 112) y con la «normalidad filosófica» que discutieron los latinoamericanos (semana 177). La pregunta es la misma: ¿en qué lengua pienso cuando creo que pienso en general?",
@@ -82,12 +82,15 @@ WEEK = {
                     ["se sostiene", "por la propiedad y el Estado", "por el matrimonio y lo sagrado"],
                     ["la unión de los de abajo", "la empuja la fábrica", "la impide la escalera"],
                 ]},
+                "ex": [
+                    ["La sociedad hindú es como una torre de varios pisos, sin escalera y sin entrada. El que nació abajo no sube, por más mérito que tenga; al de arriba nadie lo baja, por más que lo merezca.", "Ambedkar, editorial del primer número de su periódico *Mooknayak*, «El líder de los mudos» (31 de enero de 1920), en resumen: jerarquía hay, y ninguna manera de moverse por ella"],
+                ],
                 "warn": "«Intocable» describe lo que otros hacían: no compartir el agua, el pozo, la vereda, el templo. **Dalit**, «quebrado», es el nombre que eligieron los movimientos del siglo XX. La Constitución de 1950, cuya redacción presidió Ambedkar, abolió la intocabilidad; las discriminaciones y los crímenes de casta siguen ocurriendo.",
                 "tip": "La escalera se reconoce lejos de la India. Pensá en quién dice «nosotros somos pobres, pero…», y qué viene después del *pero*.",
             },
             {
                 "h": "Con Gandhi, por carta y a los gritos",
-                "r": "Los dos querían terminar con la intocabilidad y no se soportaban. En 1932 los ingleses le dieron a los intocables un voto separado, para elegir a sus propios representantes; Gandhi ayunó hasta casi morir en contra, y Ambedkar cedió (el **Pacto de Poona**) con la vida de Gandhi en las manos. En 1936 *La aniquilación de la casta* reabrió todo. Gandhi la reseñó en su periódico y recomendó leerla; después dijo que Ambedkar había elegido textos dudosos y malos ejemplos. Ambedkar contestó con una pregunta sociológica: ¿de qué le sirve a la gente la interpretación correcta de un libro que nadie le lee?",
+                "r": "Los dos querían terminar con la intocabilidad y no se soportaban. En 1932 los ingleses le dieron a los intocables un voto separado, para elegir a sus propios representantes; Gandhi, preso, empezó en contra un ayuno hasta la muerte, y a los pocos días Ambedkar cedió (el **Pacto de Poona**) con la vida de Gandhi en las manos. En 1936 *La aniquilación de la casta* reabrió todo. Gandhi la reseñó en su periódico y recomendó leerla; después dijo que Ambedkar había elegido textos dudosos y malos ejemplos. Ambedkar contestó con una pregunta sociológica: ¿de qué le sirve a la gente la interpretación correcta de un libro que nadie le lee?",
                 "table": {"head": ["La cuestión", "Gandhi", "Ambedkar"], "rows": [
                     ["los libros sagrados", "bien leídos no apoyan la casta", "importa cómo los entiende el pueblo"],
                     ["los cuatro grupos (*varṇa*)", "oficios heredados, todos con igual dignidad", "la misma escalera con otro nombre"],
@@ -101,9 +104,9 @@ WEEK = {
             },
             {
                 "h": "La Constitución y Buda",
-                "r": "El 25 de noviembre de 1949, al cerrar los debates de la Constitución, Ambedkar avisó que la India entraba en «una vida de contradicciones»: igualdad en la política, desigualdad en la sociedad y la economía. Pidió además no tener **devoción** por ningún líder: en la religión la bhakti puede salvar el alma, en la política lleva a la dictadura. Siete años después, en Nagpur, se hizo budista con cientos de miles de personas. Su libro póstumo, *El Buda y su dhamma* (1957), reescribe la tradición. Las cuatro nobles verdades le parecen un agregado de monjes: ¿qué esperanza le dan a un pobre si la causa de su dolor es su propio deseo? El sufrimiento que hay que terminar, para él, es el que una persona le causa a otra.",
+                "r": "El 25 de noviembre de 1949, al cerrar los debates de la Constitución, Ambedkar avisó que la India entraba en «una vida de contradicciones»: igualdad en la política, desigualdad en la sociedad y la economía. Pidió además no tener **devoción** por ningún líder: en la religión la bhakti puede salvar el alma, en la política lleva a la dictadura. Siete años después, en Nagpur, se hizo budista con cientos de miles de personas. Su libro póstumo, *El Buda y su dhamma* (1957), reescribe la tradición. Sospecha que las cuatro nobles verdades son un agregado de monjes: si vivir es sufrir, y morir y renacer también, ¿qué esperanza le queda a nadie? El sufrimiento que hay que terminar, para él, es el que una persona le causa a otra.",
                 "ex": [
-                    ["«En política tendremos igualdad, y en la vida social y económica tendremos desigualdad. En política reconoceremos el principio de una persona, un voto, y un voto, un valor.»", "Ambedkar, *Constituent Assembly Debates*, 25 de noviembre de 1949, traducción nuestra"],
+                    ["«En política tendremos igualdad, y en la vida social y económica tendremos desigualdad. En política reconoceremos el principio de un hombre, un voto, y un voto, un valor.»", "Ambedkar, *Constituent Assembly Debates*, 25 de noviembre de 1949, traducción nuestra"],
                 ],
                 "warn": "Muchos budistas y académicos objetan que eso ya no es budismo (volvé a la semana 125 y compará). Sus seguidores, los *navayāna*, «nuevo vehículo», contestan que cada vehículo hizo lo mismo con el anterior. Hoy son la gran mayoría de los budistas de la India.",
                 "tip": "Poné juntas la frase sobre la devoción y la semana 128. Ambedkar conocía de cerca a los santos poetas: su familia era devota de Kabir.",
@@ -135,7 +138,7 @@ WEEK = {
                     ["como filosofía, con sus propias preguntas (Matilal, Daya Krishna)", "hay que estudiar sánscrito, y diez años"],
                 ]},
                 "warn": "También a Matilal se le objetó que traducía los problemas indios a la lengua de Oxford. Él lo sabía y pensaba que era un comienzo: una discusión con reglas prestadas sigue siendo mejor que un altar.",
-                "tip": "**Amartya Sen** hace una defensa parecida para lectores no especialistas en *La India contenciosa* (*The Argumentative Indian*, 2005): la discusión pública no la trajeron los barcos. Sus testigos son varios que ya conocés, de Gargi a los cārvāka y de Ashoka a Kabir.",
+                "tip": "**Amartya Sen** hace una defensa parecida para lectores no especialistas en *The Argumentative Indian* (2005; en castellano, *India contemporánea*): la discusión pública no la trajeron los barcos. Sus testigos son varios que ya conocés, de Gargi a los cārvāka y de Ashoka a Kabir.",
             },
         ],
     },
@@ -244,7 +247,7 @@ WEEK = {
         leer("B. R. Ambedkar", "La aniquilación de la casta (1936)", "Las secciones 20 a 26, que acá solo resumimos, y después el «Vindicación de la casta» de Gandhi y la réplica. La Universidad de Columbia ofrece una edición anotada en línea, en inglés."),
         leer("Pandita Ramabai", "La mujer hindú de casta alta (1887)", "Los capítulos sobre el matrimonio y la viudez. Citando a Manu con precisión, arma un caso que ningún orientalista había armado. Es de dominio público."),
         leer("Gayatri Chakravorty Spivak", "«¿Puede hablar el subalterno?» (1988)", "Es un texto difícil a propósito. Empezá por la última parte, la del sati y Bhubaneswari Bhaduri, y volvé después a la discusión con Foucault y Deleuze."),
-        leer("Dipesh Chakrabarty", "Provincializar Europa (2000)", "La introducción, con la sala de espera de la historia. Leela pensando qué lugar le toca a la Argentina en esa sala."),
+        leer("Dipesh Chakrabarty", "Provincializar Europa (2000)", "En castellano se publicó como *Al margen de Europa* (Tusquets, 2008). La introducción, con la sala de espera de la historia. Leela pensando qué lugar le toca a la Argentina en esa sala."),
         leer("K. C. Bhattacharyya", "«Svaraj in Ideas»", "Una conferencia de diez páginas. Cambiá «India» por «América Latina» y fijate cuántos párrafos siguen en pie."),
     ],
     "pensadores": [

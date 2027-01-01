@@ -116,7 +116,7 @@ WEEK = {
                 "ex": [
                     ["Esa noche, la sopa tenía gusto a cadáver.", "Wiesel, *La noche*, cap. 4, la frase con que cierra la escena, en resumen: conviene leerla antes de sacar conclusiones consoladoras"],
                 ],
-                "warn": "Cuando un cristiano ve en esa horca a Cristo entre dos ladrones, le pone a la víctima una cara que no pidió. El prólogo de François Mauriac ya relacionaba al chico con el Crucificado. Wiesel contó que, cuando se conocieron, Mauriac no paraba de hablarle de los sufrimientos de Jesús, y él se enojó: había visto sufrir a cientos de chicos judíos, y de ellos nadie hablaba. Siguió siendo judío, discutiéndole a Dios. Moltmann lo sabía y usó la escena con reparos; muchos de sus lectores, sin ninguno.",
+                "warn": "Cuando un cristiano ve en esa horca a Cristo entre dos ladrones, le pone a la víctima una cara que no pidió. El prólogo de François Mauriac ya leía ese sufrimiento a la luz de la cruz. Wiesel contó que, cuando se conocieron, Mauriac no paraba de hablarle de los sufrimientos de Jesús, y él se enojó: había visto sufrir a cientos de chicos judíos, y de ellos nadie hablaba. Siguió siendo judío, discutiéndole a Dios. Moltmann lo sabía y usó la escena con reparos; muchos de sus lectores, sin ninguno.",
             },
             {
                 "h": "Moltmann: el Dios crucificado",

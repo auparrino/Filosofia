@@ -103,7 +103,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["«Su *esse* es *percipi*, y no es posible que tengan existencia alguna fuera de las mentes o cosas pensantes que las perciben.»", "*Principios* § 3"],
-                    ["La existencia es *percipi* o *percipere*: ser percibido o percibir.", "la fórmula completa, anotada en sus cuadernos de juventud (*Comentarios filosóficos*)"],
+                    ["La existencia es *percipi* o *percipere*: ser percibido o percibir.", "la fórmula completa, anotada en sus cuadernos de juventud (*Comentarios filosóficos*, entrada 429)"],
                 ],
                 "warn": "*Esse est percipi* vale para las cosas **sensibles**. Las **mentes** no son percibidas: perciben. Su ser es *percipere*.",
                 "tip": "Lo que define el idealismo de Berkeley no es «todo es un sueño», sino una tesis sobre el **significado** de «existir»: aplicado a lo sensible, existir no puede querer decir otra cosa que ser percibido o perceptible.",
@@ -190,7 +190,7 @@ WEEK = {
             },
             {
                 "h": "Dios, el que siempre mira",
-                "r": "Las ideas de los sentidos no las causo yo, y una idea, que es pasiva, no puede causar nada; la materia ya se fue. Queda una sola causa posible: otro **espíritu**, activo, sabio y poderoso, que nos da las ideas con orden. Así la ciencia de la naturaleza se vuelve una lectura de la regularidad con que Dios habla (§§ 29-33, 146-149). Y las cosas siguen existiendo cuando yo no las miro porque no dependen de **mi** mente: existen en la de un espíritu que las percibe siempre (*Tres diálogos* II y III).",
+                "r": "Las ideas de los sentidos no las causo yo, y una idea, que es pasiva, no puede causar nada; la materia ya se fue. Queda una sola causa posible: otro **espíritu**, activo, sabio y poderoso, que nos da las ideas con orden. Así la ciencia de la naturaleza se vuelve una lectura de la regularidad con que Dios habla (§§ 29-33, 146-149). Y las cosas siguen existiendo cuando yo no las miro porque no dependen de **mi** mente: existen en la de un espíritu que las percibe siempre, también «en los intervalos» en que yo no las percibo (*Tres diálogos* III; ya lo había dicho en el II).",
                 "ex": [
                     ["Había un joven que dijo: «Dios tiene que encontrar muy raro que este árbol siga existiendo cuando no hay nadie en el patio». Respuesta: «Señor, su asombro es lo raro: yo estoy siempre en el patio. Firmado: Dios».", "*limerick* atribuido al teólogo Ronald Knox; la respuesta es anónima (versión libre)"],
                 ],

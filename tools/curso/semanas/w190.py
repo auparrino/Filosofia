@@ -44,8 +44,8 @@ WEEK = {
                 "h": "Hildegarda: el verdor de Dios",
                 "r": "**Hildegarda de Bingen** (1098-1179) entró de chica a un monasterio, dirigió otro que fundó ella, compuso música, escribió sobre plantas y enfermedades, inventó una lengua y le mandó cartas de reproche a un emperador. Desde la infancia veía una luz a la que llamaba «la sombra de la luz viviente», despierta y con los ojos abiertos. A los 42 años se sintió obligada a escribirla: así nació *Scivias* («Conocé los caminos»). Su palabra propia es ***viriditas***, **verdor**: la fuerza húmeda que hace brotar los pastos, sana los cuerpos y vuelve fecunda a un alma. El pecado, en su mundo, se parece a la sequía.",
                 "ex": [
-                    ["El alma es el verdor del cuerpo: lo hace crecer, como la humedad al árbol.", "una imagen que atraviesa *Scivias* (1141-1151), en resumen"],
-                    ["A los 80 años enterró en su convento a un hombre excomulgado y le prohibieron cantar la misa. Contestó que la música conserva la voz de Adán antes de la caída, y que callarla le da la razón al diablo.", "*Carta* a los prelados de Maguncia (1178-1179), en resumen"],
+                    ["El alma es el verdor de la carne: el cuerpo crece por ella, como la tierra da fruto por la humedad.", "Hildegarda, *Libro de las obras divinas* (terminado hacia 1174), primera parte, en resumen"],
+                    ["A los 80 años dejó enterrar en su convento a un noble que había estado excomulgado, y los prelados de Maguncia le prohibieron la misa y el canto del oficio. Contestó que la música conserva la voz de Adán antes de la caída, y que callarla le da la razón al diablo.", "*Carta* a los prelados de Maguncia (1178-1179), en resumen"],
                 ],
                 "warn": "Circula como una abuela hippie de la medicina natural. Tiene libros sobre plantas, pero también defendía que las nobles y las plebeyas no vivieran en el mismo convento, y predicó contra los cátaros. Oliver Sacks pensó que sus luces eran auras de migraña: si lo eran, eso explica el destello y no lo que ella hizo con él.",
             },
@@ -61,7 +61,7 @@ WEEK = {
             },
             {
                 "h": "Marguerite Porete: despedirse de las virtudes",
-                "r": "*El espejo de las almas simples*, escrito en francés hacia 1300, es un diálogo entre Amor, Razón y Alma. **Razón** se escandaliza y al final se muere. El Alma sube siete estados hasta quedar **aniquilada**: ya no quiere nada, ni siquiera cumplir la voluntad de Dios, porque querer eso todavía es tener una voluntad aparte. Por eso les dice a las virtudes que se despide: las obedeció mucho tiempo como sierva, y ahora ellas la acompañan sin que las mande nadie. Un obispo quemó el libro y le prohibió difundirlo; **Marguerite** lo siguió difundiendo. El inquisidor de París, el mismo que procesaba a los templarios, la tuvo presa un año y medio. No quiso jurar ni contestar. La quemaron el 1 de junio de 1310.",
+                "r": "*El espejo de las almas simples*, escrito en francés hacia 1300, es un diálogo entre Amor, Razón y Alma. **Razón** se escandaliza y al final se muere. El Alma sube por siete estados (el último, después de la muerte) y en el camino queda **aniquilada**: ya no quiere nada, ni siquiera cumplir la voluntad de Dios, porque querer eso todavía es tener una voluntad aparte. Por eso les dice a las virtudes que se despide: las obedeció mucho tiempo como sierva, y ahora ellas la acompañan sin que las mande nadie. Un obispo quemó el libro y le prohibió difundirlo; **Marguerite** lo siguió difundiendo. El inquisidor de París, el mismo que procesaba a los templarios, la tuvo presa un año y medio. No quiso jurar ni contestar. La quemaron el 1 de junio de 1310.",
                 "ex": [
                     ["«Virtudes, me despido de ustedes para siempre.»", "Marguerite Porete, *El espejo de las almas simples*, cap. 6, en traducción nuestra"],
                     ["Un alma así no desea ni desprecia la pobreza ni la tribulación, la misa ni el sermón, el ayuno ni la oración.", "*El espejo*, cap. 9, en resumen: la frase que más pesó en el juicio"],
@@ -71,7 +71,7 @@ WEEK = {
             },
             {
                 "h": "Eckhart otra vez: vivir sin porqué",
-                "r": "Un año después de la hoguera, **Eckhart** fue a enseñar a París y vivió en el convento dominico donde vivía el inquisidor de Marguerite. Muchos estudiosos creen que conoció el *Espejo*: comparten el «sin porqué», la voluntad que se suelta, el alma vacía. Sobre lo que ya viste (semana 38), agregá dos cosas. Una es la palabra alemana ***Gelassenheit***, la serenidad del que **dejó** las cosas y se dejó a sí mismo, que Heidegger va a retomar para pensar la técnica (semana 116). La otra es un sermón sobre Marta y María. La tradición prefería a María, la que contempla sentada. Eckhart defiende a **Marta**: ella ya maduró, y puede trabajar entre las cosas sin que las cosas se le metan adentro.",
+                "r": "Un año después de la hoguera, **Eckhart** fue a enseñar a París y vivió en el convento dominico donde vivía el inquisidor de Marguerite. Muchos estudiosos creen que conoció el *Espejo*: comparten el «sin porqué», la voluntad que se suelta, el alma vacía. Sobre lo que ya viste (semana 38), agregá dos cosas. Una es la palabra alemana ***Gelassenheit***, la serenidad del que **dejó** las cosas y se dejó a sí mismo, que Heidegger va a retomar para pensar la técnica (semana 116). La otra es un sermón sobre Marta y María. La tradición prefería a María, la que contempla sentada. Eckhart defiende a **Marta**: ella ya maduró, y puede trabajar entre las cosas sin que las cosas se le metan adentro. (Algún estudioso duda de que ese sermón, el 86, sea suyo; la mayoría se lo atribuye.)",
                 "ex": [
                     ["Si le preguntaras mil años a la vida «¿por qué vivís?», si pudiera responder diría: «vivo porque vivo».", "Eckhart, *Sermón 5b*, en resumen"],
                     ["El que busca a Dios por un modo se queda con el modo y pierde a Dios, que está escondido en el modo.", "el mismo sermón, en resumen"],
@@ -89,7 +89,7 @@ WEEK = {
             },
             {
                 "h": "La nube del no saber y Catalina de Siena",
-                "r": "En la misma Inglaterra y por los mismos años, un autor anónimo escribió para un joven *La nube del no saber*. Es el Pseudo-Dionisio convertido en instrucciones: entre vos y Dios siempre va a haber una nube; ponele abajo otra, la del **olvido**, y tapá con ella todo lo que sabés, hasta lo piadoso. No la vas a atravesar pensando. Se la golpea con «un dardo afilado de amor», y alcanza con una palabra corta. **Catalina de Siena** (1347-1380), en cambio, no buscó ninguna celda más que la que llamaba «celda del conocimiento de sí». Hija de un tintorero, aprendió tarde a escribir y dictó cientos de cartas a papas, reyes y mercenarios. A Gregorio XI le pidió que volviera de Aviñón a Roma, y volvió.",
+                "r": "En la misma Inglaterra y por los mismos años, un autor anónimo escribió para un joven *La nube del no saber*. Es el Pseudo-Dionisio convertido en instrucciones: entre vos y Dios siempre va a haber una nube; ponele abajo otra, la del **olvido**, y tapá con ella todo lo que sabés, hasta lo piadoso. No la vas a atravesar pensando. Se la golpea con «un dardo afilado de amor», y alcanza con una palabra corta. **Catalina de Siena** (1347-1380), en cambio, no buscó ninguna celda más que la que llamaba «celda del conocimiento de sí». Hija de un tintorero, aprendió tarde a escribir y dictó cientos de cartas a papas, reyes y mercenarios. A Gregorio XI le pidió que volviera de Aviñón a Roma, y volvió; cuánto pesó ella en la decisión se discute.",
                 "ex": [
                     ["Por el amor se lo puede agarrar y retener; por el pensamiento, nunca.", "*La nube del no saber*, cap. 6, en resumen"],
                     ["Sé hombre y no un chico miedoso: es lo que, en resumen, le escribe Catalina al papa en 1376.", "*Cartas* de Catalina a Gregorio XI"],
@@ -123,7 +123,7 @@ WEEK = {
             },
             {
                 "h": "Böhme y Silesio: la rosa sin porqué",
-                "r": "La Reforma cerró los conventos en media Europa, pero no la búsqueda. **Jakob Böhme** (1575-1624), zapatero luterano de Görlitz, vio en 1600 un reflejo en un plato de peltre y sintió que entendía todo de golpe. Escribió *Aurora* y le prohibieron seguir; siguió. Dios, para él, nace de un **sin fondo** (*Ungrund*) que quiere conocerse, y para conocerse necesita un contrario: la luz pide lo oscuro. Hegel lo llamó el primer filósofo alemán. **Ángel Silesio** (1624-1677), médico de Breslavia, luterano que se hizo católico, puso a Eckhart y a Böhme en versos de dos líneas, *El peregrino querubínico* (1657).",
+                "r": "La Reforma cerró los conventos en media Europa, pero no la búsqueda. **Jakob Böhme** (1575-1624), zapatero luterano de Görlitz, vio en 1600 un reflejo en un plato de peltre y sintió que entendía todo de golpe. Escribió *Aurora* y le prohibieron seguir; siguió. Dios, para él, nace de un **sin fondo** (*Ungrund*) que quiere conocerse, y para conocerse necesita un contrario: la luz pide lo oscuro. Hegel lo llamó el primer filósofo alemán. **Ángel Silesio** (1624-1677), médico de Breslavia, luterano que se hizo católico, puso a Eckhart y a Böhme en versos de dos líneas, *El peregrino querubínico* (1657; lleva ese título desde la edición de 1675).",
                 "ex": [
                     ["«La rosa es sin porqué; florece porque florece.»", "Ángel Silesio, *El peregrino querubínico* I 289, en traducción nuestra; Borges la cita en «La poesía» (*Siete noches*)"],
                     ["Sé que sin mí Dios no puede vivir un instante.", "Silesio, *El peregrino querubínico* I 8, en resumen: Dios como amor necesita a quien amar"],
@@ -157,7 +157,7 @@ WEEK = {
                     ["Que el fuego entre en el madero hasta que el madero sea fuego, y que Juan aclare que conserva su peso y su cantidad.", "*Noche oscura* II 10: hasta en la imagen más fuerte de la unión deja una diferencia"],
                 ],
                 "warn": "También hay diferencias adentro de cada casa: Ramanuja y Madhva (semana 128) le discuten a Shankara justamente que el amor necesita dos. A veces una mística cristiana y un vishnuita del siglo XI se entienden mejor entre sí que con sus vecinos.",
-                "tip": "Teresa y Juan vivieron en una tierra que había sido de Ibn Arabi (semana 147) y de los cabalistas (semana 151). Luce López-Baralt defendió influencias directas del sufismo; otros creen que alcanza con una fuente común, el *Cantar* y los neoplatónicos. No está resuelto.",
+                "tip": "Teresa y Juan vivieron en la misma península donde habían nacido Ibn Arabi (semana 147) y el *Zohar* (semana 151). Luce López-Baralt defendió influencias directas del sufismo; otros creen que alcanza con una fuente común, el *Cantar* y los neoplatónicos. No está resuelto.",
             },
         ],
     },
@@ -191,6 +191,7 @@ WEEK = {
              "Juan da señales para distinguir (I 9) y resultados que se pueden mirar: la noche deja al que la pasa más humilde, más paciente y menos pendiente de sí. Si alguien sale más duro y más vanidoso, aquello no era la noche. Teresa tiene la misma prueba, las obras. No es un experimento, pero tampoco vale cualquier cosa.",
              implicita="Que lo que uno siente cuando conoce no indica bien qué está conociendo: se puede estar cerca y sentir lejanía."),
         "Me quedo con la frase de Teresa que parece un chiste: que va mucho de estar a estar. Yo estoy en mi vida, claro, dónde voy a estar. Pero me pasó de manejar media hora por la General Paz y llegar sin haber estado ahí, y de darme cuenta un domingo de que hacía un año que no me preguntaba si quería hacer lo que hacía. Eso es andar por la ronda del castillo. No necesito creer en el Rey del centro para que la descripción me toque. ¿Se puede, entonces, quedarse con el castillo y dejar afuera a Dios? Mucha gente lo intenta, y las librerías están llenas de moradas sin nadie adentro. Creo que se gana algo y se pierde lo principal. Teresa no entra para encontrarse a ella: entra porque alguien la espera, y por eso cuando llega sale corriendo a la cocina. Un cuarto propio donde solo estoy yo me sirve para descansar; no me manda a ningún lado. Ahí le creo más a ella que a los manuales. No sé si hay alguien en el centro. Pero la prueba que propone la puedo usar igual: si lo que encontré cuando me quedé callado no me hizo un poco más atento con los otros, probablemente era yo mismo haciendo eco.",
+        traduccion="original",
     ),
     "dilemas": [
         dilema("Tu hermana, contadora, 34 años, nada religiosa, te cuenta que hace un mes, esperando el colectivo, sintió durante unos minutos que todo era una sola cosa y que esa cosa la quería. No tomó nada. Desde entonces duerme bien, llamó a tu viejo después de años y piensa dejar el estudio para trabajar con chicos. Te pide que le digas qué pensás de verdad.",
@@ -245,7 +246,7 @@ WEEK = {
         obra("Lars von Trier", "Contra viento y marea", 1996, "cine",
              "Una mujer sencilla habla con Dios en voz alta, haciendo las dos voces. ¿Santa, enferma o víctima? La película no te deja descansar en ninguna de las tres."),
         obra("Fray Luis de León", "«Noche serena»", 1580, "poema",
-             "El amigo que editó por primera vez las obras de Teresa mira el cielo estrellado y piensa en la patria perdida del alma: la noche de un platónico, sin escalera secreta. La fecha es aproximada.", dp=True),
+             "El fraile agustino que hizo la primera edición de las obras de Teresa (1588), y que contó que nunca la había visto, mira el cielo estrellado y piensa en la patria perdida del alma: la noche de un platónico, sin escalera secreta. La fecha es aproximada.", dp=True),
     ],
     "leer": [
         leer("Teresa de Ávila", "Las moradas (1577)", "Las primeras, las quintas (la mariposa que sale del gusano de seda) y las séptimas. En voz alta se entiende mejor: escribía como hablaba."),
@@ -260,7 +261,7 @@ WEEK = {
         pensador("Matilde de Magdeburgo", 1207, 1282, "Magdeburgo y Helfta", "Teología cristiana", "Escribió en la lengua de su pueblo la luz que fluye de Dios. Las dos fechas son aproximadas."),
         pensador("Marguerite Porete", 1250, 1310, "Henao y París", "Teología cristiana", "Un alma que ya no quiere nada es libre: la quemaron con su libro, y el libro sobrevivió sin su nombre. La fecha de nacimiento es aproximada."),
         pensador("Juliana de Norwich", 1342, 1416, "Norwich", "Teología cristiana", "Miró a Dios buscando el enojo y no lo encontró. Murió después de 1416."),
-        pensador("Catalina de Siena", 1347, 1380, "Siena y Roma", "Teología cristiana", "Hija de un tintorero, dictó cartas que movieron a un papa."),
+        pensador("Catalina de Siena", 1347, 1380, "Siena y Roma", "Teología cristiana", "Hija de un tintorero, dictó cientos de cartas y le reclamó a un papa que volviera a Roma."),
         pensador("Teresa de Ávila", 1515, 1582, "Castilla", "Teología cristiana", "El alma es un castillo, y se sabe que uno llegó al centro porque sale a trabajar."),
         pensador("Juan de la Cruz", 1542, 1591, "Castilla y Andalucía", "Teología cristiana", "La noche es una luz que el ojo todavía no aguanta."),
         pensador("Jakob Böhme", 1575, 1624, "Görlitz, Lusacia", "Teología cristiana", "Zapatero y visionario: hasta en Dios la luz necesita lo oscuro para mostrarse."),

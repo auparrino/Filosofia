@@ -44,6 +44,9 @@ WEEK = {
                     ["producen efectos", "un sueño erótico tiene efectos en el cuerpo"],
                     ["entonces, ¿quién hace que coincidamos?", "nuestras corrientes mentales se influyen unas a otras"],
                 ]},
+                "ex": [
+                    ["El que tiene los ojos enfermos ve dos lunas. La segunda aparece con toda claridad y no hay nada en el cielo que la produzca.", "el ejemplo que retoma Dignaga en el *Examen del objeto* (*Ālambanaparīkṣā* 2), en resumen"],
+                ],
                 "warn": "Vasubandhu no dice que el mundo sea un sueño *tuyo*. Hay muchas corrientes mentales y se afectan mutuamente (verso 18): lo que se niega es la mesa como algo detrás de todas las experiencias de mesa.",
             },
             {
@@ -66,7 +69,7 @@ WEEK = {
             },
             {
                 "h": "Tres naturalezas, ¿e idealismo?",
-                "r": "La escuela lo explica con un truco de feria, en una obrita que se le atribuye a Vasubandhu (la atribución se discute). Un mago, con un conjuro y un pedazo de madera, le hace ver al público un **elefante**. El elefante es la naturaleza **imaginada**: no hay. La aparición, que sí ocurre, es la **dependiente**: surge por causas. Que el elefante falte en la aparición es la **consumada**. Cambiá elefante por «un yo acá y un objeto allá». ¿Es idealismo? Unos (Schmithausen, Siderits) leen que solo hay mente. Otros (Lusthaus) leen algo más modesto: solo conocemos lo que pasa en la experiencia, y el error es ponerle afuera y adentro. En el verso 10 Vasubandhu advierte que la representación tampoco debe tomarse por una cosa.",
+                "r": "La escuela lo explica con un truco de feria, en una obrita que se le atribuye a Vasubandhu (la atribución se discute). Un mago, con un conjuro y un pedazo de madera, le hace ver al público un **elefante**. El elefante es la naturaleza **imaginada**: no hay. La aparición, que sí ocurre, es la **dependiente**: surge por causas. Que el elefante falte en la aparición es la **consumada**. Cambiá elefante por «un yo acá y un objeto allá». ¿Es idealismo? Unos (Schmithausen, Siderits) leen que solo hay mente. Otros (Lusthaus) leen algo más modesto: solo conocemos lo que pasa en la experiencia, y el error es ponerle afuera y adentro. En el verso 10 de los *Veinte versos* Vasubandhu advierte que la representación tampoco debe tomarse por una cosa.",
                 "table": {"head": ["", "Berkeley (semana 55)", "Vasubandhu"], "rows": [
                     ["ser es…", "ser percibido, o percibir", "aparecer por condiciones"],
                     ["lo que niega", "la materia", "el objeto separado y también el sujeto separado"],
@@ -221,7 +224,7 @@ WEEK = {
         obra("Wu Cheng'en (atribuido)", "Viaje al Oeste", 1592, "novela",
              "El monje Xuanzang va a la India a buscar los sutras con un mono, un cerdo y un demonio de arena. Detrás de la novela de aventuras está el viaje real del traductor que llevó Yogachara a China.", dp=True),
         obra("Pedro Calderón de la Barca", "La vida es sueño", 1635, "teatro",
-             "Segismundo despierta en un palacio y después en la torre, y ya no sabe cuál era el sueño. Su salida es ética: «obrar bien, que ni aun entre sueños se pierde el hacer bien».", dp=True),
+             "Segismundo despierta en un palacio y después en la torre, y ya no sabe cuál era el sueño. Su salida es ética: «Mas, sea verdad o sueño, / obrar bien es lo que importa».", dp=True),
         obra("Jorge Luis Borges", "«Las ruinas circulares» (Ficciones)", 1940, "cuento",
              "Un hombre sueña a otro hasta darle vida y descubre que también él es soñado. Cae el objeto y, en la última línea, cae el sujeto: los dos pasos de Vasubandhu.", arg=True),
         obra("Adolfo Bioy Casares", "La invención de Morel", 1940, "novela",

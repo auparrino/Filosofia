@@ -131,7 +131,7 @@ WEEK = {
                     ["«Cada uno ve lo que parecés; pocos tocan lo que sos.»", "*El príncipe* XVIII"],
                     ["«Cuando el hecho lo acusa, el resultado lo excusa.»", "*Discursos* I 9, sobre Rómulo, que mató a su hermano para fundar Roma"],
                 ],
-                "warn": "«El fin justifica los medios» es **apócrifa**: no aparece en ninguna obra de Maquiavelo. Lo que dice el XVIII es otra cosa: que el vulgo *juzga* por el resultado. Es una descripción de cómo se juzga, no una regla moral general; y una fórmula parecida la escribió un siglo después un moralista jesuita, Hermann Busenbaum (1650), en otro contexto.",
+                "warn": "«El fin justifica los medios» es **apócrifa**: no aparece en ninguna obra de Maquiavelo. Lo que dice el XVIII es otra cosa: que el vulgo *juzga* por el resultado. Es una descripción de cómo se juzga, no una regla moral general; y una fórmula parecida la escribió un siglo después un moralista jesuita, Hermann Busenbaum («cuando el fin es lícito, también lo son los medios»), hablando de si un condenado puede escaparse de la cárcel.",
                 "tip": "Fijate en la palabra *fine*: en el italiano de Maquiavelo es más «el final, el desenlace» que «el propósito». Se mira cómo terminó la cosa.",
                 "q": [
                     q("¿Dónde dice Maquiavelo «el fin justifica los medios»?", "en ningún lugar: es una frase apócrifa", ["en ningún lugar: es una frase apócrifa", "en *El príncipe* XVIII", "en los *Discursos* I 9"]),

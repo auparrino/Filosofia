@@ -71,7 +71,7 @@ WEEK = {
                 "h": "Basho: aprender del pino",
                 "r": "**Matsuo Basho** (1644-1694) tomó un juego de salón, los versos encadenados, y sacó de ahí un arte de diecisiete sílabas y una manera de vivir en viaje. Su poética tiene dos ideas. **Lo que no cambia y lo que corre** (*fueki ryuko*) son lo mismo en la raíz: un poema dura si tomó algo que estaba pasando. Y para tomarlo hay que callarse uno: «del pino, aprendé del pino; del bambú, aprendé del bambú». Es una teoría del conocimiento en dos líneas. El que pone sus ideas delante de la cosa escribe un verso correcto y muerto; el que se mete adentro, hasta que lo escondido se deje ver, encuentra que el verso se hace solo.",
                 "ex": [
-                    ["«Viejo estanque: / una rana se tira, / ruido del agua.»", "Basho (1686), haiku, traducción nuestra"],
+                    ["«Viejo estanque: / una rana se tira, / ruido del agua.»", "Basho, en la antología *Días de primavera* (*Haru no hi*, 1686), traducción nuestra"],
                     ["«Los meses y los días son viajeros de cien generaciones, y también los años que van y vienen son caminantes.»", "Basho, *Senda hacia tierras hondas* (*Oku no hosomichi*), comienzo, traducción nuestra"],
                     ["Del pino, aprendé del pino.", "enseñanza de Basho recogida por su discípulo Doho en *Los tres cuadernos* (*Sanzoshi*), en resumen"],
                 ],

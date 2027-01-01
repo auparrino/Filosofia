@@ -33,7 +33,7 @@ WEEK = {
                     ["Una maestra que sabe toda la teoría del buen trato y a la que los chicos le tienen miedo: Spener diría que no sabe.", "un ejemplo nuestro para su tesis de que la fe consiste en la práctica"],
                     ["**Rebecca Protten** (1718-1780), hija de una esclava, liberta, recorrió de noche las plantaciones de Saint Thomas predicando con los moravos.", "la hicieron diaconisa en 1746: una de las primeras mujeres negras con un ministerio reconocido en una iglesia protestante"],
                 ],
-                "warn": "«Pietista» y «puritano» no son lo mismo que mojigato. Tuvieron su rigor (Halle prohibía el teatro y las cartas), y también le deben a esa gente la autobiografía moderna, la escuela popular y mucho de lo que después se llamó interioridad.",
+                "warn": "«Pietista» y «puritano» no son lo mismo que mojigato. Tuvieron su rigor (en Halle estaban mal vistos el teatro y los naipes), y también le deben a esa gente la autobiografía moderna, la escuela popular y mucho de lo que después se llamó interioridad.",
                 "tip": "El método deja huella en gente que perdió la fe: revisar cada día el propio corazón y escribirlo. Kant salió de esa escuela con horror a la devoción fingida; Schleiermacher (semana 196) dijo que era un moravo «de un orden superior».",
             },
             {
@@ -58,11 +58,11 @@ WEEK = {
                     ["Hay una diferencia entre tener la opinión racional de que la miel es dulce y tener el sentido de su dulzura.", "Edwards, *Una luz divina y sobrenatural* (1734), en resumen"],
                 ],
                 "warn": "Se lo recuerda por *Pecadores en manos de un Dios airado* (1741), donde el pecador cuelga sobre el infierno como una araña de un hilo. Es suyo, y también lo son páginas serenas sobre la belleza. Compró personas esclavizadas y defendió por escrito esa práctica; su hijo fue abolicionista.",
-                "tip": "Sus señales son primas de las de Teresa y Juan de la Cruz (semana 190), a quienes no leía. William James le dedica varias páginas: juzgar por los frutos y no por la raíz.",
+                "tip": "Sus señales son primas de las de Teresa y Juan de la Cruz (semana 190), a quienes, que se sepa, no leyó. William James le dedica varias páginas: juzgar por los frutos y no por la raíz.",
             },
             {
                 "h": "Phillis Wheatley y Richard Allen: la Biblia de los esclavizados",
-                "r": "**Phillis Wheatley** (c. 1753-1784) llegó a Boston a los siete u ocho años en un barco negrero, y le pusieron el nombre del barco. A los veinte publicó en Londres un libro de poemas, con un certificado firmado por dieciocho notables de que una esclava podía haberlo escrito. En ocho versos agradece haber conocido a Dios, y en los dos últimos, muy educada, les recuerda a los **cristianos** que los negros también pueden entrar en el coro de los ángeles. En una carta fue directa. **Richard Allen** (1760-1831), que compró su libertad, se levantó con otros y se fue de una iglesia de Filadelfia cuando sacaron a un compañero de rodillas en plena oración. En 1816 fundó la primera denominación negra independiente del país.",
+                "r": "**Phillis Wheatley** (c. 1753-1784) llegó a Boston a los siete u ocho años en un barco negrero, y le pusieron el nombre del barco. A los veinte publicó en Londres un libro de poemas, con un certificado firmado por dieciocho notables de que una esclava podía haberlo escrito. En un poema de ocho versos agradece haber conocido a Dios, y en los dos últimos, muy educada, les recuerda a los **cristianos** que los negros también pueden entrar en el coro de los ángeles. En una carta fue directa. **Richard Allen** (1760-1831), que compró su libertad, se levantó con otros y se fue de una iglesia de Filadelfia cuando sacaron a un compañero de rodillas en plena oración. En 1816 reunió a varias congregaciones en la Iglesia Metodista Episcopal Africana, una de las primeras denominaciones negras independientes del país y pronto la más grande.",
                 "ex": [
                     ["En todo pecho humano Dios plantó un principio que llamamos amor a la libertad; no soporta la opresión y suspira por la liberación. Y con permiso de nuestros egipcios modernos, voy a afirmar que ese mismo principio vive en nosotros.", "Phillis Wheatley, *carta* a Samson Occom (11 de febrero de 1774), en resumen: los amos son el Faraón"],
                     ["Occom, el destinatario, era pastor y del pueblo mohegan: dos lectores de la Biblia a los que la Biblia no les estaba destinada, escribiéndose.", "la escena, para pensar quién hace teología"],
@@ -256,7 +256,7 @@ WEEK = {
         obra("Johann Wolfgang von Goethe", "«Prometeo»", 1774, "poema",
              "«Acá estoy sentado, formo hombres a mi imagen»: el poema que Jacobi le mostró a Lessing y que hizo estallar la disputa. Rabia contra un dios que duerme, en versos que no riman.", dp=True),
         obra("Phillis Wheatley", "«De cómo me trajeron de África a América»", 1773, "poema",
-             "Ocho versos. En los seis primeros agradece y en los dos últimos corrige a los que la leen. Escrito cuando tenía unos catorce años.", dp=True),
+             "Ocho versos. En los cuatro primeros agradece, en los dos siguientes cita el desprecio con que miran a los suyos y en los dos últimos corrige a los que la leen. Escrito cuando tenía unos catorce años.", dp=True),
         obra("Jorge Luis Borges", "«El evangelio según Marcos» (El informe de Brodie)", 1970, "cuento",
              "Un estudiante porteño, hijo de un librepensador, les lee el evangelio a unos peones durante una inundación. Ellos no hacen crítica bíblica: lo toman al pie de la letra.", arg=True),
         obra("William Blake", "El matrimonio del cielo y del infierno", 1793, "poema",

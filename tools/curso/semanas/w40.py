@@ -174,7 +174,7 @@ WEEK = {
                     ["la Escritura", "oscura en este punto: prudencia", "clara: hay que afirmar"],
                     ["el tono", "la moderación, la duda razonable", "la aserción: «el Espíritu Santo no es escéptico»"],
                 ]},
-                "warn": "Se decía en la época que «Erasmo puso el huevo y Lutero lo empolló». Es un dicho, no una tesis de Erasmo, que se desmarcó de él: compartía la crítica a los abusos, no la ruptura ni la teología de Lutero.",
+                "warn": "Se decía en la época que «Erasmo puso el huevo y Lutero lo empolló». Es un dicho de sus enemigos. En una carta de 1524 Erasmo contestó que él había puesto un huevo de gallina y que Lutero había empollado un pollo muy distinto: compartía la crítica a los abusos, no la ruptura ni la teología de Lutero.",
                 "q": [
                     q("¿Qué defiende Erasmo en *Sobre el libre albedrío*?", "que la voluntad coopera con la gracia", ["que la voluntad coopera con la gracia", "que la voluntad es esclava", "que no hay gracia"]),
                     q("¿Qué edición prepara Erasmo en 1516?", "el Nuevo Testamento en griego", ["el Nuevo Testamento en griego", "las obras de Aristóteles", "la *Utopía* de Moro"]),
@@ -204,7 +204,7 @@ WEEK = {
                 ]},
                 "ex": [
                     ["«Hay en la república de los utopienses muchas cosas que más bien desearía que esperaría ver en nuestras ciudades.»", "Moro, *Utopía*, final del libro II"],
-                    ["En 1532, el obispo Vasco de Quiroga funda en México pueblos-hospital inspirados en *Utopía*.", "la utopía leída como programa en América (semana 42)"],
+                    ["Desde 1532, Vasco de Quiroga, juez de la Audiencia de México y después obispo de Michoacán, funda pueblos-hospital inspirados en *Utopía*.", "la utopía leída como programa en América (semana 42)"],
                 ],
                 "warn": "Utopía no es una sociedad sin coerción: hay esclavos (condenados y prisioneros), vigilancia mutua y permisos para viajar. Leerla como paraíso es no leerla.",
                 "tip": "Moro murió decapitado en 1535 por negarse a reconocer a Enrique VIII como jefe de la Iglesia de Inglaterra. La Iglesia católica lo canonizó en 1935.",
@@ -346,7 +346,7 @@ WEEK = {
         ap(ch(2, "¿Hombre de paja o crítica justa?", "«Utopía es un paraíso sin coerción ni castigos.»", "hombre de paja",
               ["hombre de paja", "crítica justa"],
               "En Utopía hay esclavos (condenados y prisioneros de guerra), permisos para viajar y control mutuo. Quien la critica como «paraíso ingenuo» critica algo que el libro no dice.")),
-        ap(ch(2, "¿Qué es Utopía para Vasco de Quiroga?", "En la década de 1530, el obispo de Michoacán funda pueblos donde los indígenas viven en común, trabajan seis horas y eligen sus autoridades.", "un programa práctico de gobierno",
+        ap(ch(2, "¿Qué es Utopía para Vasco de Quiroga?", "En la década de 1530, el futuro obispo de Michoacán funda pueblos donde los indígenas viven en común, trabajan seis horas y eligen sus autoridades.", "un programa práctico de gobierno",
               ["un programa práctico de gobierno", "una sátira que hay que leer al revés", "una novela de aventuras"],
               "Quiroga cita a Moro en sus escritos: es la primera vez que la utopía se lee como plan. Vas a ver la conquista en la semana 42.")),
         ch(2, "Elegí.", "¿Por qué fue ejecutado Tomás Moro en 1535?", "por negarse a reconocer a Enrique VIII como jefe de la Iglesia de Inglaterra",

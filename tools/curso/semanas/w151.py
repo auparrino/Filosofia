@@ -56,7 +56,7 @@ WEEK = {
                     ["Con treinta y dos senderos de sabiduría maravillosa grabó Dios su nombre y creó su mundo.", "*Sefer Yetzirah* 1:1, en resumen"],
                 ],
                 "warn": "En este libro las *sefirot* parecen ser números o dimensiones, sin los nombres ni la vida interior que les va a dar la cábala mil años después. Usa la misma palabra para otra cosa.",
-                "tip": "Mil kilómetros más al este, los gramáticos de la India pensaban también que el mundo está hecho de palabra (semana 123). El parecido llega hasta ahí: en Bhartrihari lo primero es la palabra como un todo; acá, las letras una por una.",
+                "tip": "Unos cuatro mil kilómetros más al este, los gramáticos de la India pensaban también que el mundo está hecho de palabra (semana 123). El parecido llega hasta ahí: en Bhartrihari lo primero es la palabra como un todo; acá, las letras una por una.",
             },
             {
                 "h": "Ein Sof y las sefirot",
@@ -94,7 +94,7 @@ WEEK = {
                 "h": "Safed: Cordovero e Isaac Luria",
                 "r": "En 1492 los Reyes Católicos expulsan a los judíos. Algunas familias llegan a Safed, en Galilea, que en el siglo XVI se llena de místicos. **Moisés Cordovero** ordena toda la cábala anterior y subraya que nada existe afuera de Dios, aunque Dios es más que todo. En 1570 llega **Isaac Luria**, «el León», enseña dos años y muere de peste a los 38. No escribió casi nada: decía que apenas abría la boca le venía un mar. Lo que sabemos pasa por sus alumnos, sobre todo **Jaim Vital**, que tampoco coinciden entre sí.",
                 "ex": [
-                    ["Dios es toda la realidad, pero no toda la realidad es Dios.", "una fórmula de Cordovero, en resumen"],
+                    ["Dios es toda la realidad, pero no toda la realidad es Dios.", "una fórmula de Cordovero que hizo conocida Scholem, en resumen"],
                 ],
                 "warn": "El viernes a la tarde, los místicos de Safed salían al campo a recibir al sábado como a una novia. Buena parte de la liturgia judía de hoy viene de ahí, y la rezan personas que nunca oyeron hablar de cábala.",
                 "tip": "Cordovero se parece a Spinoza (semana 49), que conocía textos de este tipo y dijo de los cabalistas que eran charlatanes. La diferencia: en Cordovero Dios sigue queriendo algo.",
@@ -125,7 +125,7 @@ WEEK = {
                 "ex": [
                     ["Una transgresión hecha con buena intención vale más que un mandamiento cumplido por interés.", "un dicho del Talmud (*Nazir* 23b) que los sabateos llevaron mucho más lejos, en resumen"],
                 ],
-                "warn": "Scholem tituló un ensayo de 1937 «La redención por el pecado» y sostuvo que esta crisis, al quebrar por dentro la autoridad rabínica, preparó el terreno para la Ilustración judía (semana 152). Muchos historiadores creen que exageró el vínculo.",
+                "warn": "En un ensayo de 1937, conocido como «La redención por el pecado», Scholem sostuvo que esta crisis, al quebrar por dentro la autoridad rabínica, preparó el terreno para la Ilustración judía (semana 152). Muchos historiadores creen que exageró el vínculo.",
                 "tip": "Cuando una profecía falla, la creencia no siempre se debilita: a veces se vuelve más sutil. Pasa también fuera de la religión, y en Popper (semana 92) tenés la crítica.",
             },
             {
