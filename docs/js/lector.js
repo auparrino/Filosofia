@@ -269,10 +269,13 @@
   function bloque(b, tag) {
     var out = '<div class="bloque">' + (tag ? '<h1 tabindex="-1">' + md(b.h) + "</h1>" : "<h4>" + md(b.h) + "</h4>") + parrafos(b.r);
     if (b.table) {
+      // a column of short cells doesn't ask for room: the table fits a phone better
+      var filas = (b.table.head ? [b.table.head] : []).concat(b.table.rows);
+      var breve = filas[0].map(function (_, k) { return filas.every(function (f) { return String(f[k] || "").length <= 12; }) ? ' class="breve"' : ""; });
       out += '<div class="tabla" role="region" tabindex="0" aria-label="Tabla: ' + esc(b.h.replace(/\*/g, "")) + '"><table>' +
-        (b.table.head ? "<thead><tr>" + b.table.head.map(function (c) { return '<th scope="col">' + md(c) + "</th>"; }).join("") + "</tr></thead>" : "") +
+        (b.table.head ? "<thead><tr>" + b.table.head.map(function (c, k) { return '<th scope="col"' + breve[k] + ">" + md(c) + "</th>"; }).join("") + "</tr></thead>" : "") +
         "<tbody>" + b.table.rows.map(function (row) {
-          return "<tr>" + row.map(function (c) { return "<td>" + md(c) + "</td>"; }).join("") + "</tr>";
+          return "<tr>" + row.map(function (c, k) { return "<td" + breve[k] + ">" + md(c) + "</td>"; }).join("") + "</tr>";
         }).join("") + "</tbody></table></div>";
     }
     (b.ex || []).forEach(function (e) {

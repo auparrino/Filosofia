@@ -201,7 +201,7 @@ async function lector(browser, base) {
   await waitH1(page, /milesios/, "al otro día, la semana 2");
   // the first week's summary and its concepts
   var NT = 1 + JSON.parse(fs.readFileSync(path.join(__dirname, "..", "..", "docs", "lang", "es", "data", "estacion-1.json"), "utf8")).weeks[0].vocab.length;
-  ok(new RegExp("\\b" + NT + " tarjetas").test(await txt(page, ".tira")), "inicio: " + NT + " tarjetas para hoy");
+  ok(new RegExp("(^|\\D)" + NT + " tarjetas").test(await txt(page, ".tira")), "inicio: " + NT + " tarjetas para hoy");
   ok((await page.locator(".nav .badge").innerText()).trim() === String(NT), "la barra de abajo avisa " + NT);
   await page.locator(".tira").click();
   await waitH1(page, /Repaso/, "repaso");

@@ -186,6 +186,7 @@ ul.claves li { margin-bottom: .5em; }
   background: var(--papel); max-width: 100%; }
 .tabla table { border-collapse: collapse; width: 100%; font-size: .9rem; line-height: 1.45; }
 .tabla th, .tabla td { padding: 8px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--cinza-claro); min-width: 7em; }
+.tabla .breve { min-width: 0; }
 .tabla th { background: var(--pedra); font-weight: 700; }
 .tabla tr:last-child td { border-bottom: none; }
 
