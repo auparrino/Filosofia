@@ -170,9 +170,9 @@ async function lector(browser, base) {
   ok(/^2 de/.test(await txt(page, "#lec-n")), "y abre donde quedó");
   await go(page, "#paso/1/duelo");
   await page.waitForSelector(".postura");
-  for (i = 0; i < 60 && !(await page.locator(".fin").count()); i++) {
+  for (i = 0; i < 200 && !(await page.locator(".fin").count()); i++) {
     var b = page.locator(".postura button:not(:disabled)");
-    await b.nth(i % 3).click();
+    await b.nth(Math.floor(Math.random() * 3)).click();      // in a fixed order, three pending ones never end
     ok(await page.locator(".postura.va").count() === 1 && /Eso es|Era/.test(await txt(page, "#fallo")), "duelo: dice cuál era y por qué");
     await page.locator("#lec-sigue").click();
   }

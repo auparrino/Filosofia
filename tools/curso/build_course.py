@@ -98,7 +98,7 @@ def aire(s, tope=120, cada=85):
             here = p[last:m.end()]
             d = p[:m.end()].count("«") - p[:m.end()].count("»")
             # never inside a parenthesis or italics; inside a quotation, only if it is all one long quotation
-            entero = d <= hondo and here.count("(") == here.count(")") and here.count("*") % 2 == 0
+            entero = d <= hondo and here.count("(") == here.count(")") and here.count("**") % 2 == 0 and here.replace("**", "").count("*") % 2 == 0
             if len(here.split()) >= cada * 0.7 and len(p[m.end():].split()) >= 30 and entero:
                 out.append(here.rstrip())
                 last = m.end()
@@ -153,6 +153,8 @@ def week_json(w, ed, missing):
     lesson = pick(w["lesson"], ed, tag + " lección", missing)
     blocks = [{k: b[k] for k in BLOCK if b.get(k)} for b in lesson["blocks"]]
     for b in blocks:
+        if isinstance(b.get("r"), str):
+            b["r"] = aire(b["r"], 150, 100)
         if isinstance(b.get("more"), str):     # one paragraph, written without its list
             b["more"] = [b["more"]]
     return {
