@@ -6,6 +6,7 @@ aparte (no va con los datos de las semanas):
   {id, autor, obra, que, traductor, año, fuente, url, partes: [{h, t}]}
 tools/curso/enteros/mN.py:
   ENTERO = {semana: [[id, parte]]}     # la parte (desde 1) del pasaje
+  EXTRA = {semana: [[id, parte]]}      # otra obra del mismo autor, si la del pasaje no está
   FALTAN = {semana: "qué no hay en castellano libre, y dónde está el original"}
 Solo entra lo que es libre entero: el autor y quien lo tradujo.
 """
@@ -25,8 +26,9 @@ def cargar():
         spec = importlib.util.spec_from_file_location("ent_" + os.path.basename(f)[:-3], f)
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
-        for n, xs in mod.ENTERO.items():
-            de.setdefault(n, []).extend(list(x) for x in xs)
+        for d in (mod.ENTERO, getattr(mod, "EXTRA", {})):
+            for n, xs in d.items():
+                de.setdefault(n, []).extend(list(x) for x in xs)
         faltan.update(getattr(mod, "FALTAN", {}))
     textos = {}
     for f in sorted(glob.glob(os.path.join(DIR, "*.json"))):
