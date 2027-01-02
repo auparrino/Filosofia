@@ -24,6 +24,7 @@ ALIAS = {
     "Abraham J. Heschel": "Abraham Joshua Heschel", "Al-Ghazali": "al-Ghazali", "Charles S. Peirce": "Charles Sanders Peirce",
     "Dogen": "Dōgen", "Buda": "Buda (Siddhartha Gautama)", "Hui Shi": "Huizi (Hui Shi)", "G. E. M. Anscombe": "Elizabeth Anscombe", "Flora Tristan": "Flora Tristán",
     "Harriet Taylor": "Harriet Taylor Mill", "Peter Strawson": "P. F. Strawson", "Vine Deloria": "Vine Deloria Jr.",
+    "Condorcet": "Nicolas de Condorcet", "Efrén el Sirio": "Efrén de Siria", "Susanne K. Langer": "Susanne Langer",
 }
 
 

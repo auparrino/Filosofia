@@ -15,6 +15,8 @@ import glob
 import importlib.util
 import os
 
+from pensadores import ALIAS
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 TIPOS = ("sigue", "discute", "ambas")
 
@@ -25,7 +27,7 @@ def cargar():
         spec = importlib.util.spec_from_file_location("lazos_" + os.path.basename(f)[:-3], f)
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
-        out.extend(tuple(x) for x in mod.LAZOS)
+        out.extend((ALIAS.get(x[0], x[0]), ALIAS.get(x[1], x[1])) + tuple(x[2:]) for x in mod.LAZOS)
     return out
 
 
