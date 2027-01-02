@@ -499,7 +499,7 @@ html[data-theme="dark"] { --sigue: #4f93e6; --discute: #dd6b32; }
 .arcos button small { color: var(--cinza); font-size: .72rem; white-space: nowrap; }
 .arcos button[aria-pressed="true"] span { font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
 .arcos svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.arcos .lazo { opacity: .5; }
+.arcos .lazo { opacity: .32; }
 .arcos path { stroke-width: 1.5; }
 .arcos circle, .ego circle { fill: var(--tinta); }
 .arcos.con-uno .lazo, .arcos.con-uno circle { opacity: .08; }

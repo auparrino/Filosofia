@@ -364,6 +364,20 @@ async function biblioteca(browser, base) {
     await page.waitForFunction(function () { return /\/2$/.test(location.hash) && document.querySelector("#ir-parte").value === "2"; });
   }
   await shot(page, "texto");
+  await go(page, "#mapa");
+  await waitH1(page, /discutió/, "el mapa");
+  ok(await page.locator(".arcos button").count() >= 30 && await page.locator(".arcos .lazo").count() > 40, "mapa: los más conectados y sus arcos");
+  await clean(page, "el mapa");
+  await shot(page, "mapa");
+  await page.locator('.arcos button[data-p="Immanuel Kant"]').click();
+  ok(await page.locator("#elegido").isVisible() && await page.locator(".arcos .lazo.si").count() > 1, "mapa: al tocar, se ven los lazos de uno");
+  await page.locator("#elegido a").click();
+  await waitH1(page, /Kant/, "el mapa de Kant");
+  ok(await page.locator(".ego .nodo").count() === await page.locator("ul.lazos > li").count() && await page.locator(".ego .lazo").count() > 3, "mapa de uno: cada nombre, con su línea y su frase");
+  await clean(page, "el mapa de Kant");
+  await shot(page, "mapa-uno");
+  await page.locator(".ego .nodo").first().click();
+  await page.waitForFunction(function () { return !/Kant/.test(document.querySelector("h1").textContent); });
   await go(page, "#linea");
   await waitH1(page, /línea/, "línea de tiempo");
   var todos = await page.locator("ul.linea > li").count();

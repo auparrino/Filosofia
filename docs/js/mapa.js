@@ -4,13 +4,13 @@
  *   #mapa/NOMBRE     una persona: arriba, a quiénes leyó; abajo, quiénes la leyeron
  *
  * Los lazos salen de data/lazos.json (tools/curso/lazos.py).  Dos colores y
- * dos trazos: azul y continuo, sigue; naranja y cortado, discute; los dos
- * juntos, parte de él y lo da vuelta.  Todo lo dibujado está también en texto.
+ * dos trazos: azul y continuo, toma y continúa; naranja y cortado, discute;
+ * los dos juntos, toma y da vuelta.  Todo lo dibujado está también en texto.
  */
 window.Mapa = function (L) {
   "use strict";
   var N = L.N, esc = L.esc, md = L.md, MUCHOS = 36;
-  var DICE = { sigue: ["lo sigue", "sigue a"], discute: ["lo discute", "discute a"], ambas: ["parte de él y lo da vuelta", "parte de y da vuelta a"] };
+  var DICE = { sigue: "toma y continúa", discute: "discute", ambas: "toma y da vuelta" };
   function ERA() { return L.estado().era; }
   function href(n) { return "#mapa/" + encodeURIComponent(n); }
 
@@ -41,7 +41,7 @@ window.Mapa = function (L) {
     return '<svg class="muestra" viewBox="0 0 34 10" aria-hidden="true" focusable="false">' + trazo("M1 5H33", tipo) + "</svg>";
   }
   function leyenda() {
-    return '<ul class="leyenda"><li>' + muestra("sigue") + " lo sigue</li><li>" + muestra("discute") + " lo discute</li><li>" + muestra("ambas") + " las dos cosas</li></ul>";
+    return '<ul class="leyenda"><li>' + muestra("sigue") + " toma y continúa</li><li>" + muestra("discute") + " discute</li><li>" + muestra("ambas") + " las dos cosas</li></ul>";
   }
 
   function elegir(d) {
@@ -102,8 +102,8 @@ window.Mapa = function (L) {
         panel.hidden = i == null;
         if (i != null) {
           var p = d.gente[cual];
-          panel.innerHTML = "<p><strong>" + esc(p.n) + '</strong> <span class="muted">' + esc(L.vida(p.desde, p.hasta)) + "</span><br>Leyó a " + p.a.length + "; " +
-            (p.de.length === 1 ? "lo leyó 1" : "lo leyeron " + p.de.length) + '.</p><p><a class="btn" href="' + href(p.n) + '">Abrir su mapa</a></p>';
+          panel.innerHTML = "<p><strong>" + esc(p.n) + '</strong> <span class="muted">' + esc(L.vida(p.desde, p.hasta)) + "</span><br>Leyó a " + p.a.length + ". Después, " +
+            L.plural(p.de.length, "respuesta", "respuestas") + '.</p><p><a class="btn" href="' + href(p.n) + '">Abrir su mapa</a></p>';
         }
       }
       bs.forEach(function (b) {
@@ -138,7 +138,7 @@ window.Mapa = function (L) {
         var x = izq ? x1 + 6 + r * paso : W - x1 - 6 - r * paso, xn = izq ? x1 : W - x1, yc = arriba ? centro.y : centro.y + centro.h, rad = Math.min(8, Math.abs(x - xn) - 1), s = izq ? 1 : -1, v = arriba ? 1 : -1;
         svg += trazo("M" + xn + " " + cy + "H" + (x - s * rad) + "Q" + x + " " + cy + " " + x + " " + (cy + v * rad) + "V" + yc, z.tipo) + '<circle cx="' + xn + '" cy="' + cy + '" r="3.5"/>';
         html += '<a class="nodo" href="' + href(q.n) + '" style="left:' + (izq ? 0 : W - col) + "px;top:" + top + "px;width:" + col + "px;height:" + (H - 8) + 'px" aria-label="' +
-          esc(arriba ? q.n + ": " + p.n + " " + DICE[z.tipo][0] : q.n + " " + DICE[z.tipo][1] + " " + p.n) + '"><span>' + esc(q.n) + "</span></a>";
+          esc((arriba ? p.n + ", a " + q.n : q.n + ", a " + p.n) + ": " + DICE[z.tipo]) + '"><span>' + esc(q.n) + "</span></a>";
       });
       return alto;
     }
@@ -151,11 +151,11 @@ window.Mapa = function (L) {
     caja.innerHTML = '<svg aria-hidden="true" focusable="false" width="' + W + '" height="' + alto + '" viewBox="0 0 ' + W + " " + alto + '">' + svg + "</svg>" + html +
       '<div class="yo" style="left:' + (W - ancho) / 2 + "px;top:" + centro.y + "px;width:" + ancho + "px;height:" + centro.h + 'px"><strong>' + esc(p.n) + "</strong></div>";
   }
-  function listaHTML(zs, otro, lee) {
+  function listaHTML(zs, otro) {
     return '<ul class="lazos">' + zs.map(function (z) {
       var q = z[otro];
       return "<li>" + muestra(z.tipo) + '<div><p><a href="' + href(q.n) + '"><strong>' + esc(q.n) + '</strong></a> <span class="muted">' + esc(L.vida(q.desde, q.hasta)) + " · " +
-        esc(lee ? { sigue: "lo sigue", discute: "lo discute", ambas: "parte de él y lo da vuelta" }[z.tipo] : DICE[z.tipo][0]) + "</span></p><p>" + md(z.frase) +
+        DICE[z.tipo] + "</span></p><p>" + md(z.frase) +
         ' <a class="sem" href="#semana/' + z.semana + '">Semana ' + z.semana + "</a></p></div></li>";
     }).join("") + "</ul>";
   }
@@ -170,10 +170,10 @@ window.Mapa = function (L) {
       var orden = function (otro) { return function (a, b) { return a[otro].desde - b[otro].desde; }; };
       var out = '<p class="sobre"><a href="#mapa">Quién discutió con quién</a></p><h1 tabindex="-1">' + esc(p.n) + "</h1>" +
         '<p class="muted">' + esc(L.vida(p.desde, p.hasta)) + (f ? " · " + esc(f.donde) : "") + "</p>" + (f ? "<p>" + md(f.linea) + "</p>" : "") + leyenda() +
-        (p.a.length ? '<p class="banda">A quiénes leyó</p>' : "") + '<div class="ego"></div>' + (p.de.length ? '<p class="banda">Quiénes lo leyeron</p>' : "") +
-        (p.a.length ? "<h2>De dónde viene</h2>" + listaHTML(p.a.slice().sort(orden("aQuien")), "aQuien", false) : "") +
-        (p.de.length ? "<h2>Qué le contestaron</h2>" + listaHTML(p.de.slice().sort(orden("quien")), "quien", true) : "") +
-        (f && f.semanas.length ? "<h2>Dónde se lo estudia</h2>" + L.semanasHTML(x[2], f.semanas) : "");
+        (p.a.length ? '<p class="banda">A quiénes leyó</p>' : "") + '<div class="ego"></div>' + (p.de.length ? '<p class="banda">Quiénes vinieron después</p>' : "") +
+        (p.a.length ? "<h2>De dónde viene</h2>" + listaHTML(p.a.slice().sort(orden("aQuien")), "aQuien") : "") +
+        (p.de.length ? "<h2>Qué le contestaron</h2>" + listaHTML(p.de.slice().sort(orden("quien")), "quien") : "") +
+        (f && f.semanas.length ? "<h2>En qué semanas aparece</h2>" + L.semanasHTML(x[2], f.semanas) : "");
       if (!L.mostrar(t, out, ERA())) return;
       var caja = L.app.querySelector(".ego"), pintar = function () { dibujar(caja, p); };
       pintar();

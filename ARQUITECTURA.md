@@ -35,6 +35,7 @@ tools/
     temario.py            las semanas 1-117: título, ramas, qué cubre, el texto del seminario
     temario_segundo.py    las semanas 118-234
     citas.py, citas/      las palabras del autor en las semanas resumidas
+    lazos.py, lazos/      quién discutió con quién, para el mapa
     enteros.py, enteros/  qué texto completo abre cada semana (docs/lang/es/textos)
     temario_tercero.py    las semanas 235-260, y dónde se lee cada una (LUGAR, ERA)
     literatura.py         las obras de ficción de las semanas 1-117, con el porqué
@@ -84,6 +85,7 @@ la app anda igual en la raíz de un dominio que en una carpeta
 - `#hilos` y `#hilo/ID`; `#linea`, con filtro por tradición; `#recorridos` y
   `#recorrido/ID`; `#cuaderno`, con lo anotado, para releer y descargar;
 - `#textos`, los textos completos, y `#entero/ID/parte`, uno de ellos;
+- `#mapa`, quién discutió con quién, y `#mapa/NOMBRE`, una persona (`js/mapa.js`);
 - `#ajustes`: tema, tamaño de letra, exportar, importar y reiniciar el
   progreso (con o sin el cuaderno).
 

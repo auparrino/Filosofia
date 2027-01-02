@@ -85,6 +85,8 @@ una frase, sin que importen las tildes) y siete puertas:
 - **Las historias** por entregas.
 - **Las láminas:** una por semana; las leídas, en color.
 - **La línea de tiempo** de los pensadores, siglo por siglo, con un filtro.
+- **Quién discutió con quién:** el mapa de las ideas. Se toca a alguien y se ve
+  a quiénes leyó, quiénes le contestaron y qué se dijeron.
 - **Los textos completos,** de los autores que ya son de dominio público: la
   obra o el capítulo entero, sin recortes ni comentarios. Cada semana abre el
   suyo en la parte que corresponde.
