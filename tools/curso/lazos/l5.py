@@ -14,7 +14,6 @@ LAZOS = [
     ("Friedrich Engels", "Charles Fourier", "discute", "Lo llamó utópico: un plan hermoso para rehacer la sociedad que no decía qué fuerza social lo iba a realizar.", 211),
     ("György Lukács", "Georg Simmel", "sigue", "De su maestro y amigo venía la pista: el dinero vuelve comparable lo que no se puede comparar.", 211),
     ("Simone Weil", "Karl Marx", "discute", "Entró a la fábrica y anotó lo que no estaba en sus libros: lo peor de la cadena no es que pagan poco, es que hay que dejar de pensar.", 212),
-    ("Jeremy Bentham", "Francis Hutcheson", "sigue", "«La mayor felicidad del mayor número» ya estaba en él en 1725; Bentham la volvió un método para reformar las leyes.", 74),
     ("Charles Darwin", "Isaac Newton", "sigue", "Termina su libro saludándolo: lo que el otro hizo con los astros y una ley sencilla, él quiere hacerlo con la vida.", 236),
     ("Gianni Vattimo", "Friedrich Nietzsche", "ambas", "Lector suyo y creyente a medias: las verdades fuertes sirvieron para mandar, y un Dios que se vació de su poder es el primero en renunciar a ellas.", 206),
     ("Alasdair MacIntyre", "Friedrich Nietzsche", "discute", "Le reconoce haber visto que la moral moderna se quedó sin piso. Hay que elegir entre él y Aristóteles, y elige a Aristóteles.", 106),
