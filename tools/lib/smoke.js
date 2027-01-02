@@ -324,7 +324,7 @@ async function biblioteca(browser, base) {
   step("biblioteca y buscador");
   await page.getByRole("link", { name: /Biblioteca/ }).first().click();
   await waitH1(page, /Biblioteca/, "biblioteca");
-  ok(await page.locator(".puerta").count() === 7, "biblioteca: siete puertas");
+  ok(await page.locator(".puerta").count() === 9, "biblioteca: nueve puertas");
   await shot(page, "biblioteca");
   await page.locator("#buscar-todo").fill("nagarjuna");
   await page.waitForSelector("#en-texto mark", { timeout: 15000 });
