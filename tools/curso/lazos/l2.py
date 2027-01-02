@@ -94,7 +94,6 @@ LAZOS = [
     ("Simone de Beauvoir", "G. W. F. Hegel", "ambas", "Toma que cada conciencia se afirma frente a otra, y nota que entre varones y mujeres falta la vuelta: ella quedó siempre del lado de lo Otro.", 87),
     ("Hannah Arendt", "Martin Heidegger", "ambas", "Fue su alumna en Marburgo y discutió con él toda la vida: a un pensamiento volcado hacia la muerte le opuso el nacimiento, que trae a alguien nuevo.", 108),
     ("Hannah Arendt", "Agustín de Hipona", "sigue", "Le dedicó la tesis y le tomó una frase para toda la vida: el hombre fue creado para que hubiera un comienzo.", 108),
-    ("Hannah Arendt", "Immanuel Kant", "ambas", "De sus páginas sobre el gusto saca una idea política: juzgar es pensar poniéndose en el lugar de los otros.", 108),
     ("Hannah Arendt", "Frantz Fanon", "ambas", "La violencia destruye el poder y nunca lo crea. Aun así notó que él dudaba de la violencia bastante más que sus admiradores.", 163),
     ("Alfred Schutz", "Max Weber", "ambas", "Parte de su pregunta, qué es comprender lo que hace otro, y busca la respuesta en lo que nadie nota: la vida de todos los días.", 253),
     ("Iris Marion Young", "Maurice Merleau-Ponty", "ambas", "El cuerpo es un «yo puedo», ¿pero el de quién? A las nenas se les enseña a tirar la pelota ocupando menos lugar.", 253),
@@ -121,7 +120,7 @@ LAZOS = [
     ("Imre Lakatos", "Karl Popper", "ambas", "Una teoría no muere por un dato en contra. Lo que se juzga es un programa entero: si predice cosas nuevas o solo emparcha.", 93),
     ("Paul Feyerabend", "Galileo Galilei", "sigue", "Es su héroe tramposo: defendió a Copérnico contra la evidencia de la época, con parches y con propaganda, e hizo bien.", 93),
     ("Nelson Goodman", "David Hume", "ambas", "No alcanza con preguntar por qué el futuro se parecerá al pasado: con «verdul» muestra que los mismos datos apoyan predicciones opuestas.", 226),
-    ("Kenneth Arrow", "Condorcet", "sigue", "La mayoría puede girar en círculo, había visto el marqués; él demostró que ningún método de votar lo arregla sin perder algo.", 243),
+    ("Kenneth Arrow", "Nicolas de Condorcet", "sigue", "La mayoría puede girar en círculo, había visto el marqués; él demostró que ningún método de votar lo arregla sin perder algo.", 243),
 
     # --- analítica después de 1945 ---
     ("W. V. O. Quine", "Rudolf Carnap", "discute", "A su amigo le tiró abajo la frontera entre verdades por significado y verdades de hecho: nada queda a salvo de la experiencia.", 94),
@@ -215,6 +214,7 @@ LAZOS = [
     ("Henri de Lubac", "Tomás de Aquino", "sigue", "Lo relee contra sus propios seguidores: el hombre sin deseo de Dios, con la gracia como segundo piso, no estaba en él.", 200),
     ("Hans Urs von Balthasar", "Karl Rahner", "discute", "Si se empieza por el ser humano para llegar a Dios, uno puede terminar encontrándose solo consigo mismo.", 200),
     ("Alfred North Whitehead", "Aristóteles", "discute", "El mundo no está hecho de cosas que permanecen, sino de sucesos. Y su motor inmóvil le hizo mal a la idea de Dios.", 201),
+    ("Valerie Saiving", "Reinhold Niebuhr", "discute", "El pecado del orgullo es de varones: a la que fue criada para atender a todos la amenaza lo contrario, desaparecer en los demás.", 205),
     ("Rosemary Radford Ruether", "Mary Daly", "discute", "Hizo la lista de todo lo sexista del cristianismo y, en vez de irse, se quedó con una regla para juzgarlo.", 205),
     ("Elizabeth Johnson", "Tomás de Aquino", "ambas", "Él leyó en el Éxodo que Dios es «El que es»; ella cambia una letra y escribe «La que es».", 205),
     ("George Lindbeck", "Ludwig Wittgenstein", "sigue", "Una religión es como una lengua y la doctrina es su gramática: primero se aprenden las palabras, y con ellas se siente.", 206),

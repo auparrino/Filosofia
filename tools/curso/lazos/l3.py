@@ -205,7 +205,6 @@ LAZOS = [
     ("Lucio Gera", "Gustavo Gutiérrez", "ambas", "Comparte con él la opción por los pobres, pero no el análisis marxista: el sujeto es el pueblo, con su cultura y su fe, y no solo una clase.", 203),
     ("Juan Carlos Scannone", "Rodolfo Kusch", "sigue", "Encuentra en su «estar» lo que buscaba: antes del «yo pienso» hay un «nosotros» arraigado en una tierra, que piensa con símbolos.", 203),
     ("Francisco (Jorge Bergoglio)", "Romano Guardini", "sigue", "Dejó sin terminar una tesis sobre él. De ahí sale su idea de tensiones que no se resuelven eliminando un polo: el todo como un poliedro.", 203),
-    ("Emilio Mignone", "Francisco (Jorge Bergoglio)", "discute", "Padre de una desaparecida, fue el primero en acusarlo por escrito de dejar sin protección a dos curas. Él lo negó, y la Justicia no lo imputó.", 203),
     ("María Lugones", "Aníbal Quijano", "ambas", "Parte de su colonialidad del poder y le marca un hueco: tomó el género como algo natural, y también eso lo impuso la colonia.", 110),
     ("María Lugones", "Oyèrónkẹ́ Oyěwùmí", "sigue", "Se apoya en su estudio de los yorubas: si antes de la colonia el género no organizaba la vida social, entonces no es un dato de la naturaleza.", 110),
     ("Rita Segato", "María Lugones", "discute", "Discrepa con cuidado: antes de la conquista ya había jerarquías entre varones y mujeres, menores; la colonia las agrandó.", 179),

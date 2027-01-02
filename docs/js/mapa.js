@@ -63,8 +63,14 @@ window.Mapa = function (L) {
   // ------------------------------------------------------------------ todos juntos
   function verTodos(t) {
     return lazos().then(function (d) {
-      var ps = d.lista.slice().sort(function (a, b) { return grado(b) - grado(a) || a.desde - b.desde; }).slice(0, MUCHOS)
-        .sort(function (a, b) { return a.desde - b.desde; });
+      var mas = function (a, b) { return grado(b) - grado(a) || a.desde - b.desde; };
+      var ps = d.lista.slice().sort(mas).slice(0, MUCHOS);
+      // whoever is left without an arc brings the one they talked to the most
+      ps.slice().forEach(function (p) {
+        var con = p.a.map(function (z) { return z.aQuien; }).concat(p.de.map(function (z) { return z.quien; }));
+        if (!con.some(function (q) { return ps.indexOf(q) >= 0; })) ps.push(con.sort(mas)[0]);
+      });
+      ps.sort(function (a, b) { return a.desde - b.desde; });
       var fila = {};
       ps.forEach(function (p, i) { fila[p.n] = i; });
       var out = '<h1 tabindex="-1">Quién discutió con quién</h1><p class="lead">Casi nadie pensó solo. Acá están los que más conversaron con otros, del más antiguo al más nuevo; en total hay ' +
@@ -82,7 +88,7 @@ window.Mapa = function (L) {
         svg.setAttribute("viewBox", "0 0 " + r.width + " " + r.height);
         svg.innerHTML = ps.map(function (p) {
           return p.a.filter(function (z) { return fila[z.aQuien.n] != null; }).map(function (z) {
-            var i = fila[z.aQuien.n], j = fila[p.n], lejos = Math.abs(j - i), b = (14 + (w - 14) * Math.sqrt(lejos / MUCHOS)) * 4 / 3;
+            var i = fila[z.aQuien.n], j = fila[p.n], lejos = Math.abs(j - i), b = (14 + (w - 14) * Math.sqrt(lejos / ps.length)) * 4 / 3;
             return trazo("M" + x0 + " " + y[i] + "C" + (x0 + b) + " " + y[i] + " " + (x0 + b) + " " + y[j] + " " + x0 + " " + y[j], z.tipo,
               ' data-a="' + i + '" data-b="' + j + '"');
           }).join("");
