@@ -11,7 +11,7 @@ ENTERO = {
     12: [["platon-teeteto", 2], ["platon-teeteto", 9]],
     14: [["aristoteles-categorias", 5]],
     16: [["aristoteles-metafisica", 20], ["aristoteles-metafisica", 21]],
-    17: [["aristoteles-analiticos-primeros-1", 1], ["aristoteles-analiticos-primeros-1", 4]],
+    17: [["aristoteles-analiticos-primeros-1", 1], ["aristoteles-analiticos-primeros-1", 4], ["aristoteles-refutaciones-sofisticas", 1]],
     18: [["aristoteles-etica-a-nicomaco", 17], ["aristoteles-etica-a-nicomaco", 20]],
     19: [["aristoteles-poetica", 2], ["aristoteles-poetica", 3], ["aristoteles-poetica", 4]],
     20: [["diogenes-laercio-vidas", 50]],
@@ -19,11 +19,11 @@ ENTERO = {
     22: [["diogenes-laercio-vidas", 63]],
     23: [["epicteto-maximas", 1]],
     32: [["porfirio-isagoge", 1]],
-    30: [["boecio-consolacion", 40]],
     29: [["agustin-ciudad-de-dios-11", 26], ["agustin-ciudad-de-dios-14", 28]],
 }
 
 FALTAN = {
+    30: "Boecio, Consolación de la filosofía: la traducción de Villegas (1665) es libre, pero el escaneo sale con demasiadas palabras rotas. Original latino libre; libro V, unas 5.000 palabras.",
     3: "Parménides, Sobre la naturaleza (los fragmentos DK 28 B 1-19): no encontré traducción castellana libre (García Bacca murió en 1992). Original griego libre: lexundria.com/parm_frag/1-19; inglés libre: Burnet, Early Greek Philosophy, 1892 (archive.org/details/earlygreekphilo01burngoog). El poema entero son unas 1100 palabras en griego (estimado). Mientras tanto, la vida de Parménides y la de Heráclito están en diogenes-laercio-vidas, partes 82 y 80.",
     4: "Lewis Carroll, «What the Tortoise Said to Achilles», entero: no hay traducción castellana libre. Original inglés libre (1895): en.wikisource.org/wiki/What_the_Tortoise_Said_to_Achilles; unas 1400 palabras.",
     5: "Milindapañha, libro II, capítulos 1 y 2: no hay en castellano libre. Inglés libre: T. W. Rhys Davids (†1922), Sacred Books of the East 35, 1890 (archive.org/details/wg935). Son unas 5000 palabras en inglés (estimado).",
