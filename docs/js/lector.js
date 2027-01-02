@@ -143,7 +143,7 @@
   // ------------------------------------------------------------------ navegación
   var NAV = [["inicio", "Camino", "camino"], ["repaso", "Repaso", "repaso"], ["explorar", "Biblioteca", "biblio"], ["cuaderno", "Cuaderno", "cuaderno"]];
   // the button of the bar that each screen lights up
-  var EN_NAV = { semana: "inicio", corrido: "inicio", paso: "inicio", indice: "explorar", textos: "explorar", entero: "explorar", recorridos: "explorar", recorrido: "explorar", hilos: "explorar",
+  var EN_NAV = { semana: "inicio", corrido: "inicio", paso: "inicio", indice: "explorar", textos: "explorar", entero: "explorar", mapa: "explorar", recorridos: "explorar", recorrido: "explorar", hilos: "explorar",
                  hilo: "explorar", linea: "explorar", glosario: "explorar", historias: "explorar", historia: "explorar", laminas: "explorar" };
   function pintarNav(actual) {
     var n = N.paraHoy(S, hoy()).length;
@@ -829,6 +829,7 @@
     quienes: quienesHTML, app: $app, bajar: bajar
   };
   var pasos = window.Pasos(comun), otras = window.Explorar(comun);
+  otras.mapa = window.Mapa(comun).mapa;
 
   // ------------------------------------------------------------------ arranque
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";

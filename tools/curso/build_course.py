@@ -39,6 +39,7 @@ import hilos  # noqa: E402
 import historias  # noqa: E402
 import laminas  # noqa: E402
 import lecturas  # noqa: E402
+import lazos  # noqa: E402
 import literatura  # noqa: E402
 import pensadores  # noqa: E402
 import recorridos  # noqa: E402
@@ -55,6 +56,7 @@ BLOCK = ("h", "r", "table", "ex", "warn", "tip", "more")
 LEER, PENS, HILOS, HISTORIAS, PIES = lecturas.cargar(), pensadores.cargar(), hilos.cargar(), historias.cargar(), laminas.cargar()
 CITAS, SIN_CITAS = citas.cargar()
 ENTEROS, FALTAN, TEXTOS = enteros.cargar()
+LAZOS = lazos.cargar()
 
 
 def nfc(x):
@@ -247,7 +249,7 @@ def build(ed="es"):
     for w in weeks:
         w["min"] = minutos(w)
     index = {"app": "agora", "title": TITLE[ed], "lang": ed, "nweeks": curso.NWEEKS,
-             "seasons": out_seasons, "eras": eras, "extra": ["pensadores.json", "hilos.json", "historias.json", "textos.json"],
+             "seasons": out_seasons, "eras": eras, "extra": ["pensadores.json", "hilos.json", "historias.json", "textos.json", "lazos.json"],
              "recorridos": [dict(r, semanas=[n for n in r["semanas"] if n <= last]) for r in recorridos.armar(curso.NWEEKS)],
              "weeks": [dict({"week": w["week"], "season": w["season"], "era": w["era"], "title": w["title"],
                              "rama": w["rama"], "tema": w["tema"], "min": w["min"]}, **({"repaso": True} if w.get("repaso") else {}),
@@ -255,6 +257,8 @@ def build(ed="es"):
                        for w in weeks]}
     files["course.json"] = index
     files["pensadores.json"] = {"tradiciones": pensadores.TRADICIONES, "pensadores": pensadores_json(curso.WEEKS)}
+    gente = files["pensadores.json"]["pensadores"]
+    files["lazos.json"] = lazos.json_(LAZOS, {p["nombre"]: (p["desde"], p["hasta"]) for p in gente}, {p["nombre"]: p["tradicion"] for p in gente})
     files["hilos.json"] = {"hilos": HILOS}
     files["textos.json"] = {"textos": enteros.indice(ENTEROS, TEXTOS)}
     files["historias.json"] = {"historias": HISTORIAS}

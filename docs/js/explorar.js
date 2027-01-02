@@ -29,6 +29,7 @@ window.Explorar = function (L) {
         (S().leidas[n] != null ? ' <span class="ok" role="img" aria-label="leída">✓</span>' : "") + "</a></li>" : "";
     }).join("") + "</ul>";
   }
+  L.semanasHTML = semanasHTML;
   function noEsta(t, que, href) {
     L.mostrar(t, '<section class="card"><h1 tabindex="-1">Eso no está</h1><p><a class="btn" href="' + href + '">' + que + "</a></p></section>", S().era);
     L.enfocar();
@@ -76,6 +77,7 @@ window.Explorar = function (L) {
         puerta("#hilos", "hilo", "Los hilos", hs.length + " grandes problemas, de punta a punta") +
         puerta("#historias", "historia", "Historias", "Verdaderas y por entregas, de tres minutos") +
         puerta("#laminas", "lamina", "Láminas", "Una por semana: toman color al leerla") +
+        puerta("#mapa", "charla", "Quién discutió con quién", "El mapa de las ideas: de quién viene cada una y qué le contestaron") +
         puerta("#linea", "calendario", "Línea de tiempo", pens.length + " pensadores, siglo por siglo") +
         puerta("#glosario", "conceptos", "Glosario", conc.length + " conceptos, y con qué no confundirlos") + "</div>";
       if (!L.mostrar(t, out, S().era)) return;

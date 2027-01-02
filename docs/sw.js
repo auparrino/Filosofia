@@ -30,6 +30,7 @@ var SHELL = [
   "js/camino.js",
   "js/pasos.js",
   "js/explorar.js",
+  "js/mapa.js",
   "js/lector.js",
   "fonts/atkinson-400-normal.woff2",
   "fonts/atkinson-400-italic.woff2",

@@ -204,7 +204,7 @@ function terms(k) { var out = []; for (var i = 0; i < k; i++) out.push("concepto
   ok(N.guardar(bloqueado, N.nuevo()) === false && N.cargar(bloqueado).v === 1, "sin almacenamiento, no se rompe");
 
   // in the code: every key literal starts with agora, nothing clears the storage, the caches are agora-
-  ["arranque.js", "nucleo.js", "iconos.js", "camino.js", "pasos.js", "explorar.js", "lector.js", "../sw.js"].forEach(function (f) {
+  ["arranque.js", "nucleo.js", "iconos.js", "camino.js", "pasos.js", "explorar.js", "mapa.js", "lector.js", "../sw.js"].forEach(function (f) {
     var src = fs.readFileSync(path.join(ROOT, "docs", "js", f), "utf8");
     var re = /(?:getItem|setItem|removeItem)\(\s*["']([^"']+)["']/g, m;
     while ((m = re.exec(src))) ok(/^agora/.test(m[1]), f + ": la clave «" + m[1] + "» empieza con agora");
