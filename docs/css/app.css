@@ -51,6 +51,7 @@ cite { font-style: italic; }
 h1:focus, h2:focus, main:focus { outline: none; }
 
 .la-pregunta { font-size: 1.15rem; line-height: 1.35; margin: 18px 0 10px; }
+.buscador + h2 { margin-top: 22px; }
 .al-entero { margin: 20px 0 0; }
 .al-entero .muted { display: block; margin-top: 6px; }
 .partes { display: flex; justify-content: space-between; gap: 10px; margin: 24px 0; }

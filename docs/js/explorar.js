@@ -183,7 +183,7 @@ window.Explorar = function (L) {
         '<div id="lista-textos">' + autores.map(function (a) {
           return '<section class="card de-autor"><h2>' + md(a.n) + '</h2><ul class="obras">' + a.ts.map(function (x) {
             var k = S().lectura[x.id];
-            return '<li><p><a href="#entero/' + x.id + "/" + (k || 1) + '"><strong>' + md(x.obra) + "</strong></a>" + (x.que ? ", " + md(x.que) : "") + '</p><p class="muted">' +
+            return '<li><p><a href="#entero/' + x.id + "/" + (k || 1) + '"><strong>' + md(x.obra) + "</strong></a>" + (x.que && x.que !== "entero" ? ", " + md(x.que) : "") + '</p><p class="muted">' +
               (x.traductor ? "Trad. de " + esc(x.traductor) + (x.año ? " (" + x.año + ")" : "") + " · " : "") + L.plural(x.partes, "parte", "partes") + " · " + horas(x.min) +
               (k ? " · vas por la " + k : "") + "</p>" + (x.semanas.length ? '<p class="en-semanas">' + (x.semanas.length === 1 ? "Semana " : "Semanas ") + x.semanas.map(function (n) {
                 return '<a href="#semana/' + n + '">' + n + "</a>";
@@ -216,7 +216,7 @@ window.Explorar = function (L) {
         var k = Math.min(Math.max(parseInt(r.sec, 10) || 1, 1), d.partes.length), p = d.partes[k - 1];
         var ir = function (n, rel, que) { return '<a rel="' + rel + '" class="btn sec" href="#entero/' + x.id + "/" + n + '">' + que + "</a>"; };
         var out = '<p class="sobre"><a href="#textos">Textos completos</a></p><h1 tabindex="-1">' + md(d.obra) + "</h1>" +
-          '<p class="fuente"><strong>' + md(d.autor) + "</strong>" + (d.que ? " · " + md(d.que) : "") + "</p>" +
+          '<p class="fuente"><strong>' + md(d.autor) + "</strong>" + (d.que ? " · " + md(d.que === "entero" ? "obra completa" : d.que) : "") + "</p>" +
           (k === 1 ? '<p class="aviso">' + (d.traductor ? "Traducción de " + esc(d.traductor) + (d.año ? ", " + d.año : "") + ". " : "") + "Texto de dominio público" +
             (d.fuente ? ", tomado de " + (/^https:\/\//.test(d.url || "") ? '<a href="' + esc(d.url) + '" rel="noopener">' + esc(d.fuente) + "</a>" : esc(d.fuente)) : "") + ".</p>" : "") +
           (d.partes.length > 1 ? '<div class="buscador"><label for="ir-parte">Parte ' + k + " de " + d.partes.length + '</label><select id="ir-parte">' +

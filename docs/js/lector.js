@@ -311,7 +311,7 @@
   function enterosHTML(w) {
     return (w.enteros || []).map(function (x) {
       return '<p class="al-entero"><a class="btn" href="#entero/' + esc(x[0]) + "/" + x[1] + '">Leer el texto completo</a> <span class="muted">' +
-        md(x[3]) + (x[4] ? ", " + md(x[4]) : "") + " · " + x[5] + " min esta parte</span></p>";
+        md(x[3]) + (x[4] && x[4] !== "entero" ? ", " + md(x[4]) : "") + " · " + x[5] + " min esta parte</span></p>";
     }).join("");
   }
   function literaturaHTML(w) {
